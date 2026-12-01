@@ -37,5 +37,6 @@ var searchData=
   ['loop_34',['loop',['../struct_process_1_1clip__file__metadata.html#ad60b2cec1ea507c5e8d5a20a06081667',1,'Process::clip_file_metadata']]],
   ['loop_5fbefore_35',['loop_before',['../struct_nodes_1_1_looper_1_1audio__layer.html#aa523eff803be367eedf2334c9f0aab18',1,'Nodes::Looper::audio_layer::loop_before'],['../struct_nodes_1_1_looper_1_1tagged__pass.html#ab8fdb320f31c4c2716ada5e9e78b3ef3',1,'Nodes::Looper::tagged_pass::loop_before']]],
   ['lost_5fa_36',['lost_a',['../struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html#a0d0a678881e8df930971e29edcdfe3b5',1,'Nodes::Looper::audio_layers::merge_state']]],
-  ['lsb_37',['lsb',['../struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#aedd3bfe6632fce71068d503bb18ec6f3',1,'Protocols::MIDIDevices::Message']]]
+  ['lsb_37',['lsb',['../struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#aedd3bfe6632fce71068d503bb18ec6f3',1,'Protocols::MIDIDevices::Message']]],
+  ['luid_38',['luid',['../structscore_1_1gfx_1_1_gpu_description.html#a43337431f13ab4201a345727e7ac09ef',1,'score::gfx::GpuDescription']]]
 ];

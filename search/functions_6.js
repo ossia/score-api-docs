@@ -28,11 +28,12 @@ var searchData=
   ['grabwidget_25',['grabWidget',['../class_j_s_1_1_js_view_context.html#ad918b305cdfc3bcdf4db9a093195e9f7',1,'JS::JsViewContext']]],
   ['grabzoneradius_26',['grabZoneRadius',['../class_dataflow_1_1_cable_item.html#a16e1b48a05a53f910a7175a236540c16',1,'Dataflow::CableItem']]],
   ['graph_27',['Graph',['../structscore_1_1gfx_1_1_graph.html#a657e52f4fed5ca3becc4d019b775e34c',1,'score::gfx::Graph']]],
-  ['graphicsstorageimagebindingcount_28',['graphicsStorageImageBindingCount',['../namespacescore_1_1gfx.html#a2118c2add8384ec15a2a45f19ed76e5e',1,'score::gfx']]],
-  ['grid_29',['grid',['../struct_nodes_1_1_rate_limiter_1_1v2_1_1_node.html#a94786f5f129dac1551bb60cd14cd3562',1,'Nodes::RateLimiter::v2::Node']]],
-  ['grid_5frate_30',['grid_rate',['../struct_nodes_1_1_arpeggiator_1_1v2_1_1_node.html#ade3f8465104d2d76dfb068067aeb195a',1,'Nodes::Arpeggiator::v2::Node']]],
-  ['groupvalue_31',['groupValue',['../structao_1_1_regex.html#a639bc30217b0b2fac73510063d54fea6',1,'ao::Regex']]],
-  ['guessfilekind_32',['guessFileKind',['../namespacescore.html#a218bef612dc74026bb86beab035f7fb2',1,'score']]],
-  ['guiapplicationplugin_33',['guiApplicationPlugin',['../structscore_1_1_g_u_i_application_context.html#aa9b4590be68367bf4a2c20ed241aa3e9',1,'score::GUIApplicationContext']]],
-  ['guiapplicationplugins_34',['guiApplicationPlugins',['../structscore_1_1_g_u_i_application_context.html#a269e8cc6fb130c74fc7224220a69ad2c',1,'score::GUIApplicationContext']]]
+  ['graphicsapienum_28',['graphicsApiEnum',['../class_gfx_1_1_settings_1_1_model.html#a91b225adb551cf69a57e0695b89b83ff',1,'Gfx::Settings::Model']]],
+  ['graphicsstorageimagebindingcount_29',['graphicsStorageImageBindingCount',['../namespacescore_1_1gfx.html#a2118c2add8384ec15a2a45f19ed76e5e',1,'score::gfx']]],
+  ['grid_30',['grid',['../struct_nodes_1_1_rate_limiter_1_1v2_1_1_node.html#a94786f5f129dac1551bb60cd14cd3562',1,'Nodes::RateLimiter::v2::Node']]],
+  ['grid_5frate_31',['grid_rate',['../struct_nodes_1_1_arpeggiator_1_1v2_1_1_node.html#ade3f8465104d2d76dfb068067aeb195a',1,'Nodes::Arpeggiator::v2::Node']]],
+  ['groupvalue_32',['groupValue',['../structao_1_1_regex.html#a639bc30217b0b2fac73510063d54fea6',1,'ao::Regex']]],
+  ['guessfilekind_33',['guessFileKind',['../namespacescore.html#a218bef612dc74026bb86beab035f7fb2',1,'score']]],
+  ['guiapplicationplugin_34',['guiApplicationPlugin',['../structscore_1_1_g_u_i_application_context.html#aa9b4590be68367bf4a2c20ed241aa3e9',1,'score::GUIApplicationContext']]],
+  ['guiapplicationplugins_35',['guiApplicationPlugins',['../structscore_1_1_g_u_i_application_context.html#a269e8cc6fb130c74fc7224220a69ad2c',1,'score::GUIApplicationContext']]]
 ];

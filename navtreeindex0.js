@@ -197,6 +197,7 @@ var NAVTREEINDEX0 =
 "_camera_format_name_8hpp_source.html":[13,0,0,2,17,1,24],
 "_camera_input_8hpp_source.html":[13,0,0,2,24,2,0],
 "_camera_math_8hpp_source.html":[13,0,0,2,17,1,4,4],
+"_camera_open_options_8hpp_source.html":[13,0,0,2,24,2,1],
 "_camera_preview_widget_8hpp_source.html":[13,0,0,2,17,1,18,0],
 "_camera_settings_8hpp_source.html":[13,0,0,2,17,1,25],
 "_camera_switch_8hpp_source.html":[13,0,0,2,35,0,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "_coding_style.html#Inheritance":[0,2],
 "_coding_style.html#Philosophy":[0,0],
 "_coding_style.html#Qt":[0,1],
-"_coding_style.html#Templates":[0,4],
-"_coding_style.html#Values":[0,3]
+"_coding_style.html#Templates":[0,4]
 };

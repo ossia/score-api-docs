@@ -1678,6 +1678,8 @@ template&lt;typename CastTo , typename T &gt; </td></tr>
 template&lt;typename T &gt; </td></tr>
 <tr class="memitem:a76f8542469b25e8c3ca3e4347b92003f"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><b>wrap_indirect</b> (T &amp;container)</td></tr>
 <tr class="separator:a76f8542469b25e8c3ca3e4347b92003f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a953599abdd1691f67aae251a5317e69d" id="r_a953599abdd1691f67aae251a5317e69d"><td class="memItemLeft" align="right" valign="top">constexpr uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a953599abdd1691f67aae251a5317e69d">nextTimerDeadline</a> (uint64_t deadline, uint64_t now, uint64_t interval) noexcept</td></tr>
+<tr class="separator:a953599abdd1691f67aae251a5317e69d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a881449e519b0c9c9172f19a8af0af808" id="r_a881449e519b0c9c9172f19a8af0af808"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a881449e519b0c9c9172f19a8af0af808">setupX11CursorScale</a> (double zoom)</td></tr>
 <tr class="separator:a881449e519b0c9c9172f19a8af0af808"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10a1a2ec63bd54c211284db881d08a4d" id="r_a10a1a2ec63bd54c211284db881d08a4d"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a10a1a2ec63bd54c211284db881d08a4d">x11DesktopCursorScale</a> () noexcept</td></tr>
@@ -2958,6 +2960,49 @@ template&lt;typename Type , typename Object &gt; </div>
 <p>Obtains a new file name in the project folder to save a processed file. </p>
 <p>e.g. if the source file is /tmp/foo.wav, the output may be</p>
 <p>/home/myself/Documents/My score project/Processed/foo-0003.wav </p>
+
+</div>
+</div>
+<a id="a953599abdd1691f67aae251a5317e69d" name="a953599abdd1691f67aae251a5317e69d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a953599abdd1691f67aae251a5317e69d">&#9670;&#160;</a></span>nextTimerDeadline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint64_t score::nextTimerDeadline </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>deadline</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>now</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>interval</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">constexpr</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The deadline after <code>deadline</code> for a timer of period <code>interval</code>, seen at <code>now</code>: the next one of the same phase still ahead of <code>now</code>. Slots missed during a stall are skipped, not caught up. </p>
 
 </div>
 </div>

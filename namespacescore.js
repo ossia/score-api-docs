@@ -491,6 +491,7 @@ var namespacescore =
     [ "mediaSubfolder", "namespacescore.html#a3931d6c83f2257066ee55f7768dee24f", null ],
     [ "naturalLess", "namespacescore.html#adec9ed697b5e2c932b440e5a9ae90715", null ],
     [ "newProcessedFilePath", "namespacescore.html#a32796149f51ff5e6483f20895442a6b3", null ],
+    [ "nextTimerDeadline", "namespacescore.html#a953599abdd1691f67aae251a5317e69d", null ],
     [ "nvidiaGlxLibraryVersion", "namespacescore.html#a87b75d461c3aa93ed454203205b6389b", null ],
     [ "nvidiaGlxVendorState", "namespacescore.html#aa8377ab63902f2e44d4a7611977802d7", null ],
     [ "nvidiaGlxVendorState", "namespacescore.html#ae1a928d1f6cb2b6e53691dacc09d35f3", null ],

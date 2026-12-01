@@ -133,6 +133,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>enqueue_decoding_erro
 <tr class="memitem:a241e628548228ad9a16c578304440e36" id="r_a241e628548228ad9a16c578304440e36"><td class="memItemLeft" align="right" valign="top"><a id="a241e628548228ad9a16c578304440e36" name="a241e628548228ad9a16c578304440e36"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>enqueue</b> (AVFrame *f)</td></tr>
 <tr class="separator:a241e628548228ad9a16c578304440e36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11aed40d3a19c8a5f7f05aabe6fc2109" id="r_a11aed40d3a19c8a5f7f05aabe6fc2109"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_video_1_1_frame_queue.html#a11aed40d3a19c8a5f7f05aabe6fc2109">enqueue_latest</a> (AVFrame *f, std::size_t max) noexcept</td></tr>
+<tr class="separator:a11aed40d3a19c8a5f7f05aabe6fc2109"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a993486e332e106284a0dff1cc552469f" id="r_a993486e332e106284a0dff1cc552469f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_video_1_1_frame_queue.html#a993486e332e106284a0dff1cc552469f">discard_queued</a> () noexcept</td></tr>
+<tr class="separator:a993486e332e106284a0dff1cc552469f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a11081a717113677ae6586c09a291fa63" id="r_a11081a717113677ae6586c09a291fa63"><td class="memItemLeft" align="right" valign="top"><a id="a11081a717113677ae6586c09a291fa63" name="a11081a717113677ae6586c09a291fa63"></a>
 AVFrame *&#160;</td><td class="memItemRight" valign="bottom"><b>dequeue</b> () noexcept</td></tr>
 <tr class="separator:a11081a717113677ae6586c09a291fa63"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -158,6 +162,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>drain</b> ()</td></tr
 <tr class="memitem:a1ff601f6051c73bc6f5e9f49c6effc60" id="r_a1ff601f6051c73bc6f5e9f49c6effc60"><td class="memItemLeft" align="right" valign="top"><a id="a1ff601f6051c73bc6f5e9f49c6effc60" name="a1ff601f6051c73bc6f5e9f49c6effc60"></a>
 std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>size</b> () const noexcept</td></tr>
 <tr class="separator:a1ff601f6051c73bc6f5e9f49c6effc60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36b1967c6e040192ff82ddb461477008" id="r_a36b1967c6e040192ff82ddb461477008"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_video_1_1_frame_queue.html#a36b1967c6e040192ff82ddb461477008">polls</a> () const noexcept</td></tr>
+<tr class="separator:a36b1967c6e040192ff82ddb461477008"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad88324e348fec9de48fee8b4f3fe2f0d" id="r_ad88324e348fec9de48fee8b4f3fe2f0d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_video_1_1_frame_queue.html#ad88324e348fec9de48fee8b4f3fe2f0d">watch</a> (AVFrame *f) noexcept</td></tr>
 <tr class="separator:ad88324e348fec9de48fee8b4f3fe2f0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5a8e25830d2c74f3107397a23670c50b" id="r_a5a8e25830d2c74f3107397a23670c50b"><td class="memItemLeft" align="right" valign="top"><a id="a5a8e25830d2c74f3107397a23670c50b" name="a5a8e25830d2c74f3107397a23670c50b"></a>
@@ -165,6 +171,95 @@ AVFrame *&#160;</td><td class="memItemRight" valign="bottom"><b>watched</b> () c
 <tr class="separator:a5a8e25830d2c74f3107397a23670c50b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a993486e332e106284a0dff1cc552469f" name="a993486e332e106284a0dff1cc552469f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a993486e332e106284a0dff1cc552469f">&#9670;&#160;</a></span>discard_queued()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Video::FrameQueue::discard_queued </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The queued frames go back to the pool. For the enqueuing thread, when what it queued has gone stale. </p>
+
+</div>
+</div>
+<a id="a11aed40d3a19c8a5f7f05aabe6fc2109" name="a11aed40d3a19c8a5f7f05aabe6fc2109"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11aed40d3a19c8a5f7f05aabe6fc2109">&#9670;&#160;</a></span>enqueue_latest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Video::FrameQueue::enqueue_latest </td>
+          <td>(</td>
+          <td class="paramtype">AVFrame *&#160;</td>
+          <td class="paramname"><em>f</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>max</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Enqueues <code>f</code> for a live source: when <code>max</code> frames are already queued, the oldest go back to the pool, so the consumer always gets the newest. </p>
+
+</div>
+</div>
+<a id="a36b1967c6e040192ff82ddb461477008" name="a36b1967c6e040192ff82ddb461477008"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36b1967c6e040192ff82ddb461477008">&#9670;&#160;</a></span>polls()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t Video::FrameQueue::polls </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>How many times the consumer has asked for a frame so far, whether or not one was queued. </p>
+
+</div>
+</div>
 <a id="a86dad632a9f22127f95d54f9a7dcc67a" name="a86dad632a9f22127f95d54f9a7dcc67a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a86dad632a9f22127f95d54f9a7dcc67a">&#9670;&#160;</a></span>set_discard_before()</h2>
 

@@ -1252,6 +1252,7 @@ var hierarchy =
     [ "Threedim::LiveLink::frame_decoder", "class_threedim_1_1_live_link_1_1frame__decoder.html", null ],
     [ "Video::FrameAccessProbe", "struct_video_1_1_frame_access_probe.html", null ],
     [ "score::gfx::drm::FramebufferDesc", "structscore_1_1gfx_1_1drm_1_1_framebuffer_desc.html", null ],
+    [ "score::gfx::FrameColor", "structscore_1_1gfx_1_1_frame_color.html", null ],
     [ "libfreenect2::FrameListener", null, [
       [ "Gfx::Kinect2::Listener", "struct_gfx_1_1_kinect2_1_1_listener.html", null ]
     ] ],
@@ -1331,8 +1332,10 @@ var hierarchy =
     [ "score::gfx::RenderedMergeGeometriesNode::GpuBake", "structscore_1_1gfx_1_1_rendered_merge_geometries_node_1_1_gpu_bake.html", null ],
     [ "score::gfx::GPUBufferScatter", "classscore_1_1gfx_1_1_g_p_u_buffer_scatter.html", null ],
     [ "score::gfx::interop::GpuCapabilities", "structscore_1_1gfx_1_1interop_1_1_gpu_capabilities.html", null ],
+    [ "score::gfx::GpuDescription", "structscore_1_1gfx_1_1_gpu_description.html", null ],
     [ "score::gfx::RenderedScenePreprocessorNode::GpuIndexRules", "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_gpu_index_rules.html", null ],
     [ "score::gfx::GPUIndexWiden", "classscore_1_1gfx_1_1_g_p_u_index_widen.html", null ],
+    [ "score::gfx::GpuLuid", "structscore_1_1gfx_1_1_gpu_luid.html", null ],
     [ "score::gfx::GpuResourceRegistry", "classscore_1_1gfx_1_1_gpu_resource_registry.html", null ],
     [ "score::gfx::interop::GpuRingBufferSlot", "structscore_1_1gfx_1_1interop_1_1_gpu_ring_buffer_slot.html", null ],
     [ "score::gfx::GPUStridedCopy", "classscore_1_1gfx_1_1_g_p_u_strided_copy.html", null ],
@@ -1675,6 +1678,7 @@ var hierarchy =
       [ "boost::spirit::traits::container_value< QString >", "structboost_1_1spirit_1_1traits_1_1container__value_3_01_q_string_01_4.html", null ]
     ] ],
     [ "score::IdGen", "structscore_1_1_id_gen.html", null ],
+    [ "Video::IdleConsumer", "struct_video_1_1_idle_consumer.html", null ],
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
