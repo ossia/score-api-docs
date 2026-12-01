@@ -142,6 +142,13 @@ std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>incompleteCo
 <tr class="separator:a3d6aed4fecf65b6b22828d6faffa7db1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d7fee448e3ac0a6a802021903aead45" id="r_a7d7fee448e3ac0a6a802021903aead45"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a7d7fee448e3ac0a6a802021903aead45">strandedCount</a> () const noexcept</td></tr>
 <tr class="separator:a7d7fee448e3ac0a6a802021903aead45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c37963c5e2b426fb5c5fe7a768186e5" id="r_a9c37963c5e2b426fb5c5fe7a768186e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a9c37963c5e2b426fb5c5fe7a768186e5">requestReopen</a> () noexcept</td></tr>
+<tr class="separator:a9c37963c5e2b426fb5c5fe7a768186e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaeb6a6c7f08a49bd73fe6de493dd0baf" id="r_aaeb6a6c7f08a49bd73fe6de493dd0baf"><td class="memItemLeft" align="right" valign="top"><a id="aaeb6a6c7f08a49bd73fe6de493dd0baf" name="aaeb6a6c7f08a49bd73fe6de493dd0baf"></a>
+std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>reopenEpoch</b> () const noexcept</td></tr>
+<tr class="separator:aaeb6a6c7f08a49bd73fe6de493dd0baf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26c969d0e1ba336ca09d3dfe972851db" id="r_a26c969d0e1ba336ca09d3dfe972851db"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a26c969d0e1ba336ca09d3dfe972851db">newestGeneration</a> () const noexcept</td></tr>
+<tr class="separator:a26c969d0e1ba336ca09d3dfe972851db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -201,6 +208,32 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a26c969d0e1ba336ca09d3dfe972851db" name="a26c969d0e1ba336ca09d3dfe972851db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26c969d0e1ba336ca09d3dfe972851db">&#9670;&#160;</a></span>newestGeneration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t score::gfx::interop::CaptureSyncGroup::newestGeneration </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The newest capture the producer published, without pinning it the way <a class="el" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a0cf88e4612dccb5cf206ce404350d1bb">take()</a> does. Any thread. Moves as long as the rig delivers, so the render side can tell a stalled rig from one it merely has not sampled yet. </p>
+
+</div>
+</div>
 <a id="a5e252220e4334fcec0feb861df6111ea" name="a5e252220e4334fcec0feb861df6111ea"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e252220e4334fcec0feb861df6111ea">&#9670;&#160;</a></span>publish()</h2>
 
@@ -235,6 +268,32 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Producer. <code>slots</code> and <code>stampNs</code> are memberCount long; a slot &lt; 0 marks a member that had no frame for this capture. <code>stampNs</code> may be null. </p>
+
+</div>
+</div>
+<a id="a9c37963c5e2b426fb5c5fe7a768186e5" name="a9c37963c5e2b426fb5c5fe7a768186e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c37963c5e2b426fb5c5fe7a768186e5">&#9670;&#160;</a></span>requestReopen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::interop::CaptureSyncGroup::requestReopen </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Render thread. Asks every member of the rig to reopen its device, for a stream that stopped delivering. Members compare reopenEpoch() with the value they saw at init and release themselves when it moved, so the whole rig comes down before any member reopens &ndash; a member reopening alone would rejoin this group, still holding the stalled captures, instead of a fresh one. </p>
 
 </div>
 </div>

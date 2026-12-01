@@ -335,155 +335,176 @@ $(document).ready(function(){initNavTree('_capture_sync_group_8hpp_source.html',
 <div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>  }</div>
 </div>
 <div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span> </div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t kMaxReturnableSlot = 32;</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span> </div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t kRetireMax = 8;</div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>  <span class="keyword">struct </span>Retired</div>
+<div class="foldopen" id="foldopen00294" data-start="{" data-end="}">
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a9c37963c5e2b426fb5c5fe7a768186e5">  294</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a9c37963c5e2b426fb5c5fe7a768186e5">requestReopen</a>() noexcept</div>
 <div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>  {</div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    std::uint64_t gen{};</div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>    std::uint64_t at{};</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    <span class="keywordtype">int</span> slot[CaptureFrameSet::kMaxMembers]{};</div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>  };</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span> </div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>  <span class="keywordtype">bool</span> snapshotPinned() noexcept</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>  {</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = m_ring[m_pinnedGen % <a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>];</div>
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>    <span class="keywordflow">if</span>(e.seq.load(std::memory_order_acquire) != m_pinnedGen)</div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    m_pinnedSet = e.set;</div>
-<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>    std::atomic_thread_fence(std::memory_order_acquire);</div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>    <span class="keywordflow">return</span> e.seq.load(std::memory_order_acquire) == m_pinnedGen;</div>
-<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>  }</div>
-<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span> </div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>  <span class="keywordtype">void</span> releaseSkipped() noexcept</div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>  {</div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>    <span class="keywordflow">for</span>(std::uint64_t gen = m_lastHandedOut + 1; gen &lt; m_pinnedGen; ++gen)</div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>    {</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>      <span class="comment">// The producer has overwritten anything older than the ring; kDepth is</span></div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>      <span class="comment">// sized so that cannot happen to a capture whose slots are still out, but</span></div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>      <span class="comment">// count it rather than release slots read out of an entry that now</span></div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>      <span class="comment">// describes a different capture.</span></div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>      <span class="keywordflow">if</span>(m_pinnedGen - gen &gt;= <a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>)</div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>      {</div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>        m_stranded.fetch_add(1, std::memory_order_relaxed);</div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>      }</div>
-<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span> </div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = m_ring[gen % <a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>];</div>
-<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>      <span class="keywordflow">if</span>(e.seq.load(std::memory_order_acquire) != gen)</div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>      {</div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>        m_stranded.fetch_add(1, std::memory_order_relaxed);</div>
-<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>      }</div>
-<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>      <span class="keyword">const</span> CaptureFrameSet s = e.set;</div>
-<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>      std::atomic_thread_fence(std::memory_order_acquire);</div>
-<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>      <span class="keywordflow">if</span>(e.seq.load(std::memory_order_acquire) != gen)</div>
-<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>      {</div>
-<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>        m_stranded.fetch_add(1, std::memory_order_relaxed);</div>
-<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>      }</div>
-<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span> </div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>      <span class="keywordflow">for</span>(std::size_t m = 0; m &lt; m_members; ++m)</div>
-<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>      {</div>
-<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> slot = s.slot[m];</div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>        <span class="keywordflow">if</span>(slot &lt; 0 || slot &gt;= <span class="keywordtype">int</span>(kMaxReturnableSlot))</div>
-<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>        <span class="comment">// The capture being bound may name the same slot -- a producer that</span></div>
-<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>        <span class="comment">// recycles indices rather than lending the device&#39;s own buffers does</span></div>
-<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>        <span class="comment">// exactly that -- and releasing it would hand back the frame about to</span></div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>        <span class="comment">// be drawn.</span></div>
-<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>        <span class="keywordflow">if</span>(slot == m_pinnedSet.<a class="code hl_variable" href="structscore_1_1gfx_1_1interop_1_1_capture_frame_set.html#a952ea8e30872810af568d7e3881211aa">slot</a>[m])</div>
-<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>        m_returns[m].fetch_or(1u &lt;&lt; <span class="keywordtype">unsigned</span>(slot), std::memory_order_release);</div>
-<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>      }</div>
-<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>    }</div>
-<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>  }</div>
-<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span> </div>
-<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>  <span class="keywordtype">void</span> queueRetire() noexcept</div>
-<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span>  {</div>
-<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span>    <span class="keywordflow">if</span>(m_lastHandedOut == 0)</div>
-<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>    <span class="keywordflow">if</span>(m_retireN == kRetireMax)</div>
-<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>    {</div>
-<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>      <span class="comment">// Full: release the oldest rather than drop it. Dropping strands its</span></div>
-<div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>      <span class="comment">// slots with the renderer forever; the oldest is also the one most</span></div>
-<div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>      <span class="comment">// likely to be past the GPU already.</span></div>
-<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>      releaseSlotsOf(m_retire[0]);</div>
-<div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>      <span class="keywordflow">for</span>(std::size_t i = 1; i &lt; m_retireN; ++i)</div>
-<div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>        m_retire[i - 1] = m_retire[i];</div>
-<div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>      --m_retireN;</div>
-<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>    }</div>
-<div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span>    <span class="keyword">auto</span>&amp; r = m_retire[m_retireN++];</div>
-<div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span>    r.gen = m_lastHandedOut;</div>
-<div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>    r.at = m_acquisitions + 1;</div>
-<div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span>    <span class="keywordflow">for</span>(std::size_t m = 0; m &lt; m_members; ++m)</div>
-<div class="line"><a id="l00387" name="l00387"></a><span class="lineno">  387</span>      r.slot[m] = m_handedOutSlots[m];</div>
-<div class="line"><a id="l00388" name="l00388"></a><span class="lineno">  388</span>  }</div>
-<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span> </div>
-<div class="line"><a id="l00390" name="l00390"></a><span class="lineno">  390</span>  <span class="keywordtype">void</span> ageRetired() noexcept</div>
-<div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span>  {</div>
-<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>    ++m_acquisitions;</div>
-<div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span>    std::size_t keep = 0;</div>
-<div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>    <span class="keywordflow">for</span>(std::size_t i = 0; i &lt; m_retireN; ++i)</div>
-<div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>    {</div>
-<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>      <span class="keywordflow">if</span>(m_acquisitions - m_retire[i].at &lt; m_retireDepth)</div>
-<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>      {</div>
-<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>        m_retire[keep++] = m_retire[i];</div>
-<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span>      }</div>
-<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>      releaseSlotsOf(m_retire[i]);</div>
-<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>    }</div>
-<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>    m_retireN = keep;</div>
-<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>  }</div>
-<div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span> </div>
-<div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>  <span class="keywordtype">void</span> releaseSlotsOf(<span class="keyword">const</span> Retired&amp; r) <span class="keyword">noexcept</span></div>
-<div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>  {</div>
-<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>    <span class="comment">// The slots come from the record, not from the ring: a lapped entry no</span></div>
-<div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span>    <span class="comment">// longer describes the capture we handed out, and its slots are still on</span></div>
-<div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>    <span class="comment">// loan to the renderer until we return them here.</span></div>
-<div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span>    <span class="keywordflow">for</span>(std::size_t m = 0; m &lt; m_members; ++m)</div>
-<div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span>      <span class="keywordflow">if</span>(r.slot[m] &gt;= 0 &amp;&amp; r.slot[m] &lt; <span class="keywordtype">int</span>(kMaxReturnableSlot))</div>
-<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>        m_returns[m].fetch_or(1u &lt;&lt; <span class="keywordtype">unsigned</span>(r.slot[m]), std::memory_order_release);</div>
-<div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span>  }</div>
-<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span> </div>
-<div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span> </div>
-<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>  <span class="keyword">const</span> std::size_t m_members;</div>
-<div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span> </div>
-<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>  CaptureRingEntry m_ring[<a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>]{};</div>
-<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>  std::atomic&lt;std::uint64_t&gt; m_generation{0};</div>
-<div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>  std::atomic&lt;std::uint64_t&gt; m_newestComplete{0};</div>
-<div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span> </div>
-<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>  std::atomic&lt;std::uint64_t&gt; m_incomplete{0};</div>
-<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>  std::atomic&lt;std::uint64_t&gt; m_lapped{0};</div>
-<div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>  std::atomic&lt;std::uint64_t&gt; m_stranded{0};</div>
-<div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>  std::atomic&lt;std::uint64_t&gt; m_maxSkewNs{0};</div>
-<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>  std::atomic&lt;std::uint32_t&gt; m_returns[CaptureFrameSet::kMaxMembers]{};</div>
-<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span> </div>
-<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>  std::size_t m_retireDepth{1};</div>
-<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>  std::uint64_t m_acquisitions{0};</div>
-<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>  Retired m_retire[kRetireMax]{};</div>
-<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>  std::size_t m_retireN{0};</div>
-<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span> </div>
-<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>  <span class="comment">// Render-thread only.</span></div>
-<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>  std::int64_t m_pinnedPass{-1};</div>
-<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>  std::uint64_t m_pinnedGen{0};</div>
-<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>  std::uint64_t m_lastHandedOut{0};</div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>  <span class="keywordtype">bool</span> m_pinnedIsNew{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>  CaptureFrameSet m_pinnedSet{};</div>
-<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>  <span class="keywordtype">int</span> m_handedOutSlots[CaptureFrameSet::kMaxMembers]{};</div>
-<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>};</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>    m_reopenEpoch.fetch_add(1, std::memory_order_acq_rel);</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>  }</div>
 </div>
-<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span> </div>
-<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>}</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>  std::uint64_t reopenEpoch() const noexcept</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>  {</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="keywordflow">return</span> m_reopenEpoch.load(std::memory_order_acquire);</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>  }</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span> </div>
+<div class="foldopen" id="foldopen00306" data-start="{" data-end="}">
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a26c969d0e1ba336ca09d3dfe972851db">  306</a></span>  std::uint64_t <a class="code hl_function" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a26c969d0e1ba336ca09d3dfe972851db">newestGeneration</a>() const noexcept</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>  {</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    <span class="keywordflow">return</span> m_generation.load(std::memory_order_acquire);</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>  }</div>
+</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span> </div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t kMaxReturnableSlot = 32;</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span> </div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t kRetireMax = 8;</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>  <span class="keyword">struct </span>Retired</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>  {</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>    std::uint64_t gen{};</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>    std::uint64_t at{};</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    <span class="keywordtype">int</span> slot[CaptureFrameSet::kMaxMembers]{};</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>  };</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span> </div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>  <span class="keywordtype">bool</span> snapshotPinned() noexcept</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>  {</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = m_ring[m_pinnedGen % <a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>];</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>    <span class="keywordflow">if</span>(e.seq.load(std::memory_order_acquire) != m_pinnedGen)</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>    m_pinnedSet = e.set;</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>    std::atomic_thread_fence(std::memory_order_acquire);</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>    <span class="keywordflow">return</span> e.seq.load(std::memory_order_acquire) == m_pinnedGen;</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>  }</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span> </div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  <span class="keywordtype">void</span> releaseSkipped() noexcept</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>  {</div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>    <span class="keywordflow">for</span>(std::uint64_t gen = m_lastHandedOut + 1; gen &lt; m_pinnedGen; ++gen)</div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>    {</div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>      <span class="comment">// The producer has overwritten anything older than the ring; kDepth is</span></div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>      <span class="comment">// sized so that cannot happen to a capture whose slots are still out, but</span></div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>      <span class="comment">// count it rather than release slots read out of an entry that now</span></div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>      <span class="comment">// describes a different capture.</span></div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>      <span class="keywordflow">if</span>(m_pinnedGen - gen &gt;= <a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>)</div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>      {</div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>        m_stranded.fetch_add(1, std::memory_order_relaxed);</div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>      }</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span> </div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = m_ring[gen % <a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>];</div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>      <span class="keywordflow">if</span>(e.seq.load(std::memory_order_acquire) != gen)</div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>      {</div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>        m_stranded.fetch_add(1, std::memory_order_relaxed);</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>      }</div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>      <span class="keyword">const</span> CaptureFrameSet s = e.set;</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>      std::atomic_thread_fence(std::memory_order_acquire);</div>
+<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>      <span class="keywordflow">if</span>(e.seq.load(std::memory_order_acquire) != gen)</div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>      {</div>
+<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>        m_stranded.fetch_add(1, std::memory_order_relaxed);</div>
+<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span>      }</div>
+<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span> </div>
+<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>      <span class="keywordflow">for</span>(std::size_t m = 0; m &lt; m_members; ++m)</div>
+<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>      {</div>
+<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> slot = s.slot[m];</div>
+<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>        <span class="keywordflow">if</span>(slot &lt; 0 || slot &gt;= <span class="keywordtype">int</span>(kMaxReturnableSlot))</div>
+<div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>        <span class="comment">// The capture being bound may name the same slot -- a producer that</span></div>
+<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>        <span class="comment">// recycles indices rather than lending the device&#39;s own buffers does</span></div>
+<div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>        <span class="comment">// exactly that -- and releasing it would hand back the frame about to</span></div>
+<div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>        <span class="comment">// be drawn.</span></div>
+<div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>        <span class="keywordflow">if</span>(slot == m_pinnedSet.<a class="code hl_variable" href="structscore_1_1gfx_1_1interop_1_1_capture_frame_set.html#a952ea8e30872810af568d7e3881211aa">slot</a>[m])</div>
+<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span>        m_returns[m].fetch_or(1u &lt;&lt; <span class="keywordtype">unsigned</span>(slot), std::memory_order_release);</div>
+<div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span>      }</div>
+<div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>    }</div>
+<div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span>  }</div>
+<div class="line"><a id="l00387" name="l00387"></a><span class="lineno">  387</span> </div>
+<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>  <span class="keywordtype">void</span> queueRetire() noexcept</div>
+<div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span>  {</div>
+<div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>    <span class="keywordflow">if</span>(m_lastHandedOut == 0)</div>
+<div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>    <span class="keywordflow">if</span>(m_retireN == kRetireMax)</div>
+<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>    {</div>
+<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>      <span class="comment">// Full: release the oldest rather than drop it. Dropping strands its</span></div>
+<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>      <span class="comment">// slots with the renderer forever; the oldest is also the one most</span></div>
+<div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span>      <span class="comment">// likely to be past the GPU already.</span></div>
+<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>      releaseSlotsOf(m_retire[0]);</div>
+<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>      <span class="keywordflow">for</span>(std::size_t i = 1; i &lt; m_retireN; ++i)</div>
+<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>        m_retire[i - 1] = m_retire[i];</div>
+<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>      --m_retireN;</div>
+<div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span>    }</div>
+<div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>    <span class="keyword">auto</span>&amp; r = m_retire[m_retireN++];</div>
+<div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>    r.gen = m_lastHandedOut;</div>
+<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>    r.at = m_acquisitions + 1;</div>
+<div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span>    <span class="keywordflow">for</span>(std::size_t m = 0; m &lt; m_members; ++m)</div>
+<div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>      r.slot[m] = m_handedOutSlots[m];</div>
+<div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span>  }</div>
+<div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span> </div>
+<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>  <span class="keywordtype">void</span> ageRetired() noexcept</div>
+<div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span>  {</div>
+<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>    ++m_acquisitions;</div>
+<div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>    std::size_t keep = 0;</div>
+<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>    <span class="keywordflow">for</span>(std::size_t i = 0; i &lt; m_retireN; ++i)</div>
+<div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>    {</div>
+<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>      <span class="keywordflow">if</span>(m_acquisitions - m_retire[i].at &lt; m_retireDepth)</div>
+<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>      {</div>
+<div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>        m_retire[keep++] = m_retire[i];</div>
+<div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>      }</div>
+<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>      releaseSlotsOf(m_retire[i]);</div>
+<div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>    }</div>
+<div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>    m_retireN = keep;</div>
+<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>  }</div>
+<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span> </div>
+<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>  <span class="keywordtype">void</span> releaseSlotsOf(<span class="keyword">const</span> Retired&amp; r) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>  {</div>
+<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>    <span class="comment">// The slots come from the record, not from the ring: a lapped entry no</span></div>
+<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>    <span class="comment">// longer describes the capture we handed out, and its slots are still on</span></div>
+<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>    <span class="comment">// loan to the renderer until we return them here.</span></div>
+<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>    <span class="keywordflow">for</span>(std::size_t m = 0; m &lt; m_members; ++m)</div>
+<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>      <span class="keywordflow">if</span>(r.slot[m] &gt;= 0 &amp;&amp; r.slot[m] &lt; <span class="keywordtype">int</span>(kMaxReturnableSlot))</div>
+<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>        m_returns[m].fetch_or(1u &lt;&lt; <span class="keywordtype">unsigned</span>(r.slot[m]), std::memory_order_release);</div>
+<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>  }</div>
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span> </div>
+<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span> </div>
+<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>  <span class="keyword">const</span> std::size_t m_members;</div>
+<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span> </div>
+<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span>  CaptureRingEntry m_ring[<a class="code hl_variable" href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">kDepth</a>]{};</div>
+<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>  std::atomic&lt;std::uint64_t&gt; m_generation{0};</div>
+<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span>  std::atomic&lt;std::uint64_t&gt; m_reopenEpoch{0};</div>
+<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span>  std::atomic&lt;std::uint64_t&gt; m_newestComplete{0};</div>
+<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span> </div>
+<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span>  std::atomic&lt;std::uint64_t&gt; m_incomplete{0};</div>
+<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>  std::atomic&lt;std::uint64_t&gt; m_lapped{0};</div>
+<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>  std::atomic&lt;std::uint64_t&gt; m_stranded{0};</div>
+<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>  std::atomic&lt;std::uint64_t&gt; m_maxSkewNs{0};</div>
+<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>  std::atomic&lt;std::uint32_t&gt; m_returns[CaptureFrameSet::kMaxMembers]{};</div>
+<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span> </div>
+<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>  std::size_t m_retireDepth{1};</div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>  std::uint64_t m_acquisitions{0};</div>
+<div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>  Retired m_retire[kRetireMax]{};</div>
+<div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>  std::size_t m_retireN{0};</div>
+<div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span> </div>
+<div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>  <span class="comment">// Render-thread only.</span></div>
+<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>  std::int64_t m_pinnedPass{-1};</div>
+<div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>  std::uint64_t m_pinnedGen{0};</div>
+<div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span>  std::uint64_t m_lastHandedOut{0};</div>
+<div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>  <span class="keywordtype">bool</span> m_pinnedIsNew{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span>  CaptureFrameSet m_pinnedSet{};</div>
+<div class="line"><a id="l00464" name="l00464"></a><span class="lineno">  464</span>  <span class="keywordtype">int</span> m_handedOutSlots[CaptureFrameSet::kMaxMembers]{};</div>
+<div class="line"><a id="l00465" name="l00465"></a><span class="lineno">  465</span>};</div>
+</div>
+<div class="line"><a id="l00466" name="l00466"></a><span class="lineno">  466</span> </div>
+<div class="line"><a id="l00467" name="l00467"></a><span class="lineno">  467</span>}</div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html">score::gfx::interop::CaptureSyncGroup</a></div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:100</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a05d247933412f807f79605a6a1b5a02e"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a05d247933412f807f79605a6a1b5a02e">score::gfx::interop::CaptureSyncGroup::incompleteCount</a></div><div class="ttdeci">std::uint64_t incompleteCount() const noexcept</div><div class="ttdoc">Captures dropped because at least one member had no frame.</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:262</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a0cf88e4612dccb5cf206ce404350d1bb"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a0cf88e4612dccb5cf206ce404350d1bb">score::gfx::interop::CaptureSyncGroup::take</a></div><div class="ttdeci">Latched take(std::size_t member, std::int64_t passId) noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:183</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a26c969d0e1ba336ca09d3dfe972851db"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a26c969d0e1ba336ca09d3dfe972851db">score::gfx::interop::CaptureSyncGroup::newestGeneration</a></div><div class="ttdeci">std::uint64_t newestGeneration() const noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:306</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a2e16bad36d35626ba9bc01c0688822f2"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a2e16bad36d35626ba9bc01c0688822f2">score::gfx::interop::CaptureSyncGroup::takeReturned</a></div><div class="ttdeci">std::uint32_t takeReturned(std::size_t member) noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:254</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a2eee43fd9ea0433fb2fd4be1ae8268de"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a2eee43fd9ea0433fb2fd4be1ae8268de">score::gfx::interop::CaptureSyncGroup::lappedCount</a></div><div class="ttdeci">std::uint64_t lappedCount() const noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:269</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a3d6aed4fecf65b6b22828d6faffa7db1"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a3d6aed4fecf65b6b22828d6faffa7db1">score::gfx::interop::CaptureSyncGroup::maxSkewNs</a></div><div class="ttdeci">std::uint64_t maxSkewNs() const noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:275</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a5e252220e4334fcec0feb861df6111ea"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a5e252220e4334fcec0feb861df6111ea">score::gfx::interop::CaptureSyncGroup::publish</a></div><div class="ttdeci">void publish(const int *slots, const std::uint64_t *stampNs) noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:125</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a7d7fee448e3ac0a6a802021903aead45"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a7d7fee448e3ac0a6a802021903aead45">score::gfx::interop::CaptureSyncGroup::strandedCount</a></div><div class="ttdeci">std::uint64_t strandedCount() const noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:283</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_a9c37963c5e2b426fb5c5fe7a768186e5"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#a9c37963c5e2b426fb5c5fe7a768186e5">score::gfx::interop::CaptureSyncGroup::requestReopen</a></div><div class="ttdeci">void requestReopen() noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:294</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_aa809fcf6faf190154bab796e3c450ff2"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa809fcf6faf190154bab796e3c450ff2">score::gfx::interop::CaptureSyncGroup::kDepth</a></div><div class="ttdeci">static constexpr std::size_t kDepth</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:111</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1interop_1_1_capture_sync_group_html_aa991195faa684952a872d5779408f984"><div class="ttname"><a href="classscore_1_1gfx_1_1interop_1_1_capture_sync_group.html#aa991195faa684952a872d5779408f984">score::gfx::interop::CaptureSyncGroup::setRetireDepth</a></div><div class="ttdeci">void setRetireDepth(std::size_t d) noexcept</div><div class="ttdef"><b>Definition</b> CaptureSyncGroup.hpp:245</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>

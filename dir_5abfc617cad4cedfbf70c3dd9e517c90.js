@@ -24,6 +24,7 @@ var dir_5abfc617cad4cedfbf70c3dd9e517c90 =
     [ "GpuTiming.hpp", "_gpu_timing_8hpp_source.html", null ],
     [ "score-plugin-gfx/Gfx/Graph/Graph.hpp", "score-plugin-gfx_2_gfx_2_graph_2_graph_8hpp_source.html", null ],
     [ "HWAccelSetup.hpp", "_h_w_accel_setup_8hpp_source.html", null ],
+    [ "IdleInhibitor.hpp", "_idle_inhibitor_8hpp_source.html", null ],
     [ "ImageNode.hpp", "_image_node_8hpp_source.html", null ],
     [ "IndirectCountClamp.hpp", "_indirect_count_clamp_8hpp_source.html", null ],
     [ "IsfBindingsBuilder.hpp", "_isf_bindings_builder_8hpp_source.html", null ],

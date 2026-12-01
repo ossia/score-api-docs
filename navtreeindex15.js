@@ -1,5 +1,6 @@
 var NAVTREEINDEX15 =
 {
+"class_mapping_1_1_set_mapping_source_max.html":[12,0,36,9],
 "class_mapping_1_1_set_mapping_source_min.html":[12,0,36,10],
 "class_mapping_1_1_set_mapping_target_max.html":[12,0,36,11],
 "class_mapping_1_1_set_mapping_target_min.html":[12,0,36,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "class_patternist_1_1pattern__node.html#a6111f67e3f087370f34974b5c9a7cb77":[12,0,45,15,35],
 "class_patternist_1_1pattern__node.html#a67a1f47078b9a0d09630a491b7e05237":[12,0,45,15,30],
 "class_patternist_1_1pattern__node.html#a6a0e5d25ef19a6303deb0a1219c56935":[12,0,45,15,24],
-"class_patternist_1_1pattern__node.html#a7c4d9ec1b8091d96ae76a70fe2bd1f53":[12,0,45,15,25],
-"class_patternist_1_1pattern__node.html#a876766643f3835563cab3dd386fe56ad":[12,0,45,15,21]
+"class_patternist_1_1pattern__node.html#a7c4d9ec1b8091d96ae76a70fe2bd1f53":[12,0,45,15,25]
 };

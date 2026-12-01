@@ -135,6 +135,15 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ad94d345f37b1450ad967e5ae799ba896"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac691c91f40e115c83a3769fae1115f3e" id="r_ac691c91f40e115c83a3769fae1115f3e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_d_m_a_capture_input_node_1_1_renderer.html#ac691c91f40e115c83a3769fae1115f3e">update</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;renderer, QRhiResourceUpdateBatch &amp;res, <a class="el" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a> *) override</td></tr>
 <tr class="separator:ac691c91f40e115c83a3769fae1115f3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f1a98fef0b659dd9d15dc6edc5e780e" id="r_a6f1a98fef0b659dd9d15dc6edc5e780e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_d_m_a_capture_input_node_1_1_renderer.html#a6f1a98fef0b659dd9d15dc6edc5e780e">handleStall</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;renderer, QRhiResourceUpdateBatch &amp;res)</td></tr>
+<tr class="separator:a6f1a98fef0b659dd9d15dc6edc5e780e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3c80174fdbc98f093111a805a8e903f" id="r_ab3c80174fdbc98f093111a805a8e903f"><td class="memItemLeft" align="right" valign="top"><a id="ab3c80174fdbc98f093111a805a8e903f" name="ab3c80174fdbc98f093111a805a8e903f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>beginReopen</b> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;renderer, bool initiator)</td></tr>
+<tr class="separator:ab3c80174fdbc98f093111a805a8e903f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70ae6c0b92cede657c6c5396dad6375c" id="r_a70ae6c0b92cede657c6c5396dad6375c"><td class="memItemLeft" align="right" valign="top"><a id="a70ae6c0b92cede657c6c5396dad6375c" name="a70ae6c0b92cede657c6c5396dad6375c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>noteFrames</b> (std::uint64_t count) noexcept</td></tr>
+<tr class="memdesc:a70ae6c0b92cede657c6c5396dad6375c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called with the producer's frame count once per update(). Render thread. <br /></td></tr>
+<tr class="separator:a70ae6c0b92cede657c6c5396dad6375c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab949b77b13cc142666c0b8204f7fde8e" id="r_ab949b77b13cc142666c0b8204f7fde8e"><td class="memItemLeft" align="right" valign="top">QSize&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_d_m_a_capture_input_node_1_1_renderer.html#ab949b77b13cc142666c0b8204f7fde8e">currentRenderSize</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;renderer) const</td></tr>
 <tr class="separator:ab949b77b13cc142666c0b8204f7fde8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a840ed27dd0b363b36c2c93fe1aaa576d" id="r_a840ed27dd0b363b36c2c93fe1aaa576d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_d_m_a_capture_input_node_1_1_renderer.html#a840ed27dd0b363b36c2c93fe1aaa576d">updateGeometryScale</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;renderer)</td></tr>
@@ -338,6 +347,47 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>renderTargetSpecsChan
 </table>
 </div><div class="memdoc">
 <p>The viewport this node's first output edge draws into, or an invalid size when nothing is connected yet. </p>
+
+</div>
+</div>
+<a id="a6f1a98fef0b659dd9d15dc6edc5e780e" name="a6f1a98fef0b659dd9d15dc6edc5e780e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f1a98fef0b659dd9d15dc6edc5e780e">&#9670;&#160;</a></span>handleStall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::DMACaptureInputNode::Renderer::handleStall </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QRhiResourceUpdateBatch &amp;&#160;</td>
+          <td class="paramname"><em>res</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Reopening a device that stopped delivering (SCORE_DMACAPTURE_STALL_MS).</p>
+<p>A source can go silent with the device still open and no error anywhere: a GMSL camera knocked hard enough to drop its link, for one. The capture thread then waits forever and the stream stays frozen until the whole render list is rebuilt &ndash; which a window resize does, and which is what this does for the stalled node alone: close the device and open it again, through the same release() + init() the format-change path below uses. Closing matters, not just restarting the stream: on FRAMOS's GMSL drivers the last close powers the deserializer down, and the open after it is what brings the link back.</p>
+<p>Render thread only, like everything else in this class. The capture thread is not involved: release() stops and joins it as it always does.</p>
+<p>In a rig the members must reopen together. They share a correlator that lives as long as one of them holds it, so a member reopening while another still holds the stalled one would rejoin it, stale slots and all. The member that detects the stall raises the group's reopen epoch, every member releases when it sees it move, and each reopens kReopenDelayFrames later, by which time all of them have let go and the first to open gets a fresh correlator. Detection is shared anyway: the rig's count is the group's, so any member stopping stops it for all of them.</p>
+<p>Returns true when this frame should draw nothing more. </p>
 
 </div>
 </div>

@@ -1632,8 +1632,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Model >", "classid__base__t.html", null ],
+    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -1679,6 +1679,7 @@ var hierarchy =
     ] ],
     [ "score::IdGen", "structscore_1_1_id_gen.html", null ],
     [ "Video::IdleConsumer", "struct_video_1_1_idle_consumer.html", null ],
+    [ "score::gfx::IdleInhibitor", "classscore_1_1gfx_1_1_idle_inhibitor.html", null ],
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
@@ -5132,6 +5133,7 @@ var hierarchy =
     [ "Execution::Settings::SchedulingPolicies", "struct_execution_1_1_settings_1_1_scheduling_policies.html", null ],
     [ "score::gfx::interop::StageProfiler::Scope", "structscore_1_1gfx_1_1interop_1_1_stage_profiler_1_1_scope.html", null ],
     [ "score::gfx::ScopedGpuTimer", "classscore_1_1gfx_1_1_scoped_gpu_timer.html", null ],
+    [ "score::gfx::ScreenSaverInhibition", "classscore_1_1gfx_1_1_screen_saver_inhibition.html", null ],
     [ "ScriptableProcessBase", null, [
       [ "Process::GenericProcessComponent_T< ScriptableProcessBase, Scenario::ProcessModel >", "class_process_1_1_generic_process_component___t.html", [
         [ "LocalTree::ScriptableScenarioBase", "class_local_tree_1_1_scriptable_scenario_base.html", null ]

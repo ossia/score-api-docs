@@ -153,6 +153,11 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setEngagedCaptureStra
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setCapturedFrameCount</b> (std::uint64_t n) const noexcept</td></tr>
 <tr class="memdesc:ad41d90e15ddb160f740a028dd0383d1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set by the renderer each frame from the ring's latest id (render thread). <br /></td></tr>
 <tr class="separator:ad41d90e15ddb160f740a028dd0383d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace59447b1e0fc04bbcccfbfca581339e" id="r_ace59447b1e0fc04bbcccfbfca581339e"><td class="memItemLeft" align="right" valign="top">std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html#ace59447b1e0fc04bbcccfbfca581339e">captureReopenCount</a> () const noexcept</td></tr>
+<tr class="separator:ace59447b1e0fc04bbcccfbfca581339e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f4591f53a7993bc85a740890668bf27" id="r_a3f4591f53a7993bc85a740890668bf27"><td class="memItemLeft" align="right" valign="top"><a id="a3f4591f53a7993bc85a740890668bf27" name="a3f4591f53a7993bc85a740890668bf27"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>noteCaptureReopen</b> () const noexcept</td></tr>
+<tr class="separator:a3f4591f53a7993bc85a740890668bf27"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab398ed08db766dbb6f0b3d49dd4e57be" id="r_ab398ed08db766dbb6f0b3d49dd4e57be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classscore_1_1gfx_1_1_capture_adjust_slot.html">CaptureAdjustSlot</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html#ab398ed08db766dbb6f0b3d49dd4e57be">adjustments</a> () const noexcept</td></tr>
 <tr class="separator:ab398ed08db766dbb6f0b3d49dd4e57be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1gfx_1_1_process_node"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1gfx_1_1_process_node')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1gfx_1_1_process_node.html">score::gfx::ProcessNode</a></td></tr>
@@ -346,6 +351,32 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}<
 </table>
 </div><div class="memdoc">
 <p>Frames the capture thread has published into the slot ring, which is the device's own cadence — independent of how fast the render side consumes them. </p>
+
+</div>
+</div>
+<a id="ace59447b1e0fc04bbcccfbfca581339e" name="ace59447b1e0fc04bbcccfbfca581339e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace59447b1e0fc04bbcccfbfca581339e">&#9670;&#160;</a></span>captureReopenCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t score::gfx::DMACaptureInputNode::captureReopenCount </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Times the renderer reopened the device because it stopped delivering frames (SCORE_DMACAPTURE_STALL_MS). Readable from any thread, for a status display; written by the render thread. </p>
 
 </div>
 </div>
