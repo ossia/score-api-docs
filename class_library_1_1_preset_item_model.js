@@ -14,6 +14,7 @@ var class_library_1_1_preset_item_model =
     [ "removePreset", "class_library_1_1_preset_item_model.html#aa32b91ca62f1c686b435c11412241cdf", null ],
     [ "renamed", "class_library_1_1_preset_item_model.html#a76f39fc5dbc8ee02afccf287f3d23dea", null ],
     [ "savePreset", "class_library_1_1_preset_item_model.html#aa474fcbb06c55fed62de0a47c13c0dcb", null ],
+    [ "setDescription", "class_library_1_1_preset_item_model.html#a102f736816038cf5403be642c863a37a", null ],
     [ "setFilterText", "class_library_1_1_preset_item_model.html#a344a8188185921f2b2fe90351e4825ca", null ],
     [ "setProcess", "class_library_1_1_preset_item_model.html#a941a7d8044803899ebacdbaf89a9b12b", null ],
     [ "setTarget", "class_library_1_1_preset_item_model.html#a0496e606a8718dbccfce5660c69a6fd0", null ]

@@ -16,6 +16,7 @@ var dir_c1795678b349032337c770a7195025ac =
     [ "NodeItemGeometry.hpp", "_node_item_geometry_8hpp_source.html", null ],
     [ "Port.hpp", "_port_8hpp_source.html", null ],
     [ "PortAddressComboBox.hpp", "_port_address_combo_box_8hpp_source.html", null ],
+    [ "PortContextMenu.hpp", "_port_context_menu_8hpp_source.html", null ],
     [ "PortFactory.hpp", "_port_factory_8hpp_source.html", null ],
     [ "PortForward.hpp", "_port_forward_8hpp_source.html", null ],
     [ "score-lib-process/Process/Dataflow/PortItem.hpp", "score-lib-process_2_process_2_dataflow_2_port_item_8hpp_source.html", null ],

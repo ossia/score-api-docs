@@ -192,9 +192,11 @@ virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>handleLoading
 <tr class="memitem:a8eaed2a17567ffc080b2911a0755ae86" id="r_a8eaed2a17567ffc080b2911a0755ae86"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a8eaed2a17567ffc080b2911a0755ae86">on_initDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
 <tr class="memdesc:a8eaed2a17567ffc080b2911a0755ae86"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_initDocument Will be called after the document has been created, for new, load, and restore, and before anything is loaded.  <br /></td></tr>
 <tr class="separator:a8eaed2a17567ffc080b2911a0755ae86"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acfa0583d5e4f3c1454ef24ef62eef57d" id="r_acfa0583d5e4f3c1454ef24ef62eef57d"><td class="memItemLeft" align="right" valign="top"><a id="acfa0583d5e4f3c1454ef24ef62eef57d" name="acfa0583d5e4f3c1454ef24ef62eef57d"></a>
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>on_closeDocument</b> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
-<tr class="memdesc:acfa0583d5e4f3c1454ef24ef62eef57d"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_closeDocument Will be called before closing the document. <br /></td></tr>
+<tr class="memitem:a2d19ad649254f0ecacb309ac925efe73" id="r_a2d19ad649254f0ecacb309ac925efe73"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a2d19ad649254f0ecacb309ac925efe73">on_documentCloseRequested</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
+<tr class="memdesc:a2d19ad649254f0ecacb309ac925efe73"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_documentCloseRequested Called when the document is asked to close, before it is checked for unsaved changes: what is still to be written into the document is written here, for the user to be asked about it.  <br /></td></tr>
+<tr class="separator:a2d19ad649254f0ecacb309ac925efe73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfa0583d5e4f3c1454ef24ef62eef57d" id="r_acfa0583d5e4f3c1454ef24ef62eef57d"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#acfa0583d5e4f3c1454ef24ef62eef57d">on_closeDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
+<tr class="memdesc:acfa0583d5e4f3c1454ef24ef62eef57d"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_closeDocument Will be called before closing the document.  <br /></td></tr>
 <tr class="separator:acfa0583d5e4f3c1454ef24ef62eef57d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd307780e3d3bcfe5ac607a42bfee574" id="r_afd307780e3d3bcfe5ac607a42bfee574"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#afd307780e3d3bcfe5ac607a42bfee574">on_documentSaveAs</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc, const QString &amp;newFileName)</td></tr>
 <tr class="memdesc:afd307780e3d3bcfe5ac607a42bfee574"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_documentSaveAs Called just before a document is written to <code>newFileName</code>, while it still knows where it used to live.  <br /></td></tr>
@@ -307,7 +309,7 @@ const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApp
 <p>initialize </p>
 <p>This method will be called once every class has been loaded from every plug-in. </p>
 
-<p>Reimplemented in <a class="el" href="class_clap_1_1_application_plugin.html#a1f2921ae03b778232d451e9e7da6be11">Clap::ApplicationPlugin</a>, <a class="el" href="class_engine_1_1_application_plugin.html#a7c9b32eecc48f36214f9a549080e77ec">Engine::ApplicationPlugin</a>, <a class="el" href="struct_jit_1_1_application_plugin.html#ab618ee6abde015a1ca7082eeb9266c6d">Jit::ApplicationPlugin</a>, <a class="el" href="class_j_s_1_1_application_plugin.html#ab4f235d710034dd18ed2e69e2df199a2">JS::ApplicationPlugin</a>, <a class="el" href="class_scenario_1_1_scenario_application_plugin.html#a294a7dcbba49620c6eb4cd367f0aa1ac">Scenario::ScenarioApplicationPlugin</a>, and <a class="el" href="classvst_1_1_g_u_i_application_plugin.html#a38429b08aad71a1c4b6cfdbf68162194">vst::GUIApplicationPlugin</a>.</p>
+<p>Reimplemented in <a class="el" href="class_clap_1_1_application_plugin.html#a1f2921ae03b778232d451e9e7da6be11">Clap::ApplicationPlugin</a>, <a class="el" href="class_engine_1_1_application_plugin.html#a7c9b32eecc48f36214f9a549080e77ec">Engine::ApplicationPlugin</a>, <a class="el" href="struct_jit_1_1_application_plugin.html#ab618ee6abde015a1ca7082eeb9266c6d">Jit::ApplicationPlugin</a>, <a class="el" href="class_j_s_1_1_application_plugin.html#ab4f235d710034dd18ed2e69e2df199a2">JS::ApplicationPlugin</a>, <a class="el" href="class_recording_1_1_application_plugin.html#aa6d8ad9601fc093e0a4ff7dd795de2c2">Recording::ApplicationPlugin</a>, <a class="el" href="class_scenario_1_1_scenario_application_plugin.html#a294a7dcbba49620c6eb4cd367f0aa1ac">Scenario::ScenarioApplicationPlugin</a>, and <a class="el" href="classvst_1_1_g_u_i_application_plugin.html#a38429b08aad71a1c4b6cfdbf68162194">vst::GUIApplicationPlugin</a>.</p>
 
 </div>
 </div>
@@ -339,7 +341,37 @@ const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApp
 <p>When returned here, they will afterwards be available through an <a class="el" href="structscore_1_1_application_context.html">score::ApplicationContext</a>.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="structscore_1_1_g_u_i_elements.html">score::GUIElements</a> </dd></dl>
 
-<p>Reimplemented in <a class="el" href="class_process_1_1_project_files_application_plugin.html#a5e760495afab250b6bffbd4cf145db5a">Process::ProjectFilesApplicationPlugin</a>, <a class="el" href="class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8">Audio::ApplicationPlugin</a>, <a class="el" href="class_engine_1_1_application_plugin.html#a095dfb9280218a9fc2469cc6dd0a1240">Engine::ApplicationPlugin</a>, <a class="el" href="class_gfx_1_1_application_plugin.html#af0e9dde82f7d2bcb668fabe036a98470">Gfx::ApplicationPlugin</a>, and <a class="el" href="class_scenario_1_1_scenario_application_plugin.html#a20f0e95a76e829ab7f987d4f39cb7569">Scenario::ScenarioApplicationPlugin</a>.</p>
+<p>Reimplemented in <a class="el" href="class_process_1_1_project_files_application_plugin.html#a5e760495afab250b6bffbd4cf145db5a">Process::ProjectFilesApplicationPlugin</a>, <a class="el" href="class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8">Audio::ApplicationPlugin</a>, <a class="el" href="class_engine_1_1_application_plugin.html#a095dfb9280218a9fc2469cc6dd0a1240">Engine::ApplicationPlugin</a>, <a class="el" href="class_gfx_1_1_application_plugin.html#af0e9dde82f7d2bcb668fabe036a98470">Gfx::ApplicationPlugin</a>, <a class="el" href="class_recording_1_1_application_plugin.html#a66c1b0ba4883834ffcc7f13e7f139455">Recording::ApplicationPlugin</a>, and <a class="el" href="class_scenario_1_1_scenario_application_plugin.html#a20f0e95a76e829ab7f987d4f39cb7569">Scenario::ScenarioApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="acfa0583d5e4f3c1454ef24ef62eef57d" name="acfa0583d5e4f3c1454ef24ef62eef57d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfa0583d5e4f3c1454ef24ef62eef57d">&#9670;&#160;</a></span>on_closeDocument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::GUIApplicationPlugin::on_closeDocument </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_closeDocument Will be called before closing the document. </p>
+
+<p>Reimplemented in <a class="el" href="class_recording_1_1_application_plugin.html#a32dcd61cc8f0d3784cdee78389ba5334">Recording::ApplicationPlugin</a>.</p>
 
 </div>
 </div>
@@ -369,7 +401,7 @@ const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApp
 
 <p>on_createdDocument Will be called after either on_newDocument or on_loadedDocument was called on every plug-in. </p>
 
-<p>Reimplemented in <a class="el" href="class_engine_1_1_application_plugin.html#acc13213d08432c4deab3877bb9fbb32e">Engine::ApplicationPlugin</a>, <a class="el" href="class_gfx_1_1_application_plugin.html#a53d0a565be8406adf29288bade26515a">Gfx::ApplicationPlugin</a>, <a class="el" href="class_j_s_1_1_application_plugin.html#a5b169f0eb5776bb0bd75c99a8ae9f26d">JS::ApplicationPlugin</a>, <a class="el" href="class_remote_control_1_1_application_plugin.html#ac099c0849d21a61f9166c76cfb908695">RemoteControl::ApplicationPlugin</a>, and <a class="el" href="class_transport_1_1_application_plugin.html#a8a082ec986407910433368631bba1149">Transport::ApplicationPlugin</a>.</p>
+<p>Reimplemented in <a class="el" href="class_engine_1_1_application_plugin.html#acc13213d08432c4deab3877bb9fbb32e">Engine::ApplicationPlugin</a>, <a class="el" href="class_gfx_1_1_application_plugin.html#a53d0a565be8406adf29288bade26515a">Gfx::ApplicationPlugin</a>, <a class="el" href="class_j_s_1_1_application_plugin.html#a5b169f0eb5776bb0bd75c99a8ae9f26d">JS::ApplicationPlugin</a>, <a class="el" href="class_recording_1_1_application_plugin.html#a188381364def1388fe25dd44fc42deb4">Recording::ApplicationPlugin</a>, <a class="el" href="class_remote_control_1_1_application_plugin.html#ac099c0849d21a61f9166c76cfb908695">RemoteControl::ApplicationPlugin</a>, and <a class="el" href="class_transport_1_1_application_plugin.html#a8a082ec986407910433368631bba1149">Transport::ApplicationPlugin</a>.</p>
 
 </div>
 </div>
@@ -413,6 +445,36 @@ const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApp
 
 </div>
 </div>
+<a id="a2d19ad649254f0ecacb309ac925efe73" name="a2d19ad649254f0ecacb309ac925efe73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d19ad649254f0ecacb309ac925efe73">&#9670;&#160;</a></span>on_documentCloseRequested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::GUIApplicationPlugin::on_documentCloseRequested </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_documentCloseRequested Called when the document is asked to close, before it is checked for unsaved changes: what is still to be written into the document is written here, for the user to be asked about it. </p>
+
+<p>Reimplemented in <a class="el" href="class_recording_1_1_application_plugin.html#a822433bbc000f74dab964b5627d1cfb7">Recording::ApplicationPlugin</a>.</p>
+
+</div>
+</div>
 <a id="afd307780e3d3bcfe5ac607a42bfee574" name="afd307780e3d3bcfe5ac607a42bfee574"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afd307780e3d3bcfe5ac607a42bfee574">&#9670;&#160;</a></span>on_documentSaveAs()</h2>
 
@@ -450,7 +512,7 @@ const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApp
 <p>on_documentSaveAs Called just before a document is written to <code>newFileName</code>, while it still knows where it used to live. </p>
 <p>This is the moment at which everything the document stores relatively to its own folder becomes wrong &ndash; media paths above all &ndash; so it is the moment to either re-anchor those references or collect what they point at. Doing it here rather than after the save means the very same serialization writes the corrected document out. </p>
 
-<p>Reimplemented in <a class="el" href="class_process_1_1_project_files_application_plugin.html#a56955fb9e69747e217babd82a67ac31e">Process::ProjectFilesApplicationPlugin</a>.</p>
+<p>Reimplemented in <a class="el" href="class_process_1_1_project_files_application_plugin.html#a56955fb9e69747e217babd82a67ac31e">Process::ProjectFilesApplicationPlugin</a>, and <a class="el" href="class_recording_1_1_application_plugin.html#a661ab14e72711dbaebaf0370c117efb6">Recording::ApplicationPlugin</a>.</p>
 
 </div>
 </div>
@@ -570,7 +632,7 @@ const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApp
 
 <p>on_loadedDocument Will be called only after a document has been loaded </p>
 
-<p>Reimplemented in <a class="el" href="class_process_1_1_project_files_application_plugin.html#af96d621fe96b708cb77a06bd67570f61">Process::ProjectFilesApplicationPlugin</a>.</p>
+<p>Reimplemented in <a class="el" href="class_process_1_1_project_files_application_plugin.html#af96d621fe96b708cb77a06bd67570f61">Process::ProjectFilesApplicationPlugin</a>, and <a class="el" href="class_recording_1_1_application_plugin.html#a9c0287e7978af1d7866cb03c581bd336">Recording::ApplicationPlugin</a>.</p>
 
 </div>
 </div>

@@ -66,11 +66,12 @@ var searchData=
   ['quantif_5fgrid_63',['quantif_grid',['../namespace_nodes_1_1_looper.html#a6a2220cdd40cce0b06fed1814bc48091',1,'Nodes::Looper']]],
   ['quantif_5fselector_64',['quantif_selector',['../struct_nodes_1_1_looper_1_1quantif__selector.html',1,'Nodes::Looper']]],
   ['quantificationwidget_65',['QuantificationWidget',['../classscore_1_1_quantification_widget.html',1,'score']]],
-  ['quantizesample_66',['quantizeSample',['../namespace_process.html#ac4da850907eeade8bd8aaff1c67f099a',1,'Process']]],
-  ['queue_67',['Queue',['../structavnd__tools_1_1_queue.html',1,'avnd_tools']]],
-  ['queued_68',['queued',['../struct_nodes_1_1_looper_1_1transport.html#a8fc444f5c926ffa4f9739aac77dbc893',1,'Nodes::Looper::transport']]],
-  ['queues_69',['Queues',['../struct_execution_1_1_queues.html',1,'Execution']]],
-  ['quiesce_70',['quiesce',['../structscore_1_1gfx_1_1_direct_video_output_backend.html#a865601899e118eef07d34f76c7235692',1,'score::gfx::DirectVideoOutputBackend']]],
-  ['quiet_71',['quiet',['../struct_send_strategy_1_1_quiet.html',1,'SendStrategy::Quiet'],['../struct_redo_strategy_1_1_quiet.html',1,'RedoStrategy::Quiet']]],
-  ['quirks_72',['Quirks',['../structscore_1_1gfx_1_1_quirks.html',1,'score::gfx']]]
+  ['quantizes_66',['Quantizes',['../struct_recording_1_1_settings_1_1_quantizes.html',1,'Recording::Settings']]],
+  ['quantizesample_67',['quantizeSample',['../namespace_process.html#ac4da850907eeade8bd8aaff1c67f099a',1,'Process']]],
+  ['queue_68',['Queue',['../structavnd__tools_1_1_queue.html',1,'avnd_tools']]],
+  ['queued_69',['queued',['../struct_nodes_1_1_looper_1_1transport.html#a8fc444f5c926ffa4f9739aac77dbc893',1,'Nodes::Looper::transport']]],
+  ['queues_70',['Queues',['../struct_execution_1_1_queues.html',1,'Execution']]],
+  ['quiesce_71',['quiesce',['../structscore_1_1gfx_1_1_direct_video_output_backend.html#a865601899e118eef07d34f76c7235692',1,'score::gfx::DirectVideoOutputBackend']]],
+  ['quiet_72',['quiet',['../struct_redo_strategy_1_1_quiet.html',1,'RedoStrategy::Quiet'],['../struct_send_strategy_1_1_quiet.html',1,'SendStrategy::Quiet']]],
+  ['quirks_73',['Quirks',['../structscore_1_1gfx_1_1_quirks.html',1,'score::gfx']]]
 ];

@@ -123,6 +123,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab421e03b459f402e408dbb9cd0021544" id="r_ab421e03b459f402e408dbb9cd0021544"><td class="memItemLeft" align="right" valign="top"><a id="ab421e03b459f402e408dbb9cd0021544" name="ab421e03b459f402e408dbb9cd0021544"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>gfx_parameter_base</b> (ossia::net::node_base &amp;n, <a class="el" href="classscore_1_1gfx_1_1_node.html">score::gfx::Node</a> *node, <a class="el" href="class_gfx_1_1_gfx_execution_action.html">GfxExecutionAction</a> *ctx)</td></tr>
 <tr class="separator:ab421e03b459f402e408dbb9cd0021544"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4cfa847f6a509fd48035de614bec6d2" id="r_ab4cfa847f6a509fd48035de614bec6d2"><td class="memItemLeft" align="right" valign="top">ossia::access_mode&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1gfx__parameter__base.html#ab4cfa847f6a509fd48035de614bec6d2">get_access</a> () const noexcept override</td></tr>
+<tr class="separator:ab4cfa847f6a509fd48035de614bec6d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a791afd102b613567e07290140dd63f1b" id="r_a791afd102b613567e07290140dd63f1b"><td class="memItemLeft" align="right" valign="top"><a id="a791afd102b613567e07290140dd63f1b" name="a791afd102b613567e07290140dd63f1b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>push_texture</b> (port_index idx)</td></tr>
 <tr class="separator:a791afd102b613567e07290140dd63f1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -151,6 +153,33 @@ Protected Attributes</h2></td></tr>
 std::shared_ptr&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>context_alive</b></td></tr>
 <tr class="separator:a6cb22f741996ed2e6c97495acd76d87d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="ab4cfa847f6a509fd48035de614bec6d2" name="ab4cfa847f6a509fd48035de614bec6d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4cfa847f6a509fd48035de614bec6d2">&#9670;&#160;</a></span>get_access()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ossia::access_mode Gfx::gfx_parameter_base::get_access </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>An output's texture is written by a texture outlet, never read: see <a class="el" href="class_gfx_1_1texture__source__parameter.html" title="A texture an address provides, as a camera&#39;s or a window&#39;s touch/history: a process reads it on a tex...">texture_source_parameter</a>. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="_gfx_parameter_8hpp_source.html">GfxParameter.hpp</a></li>
 </ul>

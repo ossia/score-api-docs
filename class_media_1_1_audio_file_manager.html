@@ -125,6 +125,8 @@ std::shared_ptr&lt; <a class="el" href="struct_media_1_1_audio_file.html">AudioF
 <tr class="memitem:a2611f722629a5e39e99063fc0ce82749" id="r_a2611f722629a5e39e99063fc0ce82749"><td class="memItemLeft" align="right" valign="top"><a id="a2611f722629a5e39e99063fc0ce82749" name="a2611f722629a5e39e99063fc0ce82749"></a>
 std::shared_ptr&lt; <a class="el" href="struct_media_1_1_audio_file.html">AudioFile</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>get</b> (const QString &amp;absolutePath, int stream)</td></tr>
 <tr class="separator:a2611f722629a5e39e99063fc0ce82749"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3da3560ce1c4a0ae146f921b376eb2f" id="r_ad3da3560ce1c4a0ae146f921b376eb2f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_file_manager.html#ad3da3560ce1c4a0ae146f921b376eb2f">invalidate</a> (const QString &amp;absolutePath)</td></tr>
+<tr class="separator:ad3da3560ce1c4a0ae146f921b376eb2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -132,6 +134,26 @@ Static Public Member Functions</h2></td></tr>
 static <a class="el" href="class_media_1_1_audio_file_manager.html">AudioFileManager</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>instance</b> () noexcept</td></tr>
 <tr class="separator:ab590b0ee32a3e85f2c256d185d1d4337"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="ad3da3560ce1c4a0ae146f921b376eb2f" name="ad3da3560ce1c4a0ae146f921b376eb2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3da3560ce1c4a0ae146f921b376eb2f">&#9670;&#160;</a></span>invalidate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Media::AudioFileManager::invalidate </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>absolutePath</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Forgets every stream of a file, e.g. one a recording is about to rewrite: the next get() loads it again. Handles already given out keep the data they have. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_media_file_handle_8hpp_source.html">MediaFileHandle.hpp</a></li>
 <li><b>MediaFileHandle.cpp</b></li>

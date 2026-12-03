@@ -131,6 +131,15 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a34febb0870463d0784933e345ceee949" id="r_a34febb0870463d0784933e345ceee949"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_command_stack.html#a34febb0870463d0784933e345ceee949">disableActions</a> ()</td></tr>
 <tr class="memdesc:a34febb0870463d0784933e345ceee949"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disable the "undo" and "redo" user actions.  <br /></td></tr>
 <tr class="separator:a34febb0870463d0784933e345ceee949"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fc71d3cabac70fed222e7cdf0405d07" id="r_a4fc71d3cabac70fed222e7cdf0405d07"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_command_stack.html#a4fc71d3cabac70fed222e7cdf0405d07">lockHistory</a> ()</td></tr>
+<tr class="memdesc:a4fc71d3cabac70fed222e7cdf0405d07"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nothing is undone or redone until unlockHistory()  <br /></td></tr>
+<tr class="separator:a4fc71d3cabac70fed222e7cdf0405d07"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a156be87f4fe44c0062ef32b17425091d" id="r_a156be87f4fe44c0062ef32b17425091d"><td class="memItemLeft" align="right" valign="top"><a id="a156be87f4fe44c0062ef32b17425091d" name="a156be87f4fe44c0062ef32b17425091d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>unlockHistory</b> ()</td></tr>
+<tr class="separator:a156be87f4fe44c0062ef32b17425091d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02091dd56c08c4900d5903392a50c235" id="r_a02091dd56c08c4900d5903392a50c235"><td class="memItemLeft" align="right" valign="top"><a id="a02091dd56c08c4900d5903392a50c235" name="a02091dd56c08c4900d5903392a50c235"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>historyLocked</b> () const noexcept</td></tr>
+<tr class="separator:a02091dd56c08c4900d5903392a50c235"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aab71abfc223787a585b570a7ecabc255" id="r_aab71abfc223787a585b570a7ecabc255"><td class="memItemLeft" align="right" valign="top"><a id="aab71abfc223787a585b570a7ecabc255" name="aab71abfc223787a585b570a7ecabc255"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>canUndo</b> () const</td></tr>
 <tr class="separator:aab71abfc223787a585b570a7ecabc255"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -259,6 +268,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>pushQuiet</b> (<a cla
 <tr class="separator:a68a0acb0eb9421a93fb40d5aa0b930b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6b4716298e476b0c04d4d04bee1c0df2" id="r_a6b4716298e476b0c04d4d04bee1c0df2"><td class="memItemLeft" align="right" valign="top"><a id="a6b4716298e476b0c04d4d04bee1c0df2" name="a6b4716298e476b0c04d4d04bee1c0df2"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>undo</b> ()</td></tr>
+<tr class="memdesc:a6b4716298e476b0c04d4d04bee1c0df2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nothing happens, nor is said, while the history is locked. <br /></td></tr>
 <tr class="separator:a6b4716298e476b0c04d4d04bee1c0df2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a737fdfbe970c367ea4b8d4c7e882b027" id="r_a737fdfbe970c367ea4b8d4c7e882b027"><td class="memItemLeft" align="right" valign="top"><a id="a737fdfbe970c367ea4b8d4c7e882b027" name="a737fdfbe970c367ea4b8d4c7e882b027"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>redo</b> ()</td></tr>
@@ -446,6 +456,26 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a4fc71d3cabac70fed222e7cdf0405d07" name="a4fc71d3cabac70fed222e7cdf0405d07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fc71d3cabac70fed222e7cdf0405d07">&#9670;&#160;</a></span>lockHistory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::CommandStack::lockHistory </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nothing is undone or redone until unlockHistory() </p>
+<p>Unlike <a class="el" href="classscore_1_1_command_stack.html#a34febb0870463d0784933e345ceee949" title="Disable the &quot;undo&quot; and &quot;redo&quot; user actions.">disableActions()</a>, which only greys the user actions out, this holds for every way to undo: canUndo() and canRedo() are false and the stack does not move. Commands can still be pushed. Calls nest. </p>
 
 </div>
 </div>

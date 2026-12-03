@@ -135,103 +135,97 @@ $(document).ready(function(){initNavTree('_port_tap_8hpp_source.html',''); initR
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespace_execution.html">Execution</a></div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">struct </span>Context;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">struct </span>ExecutionCommandQueue;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">struct </span>GCCommandQueue;</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
-<div class="foldopen" id="foldopen00030" data-start="{" data-end="};">
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html">   30</a></span><span class="keyword">struct </span>SCORE_LIB_PROCESS_EXPORT <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">TapMonitor</a> final : <a class="code hl_struct" href="struct_process_1_1_monitor.html">Process::Monitor</a></div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>{</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keyword">explicit</span> <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">TapMonitor</a>(Process::PortType t);</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">~TapMonitor</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <span class="keyword">const</span> Process::PortType type;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html#a89f12bf36b28b425e6585b1a9f67bd19">   38</a></span>  <a class="code hl_class" href="class_process_1_1_sample_ring.html">Process::SampleRing</a> samples{1 &lt;&lt; 15};</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="foldopen" id="foldopen00041" data-start="{" data-end="};">
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor_1_1_midi.html">   41</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_execution_1_1_tap_monitor_1_1_midi.html">Midi</a></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  {</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    uint8_t bytes[3]{};</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    uint8_t size{};</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  };</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">class </span>TapLink;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="};">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html">   29</a></span><span class="keyword">struct </span>SCORE_LIB_PROCESS_EXPORT <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">TapMonitor</a> final : <a class="code hl_struct" href="struct_process_1_1_monitor.html">Process::Monitor</a></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keyword">explicit</span> <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">TapMonitor</a>(Process::PortType t);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">~TapMonitor</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keyword">const</span> Process::PortType type;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html#a89f12bf36b28b425e6585b1a9f67bd19">   37</a></span>  <a class="code hl_class" href="class_process_1_1_sample_ring.html">Process::SampleRing</a> samples{1 &lt;&lt; 15};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="foldopen" id="foldopen00040" data-start="{" data-end="};">
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor_1_1_midi.html">   40</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_execution_1_1_tap_monitor_1_1_midi.html">Midi</a></div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    uint8_t bytes[3]{};</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    uint8_t size{};</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  };</div>
 </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <a class="code hl_class" href="class_process_1_1_event_ring.html">Process::EventRing&lt;Midi, 512&gt;</a> midi;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html#a4bc445be8a09dc16064de86cb3fcbd34">   49</a></span>  ossia::spsc_queue&lt;ossia::value&gt; values{128};</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78">   51</a></span>  ossia::unit_t <a class="code hl_variable" href="struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78">unit</a>;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <a class="code hl_class" href="class_process_1_1_event_ring.html">Process::EventRing&lt;Midi, 512&gt;</a> midi;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html#a4bc445be8a09dc16064de86cb3fcbd34">   48</a></span>  ossia::spsc_queue&lt;ossia::value&gt; values{128};</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78">   50</a></span>  ossia::unit_t <a class="code hl_variable" href="struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78">unit</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>};</div>
 </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="foldopen" id="foldopen00067" data-start="{" data-end="};">
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="class_execution_1_1_port_tap.html">   67</a></span><span class="keyword">class </span>SCORE_LIB_PROCESS_EXPORT <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a></div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>{</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_port.html">Process::Port</a>&amp; port, <span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp; ctx);</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">~PortTap</a>();</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>&amp;) = <span class="keyword">delete</span>;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>&amp; operator=(<span class="keyword">const</span> <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>&amp;) = <span class="keyword">delete</span>;</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">TapMonitor</a>* monitor() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="comment">// Not the context: it ends with playback, which the tap may outlive.</span></div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  std::weak_ptr&lt;const Execution::Context&gt; m_context;</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  std::weak_ptr&lt;ExecutionCommandQueue&gt; m_queue;</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  std::weak_ptr&lt;GCCommandQueue&gt; m_gc;</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  std::weak_ptr&lt;ossia::graph_interface&gt; m_graph;</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  std::weak_ptr&lt;ossia::execution_state&gt; m_state;</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  std::shared_ptr&lt;TapMonitor&gt; m_monitor;</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  std::shared_ptr&lt;ossia::graph_node&gt; m_node;</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  std::vector&lt;ossia::edge_ptr&gt; m_edges;</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>};</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="foldopen" id="foldopen00066" data-start="{" data-end="};">
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="class_execution_1_1_port_tap.html">   66</a></span><span class="keyword">class </span>SCORE_LIB_PROCESS_EXPORT <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>{</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_port.html">Process::Port</a>&amp; port, <span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp; ctx);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">~PortTap</a>();</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>(<span class="keyword">const</span> <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>&amp; operator=(<span class="keyword">const</span> <a class="code hl_class" href="class_execution_1_1_port_tap.html">PortTap</a>&amp;) = <span class="keyword">delete</span>;</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  <a class="code hl_struct" href="struct_execution_1_1_tap_monitor.html">TapMonitor</a>* monitor() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  <span class="comment">// Not the context: it ends with playback, which the tap may outlive.</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  std::weak_ptr&lt;const Execution::Context&gt; m_context;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  std::shared_ptr&lt;TapMonitor&gt; m_monitor;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  std::unique_ptr&lt;TapLink&gt; m_link;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>};</div>
 </div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
-<div class="foldopen" id="foldopen00100" data-start="{" data-end="};">
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="class_execution_1_1_tap_ticker.html">  100</a></span><span class="keyword">class </span>SCORE_LIB_PROCESS_EXPORT <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">TapTicker</a> final : <span class="keyword">public</span> <a class="code hl_class" href="class_execution_1_1_execution_action.html">ExecutionAction</a></div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>{</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  SCORE_CONCRETE(<span class="stringliteral">&quot;0b7a5c1e-6f2d-4c9b-9a3e-5d8e2f71c4a6&quot;</span>)</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">TapTicker</a>();</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">~TapTicker</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  <span class="keyword">static</span> <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">TapTicker</a>* instance() <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="};">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_execution_1_1_tap_ticker.html">   94</a></span><span class="keyword">class </span>SCORE_LIB_PROCESS_EXPORT <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">TapTicker</a> final : <span class="keyword">public</span> <a class="code hl_class" href="class_execution_1_1_execution_action.html">ExecutionAction</a></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>{</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  SCORE_CONCRETE(<span class="stringliteral">&quot;0b7a5c1e-6f2d-4c9b-9a3e-5d8e2f71c4a6&quot;</span>)</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">TapTicker</a>();</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">~TapTicker</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  <span class="keyword">static</span> <a class="code hl_class" href="class_execution_1_1_tap_ticker.html">TapTicker</a>* instance() <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  <span class="keywordtype">void</span> startTick(<span class="keyword">const</span> ossia::audio_tick_state&amp; st) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  <span class="keywordtype">void</span> add(std::shared_ptr&lt;ossia::graph_node&gt; node);</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  <span class="keywordtype">void</span> remove(<span class="keyword">const</span> ossia::graph_node* node);</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>  <span class="keywordtype">void</span> startTick(<span class="keyword">const</span> ossia::audio_tick_state&amp; st) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="keywordtype">void</span> add(std::shared_ptr&lt;ossia::graph_node&gt; node);</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>  <span class="keywordtype">void</span> remove(<span class="keyword">const</span> ossia::graph_node* node);</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="keyword">using </span>node_list = std::vector&lt;std::shared_ptr&lt;ossia::graph_node&gt;&gt;;</div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>  <span class="keywordtype">void</span> publish();</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="keywordtype">void</span> collect();</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span> </div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  std::atomic&lt;const node_list*&gt; m_current{};</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  std::atomic&lt;uint64_t&gt; m_ticks{};</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  <span class="comment">// GUI thread</span></div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>  node_list m_nodes;</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>  std::unique_ptr&lt;const node_list&gt; m_published;</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  <span class="keyword">struct </span>retired</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>  {</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>    std::unique_ptr&lt;const node_list&gt; list;</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    uint64_t ticks{};</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  };</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  std::vector&lt;retired&gt; m_retired;</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>};</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  <span class="keyword">using </span>node_list = std::vector&lt;std::shared_ptr&lt;ossia::graph_node&gt;&gt;;</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>  <span class="keywordtype">void</span> publish();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="keywordtype">void</span> collect();</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  std::atomic&lt;const node_list*&gt; m_current{};</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  std::atomic&lt;uint64_t&gt; m_ticks{};</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="comment">// GUI thread</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  node_list m_nodes;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  std::unique_ptr&lt;const node_list&gt; m_published;</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keyword">struct </span>retired</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  {</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>    std::unique_ptr&lt;const node_list&gt; list;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    uint64_t ticks{};</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>  };</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>  std::vector&lt;retired&gt; m_retired;</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>};</div>
 </div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>}</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>}</div>
 <div class="ttc" id="aclass_execution_1_1_execution_action_html"><div class="ttname"><a href="class_execution_1_1_execution_action.html">Execution::ExecutionAction</a></div><div class="ttdef"><b>Definition</b> ExecutionAction.hpp:12</div></div>
-<div class="ttc" id="aclass_execution_1_1_port_tap_html"><div class="ttname"><a href="class_execution_1_1_port_tap.html">Execution::PortTap</a></div><div class="ttdef"><b>Definition</b> PortTap.hpp:68</div></div>
-<div class="ttc" id="aclass_execution_1_1_tap_ticker_html"><div class="ttname"><a href="class_execution_1_1_tap_ticker.html">Execution::TapTicker</a></div><div class="ttdef"><b>Definition</b> PortTap.hpp:101</div></div>
+<div class="ttc" id="aclass_execution_1_1_port_tap_html"><div class="ttname"><a href="class_execution_1_1_port_tap.html">Execution::PortTap</a></div><div class="ttdef"><b>Definition</b> PortTap.hpp:67</div></div>
+<div class="ttc" id="aclass_execution_1_1_tap_ticker_html"><div class="ttname"><a href="class_execution_1_1_tap_ticker.html">Execution::TapTicker</a></div><div class="ttdef"><b>Definition</b> PortTap.hpp:95</div></div>
 <div class="ttc" id="aclass_process_1_1_event_ring_html"><div class="ttname"><a href="class_process_1_1_event_ring.html">Process::EventRing</a></div><div class="ttdef"><b>Definition</b> EventRing.hpp:27</div></div>
 <div class="ttc" id="aclass_process_1_1_port_html"><div class="ttname"><a href="class_process_1_1_port.html">Process::Port</a></div><div class="ttdef"><b>Definition</b> Port.hpp:106</div></div>
 <div class="ttc" id="aclass_process_1_1_sample_ring_html"><div class="ttname"><a href="class_process_1_1_sample_ring.html">Process::SampleRing</a></div><div class="ttdef"><b>Definition</b> SampleRing.hpp:35</div></div>
-<div class="ttc" id="anamespace_execution_html"><div class="ttname"><a href="namespace_execution.html">Execution</a></div><div class="ttdoc">Components used for the execution of a score.</div><div class="ttdef"><b>Definition</b> PortTap.cpp:24</div></div>
+<div class="ttc" id="anamespace_execution_html"><div class="ttname"><a href="namespace_execution.html">Execution</a></div><div class="ttdoc">Components used for the execution of a score.</div><div class="ttdef"><b>Definition</b> PortTap.cpp:26</div></div>
 <div class="ttc" id="anamespace_process_html"><div class="ttname"><a href="namespace_process.html">Process</a></div><div class="ttdoc">Base classes and tools to implement processes and layers.</div><div class="ttdef"><b>Definition</b> JSONVisitor.hpp:1115</div></div>
 <div class="ttc" id="astruct_execution_1_1_context_html"><div class="ttname"><a href="struct_execution_1_1_context.html">Execution::Context</a></div><div class="ttdef"><b>Definition</b> ExecutionContext.hpp:208</div></div>
-<div class="ttc" id="astruct_execution_1_1_tap_monitor_1_1_midi_html"><div class="ttname"><a href="struct_execution_1_1_tap_monitor_1_1_midi.html">Execution::TapMonitor::Midi</a></div><div class="ttdoc">MIDI, as MIDI 1 bytes.</div><div class="ttdef"><b>Definition</b> PortTap.hpp:42</div></div>
-<div class="ttc" id="astruct_execution_1_1_tap_monitor_html"><div class="ttname"><a href="struct_execution_1_1_tap_monitor.html">Execution::TapMonitor</a></div><div class="ttdoc">What a tap saw pass through a port, for a probe to show.</div><div class="ttdef"><b>Definition</b> PortTap.hpp:31</div></div>
-<div class="ttc" id="astruct_execution_1_1_tap_monitor_html_a13849847177fa3f408755d025e87ae78"><div class="ttname"><a href="struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78">Execution::TapMonitor::unit</a></div><div class="ttdeci">ossia::unit_t unit</div><div class="ttdoc">What the values are in: what the port declares, else its address.</div><div class="ttdef"><b>Definition</b> PortTap.hpp:51</div></div>
+<div class="ttc" id="astruct_execution_1_1_tap_monitor_1_1_midi_html"><div class="ttname"><a href="struct_execution_1_1_tap_monitor_1_1_midi.html">Execution::TapMonitor::Midi</a></div><div class="ttdoc">MIDI, as MIDI 1 bytes.</div><div class="ttdef"><b>Definition</b> PortTap.hpp:41</div></div>
+<div class="ttc" id="astruct_execution_1_1_tap_monitor_html"><div class="ttname"><a href="struct_execution_1_1_tap_monitor.html">Execution::TapMonitor</a></div><div class="ttdoc">What a tap saw pass through a port, for a probe to show.</div><div class="ttdef"><b>Definition</b> PortTap.hpp:30</div></div>
+<div class="ttc" id="astruct_execution_1_1_tap_monitor_html_a13849847177fa3f408755d025e87ae78"><div class="ttname"><a href="struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78">Execution::TapMonitor::unit</a></div><div class="ttdeci">ossia::unit_t unit</div><div class="ttdoc">What the values are in: what the port declares, else its address.</div><div class="ttdef"><b>Definition</b> PortTap.hpp:50</div></div>
 <div class="ttc" id="astruct_process_1_1_monitor_html"><div class="ttname"><a href="struct_process_1_1_monitor.html">Process::Monitor</a></div><div class="ttdef"><b>Definition</b> Monitor.hpp:27</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

@@ -1,5 +1,6 @@
 var class_process_1_1_process_model =
 [
+    [ "contentDurationChanged", "class_process_1_1_process_model.html#a2ac6d0a3636f3e3b82879ebc9fe39e34", null ],
     [ "durationInFlicks", "class_process_1_1_process_model.html#a1aa22747711ce408a8636f595c985922", null ],
     [ "executing", "class_process_1_1_process_model.html#afd358c3ac7b8106e2d3fb36ee748f734", null ],
     [ "executionPosition", "class_process_1_1_process_model.html#a2b858f24776acabe4739af9a34c883fd", null ],
@@ -8,6 +9,7 @@ var class_process_1_1_process_model =
     [ "foldedSize", "class_process_1_1_process_model.html#a86394b441987e848c3cb0293fe9b8f29", null ],
     [ "mapExternalFiles", "class_process_1_1_process_model.html#a449468f1c8afa5aa82ef3b5e4aa20618", null ],
     [ "monitor", "class_process_1_1_process_model.html#a8773a60a66657a410ef9dd11c04a6912", null ],
+    [ "muted", "class_process_1_1_process_model.html#a0cebf10d2cf0072565986c6aa11ff7f5", null ],
     [ "position", "class_process_1_1_process_model.html#a41b20d7a3edfc3f5969a3cf177c9fd5c", null ],
     [ "presetChangesPorts", "class_process_1_1_process_model.html#ab8b5d6833e7253bada9b8d5e6aa3f3a4", null ],
     [ "presetMatches", "class_process_1_1_process_model.html#a5a6b0da1cb10dcdd777e6f542b093abe", null ],

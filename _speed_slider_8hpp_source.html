@@ -136,11 +136,13 @@ $(document).ready(function(){initNavTree('_speed_slider_8hpp_source.html',''); i
 <div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
 <div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">private</span>:</div>
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  QSize sizeHint() <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  QPointer&lt;const IntervalModel&gt; m_model;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <a class="code hl_struct" href="structscore_1_1_speed_slider.html">score::SpeedSlider</a>* m_slider{};</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>};</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordtype">void</span> show(<span class="keywordtype">double</span> speed);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  QPointer&lt;const IntervalModel&gt; m_model;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <a class="code hl_struct" href="structscore_1_1_speed_slider.html">score::SpeedSlider</a>* m_slider{};</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  <span class="keywordtype">bool</span> m_showing{};</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>};</div>
 </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>}</div>
 <div class="ttc" id="aclass_scenario_1_1_interval_model_html"><div class="ttname"><a href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a></div><div class="ttdef"><b>Definition</b> IntervalModel.hpp:50</div></div>
 <div class="ttc" id="aclass_scenario_1_1_speed_widget_html"><div class="ttname"><a href="class_scenario_1_1_speed_widget.html">Scenario::SpeedWidget</a></div><div class="ttdef"><b>Definition</b> SpeedSlider.hpp:16</div></div>
 <div class="ttc" id="anamespace_scenario_html"><div class="ttname"><a href="namespace_scenario.html">Scenario</a></div><div class="ttdoc">Main plug-in of score.</div><div class="ttdef"><b>Definition</b> ConnectionsList.hpp:22</div></div>

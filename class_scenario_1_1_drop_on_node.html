@@ -121,9 +121,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a391b7098cdcbe65056d862ae26b5f2c2" id="r_a391b7098cdcbe65056d862ae26b5f2c2"><td class="memItemLeft" align="right" valign="top"><a id="a391b7098cdcbe65056d862ae26b5f2c2" name="a391b7098cdcbe65056d862ae26b5f2c2"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>DropOnNode</b> (const <a class="el" href="class_process_1_1_node_item.html">Process::NodeItem</a> &amp;item, const <a class="el" href="class_scenario_1_1_scenario_document_model.html">ScenarioDocumentModel</a> &amp;sm, const <a class="el" href="struct_process_1_1_context.html">Process::Context</a> &amp;m_context)</td></tr>
 <tr class="separator:a391b7098cdcbe65056d862ae26b5f2c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a815139ab1f897e1f5ee0241990e1fb89" id="r_a815139ab1f897e1f5ee0241990e1fb89"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_drop_on_node.html#a815139ab1f897e1f5ee0241990e1fb89">prepare</a> ()</td></tr>
+<tr class="separator:a815139ab1f897e1f5ee0241990e1fb89"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88040df3862666280b8fe8032a81ea2c" id="r_a88040df3862666280b8fe8032a81ea2c"><td class="memItemLeft" align="right" valign="top"><a id="a88040df3862666280b8fe8032a81ea2c" name="a88040df3862666280b8fe8032a81ea2c"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>createPreset</b> (const QByteArray &amp;presetData)</td></tr>
 <tr class="separator:a88040df3862666280b8fe8032a81ea2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13035aaed349818188f138bbbf3d66b0" id="r_a13035aaed349818188f138bbbf3d66b0"><td class="memItemLeft" align="right" valign="top"><a id="a13035aaed349818188f138bbbf3d66b0" name="a13035aaed349818188f138bbbf3d66b0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>createPreset</b> (const <a class="el" href="struct_process_1_1_preset.html">Process::Preset</a> &amp;preset)</td></tr>
+<tr class="separator:a13035aaed349818188f138bbbf3d66b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a506993aa7f055c7070cd0a98b184f85b" id="r_a506993aa7f055c7070cd0a98b184f85b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_drop_on_node.html#a506993aa7f055c7070cd0a98b184f85b">replaceWithCopy</a> (const rapidjson::Document &amp;json)</td></tr>
+<tr class="separator:a506993aa7f055c7070cd0a98b184f85b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a913a1d17c92ebd349a00990d25717398" id="r_a913a1d17c92ebd349a00990d25717398"><td class="memItemLeft" align="right" valign="top"><a id="a913a1d17c92ebd349a00990d25717398" name="a913a1d17c92ebd349a00990d25717398"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>keepUnfolded</b> (<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *p, <a class="el" href="class_scenario_1_1_command_1_1_macro.html">Scenario::Command::Macro</a> &amp;m)</td></tr>
 <tr class="separator:a913a1d17c92ebd349a00990d25717398"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -155,6 +162,60 @@ QPointer&lt; const <a class="el" href="class_process_1_1_node_item.html">Process
 <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_interval</b> {}</td></tr>
 <tr class="separator:a1462ad8ce0762251df27516a27ff5b21"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a815139ab1f897e1f5ee0241990e1fb89" name="a815139ab1f897e1f5ee0241990e1fb89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a815139ab1f897e1f5ee0241990e1fb89">&#9670;&#160;</a></span>prepare()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Scenario::DropOnNode::prepare </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The box of the node: what is replaced is taken out of it, what replaces it put in </p>
+
+</div>
+</div>
+<a id="a506993aa7f055c7070cd0a98b184f85b" name="a506993aa7f055c7070cd0a98b184f85b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a506993aa7f055c7070cd0a98b184f85b">&#9670;&#160;</a></span>replaceWithCopy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::DropOnNode::replaceWithCopy </td>
+          <td>(</td>
+          <td class="paramtype">const rapidjson::Document &amp;&#160;</td>
+          <td class="paramname"><em>json</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A node dragged by its folder icon onto this one: a copy of it takes its place, with its cables </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="_drop_on_cable_8hpp_source.html">DropOnCable.hpp</a></li>
 </ul>

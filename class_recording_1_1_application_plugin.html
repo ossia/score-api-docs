@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('class_recording_1_1_application_plugin
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="class_recording_1_1_application_plugin-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Recording::ApplicationPlugin Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
@@ -123,25 +124,94 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9b4babbff89955688e358802f77da386" id="r_a9b4babbff89955688e358802f77da386"><td class="memItemLeft" align="right" valign="top"><a id="a9b4babbff89955688e358802f77da386" name="a9b4babbff89955688e358802f77da386"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>ApplicationPlugin</b> (const <a class="el" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a> &amp;app)</td></tr>
 <tr class="separator:a9b4babbff89955688e358802f77da386"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4207bafdf2378184dc9231ba83cf3fce" id="r_a4207bafdf2378184dc9231ba83cf3fce"><td class="memItemLeft" align="right" valign="top"><a id="a4207bafdf2378184dc9231ba83cf3fce" name="a4207bafdf2378184dc9231ba83cf3fce"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>record</b> (<a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> *, <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> pt)</td></tr>
-<tr class="separator:a4207bafdf2378184dc9231ba83cf3fce"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6cb01a0e446f1d277c7de85b91b0e0f1" id="r_a6cb01a0e446f1d277c7de85b91b0e0f1"><td class="memItemLeft" align="right" valign="top"><a id="a6cb01a0e446f1d277c7de85b91b0e0f1" name="a6cb01a0e446f1d277c7de85b91b0e0f1"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>recordMessages</b> (<a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> *, <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> pt)</td></tr>
-<tr class="separator:a6cb01a0e446f1d277c7de85b91b0e0f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a47018781f710ba5f2a761bf1a3ccc760" id="r_a47018781f710ba5f2a761bf1a3ccc760"><td class="memItemLeft" align="right" valign="top"><a id="a47018781f710ba5f2a761bf1a3ccc760" name="a47018781f710ba5f2a761bf1a3ccc760"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>stopRecord</b> ()</td></tr>
-<tr class="separator:a47018781f710ba5f2a761bf1a3ccc760"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6d8ad9601fc093e0a4ff7dd795de2c2" id="r_aa6d8ad9601fc093e0a4ff7dd795de2c2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#aa6d8ad9601fc093e0a4ff7dd795de2c2">initialize</a> () override</td></tr>
+<tr class="memdesc:aa6d8ad9601fc093e0a4ff7dd795de2c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">initialize  <br /></td></tr>
+<tr class="separator:aa6d8ad9601fc093e0a4ff7dd795de2c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74cc6afb1d402870c79c48693ebe76cd" id="r_a74cc6afb1d402870c79c48693ebe76cd"><td class="memItemLeft" align="right" valign="top"><a id="a74cc6afb1d402870c79c48693ebe76cd" name="a74cc6afb1d402870c79c48693ebe76cd"></a>
+<a class="el" href="class_recording_1_1_metronome.html">Metronome</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>metronome</b> () const noexcept</td></tr>
+<tr class="separator:a74cc6afb1d402870c79c48693ebe76cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af381f0a0b3b37a6bf979b95ead71b245" id="r_af381f0a0b3b37a6bf979b95ead71b245"><td class="memItemLeft" align="right" valign="top"><a id="af381f0a0b3b37a6bf979b95ead71b245" name="af381f0a0b3b37a6bf979b95ead71b245"></a>
+<a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>recordAddressesInto</b> (<a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;box, const std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt; &amp;addresses, AddressPlacement placement, std::optional&lt; QPointF &gt; nodePosition={}, std::optional&lt; <a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a> &gt; options={})</td></tr>
+<tr class="memdesc:af381f0a0b3b37a6bf979b95ead71b245"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts a session on these addresses, recorded into <code>box</code> from now. <br /></td></tr>
+<tr class="separator:af381f0a0b3b37a6bf979b95ead71b245"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec38abc2646b244efdfafbfa35fa59d3" id="r_aec38abc2646b244efdfafbfa35fa59d3"><td class="memItemLeft" align="right" valign="top"><a id="aec38abc2646b244efdfafbfa35fa59d3" name="aec38abc2646b244efdfafbfa35fa59d3"></a>
+std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>selectedAddresses</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const</td></tr>
+<tr class="memdesc:aec38abc2646b244efdfafbfa35fa59d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The addresses selected in the explorer of a document. <br /></td></tr>
+<tr class="separator:aec38abc2646b244efdfafbfa35fa59d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af75ef93d0814e49812e44443488e15f1" id="r_af75ef93d0814e49812e44443488e15f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#af75ef93d0814e49812e44443488e15f1">recordAddresses</a> (<a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> &amp;scenario, <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> pt, const std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt; &amp;addresses, AddressPlacement placement, std::optional&lt; <a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a> &gt; options={}, const <a class="el" href="class_scenario_1_1_state_model.html">Scenario::StateModel</a> *after=nullptr)</td></tr>
+<tr class="separator:af75ef93d0814e49812e44443488e15f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3aa188caa6a02d83e2f37fce9dbc567f" id="r_a3aa188caa6a02d83e2f37fce9dbc567f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; const <a class="el" href="class_process_1_1_port.html">Process::Port</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a3aa188caa6a02d83e2f37fce9dbc567f">portsToRecord</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, bool *armed=nullptr) const</td></tr>
+<tr class="separator:a3aa188caa6a02d83e2f37fce9dbc567f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a207b9b1412f139bb3bea4175d62df1f7" id="r_a207b9b1412f139bb3bea4175d62df1f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a207b9b1412f139bb3bea4175d62df1f7">startSession</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const std::vector&lt; const <a class="el" href="class_process_1_1_port.html">Process::Port</a> * &gt; &amp;ports, <a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a> options)</td></tr>
+<tr class="separator:a207b9b1412f139bb3bea4175d62df1f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad5a81f42b235a04a65ab460eb6681f7c" id="r_ad5a81f42b235a04a65ab460eb6681f7c"><td class="memItemLeft" align="right" valign="top"><a id="ad5a81f42b235a04a65ab460eb6681f7c" name="ad5a81f42b235a04a65ab460eb6681f7c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>stopSession</b> ()</td></tr>
+<tr class="memdesc:ad5a81f42b235a04a65ab460eb6681f7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the session: its takes are placed. <br /></td></tr>
+<tr class="separator:ad5a81f42b235a04a65ab460eb6681f7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad996a918cbc736ccb82816b907847cbf" id="r_ad996a918cbc736ccb82816b907847cbf"><td class="memItemLeft" align="right" valign="top"><a id="ad996a918cbc736ccb82816b907847cbf" name="ad996a918cbc736ccb82816b907847cbf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>endSessionOf</b> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
+<tr class="memdesc:ad996a918cbc736ccb82816b907847cbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ends the session recording in <code>doc</code> now, its takes placed. <br /></td></tr>
+<tr class="separator:ad996a918cbc736ccb82816b907847cbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad3d13a8af2041b7c74a362bc282f0d2" id="r_aad3d13a8af2041b7c74a362bc282f0d2"><td class="memItemLeft" align="right" valign="top"><a id="aad3d13a8af2041b7c74a362bc282f0d2" name="aad3d13a8af2041b7c74a362bc282f0d2"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>recording</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const noexcept</td></tr>
+<tr class="memdesc:aad3d13a8af2041b7c74a362bc282f0d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">A session records in this document. <br /></td></tr>
+<tr class="separator:aad3d13a8af2041b7c74a362bc282f0d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af30ef195f3263cae558a51d8bdc8cc45" id="r_af30ef195f3263cae558a51d8bdc8cc45"><td class="memItemLeft" align="right" valign="top"><a id="af30ef195f3263cae558a51d8bdc8cc45" name="af30ef195f3263cae558a51d8bdc8cc45"></a>
+<a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>session</b> () const noexcept</td></tr>
+<tr class="separator:af30ef195f3263cae558a51d8bdc8cc45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd20aae2ea0d348e3dfbca198e13a48c" id="r_abd20aae2ea0d348e3dfbca198e13a48c"><td class="memItemLeft" align="right" valign="top"><a id="abd20aae2ea0d348e3dfbca198e13a48c" name="abd20aae2ea0d348e3dfbca198e13a48c"></a>
+<a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><b>defaultOptions</b> () const</td></tr>
+<tr class="memdesc:abd20aae2ea0d348e3dfbca198e13a48c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The options of a recording started without choosing them. <br /></td></tr>
+<tr class="separator:abd20aae2ea0d348e3dfbca198e13a48c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a822433bbc000f74dab964b5627d1cfb7" id="r_a822433bbc000f74dab964b5627d1cfb7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a822433bbc000f74dab964b5627d1cfb7">on_documentCloseRequested</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc) override</td></tr>
+<tr class="memdesc:a822433bbc000f74dab964b5627d1cfb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_documentCloseRequested Called when the document is asked to close, before it is checked for unsaved changes: what is still to be written into the document is written here, for the user to be asked about it.  <br /></td></tr>
+<tr class="separator:a822433bbc000f74dab964b5627d1cfb7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32dcd61cc8f0d3784cdee78389ba5334" id="r_a32dcd61cc8f0d3784cdee78389ba5334"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a32dcd61cc8f0d3784cdee78389ba5334">on_closeDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc) override</td></tr>
+<tr class="memdesc:a32dcd61cc8f0d3784cdee78389ba5334"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_closeDocument Will be called before closing the document.  <br /></td></tr>
+<tr class="separator:a32dcd61cc8f0d3784cdee78389ba5334"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a661ab14e72711dbaebaf0370c117efb6" id="r_a661ab14e72711dbaebaf0370c117efb6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a661ab14e72711dbaebaf0370c117efb6">on_documentSaveAs</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc, const QString &amp;newFileName) override</td></tr>
+<tr class="memdesc:a661ab14e72711dbaebaf0370c117efb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_documentSaveAs Called just before a document is written to <code>newFileName</code>, while it still knows where it used to live.  <br /></td></tr>
+<tr class="separator:a661ab14e72711dbaebaf0370c117efb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66c1b0ba4883834ffcc7f13e7f139455" id="r_a66c1b0ba4883834ffcc7f13e7f139455"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscore_1_1_g_u_i_elements.html">score::GUIElements</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a66c1b0ba4883834ffcc7f13e7f139455">makeGUIElements</a> () override</td></tr>
+<tr class="memdesc:a66c1b0ba4883834ffcc7f13e7f139455"><td class="mdescLeft">&#160;</td><td class="mdescRight">makeGUIElements  <br /></td></tr>
+<tr class="separator:a66c1b0ba4883834ffcc7f13e7f139455"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ac99cd9583c5d9dd8fdd85f49b808fc" id="r_a2ac99cd9583c5d9dd8fdd85f49b808fc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a2ac99cd9583c5d9dd8fdd85f49b808fc">recordSelection</a> ()</td></tr>
+<tr class="separator:a2ac99cd9583c5d9dd8fdd85f49b808fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e4abb7dd824109511f581d7f511c202" id="r_a0e4abb7dd824109511f581d7f511c202"><td class="memItemLeft" align="right" valign="top"><a id="a0e4abb7dd824109511f581d7f511c202" name="a0e4abb7dd824109511f581d7f511c202"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>capture</b> ()</td></tr>
+<tr class="memdesc:a0e4abb7dd824109511f581d7f511c202"><td class="mdescLeft">&#160;</td><td class="mdescRight">Places the last bars the armed processes played (Capture) <br /></td></tr>
+<tr class="separator:a0e4abb7dd824109511f581d7f511c202"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a699197b660f366b36304b53edd62d9a0" id="r_a699197b660f366b36304b53edd62d9a0"><td class="memItemLeft" align="right" valign="top"><a id="a699197b660f366b36304b53edd62d9a0" name="a699197b660f366b36304b53edd62d9a0"></a>
+QAction *&#160;</td><td class="memItemRight" valign="bottom"><b>recordAction</b> () const noexcept</td></tr>
+<tr class="memdesc:a699197b660f366b36304b53edd62d9a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">The transport's Record and Capture buttons, for other places to show. <br /></td></tr>
+<tr class="separator:a699197b660f366b36304b53edd62d9a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac26e6d8782ea30996e1e50a591eff81" id="r_aac26e6d8782ea30996e1e50a591eff81"><td class="memItemLeft" align="right" valign="top"><a id="aac26e6d8782ea30996e1e50a591eff81" name="aac26e6d8782ea30996e1e50a591eff81"></a>
+QAction *&#160;</td><td class="memItemRight" valign="bottom"><b>captureAction</b> () const noexcept</td></tr>
+<tr class="separator:aac26e6d8782ea30996e1e50a591eff81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5daf008419bdaf24ec6e2c4516a61fb" id="r_ae5daf008419bdaf24ec6e2c4516a61fb"><td class="memItemLeft" align="right" valign="top"><a id="ae5daf008419bdaf24ec6e2c4516a61fb" name="ae5daf008419bdaf24ec6e2c4516a61fb"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>startCapture</b> (const <a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
+<tr class="memdesc:ae5daf008419bdaf24ec6e2c4516a61fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keeps what the armed processes of a document play, while it plays. <br /></td></tr>
+<tr class="separator:ae5daf008419bdaf24ec6e2c4516a61fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad66c9efafbfce4197fd2adad413d973" id="r_aad66c9efafbfce4197fd2adad413d973"><td class="memItemLeft" align="right" valign="top"><a id="aad66c9efafbfce4197fd2adad413d973" name="aad66c9efafbfce4197fd2adad413d973"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>stopCapture</b> ()</td></tr>
+<tr class="separator:aad66c9efafbfce4197fd2adad413d973"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49fd5c7af5248e8ada4de963ebac5f00" id="r_a49fd5c7af5248e8ada4de963ebac5f00"><td class="memItemLeft" align="right" valign="top"><a id="a49fd5c7af5248e8ada4de963ebac5f00" name="a49fd5c7af5248e8ada4de963ebac5f00"></a>
+<a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>captureSession</b> () const noexcept</td></tr>
+<tr class="separator:a49fd5c7af5248e8ada4de963ebac5f00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a03eafdab007c0b4ccee82102a144eef6" id="r_a03eafdab007c0b4ccee82102a144eef6"><td class="memItemLeft" align="right" valign="top"><a id="a03eafdab007c0b4ccee82102a144eef6" name="a03eafdab007c0b4ccee82102a144eef6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>recordSelection</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, std::optional&lt; QPointF &gt; nodePosition={}, std::optional&lt; <a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a> &gt; options={})</td></tr>
+<tr class="memdesc:a03eafdab007c0b4ccee82102a144eef6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same, in a given document (remote control) <br /></td></tr>
+<tr class="separator:a03eafdab007c0b4ccee82102a144eef6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a188381364def1388fe25dd44fc42deb4" id="r_a188381364def1388fe25dd44fc42deb4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a188381364def1388fe25dd44fc42deb4">on_createdDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc) override</td></tr>
+<tr class="memdesc:a188381364def1388fe25dd44fc42deb4"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_createdDocument Will be called after either on_newDocument or on_loadedDocument was called on every plug-in.  <br /></td></tr>
+<tr class="separator:a188381364def1388fe25dd44fc42deb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c0287e7978af1d7866cb03c581bd336" id="r_a9c0287e7978af1d7866cb03c581bd336"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_application_plugin.html#a9c0287e7978af1d7866cb03c581bd336">on_loadedDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc) override</td></tr>
+<tr class="memdesc:a9c0287e7978af1d7866cb03c581bd336"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_loadedDocument Will be called only after a document has been loaded  <br /></td></tr>
+<tr class="separator:a9c0287e7978af1d7866cb03c581bd336"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_g_u_i_application_plugin"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_g_u_i_application_plugin')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html">score::GUIApplicationPlugin</a></td></tr>
 <tr class="memitem:aba3e49da450d061909daaab4f4847f28 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_aba3e49da450d061909daaab4f4847f28"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>GUIApplicationPlugin</b> (const <a class="el" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a> &amp;presenter)</td></tr>
 <tr class="separator:aba3e49da450d061909daaab4f4847f28 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adfcaff7c9e36c36d8f0138bebeb7a27a inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_adfcaff7c9e36c36d8f0138bebeb7a27a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structscore_1_1_g_u_i_elements.html">GUIElements</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#adfcaff7c9e36c36d8f0138bebeb7a27a">makeGUIElements</a> ()</td></tr>
-<tr class="memdesc:adfcaff7c9e36c36d8f0138bebeb7a27a inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">makeGUIElements  <br /></td></tr>
-<tr class="separator:adfcaff7c9e36c36d8f0138bebeb7a27a inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a65db099590d76bf2c4361b161d35fd39 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_a65db099590d76bf2c4361b161d35fd39"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a65db099590d76bf2c4361b161d35fd39">initialize</a> ()</td></tr>
-<tr class="memdesc:a65db099590d76bf2c4361b161d35fd39 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">initialize  <br /></td></tr>
-<tr class="separator:a65db099590d76bf2c4361b161d35fd39 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9b7f92447cd8f8e62856f3ca5159890 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_ab9b7f92447cd8f8e62856f3ca5159890"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classscore_1_1_document.html">Document</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#ab9b7f92447cd8f8e62856f3ca5159890">currentDocument</a> () const</td></tr>
 <tr class="memdesc:ab9b7f92447cd8f8e62856f3ca5159890 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">currentDocument  <br /></td></tr>
 <tr class="separator:ab9b7f92447cd8f8e62856f3ca5159890 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -155,22 +225,9 @@ virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>handleLoading
 <tr class="memitem:a8eaed2a17567ffc080b2911a0755ae86 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_a8eaed2a17567ffc080b2911a0755ae86"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a8eaed2a17567ffc080b2911a0755ae86">on_initDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
 <tr class="memdesc:a8eaed2a17567ffc080b2911a0755ae86 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_initDocument Will be called after the document has been created, for new, load, and restore, and before anything is loaded.  <br /></td></tr>
 <tr class="separator:a8eaed2a17567ffc080b2911a0755ae86 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acfa0583d5e4f3c1454ef24ef62eef57d inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_acfa0583d5e4f3c1454ef24ef62eef57d"><td class="memItemLeft" align="right" valign="top">
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>on_closeDocument</b> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
-<tr class="memdesc:acfa0583d5e4f3c1454ef24ef62eef57d inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_closeDocument Will be called before closing the document. <br /></td></tr>
-<tr class="separator:acfa0583d5e4f3c1454ef24ef62eef57d inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afd307780e3d3bcfe5ac607a42bfee574 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_afd307780e3d3bcfe5ac607a42bfee574"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#afd307780e3d3bcfe5ac607a42bfee574">on_documentSaveAs</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc, const QString &amp;newFileName)</td></tr>
-<tr class="memdesc:afd307780e3d3bcfe5ac607a42bfee574 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_documentSaveAs Called just before a document is written to <code>newFileName</code>, while it still knows where it used to live.  <br /></td></tr>
-<tr class="separator:afd307780e3d3bcfe5ac607a42bfee574 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6eb40d143abe1b1232d9ba277cdbae26 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_a6eb40d143abe1b1232d9ba277cdbae26"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a6eb40d143abe1b1232d9ba277cdbae26">on_newDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
 <tr class="memdesc:a6eb40d143abe1b1232d9ba277cdbae26 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_newDocument Will be called only when a new, empty document is created; classes inheriting from <a class="el" href="classscore_1_1_serializable_document_plugin.html" title="Document plug-in with serializable data.">SerializableDocumentPlugin</a> should be instantiated and added to the document at this point.  <br /></td></tr>
 <tr class="separator:a6eb40d143abe1b1232d9ba277cdbae26 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4ac5df59d48c03c0517f3bba8f8022a9 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_a4ac5df59d48c03c0517f3bba8f8022a9"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a4ac5df59d48c03c0517f3bba8f8022a9">on_loadedDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
-<tr class="memdesc:a4ac5df59d48c03c0517f3bba8f8022a9 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_loadedDocument Will be called only after a document has been loaded  <br /></td></tr>
-<tr class="separator:a4ac5df59d48c03c0517f3bba8f8022a9 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aff4905cf17ebfa809a129c858736e44e inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_aff4905cf17ebfa809a129c858736e44e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#aff4905cf17ebfa809a129c858736e44e">on_createdDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc)</td></tr>
-<tr class="memdesc:aff4905cf17ebfa809a129c858736e44e inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_createdDocument Will be called after either on_newDocument or on_loadedDocument was called on every plug-in.  <br /></td></tr>
-<tr class="separator:aff4905cf17ebfa809a129c858736e44e inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6bfc9f3a1bafd2109ebfcad1c28000c1 inherit pub_methods_classscore_1_1_g_u_i_application_plugin" id="r_a6bfc9f3a1bafd2109ebfcad1c28000c1"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a6bfc9f3a1bafd2109ebfcad1c28000c1">prepareNewDocument</a> ()</td></tr>
 <tr class="memdesc:a6bfc9f3a1bafd2109ebfcad1c28000c1 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepareNewDocument Will be called just before a document switch. It is possible to check if we are in the process of document switching via DocumentManager::preparingNewDocument.  <br /></td></tr>
 <tr class="separator:a6bfc9f3a1bafd2109ebfcad1c28000c1 inherit pub_methods_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -199,6 +256,365 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>GUIElements</b> = <a
 const <a class="el" href="structscore_1_1_g_u_i_application_context.html">GUIApplicationContext</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>context</b></td></tr>
 <tr class="separator:ababf38f495b0fd0e30263c6bb65d2e5b inherit pub_attribs_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="aa6d8ad9601fc093e0a4ff7dd795de2c2" name="aa6d8ad9601fc093e0a4ff7dd795de2c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6d8ad9601fc093e0a4ff7dd795de2c2">&#9670;&#160;</a></span>initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::initialize </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>initialize </p>
+<p>This method will be called once every class has been loaded from every plug-in. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a65db099590d76bf2c4361b161d35fd39">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a66c1b0ba4883834ffcc7f13e7f139455" name="a66c1b0ba4883834ffcc7f13e7f139455"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66c1b0ba4883834ffcc7f13e7f139455">&#9670;&#160;</a></span>makeGUIElements()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structscore_1_1_g_u_i_elements.html">score::GUIElements</a> Recording::ApplicationPlugin::makeGUIElements </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>makeGUIElements </p>
+<p>This function allows a plug-in to provide custom elements to put in toolbars, menus, etc.</p>
+<p>When returned here, they will afterwards be available through an <a class="el" href="structscore_1_1_application_context.html">score::ApplicationContext</a>.</p>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="structscore_1_1_g_u_i_elements.html">score::GUIElements</a> </dd></dl>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#adfcaff7c9e36c36d8f0138bebeb7a27a">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a32dcd61cc8f0d3784cdee78389ba5334" name="a32dcd61cc8f0d3784cdee78389ba5334"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32dcd61cc8f0d3784cdee78389ba5334">&#9670;&#160;</a></span>on_closeDocument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::on_closeDocument </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_closeDocument Will be called before closing the document. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#acfa0583d5e4f3c1454ef24ef62eef57d">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a188381364def1388fe25dd44fc42deb4" name="a188381364def1388fe25dd44fc42deb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a188381364def1388fe25dd44fc42deb4">&#9670;&#160;</a></span>on_createdDocument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::on_createdDocument </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_createdDocument Will be called after either on_newDocument or on_loadedDocument was called on every plug-in. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#aff4905cf17ebfa809a129c858736e44e">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a822433bbc000f74dab964b5627d1cfb7" name="a822433bbc000f74dab964b5627d1cfb7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a822433bbc000f74dab964b5627d1cfb7">&#9670;&#160;</a></span>on_documentCloseRequested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::on_documentCloseRequested </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_documentCloseRequested Called when the document is asked to close, before it is checked for unsaved changes: what is still to be written into the document is written here, for the user to be asked about it. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a2d19ad649254f0ecacb309ac925efe73">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a661ab14e72711dbaebaf0370c117efb6" name="a661ab14e72711dbaebaf0370c117efb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a661ab14e72711dbaebaf0370c117efb6">&#9670;&#160;</a></span>on_documentSaveAs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::on_documentSaveAs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>newFileName</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_documentSaveAs Called just before a document is written to <code>newFileName</code>, while it still knows where it used to live. </p>
+<p>This is the moment at which everything the document stores relatively to its own folder becomes wrong &ndash; media paths above all &ndash; so it is the moment to either re-anchor those references or collect what they point at. Doing it here rather than after the save means the very same serialization writes the corrected document out. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#afd307780e3d3bcfe5ac607a42bfee574">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a9c0287e7978af1d7866cb03c581bd336" name="a9c0287e7978af1d7866cb03c581bd336"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c0287e7978af1d7866cb03c581bd336">&#9670;&#160;</a></span>on_loadedDocument()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::on_loadedDocument </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>doc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>on_loadedDocument Will be called only after a document has been loaded </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a4ac5df59d48c03c0517f3bba8f8022a9">score::GUIApplicationPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a3aa188caa6a02d83e2f37fce9dbc567f" name="a3aa188caa6a02d83e2f37fce9dbc567f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3aa188caa6a02d83e2f37fce9dbc567f">&#9670;&#160;</a></span>portsToRecord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; const <a class="el" href="class_process_1_1_port.html">Process::Port</a> * &gt; Recording::ApplicationPlugin::portsToRecord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *&#160;</td>
+          <td class="paramname"><em>armed</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What the Record button records in a document: the ports selected, the audio and MIDI outputs of the processes selected, else of those armed. <code>armed</code> says it is the latter. </p>
+
+</div>
+</div>
+<a id="af75ef93d0814e49812e44443488e15f1" name="af75ef93d0814e49812e44443488e15f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af75ef93d0814e49812e44443488e15f1">&#9670;&#160;</a></span>recordAddresses()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> * Recording::ApplicationPlugin::recordAddresses </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>scenario</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a>&#160;</td>
+          <td class="paramname"><em>pt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>addresses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">AddressPlacement&#160;</td>
+          <td class="paramname"><em>placement</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; <a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a> &gt;&#160;</td>
+          <td class="paramname"><em>options</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_state_model.html">Scenario::StateModel</a> *&#160;</td>
+          <td class="paramname"><em>after</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Starts a session on these addresses, placed in a new box at <code>pt</code>. Without options: from the first value, playback starting from <code>pt</code> </p>
+
+</div>
+</div>
+<a id="a2ac99cd9583c5d9dd8fdd85f49b808fc" name="a2ac99cd9583c5d9dd8fdd85f49b808fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ac99cd9583c5d9dd8fdd85f49b808fc">&#9670;&#160;</a></span>recordSelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::ApplicationPlugin::recordSelection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The Record button: records the ports selected, or the audio and MIDI outlets of the processes selected; stops the recording when one runs </p>
+
+</div>
+</div>
+<a id="a207b9b1412f139bb3bea4175d62df1f7" name="a207b9b1412f139bb3bea4175d62df1f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a207b9b1412f139bb3bea4175d62df1f7">&#9670;&#160;</a></span>startSession()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_recording_1_1_record_session.html">RecordSession</a> * Recording::ApplicationPlugin::startSession </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; const <a class="el" href="class_process_1_1_port.html">Process::Port</a> * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>ports</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_recording_1_1_record_options.html">RecordOptions</a>&#160;</td>
+          <td class="paramname"><em>options</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Starts recording these ports of a document; one session at a time. Null when nothing could be recorded. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="score-plugin-recording_2_recording_2_application_plugin_8hpp_source.html">score-plugin-recording/Recording/ApplicationPlugin.hpp</a></li>
 <li><b>score-plugin-recording/Recording/ApplicationPlugin.cpp</b></li>

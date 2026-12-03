@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('class_scenario_1_1_transport_display.h
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="class_scenario_1_1_transport_display-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Scenario::TransportDisplay Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
@@ -143,16 +144,53 @@ QSize&#160;</td><td class="memItemRight" valign="bottom"><b>sizeHint</b> () cons
 QSize&#160;</td><td class="memItemRight" valign="bottom"><b>minimumSizeHint</b> () const override</td></tr>
 <tr class="separator:aa883a31270fb3ce8a5f98ba7f322565c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ac56e9d5a8f4294581caae1ca8dfb097b" id="r_ac56e9d5a8f4294581caae1ca8dfb097b"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; std::function&lt; void(QMenu &amp;)&gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_transport_display.html#ac56e9d5a8f4294581caae1ca8dfb097b">menuEntries</a> ()</td></tr>
+<tr class="separator:ac56e9d5a8f4294581caae1ca8dfb097b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:ae7a1b52713cc34f6264387647afc9967" id="r_ae7a1b52713cc34f6264387647afc9967"><td class="memItemLeft" align="right" valign="top"><a id="ae7a1b52713cc34f6264387647afc9967" name="ae7a1b52713cc34f6264387647afc9967"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>paintEvent</b> (QPaintEvent *event) override</td></tr>
 <tr class="separator:ae7a1b52713cc34f6264387647afc9967"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74e521e3cce6ec4ee3c6ebfc3fccd4d9" id="r_a74e521e3cce6ec4ee3c6ebfc3fccd4d9"><td class="memItemLeft" align="right" valign="top"><a id="a74e521e3cce6ec4ee3c6ebfc3fccd4d9" name="a74e521e3cce6ec4ee3c6ebfc3fccd4d9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>contextMenuEvent</b> (QContextMenuEvent *event) override</td></tr>
+<tr class="separator:a74e521e3cce6ec4ee3c6ebfc3fccd4d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4448df4f2f010062025e6cb8c217d1bd" id="r_a4448df4f2f010062025e6cb8c217d1bd"><td class="memItemLeft" align="right" valign="top"><a id="a4448df4f2f010062025e6cb8c217d1bd" name="a4448df4f2f010062025e6cb8c217d1bd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>mousePressEvent</b> (QMouseEvent *event) override</td></tr>
+<tr class="separator:a4448df4f2f010062025e6cb8c217d1bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3bbf1f62e78203c285bf2b2ed3d731cc" id="r_a3bbf1f62e78203c285bf2b2ed3d731cc"><td class="memItemLeft" align="right" valign="top"><a id="a3bbf1f62e78203c285bf2b2ed3d731cc" name="a3bbf1f62e78203c285bf2b2ed3d731cc"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>resizeEvent</b> (QResizeEvent *event) override</td></tr>
 <tr class="separator:a3bbf1f62e78203c285bf2b2ed3d731cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ac56e9d5a8f4294581caae1ca8dfb097b" name="ac56e9d5a8f4294581caae1ca8dfb097b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac56e9d5a8f4294581caae1ca8dfb097b">&#9670;&#160;</a></span>menuEntries()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::function&lt; void(QMenu &amp;)&gt; &gt; &amp; Scenario::TransportDisplay::menuEntries </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What plug-ins put in the menu of the display (the metronome's settings): each is called with the menu when it opens </p>
+
+</div>
+</div>
 <a id="ada169f17910ba574efb13835519b1b33" name="ada169f17910ba574efb13835519b1b33"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ada169f17910ba574efb13835519b1b33">&#9670;&#160;</a></span>setMusical()</h2>
 

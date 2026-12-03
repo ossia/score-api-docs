@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('class_midi_1_1_view.html',''); initRes
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="class_midi_1_1_view-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Midi::View Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
@@ -141,6 +142,17 @@ std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><
 <tr class="memitem:a790827d63457f805f2a23e50f0c48d6e" id="r_a790827d63457f805f2a23e50f0c48d6e"><td class="memItemLeft" align="right" valign="top"><a id="a790827d63457f805f2a23e50f0c48d6e" name="a790827d63457f805f2a23e50f0c48d6e"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>visibleCount</b> () const</td></tr>
 <tr class="separator:a790827d63457f805f2a23e50f0c48d6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1d00f18c205f3d8c1f1b30021158ad6" id="r_ac1d00f18c205f3d8c1f1b30021158ad6"><td class="memItemLeft" align="right" valign="top"><a id="ac1d00f18c205f3d8c1f1b30021158ad6" name="ac1d00f18c205f3d8c1f1b30021158ad6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setBarGrid</b> (<a class="el" href="class_midi_1_1_bar_grid.html">BarGrid</a> *grid)</td></tr>
+<tr class="memdesc:ac1d00f18c205f3d8c1f1b30021158ad6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Musical mode's bar lines are drawn over the rows, under the notes. <br /></td></tr>
+<tr class="separator:ac1d00f18c205f3d8c1f1b30021158ad6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad950c3f29db6fd7574dc349db9a16bdd" id="r_ad950c3f29db6fd7574dc349db9a16bdd"><td class="memItemLeft" align="right" valign="top"><a id="ad950c3f29db6fd7574dc349db9a16bdd" name="ad950c3f29db6fd7574dc349db9a16bdd"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setSnap</b> (std::function&lt; double(double)&gt; snap)</td></tr>
+<tr class="memdesc:ad950c3f29db6fd7574dc349db9a16bdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a time-related x lands: what magnetism makes of it, or <code>x</code>. <br /></td></tr>
+<tr class="separator:ad950c3f29db6fd7574dc349db9a16bdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39348972bdda45df625328292fa777c5" id="r_a39348972bdda45df625328292fa777c5"><td class="memItemLeft" align="right" valign="top"><a id="a39348972bdda45df625328292fa777c5" name="a39348972bdda45df625328292fa777c5"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>snap</b> (double x) const</td></tr>
+<tr class="separator:a39348972bdda45df625328292fa777c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a29e50dc74e49ca26316ccf6801f53414" id="r_a29e50dc74e49ca26316ccf6801f53414"><td class="memItemLeft" align="right" valign="top"><a id="a29e50dc74e49ca26316ccf6801f53414" name="a29e50dc74e49ca26316ccf6801f53414"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>deleteRequested</b> ()</td></tr>
 <tr class="separator:a29e50dc74e49ca26316ccf6801f53414"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -225,8 +237,17 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>dragMove</b> (const Q
 void&#160;</td><td class="memItemRight" valign="bottom"><b>dragLeave</b> (const QPointF &amp;pos, const QMimeData &amp;arg_2)</td></tr>
 <tr class="separator:a30123585a33c72146132d2b189b7e2ab inherit pub_methods_class_process_1_1_layer_view"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a224cab4b0c591db587ebe3d007486729" id="r_a224cab4b0c591db587ebe3d007486729"><td class="memItemLeft" align="right" valign="top"><a id="a224cab4b0c591db587ebe3d007486729" name="a224cab4b0c591db587ebe3d007486729"></a>
+class&#160;</td><td class="memItemRight" valign="bottom"><b>NoteNames</b></td></tr>
+<tr class="separator:a224cab4b0c591db587ebe3d007486729"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_attribs_class_process_1_1_layer_view"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_class_process_1_1_layer_view')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="class_process_1_1_layer_view.html">Process::LayerView</a></td></tr>
+<tr class="memitem:a42c018b43d08ea444eaa96229e246c40 inherit pub_attribs_class_process_1_1_layer_view" id="r_a42c018b43d08ea444eaa96229e246c40"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_layer_view.html#a42c018b43d08ea444eaa96229e246c40">loopIndex</a> {}</td></tr>
+<tr class="separator:a42c018b43d08ea444eaa96229e246c40 inherit pub_attribs_class_process_1_1_layer_view"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_process_1_1_layer_view"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_process_1_1_layer_view')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_process_1_1_layer_view.html">Process::LayerView</a></td></tr>
 <tr class="memitem:a4df3eb7ecf09b8ea3e84d09ee72252d1 inherit pro_methods_class_process_1_1_layer_view" id="r_a4df3eb7ecf09b8ea3e84d09ee72252d1"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>hoverEnterEvent</b> (QGraphicsSceneHoverEvent *event) override</td></tr>

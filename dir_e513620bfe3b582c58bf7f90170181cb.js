@@ -33,6 +33,7 @@ var dir_e513620bfe3b582c58bf7f90170181cb =
     [ "score-lib-process/Process/Instantiations.hpp", "score-lib-process_2_process_2_instantiations_8hpp_source.html", null ],
     [ "LayerPresenter.hpp", "_layer_presenter_8hpp_source.html", null ],
     [ "LayerView.hpp", "_layer_view_8hpp_source.html", null ],
+    [ "LiveTake.hpp", "_live_take_8hpp_source.html", null ],
     [ "MediaRange.hpp", "_media_range_8hpp_source.html", null ],
     [ "MediaTrim.hpp", "_media_trim_8hpp_source.html", null ],
     [ "MediaTrimDialog.hpp", "_media_trim_dialog_8hpp_source.html", null ],
@@ -56,11 +57,14 @@ var dir_e513620bfe3b582c58bf7f90170181cb =
     [ "ProjectConsolidation.hpp", "_project_consolidation_8hpp_source.html", null ],
     [ "ProjectConsolidationDialog.hpp", "_project_consolidation_dialog_8hpp_source.html", null ],
     [ "ProjectFilesApplicationPlugin.hpp", "_project_files_application_plugin_8hpp_source.html", null ],
+    [ "TakeFiles.hpp", "_take_files_8hpp_source.html", null ],
+    [ "TakeMidiFile.hpp", "_take_midi_file_8hpp_source.html", null ],
     [ "TimeValue.hpp", "_time_value_8hpp_source.html", null ],
     [ "TimeValueSerialization.hpp", "_time_value_serialization_8hpp_source.html", null ],
     [ "TypeConversion.hpp", "_type_conversion_8hpp_source.html", null ],
     [ "UIPlacement.hpp", "_u_i_placement_8hpp_source.html", null ],
     [ "UnusedFiles.hpp", "_unused_files_8hpp_source.html", null ],
     [ "UnusedFilesDialog.hpp", "_unused_files_dialog_8hpp_source.html", null ],
+    [ "ValueTakeFile.hpp", "_value_take_file_8hpp_source.html", null ],
     [ "ZoomHelper.hpp", "_zoom_helper_8hpp_source.html", null ]
 ];

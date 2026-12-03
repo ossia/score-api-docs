@@ -117,7 +117,7 @@ $(document).ready(function(){initNavTree('classscore_1_1gfx_1_1_gpu_timings.html
 <div class="textblock"><p>Named-bucket GPU timing collector. </p>
 <p>QRhi exposes only a single <code>QRhiCommandBuffer::lastCompletedGpuTime()</code> value — the elapsed GPU time of the most recently COMPLETED frame on that CB. Internally QRhi wraps the CB with a timestamp query pair and returns the delta in milliseconds. <code>RenderList::renderInternal</code> feeds that value in under the <code>"frame"</code> bucket; other buckets (<code>"pso_compile"</code>) are recorded by whoever measures them.</p>
 <p>Results are always one frame late (the GPU must complete, then the CPU reads back the resolved timestamp). Callers expecting live numbers should treat the read as "previous frame's time".</p>
-<p>The collector is per-RenderList. It accumulates a rolling mean over the last N frames and exposes a copy via <code><a class="el" href="classscore_1_1gfx_1_1_gpu_timings.html#ae315ce69973e21be82a3a9894e5df466" title="Snapshot of all entries for the observability panel.">snapshot()</a></code> for the observability panel.</p>
+<p>The collector is per-RenderList. It accumulates a rolling mean over the last N frames and exposes a copy via <code>snapshot()</code> for the observability panel.</p>
 <p>Thread model: all public methods are called from the <a class="el" href="namespace_gfx.html" title="Binds the rendering pipeline to ossia processes.">Gfx</a> thread. The panel's read path takes a shared lock; writers hold an exclusive lock during update. Lock contention is negligible (one update/frame, one read/ui-tick). </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>

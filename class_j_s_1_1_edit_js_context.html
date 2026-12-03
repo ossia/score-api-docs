@@ -293,6 +293,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setIntervalMaxInfinit
 <tr class="memitem:a8c7fd86435b7f66e37ad345b718fb909" id="r_a8c7fd86435b7f66e37ad345b718fb909"><td class="memItemLeft" align="right" valign="top"><a id="a8c7fd86435b7f66e37ad345b718fb909" name="a8c7fd86435b7f66e37ad345b718fb909"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setIntervalSpeed</b> (QObject *object, double)</td></tr>
 <tr class="separator:a8c7fd86435b7f66e37ad345b718fb909"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c41d03d4c29bf5160dc7a7838047e5c" id="r_a9c41d03d4c29bf5160dc7a7838047e5c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_edit_js_context.html#a9c41d03d4c29bf5160dc7a7838047e5c">setIntervalQuantization</a> (QObject *object, double bars)</td></tr>
+<tr class="separator:a9c41d03d4c29bf5160dc7a7838047e5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a84f2b3ada7e8856d4c4c498cd49a8a2a" id="r_a84f2b3ada7e8856d4c4c498cd49a8a2a"><td class="memItemLeft" align="right" valign="top"><a id="a84f2b3ada7e8856d4c4c498cd49a8a2a" name="a84f2b3ada7e8856d4c4c498cd49a8a2a"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setAutoTrigger</b> (QObject *timeSync, bool)</td></tr>
 <tr class="separator:a84f2b3ada7e8856d4c4c498cd49a8a2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1217,6 +1219,35 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
       </table>
 </div><div class="memdoc">
 <p>The expression of what <code>obj</code> resolves to: the trigger for a time sync or an interval (its end), the condition for an event or a state. Addresses are written between % signs, e.g. "{ %osc:/x% &gt; 0.5 }". </p>
+
+</div>
+</div>
+<a id="a9c41d03d4c29bf5160dc7a7838047e5c" name="a9c41d03d4c29bf5160dc7a7838047e5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c41d03d4c29bf5160dc7a7838047e5c">&#9670;&#160;</a></span>setIntervalQuantization()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void JS::EditJsContext::setIntervalQuantization </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>object</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>bars</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What starting and stopping the interval waits for, in bars: 1 the next bar line, 0.25 the next quarter note, 0 nothing; -1 its parent's </p>
 
 </div>
 </div>

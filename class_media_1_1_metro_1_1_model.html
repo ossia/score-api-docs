@@ -218,6 +218,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>positionChanged</b> (
 <tr class="memitem:a64d324f4d41046e297eb811d21bd90f0 inherit pub_methods_class_process_1_1_process_model" id="r_a64d324f4d41046e297eb811d21bd90f0"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>sizeChanged</b> (QSizeF p)</td></tr>
 <tr class="separator:a64d324f4d41046e297eb811d21bd90f0 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ac6d0a3636f3e3b82879ebc9fe39e34 inherit pub_methods_class_process_1_1_process_model" id="r_a2ac6d0a3636f3e3b82879ebc9fe39e34"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>contentDurationChanged</b> ()</td></tr>
+<tr class="memdesc:a2ac6d0a3636f3e3b82879ebc9fe39e34 inherit pub_methods_class_process_1_1_process_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">What contentDuration() returns may have changed. <br /></td></tr>
+<tr class="separator:a2ac6d0a3636f3e3b82879ebc9fe39e34 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a78167015b9a5a5271dcc75e4f8849f69 inherit pub_methods_class_process_1_1_process_model" id="r_a78167015b9a5a5271dcc75e4f8849f69"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="namespace_process.html#a89e8f71b95e3a20a26541eaefa50feac">FoldMode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>foldMode</b> () const noexcept</td></tr>
 <tr class="separator:a78167015b9a5a5271dcc75e4f8849f69 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -310,6 +314,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setScriptable</b> (bo
 <tr class="memitem:a0274d968e7b88e3ad614d96e99e92a05 inherit pub_methods_class_process_1_1_process_model" id="r_a0274d968e7b88e3ad614d96e99e92a05"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>scriptableChanged</b> (bool b)</td></tr>
 <tr class="separator:a0274d968e7b88e3ad614d96e99e92a05 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cebf10d2cf0072565986c6aa11ff7f5 inherit pub_methods_class_process_1_1_process_model" id="r_a0cebf10d2cf0072565986c6aa11ff7f5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a0cebf10d2cf0072565986c6aa11ff7f5">muted</a> () const noexcept</td></tr>
+<tr class="separator:a0cebf10d2cf0072565986c6aa11ff7f5 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fee0f0152d9b471a68cd1569b3688e2 inherit pub_methods_class_process_1_1_process_model" id="r_a4fee0f0152d9b471a68cd1569b3688e2"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setMuted</b> (bool b)</td></tr>
+<tr class="separator:a4fee0f0152d9b471a68cd1569b3688e2 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d70fb482d23df9d27cb83c223b7c7f2 inherit pub_methods_class_process_1_1_process_model" id="r_a3d70fb482d23df9d27cb83c223b7c7f2"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>mutedChanged</b> (bool b)</td></tr>
+<tr class="separator:a3d70fb482d23df9d27cb83c223b7c7f2 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9f5c80dbbde5c054eb384367303106c inherit pub_methods_class_process_1_1_process_model" id="r_ab9f5c80dbbde5c054eb384367303106c"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>loops</b> () const noexcept</td></tr>
 <tr class="separator:ab9f5c80dbbde5c054eb384367303106c inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -484,6 +496,10 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>serialize_imp
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:aaacfcd5a27fbed4b7d26c22acbd3101d" id="r_aaacfcd5a27fbed4b7d26c22acbd3101d"><td class="memItemLeft" align="right" valign="top">static sound_set_ptr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_metro_1_1_model.html#aaacfcd5a27fbed4b7d26c22acbd3101d">classicSounds</a> (int rate)</td></tr>
+<tr class="separator:aaacfcd5a27fbed4b7d26c22acbd3101d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27f2337e73cf2c9082c600d4972206f6" id="r_a27f2337e73cf2c9082c600d4972206f6"><td class="memItemLeft" align="right" valign="top">static QMetaObject::Connection&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_metro_1_1_model.html#a27f2337e73cf2c9082c600d4972206f6">onClassicSoundsChanged</a> (QObject *receiver, std::function&lt; void()&gt; f)</td></tr>
+<tr class="separator:a27f2337e73cf2c9082c600d4972206f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abed2ad0baee85da3c2e92392f8006d67" id="r_abed2ad0baee85da3c2e92392f8006d67"><td class="memItemLeft" align="right" valign="top">static std::shared_ptr&lt; <a class="el" href="struct_media_1_1_audio_file.html">AudioFile</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_metro_1_1_model.html#abed2ad0baee85da3c2e92392f8006d67">decodeFile</a> (const QString &amp;path, const QObject &amp;context)</td></tr>
 <tr class="separator:abed2ad0baee85da3c2e92392f8006d67"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6f82441c143be8ba5795590286f61a0c" id="r_a6f82441c143be8ba5795590286f61a0c"><td class="memItemLeft" align="right" valign="top">static sound_set_ptr&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_metro_1_1_model.html#a6f82441c143be8ba5795590286f61a0c">fileSounds</a> (const std::shared_ptr&lt; <a class="el" href="struct_media_1_1_audio_file.html">AudioFile</a> &gt; &amp;accent, const std::shared_ptr&lt; <a class="el" href="struct_media_1_1_audio_file.html">AudioFile</a> &gt; &amp;<a class="el" href="class_media_1_1_metro_1_1_model.html#a74d4e70bfb8c7282d08399799d1bac3d">beat</a>, int rate)</td></tr>
@@ -595,6 +611,33 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setDurationAn
 <tr class="separator:a492e4ff09bb020871101ea4fbedb1f80 inherit pro_attribs_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="aaacfcd5a27fbed4b7d26c22acbd3101d" name="aaacfcd5a27fbed4b7d26c22acbd3101d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaacfcd5a27fbed4b7d26c22acbd3101d">&#9670;&#160;</a></span>classicSounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">sound_set_ptr Media::Metro::Model::classicSounds </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>rate</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The Classic kind's ticks, those of the user library, at the given rate; null when the library does not have them </p>
+
+</div>
+</div>
 <a id="abed2ad0baee85da3c2e92392f8006d67" name="abed2ad0baee85da3c2e92392f8006d67"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abed2ad0baee85da3c2e92392f8006d67">&#9670;&#160;</a></span>decodeFile()</h2>
 
@@ -702,6 +745,43 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setDurationAn
 <p>The default implementation covers file- and folder-valued control ports, so only a process that stores a path outside of a port needs to override it; such an override must still call this base implementation. </p>
 
 <p>Reimplemented from <a class="el" href="class_process_1_1_process_model.html#a449468f1c8afa5aa82ef3b5e4aa20618">Process::ProcessModel</a>.</p>
+
+</div>
+</div>
+<a id="a27f2337e73cf2c9082c600d4972206f6" name="a27f2337e73cf2c9082c600d4972206f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27f2337e73cf2c9082c600d4972206f6">&#9670;&#160;</a></span>onClassicSoundsChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMetaObject::Connection Media::Metro::Model::onClassicSoundsChanged </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>receiver</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; void()&gt;&#160;</td>
+          <td class="paramname"><em>f</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calls <code>f</code> in <code>receiver</code>'s thread whenever the Classic ticks change, e.g. once they are decoded, which starts when <a class="el" href="class_media_1_1_metro_1_1_model.html#aaacfcd5a27fbed4b7d26c22acbd3101d">classicSounds()</a> is first asked </p>
 
 </div>
 </div>

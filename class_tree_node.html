@@ -223,6 +223,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>resize</b> (std::size
 <tr class="memitem:a323b9b515b695b0a389e5b072cead3a0" id="r_a323b9b515b695b0a389e5b072cead3a0"><td class="memItemLeft" align="right" valign="top"><a id="a323b9b515b695b0a389e5b072cead3a0" name="a323b9b515b695b0a389e5b072cead3a0"></a>
 auto&#160;</td><td class="memItemRight" valign="bottom"><b>erase</b> (const_iterator it) noexcept</td></tr>
 <tr class="separator:a323b9b515b695b0a389e5b072cead3a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8dd380ded534a78a7e57e3824f7782c" id="r_ad8dd380ded534a78a7e57e3824f7782c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_tree_node.html#ad8dd380ded534a78a7e57e3824f7782c">moveChild</a> (int from, int before) noexcept</td></tr>
+<tr class="separator:ad8dd380ded534a78a7e57e3824f7782c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adb15ec48b45dff535c72af28ccbbc7f1" id="r_adb15ec48b45dff535c72af28ccbbc7f1"><td class="memItemLeft" align="right" valign="top"><a id="adb15ec48b45dff535c72af28ccbbc7f1" name="adb15ec48b45dff535c72af28ccbbc7f1"></a>
 auto&#160;</td><td class="memItemRight" valign="bottom"><b>erase</b> (const_iterator it_beg, const_iterator it_end) noexcept</td></tr>
 <tr class="separator:adb15ec48b45dff535c72af28ccbbc7f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -238,6 +240,46 @@ template&lt;typename Fun &gt; </td></tr>
 <tr class="memitem:a6376f141bcf651682f053849b995e158"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>visit_post</b> (Fun f) const noexcept(noexcept(f(std::declval&lt; <a class="el" href="class_tree_node.html">TreeNode</a> &gt;())))</td></tr>
 <tr class="separator:a6376f141bcf651682f053849b995e158"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="ad8dd380ded534a78a7e57e3824f7782c" name="ad8dd380ded534a78a7e57e3824f7782c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8dd380ded534a78a7e57e3824f7782c">&#9670;&#160;</a></span>moveChild()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename DataType &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_tree_node.html">TreeNode</a>&lt; DataType &gt;::moveChild </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>from</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>before</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The child at <code>from</code> put before the one at <code>before</code> (the end if it is the count), as QAbstractItemModel::beginMoveRows counts them. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="_tree_node_8hpp_source.html">TreeNode.hpp</a></li>
 </ul>

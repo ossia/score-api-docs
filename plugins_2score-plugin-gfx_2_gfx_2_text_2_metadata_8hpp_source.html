@@ -127,8 +127,8 @@ $(document).ready(function(){initNavTree('plugins_2score-plugin-gfx_2_gfx_2_text
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    <span class="stringliteral">&quot;Display text&quot;</span>,                   <span class="comment">// Description</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="stringliteral">&quot;ossia team&quot;</span>,                     <span class="comment">// Author</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    (QStringList{<span class="stringliteral">&quot;gfx&quot;</span>, <span class="stringliteral">&quot;text&quot;</span>}),     <span class="comment">// Tags</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    {},                               <span class="comment">// Inputs</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    {},                               <span class="comment">// Outputs</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    {std::vector&lt;Process::PortType&gt;{Process::PortType::Message}}, <span class="comment">// Inputs</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    {std::vector&lt;Process::PortType&gt;{Process::PortType::Texture}}, <span class="comment">// Outputs</span></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    QUrl(<span class="stringliteral">&quot;https://ossia.io/score-docs/processes/text.html&quot;</span>),</div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    Process::ProcessFlags::SupportsAll | <a class="code hl_enumvalue" href="namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a04d62df558a1f3d140a99921aadbd254">Process::ProcessFlags::ControlSurface</a> <span class="comment">// Flags</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>)</div>

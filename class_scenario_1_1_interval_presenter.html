@@ -201,6 +201,15 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>heightPercentageChang
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:a299d1201416d74b065a68179283a4d3d" id="r_a299d1201416d74b065a68179283a4d3d"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_interval_presenter.html#a299d1201416d74b065a68179283a4d3d">rackBottom</a> () const</td></tr>
+<tr class="separator:a299d1201416d74b065a68179283a4d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7639e720eead5c4e473480be1e990f02" id="r_a7639e720eead5c4e473480be1e990f02"><td class="memItemLeft" align="right" valign="top"><a id="a7639e720eead5c4e473480be1e990f02" name="a7639e720eead5c4e473480be1e990f02"></a>
+std::optional&lt; QRectF &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>layerRect</b> (const QObject &amp;process) const</td></tr>
+<tr class="memdesc:a7639e720eead5c4e473480be1e990f02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a process shows in this box, if it does. <br /></td></tr>
+<tr class="separator:a7639e720eead5c4e473480be1e990f02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0525a08008d8ed54a8f5ffb9a8b13da4" id="r_a0525a08008d8ed54a8f5ffb9a8b13da4"><td class="memItemLeft" align="right" valign="top"><a id="a0525a08008d8ed54a8f5ffb9a8b13da4" name="a0525a08008d8ed54a8f5ffb9a8b13da4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>layoutLiveTakes</b> ()</td></tr>
+<tr class="separator:a0525a08008d8ed54a8f5ffb9a8b13da4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af26f0b49e6a02608bb54c35e5285bf17" id="r_af26f0b49e6a02608bb54c35e5285bf17"><td class="memItemLeft" align="right" valign="top"><a id="af26f0b49e6a02608bb54c35e5285bf17" name="af26f0b49e6a02608bb54c35e5285bf17"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>updateChildren</b> ()</td></tr>
 <tr class="separator:af26f0b49e6a02608bb54c35e5285bf17"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -228,7 +237,37 @@ const <a class="el" href="struct_process_1_1_context.html">Process::Context</a> 
 <tr class="memitem:a00a52dcde89e46a5dbce870665fd184c" id="r_a00a52dcde89e46a5dbce870665fd184c"><td class="memItemLeft" align="right" valign="top"><a id="a00a52dcde89e46a5dbce870665fd184c" name="a00a52dcde89e46a5dbce870665fd184c"></a>
 std::vector&lt; <a class="el" href="struct_scenario_1_1_slot_presenter.html">SlotPresenter</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_slots</b></td></tr>
 <tr class="separator:a00a52dcde89e46a5dbce870665fd184c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad062823537ba1470bce3cb49823f4f29" id="r_ad062823537ba1470bce3cb49823f4f29"><td class="memItemLeft" align="right" valign="top"><a id="ad062823537ba1470bce3cb49823f4f29" name="ad062823537ba1470bce3cb49823f4f29"></a>
+std::vector&lt; QPointer&lt; <a class="el" href="class_process_1_1_live_take_span.html">Process::LiveTakeSpan</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_liveTakes</b></td></tr>
+<tr class="separator:ad062823537ba1470bce3cb49823f4f29"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a299d1201416d74b065a68179283a4d3d" name="a299d1201416d74b065a68179283a4d3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a299d1201416d74b065a68179283a4d3d">&#9670;&#160;</a></span>rackBottom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Scenario::IntervalPresenter::rackBottom </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Where the rack of the box ends in its view: takes being recorded into the box are shown from there </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_interval_presenter_8hpp_source.html">IntervalPresenter.hpp</a></li>
 <li><b>IntervalPresenter.cpp</b></li>

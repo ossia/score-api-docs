@@ -192,8 +192,8 @@ $(document).ready(function(){initNavTree('_scriptable_process_component_8hpp_sou
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="keyword">inline</span> <span class="keywordtype">void</span> announceReferrer(<span class="keyword">const</span> <a class="code hl_struct" href="struct_local_tree_1_1_scriptable_roots.html">ScriptableRoots</a>&amp; roots, QObject&amp; <span class="keywordtype">object</span>)</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>{</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordflow">if</span>(roots.<a class="code hl_variable" href="struct_local_tree_1_1_scriptable_roots.html#afc293f2dcc37b9007b22c96afbef8a53">referrer</a>)</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    roots.<a class="code hl_variable" href="struct_local_tree_1_1_scriptable_roots.html#afc293f2dcc37b9007b22c96afbef8a53">referrer</a>(<span class="keywordtype">object</span>);</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordflow">if</span>(roots.referrer)</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    roots.referrer(<span class="keywordtype">object</span>);</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
 <div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span> </div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span><span class="keyword">inline</span> <span class="keywordtype">void</span> tagNode(</div>
@@ -271,8 +271,8 @@ $(document).ready(function(){initNavTree('_scriptable_process_component_8hpp_sou
 <div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    F&amp;&amp; writeBack)</div>
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>{</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>  ossia::net::node_base* node{};</div>
-<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  <span class="keywordflow">if</span>(roots.<a class="code hl_variable" href="struct_local_tree_1_1_scriptable_roots.html#a503778acc67e8f2a91571179a4a60f43">revive</a>)</div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    node = roots.<a class="code hl_variable" href="struct_local_tree_1_1_scriptable_roots.html#a503778acc67e8f2a91571179a4a60f43">revive</a>(parent, name.toStdString());</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  <span class="keywordflow">if</span>(roots.revive)</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>    node = roots.revive(parent, name.toStdString());</div>
 <div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>  <span class="keywordflow">if</span>(!node)</div>
 <div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>    node = parent.create_child(name.toStdString());</div>
 <div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>  <span class="keywordflow">if</span>(!node)</div>

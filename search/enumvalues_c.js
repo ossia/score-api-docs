@@ -6,7 +6,7 @@ var searchData=
   ['none_3',['none',['../struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622a6adf97f83acf6453d4a6a4b1070f3754',1,'Process::ControlPresentation::None'],['../namespace_process.html#a0fe2b1043e5de55b9c5b9345d3380512a6adf97f83acf6453d4a6a4b1070f3754',1,'Process::None'],['../namespace_nodes_1_1_looper.html#a973985575f769af9a79e8fa99fc1f78ca6adf97f83acf6453d4a6a4b1070f3754',1,'Nodes::Looper::None']]],
   ['noprobe_4',['NoProbe',['../_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dca4e461d646f5e0c9fdebbca32c16da00e',1,'score::gfx::interop']]],
   ['notinstalled_5',['NotInstalled',['../namespacescore.html#a462d170c9a5df05d2e41fe25c1b61853a4c2d0402e7f6a5450b1e413abf3e9b1f',1,'score']]],
-  ['now_6',['Now',['../namespace_nodes_1_1_looper.html#a43718084e8564bddb437cc085df98af3a1e1cc9bdeb2f29f5480106aec7e9bc48',1,'Nodes::Looper']]],
+  ['now_6',['now',['../struct_recording_1_1_record_options.html#aaf633b84460d75dda265db77a06cf8aaa1e1cc9bdeb2f29f5480106aec7e9bc48',1,'Recording::RecordOptions::Now'],['../namespace_nodes_1_1_looper.html#a43718084e8564bddb437cc085df98af3a1e1cc9bdeb2f29f5480106aec7e9bc48',1,'Nodes::Looper::Now']]],
   ['nv12_7',['NV12',['../structscore_1_1gfx_1_1_yuv420_packed_encoder.html#a0fcfcdc038eecae3277eddb8dae5592aa202f5d8c2c70d31048154d8b8b28e755',1,'score::gfx::Yuv420PackedEncoder']]],
   ['nvidiaconsumer_8',['NvidiaConsumer',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4ae5c8478f4997e99aafc7c1b2851ee9c1',1,'score::gfx::interop']]],
   ['nvidiaproquadro_9',['NvidiaProQuadro',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4ae518021b9b497a1727f631ee0f24ba19',1,'score::gfx::interop']]]

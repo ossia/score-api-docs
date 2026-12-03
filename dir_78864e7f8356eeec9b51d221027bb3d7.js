@@ -2,6 +2,7 @@ var dir_78864e7f8356eeec9b51d221027bb3d7 =
 [
     [ "Commands", "dir_e7816113ef3874c16b413946457c83b1.html", "dir_e7816113ef3874c16b413946457c83b1" ],
     [ "Inspector", "dir_238157b01ee6bdb4d88172d0d4083a8f.html", "dir_238157b01ee6bdb4d88172d0d4083a8f" ],
+    [ "MidiBarGrid.hpp", "_midi_bar_grid_8hpp_source.html", null ],
     [ "MidiDrop.hpp", "_midi_drop_8hpp_source.html", null ],
     [ "MidiExecutor.hpp", "_midi_executor_8hpp_source.html", null ],
     [ "MidiFactory.hpp", "_midi_factory_8hpp_source.html", null ],

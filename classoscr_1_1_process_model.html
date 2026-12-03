@@ -144,6 +144,8 @@ template&lt;typename Impl &gt; </td></tr>
 <tr class="separator:aae7fa14b8b9afe939c6853376b2b75ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aab7f0d0701e20e7f9b3d841a0975b06e" id="r_aab7f0d0701e20e7f9b3d841a0975b06e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classoscr_1_1_process_model.html#aab7f0d0701e20e7f9b3d841a0975b06e">loadPreset</a> (const <a class="el" href="struct_process_1_1_preset.html">Process::Preset</a> &amp;preset) override</td></tr>
 <tr class="separator:aab7f0d0701e20e7f9b3d841a0975b06e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a800e579cccaea08026770f8825146f77" id="r_a800e579cccaea08026770f8825146f77"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classoscr_1_1_process_model.html#a800e579cccaea08026770f8825146f77">mapExternalFiles</a> (<a class="el" href="class_process_1_1_external_file_map.html">Process::ExternalFileMap</a> &amp;map) override</td></tr>
+<tr class="separator:a800e579cccaea08026770f8825146f77"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a98c422db71126c2d7de34802c36b7dbb" id="r_a98c422db71126c2d7de34802c36b7dbb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_process_1_1_preset.html">Process::Preset</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classoscr_1_1_process_model.html#a98c422db71126c2d7de34802c36b7dbb">savePreset</a> () const noexcept override</td></tr>
 <tr class="memdesc:a98c422db71126c2d7de34802c36b7dbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">[id, value, name] for each control: see loadPreset.  <br /></td></tr>
 <tr class="separator:a98c422db71126c2d7de34802c36b7dbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -225,6 +227,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>positionChanged</b> (
 <tr class="memitem:a64d324f4d41046e297eb811d21bd90f0 inherit pub_methods_class_process_1_1_process_model" id="r_a64d324f4d41046e297eb811d21bd90f0"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>sizeChanged</b> (QSizeF p)</td></tr>
 <tr class="separator:a64d324f4d41046e297eb811d21bd90f0 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ac6d0a3636f3e3b82879ebc9fe39e34 inherit pub_methods_class_process_1_1_process_model" id="r_a2ac6d0a3636f3e3b82879ebc9fe39e34"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>contentDurationChanged</b> ()</td></tr>
+<tr class="memdesc:a2ac6d0a3636f3e3b82879ebc9fe39e34 inherit pub_methods_class_process_1_1_process_model"><td class="mdescLeft">&#160;</td><td class="mdescRight">What contentDuration() returns may have changed. <br /></td></tr>
+<tr class="separator:a2ac6d0a3636f3e3b82879ebc9fe39e34 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a78167015b9a5a5271dcc75e4f8849f69 inherit pub_methods_class_process_1_1_process_model" id="r_a78167015b9a5a5271dcc75e4f8849f69"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="namespace_process.html#a89e8f71b95e3a20a26541eaefa50feac">FoldMode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>foldMode</b> () const noexcept</td></tr>
 <tr class="separator:a78167015b9a5a5271dcc75e4f8849f69 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -295,8 +301,6 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>ancestorTempo
 <tr class="memitem:a0ee8238dd59cfbe7a8a569d636576d67 inherit pub_methods_class_process_1_1_process_model" id="r_a0ee8238dd59cfbe7a8a569d636576d67"><td class="memItemLeft" align="right" valign="top">
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>forEachControl</b> (smallfun::function&lt; void(<a class="el" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a> &amp;, const ossia::value &amp;)&gt;) const</td></tr>
 <tr class="separator:a0ee8238dd59cfbe7a8a569d636576d67 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a449468f1c8afa5aa82ef3b5e4aa20618 inherit pub_methods_class_process_1_1_process_model" id="r_a449468f1c8afa5aa82ef3b5e4aa20618"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a449468f1c8afa5aa82ef3b5e4aa20618">mapExternalFiles</a> (<a class="el" href="class_process_1_1_external_file_map.html">Process::ExternalFileMap</a> &amp;map)</td></tr>
-<tr class="separator:a449468f1c8afa5aa82ef3b5e4aa20618 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aade83e078da656d15ced5f20d0fd981e inherit pub_methods_class_process_1_1_process_model" id="r_aade83e078da656d15ced5f20d0fd981e"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#aade83e078da656d15ced5f20d0fd981e">externalSourceOutOfDate</a> () const noexcept</td></tr>
 <tr class="separator:aade83e078da656d15ced5f20d0fd981e inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5fc601322e437e1f337678fa8a5bfb2a inherit pub_methods_class_process_1_1_process_model" id="r_a5fc601322e437e1f337678fa8a5bfb2a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classscore_1_1_command.html">score::Command</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a5fc601322e437e1f337678fa8a5bfb2a">refreshFromExternalSource</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const</td></tr>
@@ -315,6 +319,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setScriptable</b> (bo
 <tr class="memitem:a0274d968e7b88e3ad614d96e99e92a05 inherit pub_methods_class_process_1_1_process_model" id="r_a0274d968e7b88e3ad614d96e99e92a05"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>scriptableChanged</b> (bool b)</td></tr>
 <tr class="separator:a0274d968e7b88e3ad614d96e99e92a05 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cebf10d2cf0072565986c6aa11ff7f5 inherit pub_methods_class_process_1_1_process_model" id="r_a0cebf10d2cf0072565986c6aa11ff7f5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a0cebf10d2cf0072565986c6aa11ff7f5">muted</a> () const noexcept</td></tr>
+<tr class="separator:a0cebf10d2cf0072565986c6aa11ff7f5 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fee0f0152d9b471a68cd1569b3688e2 inherit pub_methods_class_process_1_1_process_model" id="r_a4fee0f0152d9b471a68cd1569b3688e2"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setMuted</b> (bool b)</td></tr>
+<tr class="separator:a4fee0f0152d9b471a68cd1569b3688e2 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d70fb482d23df9d27cb83c223b7c7f2 inherit pub_methods_class_process_1_1_process_model" id="r_a3d70fb482d23df9d27cb83c223b7c7f2"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>mutedChanged</b> (bool b)</td></tr>
+<tr class="separator:a3d70fb482d23df9d27cb83c223b7c7f2 inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9f5c80dbbde5c054eb384367303106c inherit pub_methods_class_process_1_1_process_model" id="r_ab9f5c80dbbde5c054eb384367303106c"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>loops</b> () const noexcept</td></tr>
 <tr class="separator:ab9f5c80dbbde5c054eb384367303106c inherit pub_methods_class_process_1_1_process_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -650,6 +662,37 @@ template&lt;typename Info &gt; </div>
 <p>A preset names each control it sets besides giving its id: an entry whose id is not a control of that name finds the control by its name, or by the name it had (<code>former_name()</code>), so that a preset outlives controls added, removed or moved. A preset saved before presets named their controls gives ids only: an object that has removed inlets since lists the ids they had then in <code>removed_inlets()</code>, and the ids of such a preset are counted without them. A value saved when a control was another kind of control goes through the control's <code>upgrade_value</code>, as the value of a document saved then does (see upgrade_changed_control_types), and a choice saved by the name it had through <code>former_values()</code>. </p>
 
 <p>Reimplemented from <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a>.</p>
+
+</div>
+</div>
+<a id="a800e579cccaea08026770f8825146f77" name="a800e579cccaea08026770f8825146f77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a800e579cccaea08026770f8825146f77">&#9670;&#160;</a></span>mapExternalFiles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Info &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classoscr_1_1_process_model.html">oscr::ProcessModel</a>&lt; Info &gt;::mapExternalFiles </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_process_1_1_external_file_map.html">Process::ExternalFileMap</a> &amp;&#160;</td>
+          <td class="paramname"><em>map</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A path a recorder writes to (a save path, or a field marked output_path()) is a file the process makes: reported as such, it moves with the project but is not collected </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_process_model.html#a449468f1c8afa5aa82ef3b5e4aa20618">Process::ProcessModel</a>.</p>
 
 </div>
 </div>

@@ -7,5 +7,6 @@ var searchData=
   ['_7enode_4',['~node',['../struct_nodes_1_1_midi_looper_1_1_node.html#a50698e0fb99863d90bf4731a18c54d57',1,'Nodes::MidiLooper::Node::~Node()'],['../struct_nodes_1_1_value_looper_1_1_node.html#a09cf943a9fccf989116cb22c59cab1a2',1,'Nodes::ValueLooper::Node::~Node()']]],
   ['_7enode_5fwith_5fdeferred_5fstop_5',['~node_with_deferred_stop',['../structoscr_1_1node__with__deferred__stop.html#a6910a5c2a3e4087214d1643e497e2164',1,'oscr::node_with_deferred_stop']]],
   ['_7erootitem_6',['~RootItem',['../structoscr_1_1_root_item.html#a02f0ce3f27bdc46e0aaca8c8cc026f5e',1,'oscr::RootItem']]],
-  ['_7evoice_7',['~voice',['../struct_l_v2_1_1voice.html#aebef85113678edfc0589ed4275356a53',1,'LV2::voice']]]
+  ['_7etaplink_7',['~TapLink',['../class_execution_1_1_tap_link.html#a4294dc1769ee32b1f19a818b3af1aab6',1,'Execution::TapLink']]],
+  ['_7evoice_8',['~voice',['../struct_l_v2_1_1voice.html#aebef85113678edfc0589ed4275356a53',1,'LV2::voice']]]
 ];

@@ -145,6 +145,10 @@ uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>generation</b> ()
 <tr class="separator:a4a27e6416da2abaa4735617d606bf60f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2e8a1f0d85e757ebaf9edd47c5ebfeb" id="r_aa2e8a1f0d85e757ebaf9edd47c5ebfeb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_library_1_1_processes_item_model.html#aa2e8a1f0d85e757ebaf9edd47c5ebfeb">clearAnchorKey</a> (const Process::ProcessModelFactory::ConcreteKey &amp;key)</td></tr>
 <tr class="separator:aa2e8a1f0d85e757ebaf9edd47c5ebfeb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca5edaf31fa14655f7f9bfd5e9fb112b" id="r_aca5edaf31fa14655f7f9bfd5e9fb112b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_library_1_1_processes_item_model.html#aca5edaf31fa14655f7f9bfd5e9fb112b">addContainer</a> (const Process::ProcessModelFactory::ConcreteKey &amp;key, const QString &amp;name, const QIcon &amp;icon)</td></tr>
+<tr class="separator:aca5edaf31fa14655f7f9bfd5e9fb112b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8766361a8a1cc54d769aa96d4f2d72a" id="r_aa8766361a8a1cc54d769aa96d4f2d72a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_library_1_1_processes_item_model.html#aa8766361a8a1cc54d769aa96d4f2d72a">setSearchText</a> (const Process::ProcessModelFactory::ConcreteKey &amp;key, const QString &amp;customData, const QString &amp;text)</td></tr>
+<tr class="separator:aa8766361a8a1cc54d769aa96d4f2d72a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e0c636a10da368c64bcafdc9dc60dfe" id="r_a7e0c636a10da368c64bcafdc9dc60dfe"><td class="memItemLeft" align="right" valign="top"><a id="a7e0c636a10da368c64bcafdc9dc60dfe" name="a7e0c636a10da368c64bcafdc9dc60dfe"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>flushPending</b> ()</td></tr>
 <tr class="memdesc:a7e0c636a10da368c64bcafdc9dc60dfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Immediately publish everything still buffered. Mostly for tests. <br /></td></tr>
@@ -165,6 +169,8 @@ QVariant&#160;</td><td class="memItemRight" valign="bottom"><b>headerData</b> (i
 <tr class="memitem:a3766f5dc2c124d59ba924ceb867de2d7" id="r_a3766f5dc2c124d59ba924ceb867de2d7"><td class="memItemLeft" align="right" valign="top"><a id="a3766f5dc2c124d59ba924ceb867de2d7" name="a3766f5dc2c124d59ba924ceb867de2d7"></a>
 Qt::ItemFlags&#160;</td><td class="memItemRight" valign="bottom"><b>flags</b> (const QModelIndex &amp;index) const override</td></tr>
 <tr class="separator:a3766f5dc2c124d59ba924ceb867de2d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a622c2dd61f0b25b50673ec806426ddf8" id="r_a622c2dd61f0b25b50673ec806426ddf8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_library_1_1_processes_item_model.html#a622c2dd61f0b25b50673ec806426ddf8">setData</a> (const QModelIndex &amp;index, const QVariant &amp;value, int role) override</td></tr>
+<tr class="separator:a622c2dd61f0b25b50673ec806426ddf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:add5cb1e242cf8ab9b34653e5bd6ec6d9" id="r_add5cb1e242cf8ab9b34653e5bd6ec6d9"><td class="memItemLeft" align="right" valign="top"><a id="add5cb1e242cf8ab9b34653e5bd6ec6d9" name="add5cb1e242cf8ab9b34653e5bd6ec6d9"></a>
 QStringList&#160;</td><td class="memItemRight" valign="bottom"><b>mimeTypes</b> () const override</td></tr>
 <tr class="separator:add5cb1e242cf8ab9b34653e5bd6ec6d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -214,6 +220,41 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>node_type</b> = Proc
 <tr class="separator:a582970ec35a6cec4fd58ca90af7e37d7 inherit pub_types_class_tree_node_based_item_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="aca5edaf31fa14655f7f9bfd5e9fb112b" name="aca5edaf31fa14655f7f9bfd5e9fb112b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca5edaf31fa14655f7f9bfd5e9fb112b">&#9670;&#160;</a></span>addContainer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Library::ProcessesItemModel::addContainer </td>
+          <td>(</td>
+          <td class="paramtype">const Process::ProcessModelFactory::ConcreteKey &amp;&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QIcon &amp;&#160;</td>
+          <td class="paramname"><em>icon</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A top-level branch that entries anchor to with <code>key</code>, but which is not itself something to drag: the snippets. Called from a handler's setup(). </p>
+
+</div>
+</div>
 <a id="aa2e8a1f0d85e757ebaf9edd47c5ebfeb" name="aa2e8a1f0d85e757ebaf9edd47c5ebfeb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa2e8a1f0d85e757ebaf9edd47c5ebfeb">&#9670;&#160;</a></span>clearAnchorKey()</h2>
 
@@ -390,6 +431,84 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>node_type</b> = Proc
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="class_tree_node_based_item_model.html">TreeNodeBasedItemModel&lt; ProcessNode &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a622c2dd61f0b25b50673ec806426ddf8" name="a622c2dd61f0b25b50673ec806426ddf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a622c2dd61f0b25b50673ec806426ddf8">&#9670;&#160;</a></span>setData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Library::ProcessesItemModel::setData </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndex &amp;&#160;</td>
+          <td class="paramname"><em>index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QVariant &amp;&#160;</td>
+          <td class="paramname"><em>value</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>role</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Renames a snippet: its file, in the same folder, and its entry, kept sorted. Refused for a name with a folder in it or taken by another file. </p>
+
+</div>
+</div>
+<a id="aa8766361a8a1cc54d769aa96d4f2d72a" name="aa8766361a8a1cc54d769aa96d4f2d72a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8766361a8a1cc54d769aa96d4f2d72a">&#9670;&#160;</a></span>setSearchText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Library::ProcessesItemModel::setSearchText </td>
+          <td>(</td>
+          <td class="paramtype">const Process::ProcessModelFactory::ConcreteKey &amp;&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>customData</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>text</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The words the search matches for the entry of this file, besides its name, after they changed (a snippet's new description). </p>
 
 </div>
 </div>

@@ -105,7 +105,6 @@ $(document).ready(function(){initNavTree('struct_nodes_1_1_looper_1_1value__expo
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="struct_nodes_1_1_looper_1_1value__export-members.html">List of all members</a>  </div>
@@ -113,9 +112,7 @@ $(document).ready(function(){initNavTree('struct_nodes_1_1_looper_1_1value__expo
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>A value take: what is heard of a value loop, or of one of its passes, as a small JSON file, which the <a class="el" href="namespace_automation.html" title="Namespace related to the Automation process.">Automation</a> process reads back.</p>
-<p>{ "format": "score-value-take", "version": 1, "rate": 48000, // frames a second "frames": 96000, // the loop's length "tempo": 120, // what it was played at, and in "meter": [4, 4], "components": 1, // what an automation can play of it: the // most numbers a value has, or 0 when the // values are not all numbers, vectors and // lists of numbers, or have more than // max_components "min": [0.1], "max": [0.9], // of each component, when there are "events": [ [0, "float", 0.25], // [frame, type, value], by frame: a value [12000, "impulse"], // held until the next one, an impulse [24000, "vec3f", [1, 2, 3]], // fired on its frame [36000, "list", [["int", 1], ["string", "a"]]], [48000, "map", {"x": ["bool", true]}] ] }</p>
-<p>The types are those of ossia: impulse, int, float, bool, string, vec2f, vec3f, vec4f, list, map; a list or a map holds [type, value] pairs. The first value holds from the loop's start when it is on frame 0, else the last one holds there, the loop going round. </p>
+<div class="textblock"><p>A value take: what is heard of a value loop, or of one of its passes, as a file of <a class="el" href="_value_take_file_8hpp_source.html">Process/ValueTakeFile.hpp</a>. The first value holds from the loop's start when it is on frame 0, else the last one holds there, the loop going round. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -130,34 +127,15 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> () noexcept
 <tr class="memitem:a53edcf33eea9cceeea737e151d720053" id="r_a53edcf33eea9cceeea737e151d720053"><td class="memItemLeft" align="right" valign="top"><a id="a53edcf33eea9cceeea737e151d720053" name="a53edcf33eea9cceeea737e151d720053"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>add</b> (int64_t pos, const <a class="el" href="class_nodes_1_1_looper_1_1value__slot.html">value_slot</a> &amp;v, bool impulse)</td></tr>
 <tr class="separator:a53edcf33eea9cceeea737e151d720053"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa9bc586dd440d57907dbde0643e37837" id="r_aa9bc586dd440d57907dbde0643e37837"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_nodes_1_1_looper_1_1value__export.html#aa9bc586dd440d57907dbde0643e37837">components</a> () const noexcept</td></tr>
-<tr class="separator:aa9bc586dd440d57907dbde0643e37837"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeffbaefa5829b5b905cc72b7d00866fd" id="r_aeffbaefa5829b5b905cc72b7d00866fd"><td class="memItemLeft" align="right" valign="top"><a id="aeffbaefa5829b5b905cc72b7d00866fd" name="aeffbaefa5829b5b905cc72b7d00866fd"></a>
+std::vector&lt; <a class="el" href="struct_process_1_1_value_take_event.html">Process::ValueTakeEvent</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>events</b> () const</td></tr>
+<tr class="memdesc:aeffbaefa5829b5b905cc72b7d00866fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The events of the file, by frame. <br /></td></tr>
+<tr class="separator:aeffbaefa5829b5b905cc72b7d00866fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9afabf373b3fa24b0116d0ddb45a623c" id="r_a9afabf373b3fa24b0116d0ddb45a623c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_nodes_1_1_looper_1_1value__export.html#a9afabf373b3fa24b0116d0ddb45a623c">components</a> () const</td></tr>
+<tr class="separator:a9afabf373b3fa24b0116d0ddb45a623c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3fe083c31ef7ee8afe4892ea053690a9" id="r_a3fe083c31ef7ee8afe4892ea053690a9"><td class="memItemLeft" align="right" valign="top"><a id="a3fe083c31ef7ee8afe4892ea053690a9" name="a3fe083c31ef7ee8afe4892ea053690a9"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>to_json</b> () const</td></tr>
 <tr class="separator:a3fe083c31ef7ee8afe4892ea053690a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
-Static Public Member Functions</h2></td></tr>
-<tr class="memitem:ab79ca698533b86a9b481e63706309ae4" id="r_ab79ca698533b86a9b481e63706309ae4"><td class="memItemLeft" align="right" valign="top"><a id="ab79ca698533b86a9b481e63706309ae4" name="ab79ca698533b86a9b481e63706309ae4"></a>
-static bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_number</b> (const ossia::value &amp;v) noexcept</td></tr>
-<tr class="separator:ab79ca698533b86a9b481e63706309ae4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aacb798d5d6b789ee08ca23c84e8f54d9" id="r_aacb798d5d6b789ee08ca23c84e8f54d9"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_nodes_1_1_looper_1_1value__export.html#aacb798d5d6b789ee08ca23c84e8f54d9">numbers_of</a> (const ossia::value &amp;v) noexcept</td></tr>
-<tr class="separator:aacb798d5d6b789ee08ca23c84e8f54d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a23616db481c5595a8c34deb785f792c0" id="r_a23616db481c5595a8c34deb785f792c0"><td class="memItemLeft" align="right" valign="top"><a id="a23616db481c5595a8c34deb785f792c0" name="a23616db481c5595a8c34deb785f792c0"></a>
-static double&#160;</td><td class="memItemRight" valign="bottom"><b>number</b> (const ossia::value &amp;v, int component) noexcept</td></tr>
-<tr class="memdesc:a23616db481c5595a8c34deb785f792c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number <code>component</code> of a value, which it has. <br /></td></tr>
-<tr class="separator:a23616db481c5595a8c34deb785f792c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa7343ff83aee7a6c2b6e1573e4efcd60" id="r_aa7343ff83aee7a6c2b6e1573e4efcd60"><td class="memItemLeft" align="right" valign="top"><a id="aa7343ff83aee7a6c2b6e1573e4efcd60" name="aa7343ff83aee7a6c2b6e1573e4efcd60"></a>
-static void&#160;</td><td class="memItemRight" valign="bottom"><b>write_number</b> (std::string &amp;out, double x)</td></tr>
-<tr class="separator:aa7343ff83aee7a6c2b6e1573e4efcd60"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4aacea96f6c22dd064358e717e0bcd6a" id="r_a4aacea96f6c22dd064358e717e0bcd6a"><td class="memItemLeft" align="right" valign="top"><a id="a4aacea96f6c22dd064358e717e0bcd6a" name="a4aacea96f6c22dd064358e717e0bcd6a"></a>
-static void&#160;</td><td class="memItemRight" valign="bottom"><b>write_number</b> (std::string &amp;out, float x)</td></tr>
-<tr class="separator:a4aacea96f6c22dd064358e717e0bcd6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a76538ca381d9d68ae19dc73d4e5ab805" id="r_a76538ca381d9d68ae19dc73d4e5ab805"><td class="memItemLeft" align="right" valign="top"><a id="a76538ca381d9d68ae19dc73d4e5ab805" name="a76538ca381d9d68ae19dc73d4e5ab805"></a>
-static void&#160;</td><td class="memItemRight" valign="bottom"><b>write_string</b> (std::string &amp;out, std::string_view s)</td></tr>
-<tr class="separator:a76538ca381d9d68ae19dc73d4e5ab805"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98c2c80d0ada00d9c8b6f1d630cb51a4" id="r_a98c2c80d0ada00d9c8b6f1d630cb51a4"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_nodes_1_1_looper_1_1value__export.html#a98c2c80d0ada00d9c8b6f1d630cb51a4">write_typed</a> (std::string &amp;out, const ossia::value &amp;v, bool flat)</td></tr>
-<tr class="separator:a98c2c80d0ada00d9c8b6f1d630cb51a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -190,12 +168,12 @@ Static Public Attributes</h2></td></tr>
 <tr class="memitem:a8054e4f76a5f44cda381d760c989aae6" id="r_a8054e4f76a5f44cda381d760c989aae6"><td class="memItemLeft" align="right" valign="top"><a id="a8054e4f76a5f44cda381d760c989aae6" name="a8054e4f76a5f44cda381d760c989aae6"></a>
 static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>max_items</b> = value_loop::max_events</td></tr>
 <tr class="separator:a8054e4f76a5f44cda381d760c989aae6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5fe61d6a3edf82e889a34c361cfa51e1" id="r_a5fe61d6a3edf82e889a34c361cfa51e1"><td class="memItemLeft" align="right" valign="top">static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_nodes_1_1_looper_1_1value__export.html#a5fe61d6a3edf82e889a34c361cfa51e1">max_components</a> = 32</td></tr>
+<tr class="memitem:a5fe61d6a3edf82e889a34c361cfa51e1" id="r_a5fe61d6a3edf82e889a34c361cfa51e1"><td class="memItemLeft" align="right" valign="top">static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_nodes_1_1_looper_1_1value__export.html#a5fe61d6a3edf82e889a34c361cfa51e1">max_components</a> = <a class="el" href="namespace_process.html#a4fb7f29883896e952e547c343d1400c5">Process::valueTakeMaxComponents</a></td></tr>
 <tr class="separator:a5fe61d6a3edf82e889a34c361cfa51e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="aa9bc586dd440d57907dbde0643e37837" name="aa9bc586dd440d57907dbde0643e37837"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa9bc586dd440d57907dbde0643e37837">&#9670;&#160;</a></span>components()</h2>
+<a id="a9afabf373b3fa24b0116d0ddb45a623c" name="a9afabf373b3fa24b0116d0ddb45a623c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9afabf373b3fa24b0116d0ddb45a623c">&#9670;&#160;</a></span>components()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -212,81 +190,11 @@ static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>max_i
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 <p>What an automation can play of the take: see the file's "components". A value with fewer numbers than others, a list, leaves the ones it does not have where they were. </p>
-
-</div>
-</div>
-<a id="aacb798d5d6b789ee08ca23c84e8f54d9" name="aacb798d5d6b789ee08ca23c84e8f54d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aacb798d5d6b789ee08ca23c84e8f54d9">&#9670;&#160;</a></span>numbers_of()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static int Nodes::Looper::value_export::numbers_of </td>
-          <td>(</td>
-          <td class="paramtype">const ossia::value &amp;&#160;</td>
-          <td class="paramname"><em>v</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>The numbers of a value an automation plays: 1 for a number, n for a vector or a list of n numbers, 0 for a list of none, -1 for anything else. </p>
-
-</div>
-</div>
-<a id="a98c2c80d0ada00d9c8b6f1d630cb51a4" name="a98c2c80d0ada00d9c8b6f1d630cb51a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98c2c80d0ada00d9c8b6f1d630cb51a4">&#9670;&#160;</a></span>write_typed()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void Nodes::Looper::value_export::write_typed </td>
-          <td>(</td>
-          <td class="paramtype">std::string &amp;&#160;</td>
-          <td class="paramname"><em>out</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const ossia::value &amp;&#160;</td>
-          <td class="paramname"><em>v</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>flat</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>"type", value: inside an event, without brackets; inside a list or a map, as a [type, value] pair. </p>
 
 </div>
 </div>
@@ -316,7 +224,7 @@ static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>max_i
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">constexpr int Nodes::Looper::value_export::max_components = 32</td>
+          <td class="memname">constexpr int Nodes::Looper::value_export::max_components = <a class="el" href="namespace_process.html#a4fb7f29883896e952e547c343d1400c5">Process::valueTakeMaxComponents</a></td>
         </tr>
       </table>
   </td>

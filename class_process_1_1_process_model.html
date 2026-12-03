@@ -225,6 +225,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>positionChanged</b> (
 <tr class="memitem:a64d324f4d41046e297eb811d21bd90f0" id="r_a64d324f4d41046e297eb811d21bd90f0"><td class="memItemLeft" align="right" valign="top"><a id="a64d324f4d41046e297eb811d21bd90f0" name="a64d324f4d41046e297eb811d21bd90f0"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>sizeChanged</b> (QSizeF p)</td></tr>
 <tr class="separator:a64d324f4d41046e297eb811d21bd90f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ac6d0a3636f3e3b82879ebc9fe39e34" id="r_a2ac6d0a3636f3e3b82879ebc9fe39e34"><td class="memItemLeft" align="right" valign="top"><a id="a2ac6d0a3636f3e3b82879ebc9fe39e34" name="a2ac6d0a3636f3e3b82879ebc9fe39e34"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>contentDurationChanged</b> ()</td></tr>
+<tr class="memdesc:a2ac6d0a3636f3e3b82879ebc9fe39e34"><td class="mdescLeft">&#160;</td><td class="mdescRight">What contentDuration() returns may have changed. <br /></td></tr>
+<tr class="separator:a2ac6d0a3636f3e3b82879ebc9fe39e34"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a78167015b9a5a5271dcc75e4f8849f69" id="r_a78167015b9a5a5271dcc75e4f8849f69"><td class="memItemLeft" align="right" valign="top"><a id="a78167015b9a5a5271dcc75e4f8849f69" name="a78167015b9a5a5271dcc75e4f8849f69"></a>
 <a class="el" href="namespace_process.html#a89e8f71b95e3a20a26541eaefa50feac">FoldMode</a>&#160;</td><td class="memItemRight" valign="bottom"><b>foldMode</b> () const noexcept</td></tr>
 <tr class="separator:a78167015b9a5a5271dcc75e4f8849f69"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -319,6 +323,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setScriptable</b> (bo
 <tr class="memitem:a0274d968e7b88e3ad614d96e99e92a05" id="r_a0274d968e7b88e3ad614d96e99e92a05"><td class="memItemLeft" align="right" valign="top"><a id="a0274d968e7b88e3ad614d96e99e92a05" name="a0274d968e7b88e3ad614d96e99e92a05"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>scriptableChanged</b> (bool b)</td></tr>
 <tr class="separator:a0274d968e7b88e3ad614d96e99e92a05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0cebf10d2cf0072565986c6aa11ff7f5" id="r_a0cebf10d2cf0072565986c6aa11ff7f5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a0cebf10d2cf0072565986c6aa11ff7f5">muted</a> () const noexcept</td></tr>
+<tr class="separator:a0cebf10d2cf0072565986c6aa11ff7f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fee0f0152d9b471a68cd1569b3688e2" id="r_a4fee0f0152d9b471a68cd1569b3688e2"><td class="memItemLeft" align="right" valign="top"><a id="a4fee0f0152d9b471a68cd1569b3688e2" name="a4fee0f0152d9b471a68cd1569b3688e2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setMuted</b> (bool b)</td></tr>
+<tr class="separator:a4fee0f0152d9b471a68cd1569b3688e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d70fb482d23df9d27cb83c223b7c7f2" id="r_a3d70fb482d23df9d27cb83c223b7c7f2"><td class="memItemLeft" align="right" valign="top"><a id="a3d70fb482d23df9d27cb83c223b7c7f2" name="a3d70fb482d23df9d27cb83c223b7c7f2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>mutedChanged</b> (bool b)</td></tr>
+<tr class="separator:a3d70fb482d23df9d27cb83c223b7c7f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9f5c80dbbde5c054eb384367303106c" id="r_ab9f5c80dbbde5c054eb384367303106c"><td class="memItemLeft" align="right" valign="top"><a id="ab9f5c80dbbde5c054eb384367303106c" name="ab9f5c80dbbde5c054eb384367303106c"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>loops</b> () const noexcept</td></tr>
 <tr class="separator:ab9f5c80dbbde5c054eb384367303106c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -744,7 +756,7 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
 <p>Report — and let the caller relocate — every file this process references, for project consolidation. See <a class="el" href="_external_files_8hpp_source.html">Process/ExternalFiles.hpp</a>.</p>
 <p>The default implementation covers file- and folder-valued control ports, so only a process that stores a path outside of a port needs to override it; such an override must still call this base implementation. </p>
 
-<p>Reimplemented in <a class="el" href="class_gfx_1_1_video_1_1_model.html#ab36e6f0b2b425c24074954e0feaefd95">Gfx::Video::Model</a>, <a class="el" href="class_j_s_1_1_process_model.html#a5fe7eba49661b2632237a6f58ac8ca74">JS::ProcessModel</a>, <a class="el" href="class_media_1_1_metro_1_1_model.html#a2b5c2ebb2484c1bdce40c02464217a6f">Media::Metro::Model</a>, <a class="el" href="class_media_1_1_sound_1_1_process_model.html#a4e5952bec75c2a41cb865d1d785f37a7">Media::Sound::ProcessModel</a>, <a class="el" href="class_pd_1_1_process_model.html#ada52190ffcf2a86de51c265e3d25ea9a">Pd::ProcessModel</a>, and <a class="el" href="classvst3_1_1_model.html#aac5bf3f7ebe9285cdc5e2413a90bd75c">vst3::Model</a>.</p>
+<p>Reimplemented in <a class="el" href="classoscr_1_1_process_model.html#a800e579cccaea08026770f8825146f77">oscr::ProcessModel&lt; Info &gt;</a>, <a class="el" href="class_gfx_1_1_video_1_1_model.html#ab36e6f0b2b425c24074954e0feaefd95">Gfx::Video::Model</a>, <a class="el" href="class_j_s_1_1_process_model.html#a5fe7eba49661b2632237a6f58ac8ca74">JS::ProcessModel</a>, <a class="el" href="class_media_1_1_metro_1_1_model.html#a2b5c2ebb2484c1bdce40c02464217a6f">Media::Metro::Model</a>, <a class="el" href="class_media_1_1_sound_1_1_process_model.html#a4e5952bec75c2a41cb865d1d785f37a7">Media::Sound::ProcessModel</a>, <a class="el" href="class_pd_1_1_process_model.html#ada52190ffcf2a86de51c265e3d25ea9a">Pd::ProcessModel</a>, and <a class="el" href="classvst3_1_1_model.html#aac5bf3f7ebe9285cdc5e2413a90bd75c">vst3::Model</a>.</p>
 
 </div>
 </div>
@@ -771,6 +783,32 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
 </table>
 </div><div class="memdoc">
 <p>What the running process shares with its views (see <a class="el" href="struct_process_1_1_monitor.html">Process::Monitor</a>): set by its executor while it runs, null otherwise. </p>
+
+</div>
+</div>
+<a id="a0cebf10d2cf0072565986c6aa11ff7f5" name="a0cebf10d2cf0072565986c6aa11ff7f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0cebf10d2cf0072565986c6aa11ff7f5">&#9670;&#160;</a></span>muted()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Process::ProcessModel::muted </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A muted process does not run: its node is left out of the graph (ossia::time_process::mute). Alternative takes of a recording are separate processes of which only one is unmuted. </p>
 
 </div>
 </div>

@@ -344,7 +344,7 @@ var namespacescore =
     [ "ThumbnailPopup", "classscore_1_1_thumbnail_popup.html", "classscore_1_1_thumbnail_popup" ],
     [ "Timers", "classscore_1_1_timers.html", null ],
     [ "TimeSignatureWidget", "classscore_1_1_time_signature_widget.html", null ],
-    [ "TimeSpinBox", "classscore_1_1_time_spin_box.html", null ],
+    [ "TimeSpinBox", "classscore_1_1_time_spin_box.html", "classscore_1_1_time_spin_box" ],
     [ "TitleBar", "classscore_1_1_title_bar.html", null ],
     [ "ToggleButton", "structscore_1_1_toggle_button.html", null ],
     [ "Toolbar", "classscore_1_1_toolbar.html", null ],

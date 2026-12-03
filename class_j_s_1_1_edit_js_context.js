@@ -44,6 +44,7 @@ var class_j_s_1_1_edit_js_context =
     [ "setDocumentName", "class_j_s_1_1_edit_js_context.html#a59d3d5fd66f2d5aa4a08c51b194b1a07", null ],
     [ "setExpression", "class_j_s_1_1_edit_js_context.html#ab4f06dcb6ee406a82e985612df101023", null ],
     [ "setFolded", "class_j_s_1_1_edit_js_context.html#a51402df91a997ed22e9f67089e1c7557", null ],
+    [ "setIntervalQuantization", "class_j_s_1_1_edit_js_context.html#a9c41d03d4c29bf5160dc7a7838047e5c", null ],
     [ "setNamespaces", "class_j_s_1_1_edit_js_context.html#a8da4408f6bb3effedc391c8386e64769", null ],
     [ "setProcessScriptEditorPlacement", "class_j_s_1_1_edit_js_context.html#a159876d0755fc2b71c8323aea08f68fa", null ],
     [ "setPropagate", "class_j_s_1_1_edit_js_context.html#ab445496e99c8217815aec3e5b5589c19", null ],

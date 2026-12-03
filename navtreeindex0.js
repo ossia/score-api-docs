@@ -29,7 +29,6 @@ var NAVTREEINDEX0 =
 "_add_messages_to_state_8hpp_source.html":[13,0,0,2,32,4,1,7,0],
 "_add_note_8hpp_source.html":[13,0,0,2,25,0,0,0],
 "_add_only_process_to_interval_8hpp_source.html":[13,0,0,2,32,4,1,3,2],
-"_add_process_dialog_8hpp_source.html":[13,0,0,2,32,4,2,0],
 "_add_process_to_interval_8hpp_source.html":[13,0,0,2,32,4,1,3,3],
 "_add_remove_list_8hpp_source.html":[13,0,0,1,1,13,0],
 "_add_slot_to_rack_8hpp_source.html":[13,0,0,2,32,4,1,3,0,1],
@@ -108,7 +107,6 @@ var NAVTREEINDEX0 =
 "_audio_outlet_item_8hpp_source.html":[13,0,0,2,12,0,2],
 "_audio_plugin_cache_8hpp_source.html":[13,0,0,2,24,0,10],
 "_audio_preview_executor_8hpp_source.html":[13,0,0,2,6,0,9],
-"_audio_recorder_8hpp_source.html":[13,0,0,2,8,2,2],
 "_audio_scope_8hpp_source.html":[13,0,0,2,37,0,1],
 "_audio_tick_8hpp_source.html":[13,0,0,2,6,0,10],
 "_audio_trimmer_8hpp_source.html":[13,0,0,2,24,0,11],
@@ -249,5 +247,7 @@ var NAVTREEINDEX0 =
 "_coding_style.html":[0],
 "_coding_style.html#Inheritance":[0,2],
 "_coding_style.html#Philosophy":[0,0],
-"_coding_style.html#Qt":[0,1]
+"_coding_style.html#Qt":[0,1],
+"_coding_style.html#Templates":[0,4],
+"_coding_style.html#Values":[0,3]
 };

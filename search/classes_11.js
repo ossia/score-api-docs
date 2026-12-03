@@ -58,8 +58,9 @@ var searchData=
   ['qtdiagnosticconsumer_55',['QtDiagnosticConsumer',['../class_qt_diagnostic_consumer.html',1,'']]],
   ['quantif_5fselector_56',['quantif_selector',['../struct_nodes_1_1_looper_1_1quantif__selector.html',1,'Nodes::Looper']]],
   ['quantificationwidget_57',['QuantificationWidget',['../classscore_1_1_quantification_widget.html',1,'score']]],
-  ['queue_58',['Queue',['../structavnd__tools_1_1_queue.html',1,'avnd_tools']]],
-  ['queues_59',['Queues',['../struct_execution_1_1_queues.html',1,'Execution']]],
-  ['quiet_60',['quiet',['../struct_redo_strategy_1_1_quiet.html',1,'RedoStrategy::Quiet'],['../struct_send_strategy_1_1_quiet.html',1,'SendStrategy::Quiet']]],
-  ['quirks_61',['Quirks',['../structscore_1_1gfx_1_1_quirks.html',1,'score::gfx']]]
+  ['quantizes_58',['Quantizes',['../struct_recording_1_1_settings_1_1_quantizes.html',1,'Recording::Settings']]],
+  ['queue_59',['Queue',['../structavnd__tools_1_1_queue.html',1,'avnd_tools']]],
+  ['queues_60',['Queues',['../struct_execution_1_1_queues.html',1,'Execution']]],
+  ['quiet_61',['quiet',['../struct_redo_strategy_1_1_quiet.html',1,'RedoStrategy::Quiet'],['../struct_send_strategy_1_1_quiet.html',1,'SendStrategy::Quiet']]],
+  ['quirks_62',['Quirks',['../structscore_1_1gfx_1_1_quirks.html',1,'score::gfx']]]
 ];

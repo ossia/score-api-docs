@@ -1,7 +1,9 @@
 var searchData=
 [
   ['alreadythere_0',['AlreadyThere',['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079af696b1e8859f087e089639c1bc0b88c7',1,'Process']]],
-  ['amd_1',['Amd',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4abfd16f84e6b719aba6717bf2f3eb3580',1,'score::gfx::interop']]],
-  ['amdpinned_2',['AmdPinned',['../_host_pinned_ring_8hpp.html#aca2bab1bfc42531f496092e2ebb22b8ea31b1ef76593a370bda5a4c6db94a4a7b',1,'score::gfx::interop']]],
-  ['apple_3',['Apple',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a9f6290f4436e5a2351f12e03b6433c3c',1,'score::gfx::interop']]]
+  ['alternatives_1',['Alternatives',['../struct_recording_1_1_record_options.html#a833e73c2bd3d8aba24490e0eb87b0d0baccf847bbe927621373e2891eca80bf93',1,'Recording::RecordOptions']]],
+  ['amd_2',['Amd',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4abfd16f84e6b719aba6717bf2f3eb3580',1,'score::gfx::interop']]],
+  ['amdpinned_3',['AmdPinned',['../_host_pinned_ring_8hpp.html#aca2bab1bfc42531f496092e2ebb22b8ea31b1ef76593a370bda5a4c6db94a4a7b',1,'score::gfx::interop']]],
+  ['apple_4',['Apple',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a9f6290f4436e5a2351f12e03b6433c3c',1,'score::gfx::interop']]],
+  ['atstart_5',['AtStart',['../struct_recording_1_1_record_options.html#a0d09924df708682092649276f18b3789afcf908843999113ed917adfa7d3582fe',1,'Recording::RecordOptions']]]
 ];

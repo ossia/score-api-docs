@@ -2,7 +2,7 @@ var dir_caa3f5a107177bdccf6850903a194d3f =
 [
     [ "AddressTools.hpp", "_address_tools_8hpp_source.html", null ],
     [ "Alphanum.hpp", "_alphanum_8hpp_source.html", null ],
-    [ "AudioRecorder.hpp", "_audio_recorder_8hpp_source.html", null ],
+    [ "score-plugin-avnd/AvndProcesses/AudioRecorder.hpp", "score-plugin-avnd_2_avnd_processes_2_audio_recorder_8hpp_source.html", null ],
     [ "BeatTracker.hpp", "_beat_tracker_8hpp_source.html", null ],
     [ "Combiner.hpp", "_combiner_8hpp_source.html", null ],
     [ "DeviceRecorder.hpp", "_device_recorder_8hpp_source.html", null ],
