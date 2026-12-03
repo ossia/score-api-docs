@@ -1,5 +1,7 @@
 var NAVTREEINDEX40 =
 {
+"struct_nodes_1_1_looper_1_1audio__layers.html#aad70bc05c6eb60a192795a4bdd2d8a1d":[12,0,42,15,4,22],
+"struct_nodes_1_1_looper_1_1audio__layers.html#ab710029af7af5720ca727edbb991c340":[12,0,42,15,4,4],
 "struct_nodes_1_1_looper_1_1audio__layers.html#ab9a3a6412bf042ffb011f37505926f64":[12,0,42,15,4,33],
 "struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce":[12,0,42,15,4,32],
 "struct_nodes_1_1_looper_1_1audio__layers.html#ae48a1c914a0d45aa240f0f8bad72d3f7":[12,0,42,15,4,11],
@@ -247,7 +249,5 @@ var NAVTREEINDEX40 =
 "struct_nodes_1_1_looper_1_1solo__memory.html":[12,0,42,15,49],
 "struct_nodes_1_1_looper_1_1solo__memory.html#a24d36c83b1b9e944752452eb62f66661":[12,0,42,15,49,0],
 "struct_nodes_1_1_looper_1_1solo__memory.html#a45d0a92847363dde04f14bb5be3ee82f":[12,0,42,15,49,2],
-"struct_nodes_1_1_looper_1_1solo__memory.html#a5df7a5968637ee227e79aff1992d5f75":[12,0,42,15,49,1],
-"struct_nodes_1_1_looper_1_1speed__selector.html":[12,0,42,15,50],
-"struct_nodes_1_1_looper_1_1speed__selector_1_1range.html":[12,0,42,15,50,0]
+"struct_nodes_1_1_looper_1_1solo__memory.html#a5df7a5968637ee227e79aff1992d5f75":[12,0,42,15,49,1]
 };

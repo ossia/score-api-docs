@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"struct_nodes_1_1_looper_1_1speed__selector.html":[12,0,42,15,50],
+"struct_nodes_1_1_looper_1_1speed__selector_1_1range.html":[12,0,42,15,50,0],
 "struct_nodes_1_1_looper_1_1speed__tab.html":[12,0,42,15,51],
 "struct_nodes_1_1_looper_1_1start__from__selector.html":[12,0,42,15,52],
 "struct_nodes_1_1_looper_1_1start__from__selector_1_1range.html":[12,0,42,15,52,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "struct_ossia_variant_j_s_o_n_serializer.html":[12,0,222],
 "struct_p_m_1_1_local_packages_model.html":[12,0,47,0],
 "struct_p_m_1_1_package.html":[12,0,47,1],
-"struct_p_m_1_1_package.html#a1730f425f182aaa5025ba3c44167b8e8":[12,0,47,1,0],
-"struct_path_1_1_unsafe_dynamic_creation.html":[12,0,223,0],
-"struct_patternist_1_1_field_range.html":[12,0,45,4]
+"struct_p_m_1_1_package.html#a1730f425f182aaa5025ba3c44167b8e8":[12,0,47,1,0]
 };

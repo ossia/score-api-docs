@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"_painter_8hpp_source.html":[13,0,0,2,8,3,21],
 "_painter_path_8hpp_source.html":[13,0,0,1,1,5,17],
 "_panel_delegate_8hpp_source.html":[13,0,0,1,1,8,2,0],
 "_panel_delegate_factory_8hpp_source.html":[13,0,0,1,1,8,2,1],
@@ -41,7 +42,7 @@ var NAVTREEINDEX5 =
 "_phidgets_protocol_factory_8hpp_source.html":[13,0,0,2,29,0,19,1],
 "_phidgets_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,19,2],
 "_phidgets_specific_settings_8hpp_source.html":[13,0,0,2,29,0,19,3],
-"_pipe_wire_interface_8hpp_source.html":[13,0,0,2,6,0,17],
+"_pipe_wire_interface_8hpp_source.html":[13,0,0,2,6,0,18],
 "_pipeline_state_helpers_8hpp_source.html":[13,0,0,2,17,1,4,38],
 "_pipewire_formats_8hpp_source.html":[13,0,0,2,17,1,8,0],
 "_pipewire_input_device_8hpp_source.html":[13,0,0,2,17,1,8,1],
@@ -89,7 +90,7 @@ var NAVTREEINDEX5 =
 "_pointer_state_8hpp_source.html":[13,0,0,2,17,1,4,39],
 "_port_8hpp_source.html":[13,0,0,2,3,4,3,14],
 "_port_address_combo_box_8hpp_source.html":[13,0,0,2,3,4,3,15],
-"_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,18],
+"_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,19],
 "_port_factory_8hpp_source.html":[13,0,0,2,3,4,3,16],
 "_port_forward_8hpp_source.html":[13,0,0,2,3,4,3,17],
 "_port_inspector_factory_8hpp_source.html":[13,0,0,2,12,0,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "_record_automation_creation_visitor_8hpp_source.html":[13,0,0,2,30,0,1,0,0],
 "_record_automation_first_parameter_callback_visitor_8hpp_source.html":[13,0,0,2,30,0,1,0,1],
 "_record_automation_parameter_callback_visitor_8hpp_source.html":[13,0,0,2,30,0,1,0,2],
-"_record_data_8hpp_source.html":[13,0,0,2,30,0,1,1],
-"_record_manager_8hpp_source.html":[13,0,0,2,30,0,1,2]
+"_record_data_8hpp_source.html":[13,0,0,2,30,0,1,1]
 };

@@ -4,6 +4,7 @@ var dir_76368fd573c4e19c24e6a681ae7cab3b =
     [ "ALSAInterface.hpp", "_a_l_s_a_interface_8hpp_source.html", null ],
     [ "ALSAMiniAudioInterface.hpp", "_a_l_s_a_mini_audio_interface_8hpp_source.html", null ],
     [ "ALSAPortAudioInterface.hpp", "_a_l_s_a_port_audio_interface_8hpp_source.html", null ],
+    [ "ASIOInterface.hpp", "_a_s_i_o_interface_8hpp_source.html", null ],
     [ "ASIOPortAudioInterface.hpp", "_a_s_i_o_port_audio_interface_8hpp_source.html", null ],
     [ "AudioApplicationPlugin.hpp", "_audio_application_plugin_8hpp_source.html", null ],
     [ "AudioDevice.hpp", "_audio_device_8hpp_source.html", null ],

@@ -2,5 +2,6 @@ var class_audio_1_1_application_plugin =
 [
     [ "engineAboutToChange", "class_audio_1_1_application_plugin.html#a9b3e4699fab1f6f97d5443a371dbf276", null ],
     [ "makeGUIElements", "class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8", null ],
-    [ "setPlayingDocument", "class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb", null ]
+    [ "setPlayingDocument", "class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb", null ],
+    [ "with_engine_stopped", "class_audio_1_1_application_plugin.html#adfa17aa5c24f81772d551042e50f74a2", null ]
 ];

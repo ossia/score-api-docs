@@ -1,5 +1,7 @@
 var NAVTREEINDEX50 =
 {
+"structscore_1_1_menus.html":[11,0,12,201],
+"structscore_1_1_meta_action.html":[12,0,55,209],
 "structscore_1_1_meta_action.html":[11,0,12,204],
 "structscore_1_1_minimal_application_1_1_default_args.html":[12,0,55,210,0],
 "structscore_1_1_minimal_application_1_1_default_args.html":[11,0,12,205,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX50 =
 "structscore_1_1gfx_1_1_buffer_range.html#ab49b73c6bc63234189b3b074606358ec":[11,0,12,0,12,0],
 "structscore_1_1gfx_1_1_buffer_view.html":[11,0,12,0,13],
 "structscore_1_1gfx_1_1_buffer_view.html":[12,0,55,2,16],
-"structscore_1_1gfx_1_1_camera_u_b_o_data.html":[11,0,12,0,14],
-"structscore_1_1gfx_1_1_camera_u_b_o_data.html":[12,0,55,2,17],
-"structscore_1_1gfx_1_1_capture_adjust.html":[11,0,12,0,15]
+"structscore_1_1gfx_1_1_camera_u_b_o_data.html":[11,0,12,0,14]
 };

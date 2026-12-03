@@ -1,5 +1,7 @@
 var NAVTREEINDEX46 =
 {
+"struct_ui_1_1_loudness_1_1_node_1_1state__deleter.html":[12,0,64,2,2,0],
+"struct_ui_1_1_loudness_1_1_node_1_1worker__t.html":[12,0,64,2,2,1],
 "struct_ui_1_1_loudness_1_1_readings.html":[12,0,64,2,3],
 "struct_ui_1_1_loudness_1_1_readings.html#ac24439651007cac05ca67f4f32a71965":[12,0,64,2,3,1],
 "struct_ui_1_1_loudness_1_1_readings.html#ae89d5f9096bb746ed8451e027a15491e":[12,0,64,2,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX46 =
 "structao_1_1_regex.html#af0427d9378f66010ddad956c35d07597a875dbdc72d4b6a817610020b9e8e91df":[12,0,1,1,4,2],
 "structao_1_1_regex.html#af0427d9378f66010ddad956c35d07597ac9b66b818421cd83e2caa9f6381530ac":[12,0,1,1,4,1],
 "structao_1_1_regex_1_1_compiled.html":[12,0,1,1,1],
-"structao_1_1_regex_1_1_spec.html":[12,0,1,1,2],
-"structao_1_1_regex_1_1capture__port.html":[12,0,1,1,0],
-"structao_1_1_regex_1_1worker.html":[12,0,1,1,3]
+"structao_1_1_regex_1_1_spec.html":[12,0,1,1,2]
 };

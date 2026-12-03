@@ -1,5 +1,7 @@
 var NAVTREEINDEX52 =
 {
+"structscore_1_1gfx_1_1_gpu_resource_registry_1_1_texture_channel_state_1_1_bucket.html":[12,0,55,2,58,5,0],
+"structscore_1_1gfx_1_1_gpu_timings_1_1_entry.html":[11,0,12,0,57,0],
 "structscore_1_1gfx_1_1_gpu_timings_1_1_entry.html":[12,0,55,2,60,0],
 "structscore_1_1gfx_1_1_graph.html":[12,0,55,2,63],
 "structscore_1_1gfx_1_1_graph.html":[11,0,12,0,60],
@@ -247,7 +249,5 @@ var NAVTREEINDEX52 =
 "structscore_1_1gfx_1_1_model_display_node.html#a8c8d71c1c286f935edac3618cc518d12":[11,0,12,0,94,5],
 "structscore_1_1gfx_1_1_model_display_node.html#ab3c2bfaa1eaf0042ecd7e821fa3e23cd":[11,0,12,0,94,9],
 "structscore_1_1gfx_1_1_model_display_node.html#ab3c2bfaa1eaf0042ecd7e821fa3e23cd":[12,0,55,2,97,9],
-"structscore_1_1gfx_1_1_model_display_node_1_1_guides.html":[11,0,12,0,94,0],
-"structscore_1_1gfx_1_1_model_display_node_1_1_guides.html":[12,0,55,2,97,0],
-"structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a464ed0898c5b0167b566239019d233ff":[12,0,55,2,97,0,3]
+"structscore_1_1gfx_1_1_model_display_node_1_1_guides.html":[11,0,12,0,94,0]
 };

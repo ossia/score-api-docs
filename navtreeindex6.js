@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"_record_manager_8hpp_source.html":[13,0,0,2,30,0,1,2],
 "_record_messages_manager_8hpp_source.html":[13,0,0,2,30,0,1,3],
 "_record_provider_factory_8hpp_source.html":[13,0,0,2,30,0,1,4],
 "_record_tools_8hpp_source.html":[13,0,0,2,30,0,1,5],
@@ -53,7 +54,7 @@ var NAVTREEINDEX6 =
 "_rolloff_8hpp_source.html":[13,0,0,2,5,0,12],
 "_row_order_8hpp_source.html":[13,0,0,2,17,1,4,58],
 "_runtime_dispatcher_8hpp_source.html":[13,0,0,1,1,2,0,5],
-"_s_d_l_interface_8hpp_source.html":[13,0,0,2,6,0,19],
+"_s_d_l_interface_8hpp_source.html":[13,0,0,2,6,0,20],
 "_s_s_b_o_8hpp_source.html":[13,0,0,2,17,1,4,67],
 "_safe_cast_8hpp_source.html":[13,0,0,1,1,12,36],
 "_safe_q_application_8hpp_source.html":[13,0,0,1,0,0,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "_sound_metadata_8hpp_source.html":[13,0,0,2,24,0,5,5],
 "_sound_model_8hpp_source.html":[13,0,0,2,24,0,5,6],
 "_sound_presenter_8hpp_source.html":[13,0,0,2,24,0,5,7],
-"_sound_set_8hpp_source.html":[13,0,0,2,8,3,26],
-"_sound_view_8hpp_source.html":[13,0,0,2,24,0,5,8]
+"_sound_set_8hpp_source.html":[13,0,0,2,8,3,26]
 };

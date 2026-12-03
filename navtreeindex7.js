@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"_sound_view_8hpp_source.html":[13,0,0,2,24,0,5,8],
 "_spammer_8hpp_source.html":[13,0,0,2,8,2,15],
 "_spectral_difference_8hpp_source.html":[13,0,0,2,5,0,13],
 "_spectral_difference___h_w_r_8hpp_source.html":[13,0,0,2,5,0,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "_video_pixel_format_8hpp.html#a21034b1612600049886fbf82a0034f79ab915b1a658d4fc573f623f17b1434601":[13,0,0,2,24,2,17,2,2],
 "_video_pixel_format_8hpp.html#a21034b1612600049886fbf82a0034f79acaf3a042a037c064b7513ed640c22f77":[13,0,0,2,24,2,17,2,3],
 "_video_pixel_format_8hpp.html#a21034b1612600049886fbf82a0034f79ad4ff4823ac2f6adeccc0e9df435e2e20":[13,0,0,2,24,2,17,2,4],
-"_video_pixel_format_8hpp.html#a63b9fa869177a117dd49910482f63017":[13,0,0,2,24,2,17,4],
-"_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccb":[13,0,0,2,24,2,17,3]
+"_video_pixel_format_8hpp.html#a63b9fa869177a117dd49910482f63017":[13,0,0,2,24,2,17,4]
 };

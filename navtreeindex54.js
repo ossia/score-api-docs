@@ -1,5 +1,7 @@
 var NAVTREEINDEX54 =
 {
+"structscore_1_1gfx_1_1_pointer_state_1_1_slot.html":[12,0,55,2,140,0],
+"structscore_1_1gfx_1_1_port.html":[12,0,55,2,141],
 "structscore_1_1gfx_1_1_port.html":[11,0,12,0,138],
 "structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643":[12,0,55,2,141,4],
 "structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643":[11,0,12,0,138,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX54 =
 "structscore_1_1gfx_1_1_shadow_cascades_u_b_o.html":[11,0,12,0,179],
 "structscore_1_1gfx_1_1_shown_texture.html":[12,0,55,2,183],
 "structscore_1_1gfx_1_1_shown_texture.html":[11,0,12,0,180],
-"structscore_1_1gfx_1_1_shown_texture.html#a698b581fcab25402baabcd7b97cc8715":[12,0,55,2,183,1],
-"structscore_1_1gfx_1_1_shown_texture.html#a698b581fcab25402baabcd7b97cc8715":[11,0,12,0,180,1],
-"structscore_1_1gfx_1_1_shown_texture.html#a96aa26cd74f3aae3ade5c7d061a8beb4":[11,0,12,0,180,5]
+"structscore_1_1gfx_1_1_shown_texture.html#a698b581fcab25402baabcd7b97cc8715":[12,0,55,2,183,1]
 };

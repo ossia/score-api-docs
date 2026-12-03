@@ -1,5 +1,7 @@
 var NAVTREEINDEX34 =
 {
+"namespacescore.html#adb7b1132a5013c8ee6f959bee4436405":[11,0,12,390],
+"namespacescore.html#adbe097a303f340f1427126ece18d22dd":[11,0,12,446],
 "namespacescore.html#adec9ed697b5e2c932b440e5a9ae90715":[11,0,12,424],
 "namespacescore.html#ae1a928d1f6cb2b6e53691dacc09d35f3":[11,0,12,429],
 "namespacescore.html#ae9cf17a97b8ef7894150cec3a871b3bf":[11,0,12,486],
@@ -247,7 +249,5 @@ var NAVTREEINDEX34 =
 "namespacescore_1_1gfx_1_1_rhi_clear_buffer.html#a8369659d0ca6151a30e1fe8d0abc3e5a":[11,0,12,0,0,2],
 "namespacescore_1_1gfx_1_1_rhi_clear_buffer.html#ae7e6d93d746ec96aba2b5e1bf3e25af2":[11,0,12,0,0,0],
 "namespacescore_1_1gfx_1_1_rhi_clear_buffer.html#ae8fe482c547292e698206a8daf1c0281":[11,0,12,0,0,1],
-"namespacescore_1_1note__values.html":[11,0,12,1],
-"namespacescore_1_1note__values.html#a4d36f6ca245b4f956e29bd4fb04955a6":[11,0,12,1,5],
-"namespacescore_1_1note__values.html#a647da5b89a1522e6b99041d20444a340":[11,0,12,1,1]
+"namespacescore_1_1note__values.html":[11,0,12,1]
 };

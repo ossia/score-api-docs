@@ -1,5 +1,7 @@
 var NAVTREEINDEX15 =
 {
+"class_mapping_1_1_colors.html":[12,0,36,3],
+"class_mapping_1_1_inspector_widget.html":[12,0,36,4],
 "class_mapping_1_1_layer_presenter.html":[12,0,36,5],
 "class_mapping_1_1_layer_view.html":[12,0,36,6],
 "class_mapping_1_1_mapping_inspector_factory.html":[12,0,36,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX15 =
 "class_patternist_1_1pattern__node.html#a0e6b0ac45955d684b05dc29d46c1a438":[12,0,45,15,32],
 "class_patternist_1_1pattern__node.html#a136c5ad245856a0254bb932ddce9ef47":[12,0,45,15,17],
 "class_patternist_1_1pattern__node.html#a180232a2ef4dbf9c2510a4bfcc0f3c4b":[12,0,45,15,22],
-"class_patternist_1_1pattern__node.html#a34269f2c235917a81b7f9e8d51076877":[12,0,45,15,8],
-"class_patternist_1_1pattern__node.html#a46eb90d7b3380d415af0fc44b574a258":[12,0,45,15,23],
-"class_patternist_1_1pattern__node.html#a4a33ff7ad06b52bbfc8d6217c4feb6d4":[12,0,45,15,19]
+"class_patternist_1_1pattern__node.html#a34269f2c235917a81b7f9e8d51076877":[12,0,45,15,8]
 };

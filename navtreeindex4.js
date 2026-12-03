@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"_long_input_control_8hpp_source.html":[13,0,0,2,17,1,42],
 "_looper_node_8hpp_source.html":[13,0,0,2,16,0,0,2],
 "_looper_view_8hpp_source.html":[13,0,0,2,16,0,0,3],
 "_loudness_8hpp_source.html":[13,0,0,2,37,0,3],
@@ -18,7 +19,7 @@ var NAVTREEINDEX4 =
 "_m_i_d_i_specific_settings_8hpp_source.html":[13,0,0,2,29,0,12,5],
 "_m_i_d_i_sync_8hpp_source.html":[13,0,0,2,8,2,10],
 "_m_i_d_i_utils_8hpp_source.html":[13,0,0,2,29,0,27],
-"_m_m_e_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,16],
+"_m_m_e_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,17],
 "_m_q_t_t_device_8hpp_source.html":[13,0,0,2,29,0,15,0],
 "_m_q_t_t_protocol_factory_8hpp_source.html":[13,0,0,2,29,0,15,1],
 "_m_q_t_t_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,15,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "_packed_bitfield_y_u_v_8hpp.html":[13,0,0,2,17,1,4,0,28],
 "_packed_bitfield_y_u_v_8hpp_source.html":[13,0,0,2,17,1,4,0,28],
 "_packed_r_g_b_8hpp_source.html":[13,0,0,2,17,1,4,1,10],
-"_paint_8hpp_source.html":[13,0,0,2,37,0,0,8],
-"_painter_8hpp_source.html":[13,0,0,2,8,3,21]
+"_paint_8hpp_source.html":[13,0,0,2,37,0,0,8]
 };

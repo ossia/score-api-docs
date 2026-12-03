@@ -1,5 +1,7 @@
 var NAVTREEINDEX47 =
 {
+"structao_1_1_regex_1_1capture__port.html":[12,0,1,1,0],
+"structao_1_1_regex_1_1worker.html":[12,0,1,1,3],
 "structao_1_1_switch.html":[12,0,1,2],
 "structao_1_1_switch_1_1_literal.html":[12,0,1,2,1],
 "structao_1_1_switch_1_1case__port.html":[12,0,1,2,0],
@@ -245,9 +247,7 @@ var NAVTREEINDEX47 =
 "structmtk_1_1midi__clock_1_1timeline__clock.html#adffb13868f2b5c5330e22525ca41d386":[12,0,40,0,4,0],
 "structmtk_1_1midi__clock_1_1timeline__clock.html#ae1a7ec65b15d161ee63dc3d5473f873b":[12,0,40,0,4,1],
 "structmtk_1_1sleep__accurate.html":[12,0,40,2],
-"structoscr_1_1_controller_int_spin_box.html":[12,0,43,4],
 "structoscr_1_1_controller_int_spin_box.html":[11,0,8,4],
-"structoscr_1_1_controller_line_edit.html":[12,0,43,5],
-"structoscr_1_1_controller_line_edit.html":[11,0,8,5],
-"structoscr_1_1_custom_control_factory.html":[12,0,43,7]
+"structoscr_1_1_controller_int_spin_box.html":[12,0,43,4],
+"structoscr_1_1_controller_line_edit.html":[12,0,43,5]
 };
