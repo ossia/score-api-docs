@@ -1,5 +1,8 @@
 var NAVTREEINDEX7 =
 {
+"_spammer_8hpp_source.html":[13,0,0,2,8,2,15],
+"_spectral_difference_8hpp_source.html":[13,0,0,2,5,0,13],
+"_spectral_difference___h_w_r_8hpp_source.html":[13,0,0,2,5,0,14],
 "_spectrum_8hpp_source.html":[13,0,0,2,37,0,7],
 "_spectrum_analysis_8hpp_source.html":[13,0,0,2,37,0,0,10],
 "_speed_slider_8hpp_source.html":[13,0,0,2,32,4,6,3,4],
@@ -43,7 +46,7 @@ var NAVTREEINDEX7 =
 "_string_factory_key_serialization_8hpp_source.html":[13,0,0,1,1,8,16],
 "_string_hash_8hpp_source.html":[13,0,0,1,1,12,2,10],
 "_string_list_control_8hpp_source.html":[13,0,0,2,35,0,69],
-"_string_list_editor_8hpp_source.html":[13,0,0,2,3,4,3,24],
+"_string_list_editor_8hpp_source.html":[13,0,0,2,3,4,3,25],
 "_string_value_widget_8hpp_source.html":[13,0,0,2,4,0,0,0,3],
 "_structure_synth_8hpp_source.html":[13,0,0,2,35,0,70],
 "_style_sheets_8hpp_source.html":[13,0,0,1,1,13,31],
@@ -109,9 +112,9 @@ var NAVTREEINDEX7 =
 "_time_mode_8hpp_source.html":[13,0,0,1,1,13,33],
 "_time_ruler_8hpp_source.html":[13,0,0,2,32,4,3,10,0],
 "_time_ruler_graphics_view_8hpp_source.html":[13,0,0,2,32,4,3,10,1],
-"_time_signature_8hpp_source.html":[13,0,0,2,3,4,3,25],
+"_time_signature_8hpp_source.html":[13,0,0,2,3,4,3,26],
 "_time_signature_item_8hpp_source.html":[13,0,0,2,32,4,3,5,0,5],
-"_time_signature_map_8hpp_source.html":[13,0,0,2,32,4,3,5,17],
+"_time_signature_map_8hpp_source.html":[13,0,0,2,32,4,3,5,19],
 "_time_spin_box_8hpp_source.html":[13,0,0,1,1,13,34],
 "_time_sync_component_8hpp_source.html":[13,0,0,2,32,3,5],
 "_time_sync_execution_8hpp_source.html":[13,0,0,2,32,4,3,11,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX7 =
 "_video_pixel_format_8hpp.html#a21034b1612600049886fbf82a0034f79acaf3a042a037c064b7513ed640c22f77":[13,0,0,2,24,2,17,2,3],
 "_video_pixel_format_8hpp.html#a21034b1612600049886fbf82a0034f79ad4ff4823ac2f6adeccc0e9df435e2e20":[13,0,0,2,24,2,17,2,4],
 "_video_pixel_format_8hpp.html#a63b9fa869177a117dd49910482f63017":[13,0,0,2,24,2,17,4],
-"_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccb":[13,0,0,2,24,2,17,3],
-"_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccba0060a18324139b37070b7d29f9705c1a":[13,0,0,2,24,2,17,3,73],
-"_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccba00d106c79fb05c660add8b1a97ecbcae":[13,0,0,2,24,2,17,3,68],
-"_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccba025b8004a4fef94c4c849604d8022fd5":[13,0,0,2,24,2,17,3,39]
+"_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccb":[13,0,0,2,24,2,17,3]
 };

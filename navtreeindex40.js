@@ -1,5 +1,15 @@
 var NAVTREEINDEX40 =
 {
+"struct_nodes_1_1_looper_1_1audio__layers.html#ab9a3a6412bf042ffb011f37505926f64":[12,0,42,15,4,33],
+"struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce":[12,0,42,15,4,32],
+"struct_nodes_1_1_looper_1_1audio__layers.html#ae48a1c914a0d45aa240f0f8bad72d3f7":[12,0,42,15,4,11],
+"struct_nodes_1_1_looper_1_1audio__layers.html#ae6dc44a83d89bf3141fb6faa1ea54e4c":[12,0,42,15,4,13],
+"struct_nodes_1_1_looper_1_1audio__layers.html#ae8b5980e7344d308816415405a3b10c0":[12,0,42,15,4,16],
+"struct_nodes_1_1_looper_1_1audio__layers.html#ae99b2f629e0bb16e373758560aebe022":[12,0,42,15,4,5],
+"struct_nodes_1_1_looper_1_1audio__layers.html#af12607273c7fe0be4f58e36be8a755d9":[12,0,42,15,4,30],
+"struct_nodes_1_1_looper_1_1audio__layers.html#af5fca522b721cf775acb6e5d2fbccede":[12,0,42,15,4,7],
+"struct_nodes_1_1_looper_1_1audio__layers.html#affa008a65b7b105b475016fbefba46e8":[12,0,42,15,4,24],
+"struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html":[12,0,42,15,4,0],
 "struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html#a0d0a678881e8df930971e29edcdfe3b5":[12,0,42,15,4,0,1],
 "struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html#ab139fd419a83b21e405dcfa856bac0ed":[12,0,42,15,4,0,0],
 "struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html#ab43336d27254f1dd8bd696fc848e90c0":[12,0,42,15,4,0,2],
@@ -239,15 +249,5 @@ var NAVTREEINDEX40 =
 "struct_nodes_1_1_looper_1_1solo__memory.html#a45d0a92847363dde04f14bb5be3ee82f":[12,0,42,15,49,2],
 "struct_nodes_1_1_looper_1_1solo__memory.html#a5df7a5968637ee227e79aff1992d5f75":[12,0,42,15,49,1],
 "struct_nodes_1_1_looper_1_1speed__selector.html":[12,0,42,15,50],
-"struct_nodes_1_1_looper_1_1speed__selector_1_1range.html":[12,0,42,15,50,0],
-"struct_nodes_1_1_looper_1_1speed__tab.html":[12,0,42,15,51],
-"struct_nodes_1_1_looper_1_1start__from__selector.html":[12,0,42,15,52],
-"struct_nodes_1_1_looper_1_1start__from__selector_1_1range.html":[12,0,42,15,52,0],
-"struct_nodes_1_1_looper_1_1stop__at__selector.html":[12,0,42,15,53],
-"struct_nodes_1_1_looper_1_1stop__at__selector_1_1range.html":[12,0,42,15,53,0],
-"struct_nodes_1_1_looper_1_1stop__button.html":[12,0,42,15,54],
-"struct_nodes_1_1_looper_1_1stop__layer__button.html":[12,0,42,15,55],
-"struct_nodes_1_1_looper_1_1stop__take__notice.html":[12,0,42,15,56],
-"struct_nodes_1_1_looper_1_1stop__take__notice.html#a03b3d77feaf226e5adc01f617fbed6fc":[12,0,42,15,56,2],
-"struct_nodes_1_1_looper_1_1stop__take__notice.html#a0a6e75fbe6e5c94bcb8147fa644607ee":[12,0,42,15,56,0]
+"struct_nodes_1_1_looper_1_1speed__selector_1_1range.html":[12,0,42,15,50,0]
 };

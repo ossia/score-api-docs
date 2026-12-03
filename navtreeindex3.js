@@ -201,6 +201,7 @@ var NAVTREEINDEX3 =
 "_layer_helpers_8hpp_source.html":[13,0,0,2,37,0,0,5],
 "_layer_presenter_8hpp_source.html":[13,0,0,2,3,4,31],
 "_layer_view_8hpp_source.html":[13,0,0,2,3,4,32],
+"_layered_layout_8hpp_source.html":[13,0,0,2,32,4,3,5,14],
 "_layout_selection_8hpp_source.html":[13,0,0,1,1,5,0,6],
 "_learn_rollback_8hpp_source.html":[13,0,0,2,13,0,3,12],
 "_left_brace_8hpp_source.html":[13,0,0,2,32,4,3,5,2,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "_local_tree_component_8hpp_source.html":[13,0,0,2,2,0,3],
 "_local_tree_document_plugin_8hpp_source.html":[13,0,0,2,14,2,1],
 "_logger_8hpp_source.html":[13,0,0,2,8,0,2],
-"_long_input_control_8hpp_source.html":[13,0,0,2,17,1,42],
-"_looper_node_8hpp_source.html":[13,0,0,2,16,0,0,2]
+"_long_input_control_8hpp_source.html":[13,0,0,2,17,1,42]
 };

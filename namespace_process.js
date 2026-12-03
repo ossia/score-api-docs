@@ -1,5 +1,6 @@
 var namespace_process =
 [
+    [ "NodeItemGeometry", "namespace_process_1_1_node_item_geometry.html", null ],
     [ "AddressAccessorEditWidget", "class_process_1_1_address_accessor_edit_widget.html", null ],
     [ "AddressAccessorLineEdit", "class_process_1_1_address_accessor_line_edit.html", null ],
     [ "AddressLineEdit", "class_process_1_1_address_line_edit.html", null ],

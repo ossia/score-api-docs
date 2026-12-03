@@ -509,7 +509,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span> </div>
 <div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>  <a class="code hl_struct" href="struct_nodes_1_1_audio_looper_1_1_node.html">Node</a>()</div>
 <div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>  {</div>
-<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5deacf59e02b4bd20a352a7247550750">allocate</a>(2, 8, 60 * 48000);</div>
+<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>    layers.allocate(2, 8, 60 * 48000);</div>
 <div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span>    export_audio = <a class="code hl_function" href="struct_nodes_1_1_looper_1_1export__buffer.html#a0d1b80c791101d686c5068c51cb86c62">Looper::export_buffer::make</a>(layers.channels, layers.capacity);</div>
 <div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>    <a class="code hl_variable" href="struct_nodes_1_1_audio_looper_1_1_node.html#a8c7020b4c2991483503515380908a2e2">stop_take</a> = std::make_shared&lt;Looper::audio_stop_take&gt;();</div>
 <div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>  }</div>
@@ -520,7 +520,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> rate = s.rate &gt; 0 ? s.rate : 48000.;</div>
 <div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>    <span class="keywordflow">if</span>(std::exchange(m_prepared_rate, rate) == rate)</div>
 <div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5deacf59e02b4bd20a352a7247550750">allocate</a>(</div>
+<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>    layers.allocate(</div>
 <div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>        inputs.channels.value, inputs.max_layers.value,</div>
 <div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>        int64_t(inputs.max_seconds.value * rate));</div>
 <div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>    <span class="keywordflow">if</span>(!m_writing</div>
@@ -528,7 +528,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>           || export_audio-&gt;capacity != layers.capacity))</div>
 <div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>      export_audio = <a class="code hl_function" href="struct_nodes_1_1_looper_1_1export__buffer.html#a0d1b80c791101d686c5068c51cb86c62">Looper::export_buffer::make</a>(layers.channels, layers.capacity);</div>
 <div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>    <a class="code hl_function" href="struct_nodes_1_1_audio_looper_1_1_node.html#a1ff091c625ab14d4e21e1da99b25b9d2">allocate_ring</a>(layers.channels, int64_t(inputs.keep.value * rate));</div>
-<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>    m_switches.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1switches.html#a010037e6315fab7ce7c40bc382180c4b">seen_passes</a> = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>;</div>
+<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>    m_switches.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1switches.html#a010037e6315fab7ce7c40bc382180c4b">seen_passes</a> = layers.count;</div>
 <div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>    <a class="code hl_function" href="struct_nodes_1_1_audio_looper_1_1_node.html#aab8913a442fb0ac74b6e202aadc5fac6">prepare_stretch</a>(rate, s.frames);</div>
 <div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>    <span class="keywordflow">if</span>(!writer &amp;&amp; ossia_document_context)</div>
 <div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>    {</div>
@@ -614,11 +614,11 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00509" name="l00509"></a><span class="lineno">  509</span>  {</div>
 <div class="line"><a id="l00510" name="l00510"></a><span class="lineno">  510</span>    <span class="comment">// What was recorded past the grid point stays in the buffer, after the</span></div>
 <div class="line"><a id="l00511" name="l00511"></a><span class="lineno">  511</span>    <span class="comment">// loop&#39;s end, for an overdub that starts there.</span></div>
-<div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>    <span class="keyword">const</span> int64_t end = std::max&lt;int64_t&gt;(0, layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> - frames);</div>
-<div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>    m_carried_span += layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> - end;</div>
-<div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> = end;</div>
+<div class="line"><a id="l00512" name="l00512"></a><span class="lineno">  512</span>    <span class="keyword">const</span> int64_t end = std::max&lt;int64_t&gt;(0, layers.length - frames);</div>
+<div class="line"><a id="l00513" name="l00513"></a><span class="lineno">  513</span>    m_carried_span += layers.length - end;</div>
+<div class="line"><a id="l00514" name="l00514"></a><span class="lineno">  514</span>    layers.length = end;</div>
 <div class="line"><a id="l00515" name="l00515"></a><span class="lineno">  515</span>    <span class="keywordflow">if</span>(<span class="keyword">auto</span>* l = layers.top())</div>
-<div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span>      l-&gt;written = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00516" name="l00516"></a><span class="lineno">  516</span>      l-&gt;written = layers.length;</div>
 <div class="line"><a id="l00517" name="l00517"></a><span class="lineno">  517</span>  }</div>
 <div class="line"><a id="l00518" name="l00518"></a><span class="lineno">  518</span> </div>
 <div class="line"><a id="l00519" name="l00519"></a><span class="lineno">  519</span>  <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> tick&amp; tk)</div>
@@ -732,7 +732,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span>  <span class="comment">// Public for the tests: the audio of one pass.</span></div>
 <div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span>  <span class="keyword">const</span> <span class="keywordtype">float</span>* layer_data(<span class="keywordtype">int</span> layer, <span class="keywordtype">int</span> chan) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span>  {</div>
-<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>    <span class="keywordflow">return</span> layers.data(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[layer].slot, chan);</div>
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span>    <span class="keywordflow">return</span> layers.data(layers.layers[layer].slot, chan);</div>
 <div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span>  }</div>
 <div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span> </div>
 <div class="line"><a id="l00632" name="l00632"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_audio_looper_1_1_node.html#a089977beacfb97ada4564848dca62c09">  632</a></span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> int64_t <a class="code hl_variable" href="struct_nodes_1_1_audio_looper_1_1_node.html#a089977beacfb97ada4564848dca62c09">work_per_tick</a> = 262144;</div>
@@ -747,7 +747,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00641" name="l00641"></a><span class="lineno">  641</span>  <span class="keywordtype">void</span> layers_changing() noexcept { }</div>
 <div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span>  <span class="keywordtype">void</span> set_pass_stopped(<span class="keywordtype">int</span> pass, <span class="keywordtype">bool</span> stopped) <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00643" name="l00643"></a><span class="lineno">  643</span>  {</div>
-<div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0774d0b1a35113af789cb7c594adcd4b">set_playing</a>(pass, !stopped);</div>
+<div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span>    layers.set_playing(pass, !stopped);</div>
 <div class="line"><a id="l00645" name="l00645"></a><span class="lineno">  645</span>  }</div>
 <div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span>  <span class="keywordtype">bool</span> busy() const noexcept { <span class="keywordflow">return</span> m_loading; }</div>
 <div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span>  <span class="keywordtype">void</span> cleared() noexcept</div>
@@ -759,7 +759,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>  <span class="keywordtype">void</span> pass_dropped() noexcept { }</div>
 <div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>  <span class="keywordtype">void</span> begin_overdub(int64_t start, <span class="keywordtype">bool</span> oldest, <span class="keywordtype">int</span> replaced)</div>
 <div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span>  {</div>
-<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aad38b562cd00fb3290f52a4a8b6b17d3">begin_overdub</a>(start, oldest, replaced);</div>
+<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>    layers.begin_overdub(start, oldest, replaced);</div>
 <div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>    m_pass_closed = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>    m_head_from = -1;</div>
 <div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span>    m_lapped = <span class="keyword">false</span>;</div>
@@ -768,7 +768,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span>    m_peak_bin = -1;</div>
 <div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span>  }</div>
 <div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span>  <span class="keywordtype">bool</span> can_merge_newest() const noexcept { <span class="keywordflow">return</span> !layers.merging.active; }</div>
-<div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span>  <span class="keywordtype">void</span> merge_newest() noexcept { layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a31716500fff1582d1dbc7de43d602b36">start_merge</a>(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - 2, <span class="keyword">true</span>); }</div>
+<div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span>  <span class="keywordtype">void</span> merge_newest() noexcept { layers.start_merge(layers.count - 2, <span class="keyword">true</span>); }</div>
 <div class="line"><a id="l00667" name="l00667"></a><span class="lineno">  667</span>  <span class="keywordtype">bool</span> pass_closing() noexcept { <span class="keywordflow">return</span> !std::exchange(m_pass_closed, <span class="keyword">true</span>); }</div>
 <div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span>  <span class="keywordtype">void</span> pass_closed()</div>
 <div class="line"><a id="l00672" name="l00672"></a><span class="lineno">  672</span>  {</div>
@@ -778,20 +778,20 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>      <span class="keywordflow">if</span>(m_pass_in_place)</div>
 <div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>        fade_out_written();</div>
 <div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>        layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a6d26b2547223afb368ed2d01aba2bd1d">fade_out_top</a>();</div>
+<div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>        layers.fade_out_top();</div>
 <div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span>    }</div>
 <div class="line"><a id="l00681" name="l00681"></a><span class="lineno">  681</span>    <span class="keywordflow">if</span>(!m_pass_in_place)</div>
 <div class="line"><a id="l00682" name="l00682"></a><span class="lineno">  682</span>      shift_pass(top);</div>
 <div class="line"><a id="l00683" name="l00683"></a><span class="lineno">  683</span>    <span class="comment">// A pass that went round over its own start has its start under what it</span></div>
 <div class="line"><a id="l00684" name="l00684"></a><span class="lineno">  684</span>    <span class="comment">// wrote after.</span></div>
 <div class="line"><a id="l00685" name="l00685"></a><span class="lineno">  685</span>    <span class="keywordflow">if</span>(m_head_from &gt;= 0 &amp;&amp; !m_lapped)</div>
-<div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span>      layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#ae8b5980e7344d308816415405a3b10c0">open_seam</a>(top, <span class="keyword">false</span>, m_head_from);</div>
+<div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span>      layers.open_seam(top, <span class="keyword">false</span>, m_head_from);</div>
 <div class="line"><a id="l00687" name="l00687"></a><span class="lineno">  687</span>    <span class="keywordflow">if</span>(m_cutting)</div>
 <div class="line"><a id="l00688" name="l00688"></a><span class="lineno">  688</span>    {</div>
-<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>      layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#ae8b5980e7344d308816415405a3b10c0">open_seam</a>(top, <span class="keyword">true</span>, <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Looper::audio_seam_end::pending</a>);</div>
+<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>      layers.open_seam(top, <span class="keyword">true</span>, <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Looper::audio_seam_end::pending</a>);</div>
 <div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span>      m_tail_open = top.slot;</div>
 <div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>    }</div>
-<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a47291a5730f1864fcce454d3b1ed837f">update_seams</a>();</div>
+<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>    layers.update_seams();</div>
 <div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span>  }</div>
 <div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>  <span class="keywordtype">void</span> tick_started(<span class="keyword">const</span> tick&amp; tk)</div>
 <div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>  {</div>
@@ -806,7 +806,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>    keep_input(ossia_state.timings(tk).length);</div>
 <div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span>    <span class="comment">// About a quarter of a million samples of merging per tick, whatever the</span></div>
 <div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span>    <span class="comment">// number of channels.</span></div>
-<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#ae6dc44a83d89bf3141fb6faa1ea54e4c">merge_step</a>(std::max&lt;int64_t&gt;(1024, <a class="code hl_variable" href="struct_nodes_1_1_audio_looper_1_1_node.html#a089977beacfb97ada4564848dca62c09">work_per_tick</a> / std::max(1, layers.channels)));</div>
+<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>    layers.merge_step(std::max&lt;int64_t&gt;(1024, <a class="code hl_variable" href="struct_nodes_1_1_audio_looper_1_1_node.html#a089977beacfb97ada4564848dca62c09">work_per_tick</a> / std::max(1, layers.channels)));</div>
 <div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span>  }</div>
 <div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>  <span class="keywordtype">void</span> close_recording(int64_t bars);</div>
 <div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>  <span class="keywordtype">void</span> close_overdub()</div>
@@ -816,13 +816,13 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>  }</div>
 <div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>  <span class="keywordtype">bool</span> cut_after(int64_t end) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>  {</div>
-<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>    <span class="keywordflow">return</span> layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - 1].start &gt;= end;</div>
+<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>    <span class="keywordflow">return</span> layers.layers[layers.count - 1].start &gt;= end;</div>
 <div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span>  }</div>
 <div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>  <span class="keywordtype">void</span> cut_pass_dropped() noexcept { m_pass_closed = <span class="keyword">true</span>; }</div>
 <div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span>  <span class="keywordtype">void</span> trim_top_pass(int64_t end) <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span>  {</div>
 <div class="line"><a id="l00722" name="l00722"></a><span class="lineno">  722</span>    <span class="keyword">auto</span>&amp; top = *layers.top();</div>
-<div class="line"><a id="l00723" name="l00723"></a><span class="lineno">  723</span>    top.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layer.html#a12107413399c72c90a46645c82da748b">written</a> = std::clamp&lt;int64_t&gt;(end - top.start, 0, top.written);</div>
+<div class="line"><a id="l00723" name="l00723"></a><span class="lineno">  723</span>    top.written = std::clamp&lt;int64_t&gt;(end - top.start, 0, top.written);</div>
 <div class="line"><a id="l00724" name="l00724"></a><span class="lineno">  724</span>  }</div>
 <div class="line"><a id="l00725" name="l00725"></a><span class="lineno">  725</span>  <span class="keywordtype">void</span> head_moved(int64_t) <span class="keyword">noexcept</span> { }</div>
 <div class="line"><a id="l00728" name="l00728"></a><span class="lineno">  728</span>  <span class="keywordtype">double</span> rate_for(LoopMode m) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
@@ -851,7 +851,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>  {</div>
 <div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>    <span class="keywordflow">if</span>(m_ring_capacity &lt;= 0)</div>
 <div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>      <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">reserved_overwritten</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>    layers.reserved_overwritten = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>  }</div>
 <div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>  <span class="keywordtype">void</span> capture_layer_into(<span class="keyword">const</span> Looper::capture_window&amp; w);</div>
@@ -863,15 +863,15 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>  }</div>
 <div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>  <span class="keywordtype">bool</span> export_ready() const noexcept</div>
 <div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>  {</div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>    <span class="keywordflow">return</span> !m_flattening &amp;&amp; !export_audio-&gt;in_use &amp;&amp; export_audio-&gt;capacity &gt;= layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a></div>
+<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>    <span class="keywordflow">return</span> !m_flattening &amp;&amp; !export_audio-&gt;in_use &amp;&amp; export_audio-&gt;capacity &gt;= layers.length</div>
 <div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>           &amp;&amp; export_audio-&gt;channels &gt;= layers.channels;</div>
 <div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>  }</div>
 <div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>  <span class="keywordtype">void</span> start_export(<span class="keywordtype">int</span> passes, <span class="keywordtype">bool</span> open, <span class="keywordtype">bool</span> recording);</div>
 <div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>  <span class="keywordtype">void</span> continue_export();</div>
 <div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span>  <span class="keywordtype">void</span> export_item(<span class="keywordtype">int</span> item) { start_export_item(item); }</div>
 <div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>  <span class="keywordtype">bool</span> take_cancelled() noexcept { <span class="keywordflow">return</span> std::exchange(m_export_cancelled, <span class="keyword">false</span>); }</div>
-<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>  <span class="keywordtype">void</span> take_released() noexcept { layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5b2015cde90ec6cefe314016fa610be3">reserved</a> = 0; }</div>
-<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>  <span class="keywordtype">void</span> stop_take_written() noexcept { layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5ec63a52260e5f50a410b9a748a4837f">held</a> = 0; }</div>
+<div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span>  <span class="keywordtype">void</span> take_released() noexcept { layers.reserved = 0; }</div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>  <span class="keywordtype">void</span> stop_take_written() noexcept { layers.held = 0; }</div>
 <div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>  <span class="keyword">const</span> Looper::stop_take_notice&amp; stop_notice() const noexcept { <span class="keywordflow">return</span> <a class="code hl_variable" href="struct_nodes_1_1_audio_looper_1_1_node.html#a8c7020b4c2991483503515380908a2e2">stop_take</a>-&gt;notice; }</div>
 <div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> <span class="keyword">const</span> <span class="keywordtype">char</span>* take_extension = <span class="stringliteral">&quot;wav&quot;</span>;</div>
 <div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>  halp::clip_stretch take_stretch() const noexcept</div>
@@ -969,7 +969,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00918" name="l00918"></a><span class="lineno">  918</span>  <span class="keywordtype">float</span> tape(<span class="keywordtype">int</span> c, int64_t k, int64_t len) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00919" name="l00919"></a><span class="lineno">  919</span>  {</div>
 <div class="line"><a id="l00920" name="l00920"></a><span class="lineno">  920</span>    <span class="keyword">const</span> int64_t at = m_reverse ? len - 1 - k : k;</div>
-<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> v = layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5d92d5a18fa5ad2f0dab5b7dbc8e3920">mix</a>(c, at);</div>
+<div class="line"><a id="l00921" name="l00921"></a><span class="lineno">  921</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> v = layers.mix(c, at);</div>
 <div class="line"><a id="l00922" name="l00922"></a><span class="lineno">  922</span>    <span class="keywordflow">if</span>(!m_hide_fresh || m_fresh_k &lt; 0)</div>
 <div class="line"><a id="l00923" name="l00923"></a><span class="lineno">  923</span>      <span class="keywordflow">return</span> v;</div>
 <div class="line"><a id="l00924" name="l00924"></a><span class="lineno">  924</span>    <span class="keywordflow">if</span>(m_reverse)</div>
@@ -988,7 +988,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="foldopen" id="foldopen00939" data-start="{" data-end="}">
 <div class="line"><a id="l00939" name="l00939"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_audio_looper_1_1_node.html#a76d193c77d51168aaa3471b82a45240e">  939</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="struct_nodes_1_1_audio_looper_1_1_node.html#a76d193c77d51168aaa3471b82a45240e">fetch_audio</a>(int64_t start, int64_t frames, T** out) <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>  {</div>
-<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>    <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>    <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>    <span class="keywordflow">if</span>(len &gt; 0 &amp;&amp; (m_stretch_speed != 1. || m_stretch_reverse))</div>
 <div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>    {</div>
 <div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span>      <span class="comment">// Frame u of what the stretchers read is the tape at u * speed.</span></div>
@@ -1006,7 +1006,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>      int64_t k = len &gt; 0 ? start % len : 0;</div>
 <div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>      <span class="keywordflow">for</span>(int64_t j = 0; j &lt; frames; j++)</div>
 <div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>      {</div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>        out[c][j] = len &gt; 0 ? T(layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5d92d5a18fa5ad2f0dab5b7dbc8e3920">mix</a>(c, k)) : T(0);</div>
+<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>        out[c][j] = len &gt; 0 ? T(layers.mix(c, k)) : T(0);</div>
 <div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>        <span class="keywordflow">if</span>(++k &gt;= len)</div>
 <div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>        {</div>
 <div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>          k = 0;</div>
@@ -1080,18 +1080,18 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>{</div>
 <div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>  <span class="keyword">const</span> int64_t done = run_mode(start, length);</div>
 <div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>  m_clock += done;</div>
-<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce">now</a> = m_clock;</div>
+<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>  layers.now = m_clock;</div>
 <div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>  <span class="keywordflow">return</span> done;</div>
 <div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>}</div>
 <div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span> </div>
 <div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span><span class="keyword">inline</span> int64_t Node::run_mode(int64_t start, int64_t length)</div>
 <div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>{</div>
-<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce">now</a> = m_clock;</div>
+<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>  layers.now = m_clock;</div>
 <div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>  <span class="comment">// A pass cut on the last frame of an overdub that ended has nothing going</span></div>
 <div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>  <span class="comment">// on from it.</span></div>
 <div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>  <span class="keywordflow">if</span>(m_tail_open &gt;= 0 &amp;&amp; transport.actualMode != LoopMode::Overdub)</div>
 <div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>    end_open_tail();</div>
-<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a47291a5730f1864fcce454d3b1ed837f">update_seams</a>();</div>
+<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>  layers.update_seams();</div>
 <div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>  <span class="comment">// Stretching starts again from where the loop is, the next time it plays.</span></div>
 <div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>  <span class="keywordflow">if</span>(transport.actualMode != LoopMode::Play)</div>
 <div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>    m_stretch_ready = <span class="keyword">false</span>;</div>
@@ -1135,7 +1135,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::close_recording(int64_t bars)</div>
 <div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>{</div>
 <div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>  <span class="keyword">auto</span>* top = layers.top();</div>
-<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>  <span class="keywordflow">if</span>(!top || layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> &lt;= 0)</div>
+<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>  <span class="keywordflow">if</span>(!top || layers.length &lt;= 0)</div>
 <div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01096" name="l01096"></a><span class="lineno"> 1096</span> </div>
 <div class="line"><a id="l01097" name="l01097"></a><span class="lineno"> 1097</span>  <span class="comment">// Overdubbing from the frame the recording ends on carries on what was</span></div>
@@ -1144,24 +1144,24 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>  m_seamless = transport.actualMode == LoopMode::Overdub;</div>
 <div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>  fade_edges(top-&gt;slot, !m_seamless);</div>
 <div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span>  top-&gt;start = 0;</div>
-<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span>  top-&gt;written = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span>  top-&gt;written = layers.length;</div>
 <div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>  <span class="keywordflow">if</span>(<span class="keyword">const</span> int64_t latency = latency_frames(); latency &gt; 0)</div>
-<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a379ffb7b799a1de37d12f6e1a89e85df">shift_earlier</a>(*top, latency);</div>
+<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span>    layers.shift_earlier(*top, latency);</div>
 <div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>  m_tail_open = -1;</div>
 <div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span>  <span class="keywordflow">if</span>(m_seamless)</div>
 <div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span>  {</div>
-<div class="line"><a id="l01109" name="l01109"></a><span class="lineno"> 1109</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#ae8b5980e7344d308816415405a3b10c0">open_seam</a>(*top, <span class="keyword">true</span>, <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Looper::audio_seam_end::pending</a>);</div>
+<div class="line"><a id="l01109" name="l01109"></a><span class="lineno"> 1109</span>    layers.open_seam(*top, <span class="keyword">true</span>, <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Looper::audio_seam_end::pending</a>);</div>
 <div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span>    m_tail_open = top-&gt;slot;</div>
 <div class="line"><a id="l01111" name="l01111"></a><span class="lineno"> 1111</span>  }</div>
 <div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span> </div>
-<div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span>  <span class="keywordflow">if</span>(bars &gt; layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>)</div>
+<div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span>  <span class="keywordflow">if</span>(bars &gt; layers.length)</div>
 <div class="line"><a id="l01114" name="l01114"></a><span class="lineno"> 1114</span>  {</div>
 <div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>    <span class="keyword">const</span> int64_t end = std::min(bars, layers.capacity);</div>
 <div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; layers.channels; c++)</div>
-<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>      std::fill(layers.data(top-&gt;slot, c) + layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>, layers.data(top-&gt;slot, c) + end, 0.f);</div>
-<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> = end;</div>
+<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>      std::fill(layers.data(top-&gt;slot, c) + layers.length, layers.data(top-&gt;slot, c) + end, 0.f);</div>
+<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>    layers.length = end;</div>
 <div class="line"><a id="l01119" name="l01119"></a><span class="lineno"> 1119</span>  }</div>
-<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>  top-&gt;written = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>  top-&gt;written = layers.length;</div>
 <div class="line"><a id="l01121" name="l01121"></a><span class="lineno"> 1121</span>}</div>
 <div class="line"><a id="l01122" name="l01122"></a><span class="lineno"> 1122</span> </div>
 <div class="line"><a id="l01123" name="l01123"></a><span class="lineno"> 1123</span><span class="keyword">inline</span> int64_t Node::latency_frames() const noexcept</div>
@@ -1178,7 +1178,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>  <span class="keywordflow">if</span>(latency &lt;= 0)</div>
 <div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>  <span class="keyword">const</span> int64_t positions = std::llround(<span class="keywordtype">double</span>(latency) * <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>);</div>
-<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a379ffb7b799a1de37d12f6e1a89e85df">shift_earlier</a>(l, positions);</div>
+<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>  layers.shift_earlier(l, positions);</div>
 <div class="line"><a id="l01140" name="l01140"></a><span class="lineno"> 1140</span>}</div>
 <div class="line"><a id="l01141" name="l01141"></a><span class="lineno"> 1141</span> </div>
 <div class="line"><a id="l01144" name="l01144"></a><span class="lineno"> 1144</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::cancel_export() noexcept</div>
@@ -1187,7 +1187,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01147" name="l01147"></a><span class="lineno"> 1147</span>  m_copy_left = 0;</div>
 <div class="line"><a id="l01148" name="l01148"></a><span class="lineno"> 1148</span>  <span class="keywordflow">if</span>(m_writing)</div>
 <div class="line"><a id="l01149" name="l01149"></a><span class="lineno"> 1149</span>    m_export_cancelled = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01150" name="l01150"></a><span class="lineno"> 1150</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5b2015cde90ec6cefe314016fa610be3">reserved</a> = 0;</div>
+<div class="line"><a id="l01150" name="l01150"></a><span class="lineno"> 1150</span>  layers.reserved = 0;</div>
 <div class="line"><a id="l01151" name="l01151"></a><span class="lineno"> 1151</span>}</div>
 <div class="line"><a id="l01152" name="l01152"></a><span class="lineno"> 1152</span> </div>
 <div class="line"><a id="l01155" name="l01155"></a><span class="lineno"> 1155</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> Node::continue_seam()</div>
@@ -1196,9 +1196,9 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>  <span class="keyword">auto</span>* top = layers.top();</div>
 <div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>  <span class="keywordflow">if</span>(from &lt; 0 || !top)</div>
 <div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> s = layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5cd216d4ebaeb318f49f2e7e93c0050e">resolve</a>(from);</div>
+<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> s = layers.resolve(from);</div>
 <div class="line"><a id="l01162" name="l01162"></a><span class="lineno"> 1162</span>  <span class="keywordtype">bool</span> met = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a71a215cf8c6eb5f1b2b798f5e150d254">for_each_kept</a>([&amp;](Looper::audio_layer&amp; l) {</div>
+<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>  layers.for_each_kept([&amp;](Looper::audio_layer&amp; l) {</div>
 <div class="line"><a id="l01164" name="l01164"></a><span class="lineno"> 1164</span>    <span class="keywordflow">if</span>(l.slot == s &amp;&amp; &amp;l != top &amp;&amp; l.tail.partner == <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Looper::audio_seam_end::pending</a>)</div>
 <div class="line"><a id="l01165" name="l01165"></a><span class="lineno"> 1165</span>    {</div>
 <div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>      l.tail.partner = top-&gt;slot;</div>
@@ -1231,7 +1231,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01194" name="l01194"></a><span class="lineno"> 1194</span> </div>
 <div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span><span class="keyword">inline</span> <span class="keywordtype">float</span> Node::crossing_cut(<span class="keywordtype">int</span> c, int64_t at, int64_t len) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span>{</div>
-<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>  <span class="keywordflow">if</span>(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> == 0)</div>
+<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>  <span class="keywordflow">if</span>(layers.count == 0)</div>
 <div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>    <span class="keywordflow">return</span> 0.f;</div>
 <div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>  int64_t behind = (m_fresh_k - at) % len;</div>
 <div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>  <span class="keywordflow">if</span>(behind &lt; 0)</div>
@@ -1239,13 +1239,13 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>  <span class="keywordflow">if</span>(behind &lt; m_fresh_n)</div>
 <div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span>  {</div>
 <div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> j = int((m_last_i - 1 - behind + 2 * last_frames) % last_frames);</div>
-<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> slot = layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5cd216d4ebaeb318f49f2e7e93c0050e">resolve</a>(m_last_slot[j]);</div>
-<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - 1; i &gt;= 0; i--)</div>
+<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> slot = layers.resolve(m_last_slot[j]);</div>
+<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = layers.count - 1; i &gt;= 0; i--)</div>
 <div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>    {</div>
-<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; l = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[i];</div>
+<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; l = layers.layers[i];</div>
 <div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>      <span class="keywordflow">if</span>(l.slot == slot)</div>
 <div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>        <span class="keywordflow">return</span> l.muted ? 0.f</div>
-<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>                       : layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aa5a509be09af71631634933877bbe47d">heard_gain</a>(l) * m_last_v[c * last_frames + j]</div>
+<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>                       : layers.heard_gain(l) * m_last_v[c * last_frames + j]</div>
 <div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span>                             * (1.f - float(behind) / float(last_frames));</div>
 <div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>    }</div>
 <div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span>    <span class="keywordflow">return</span> 0.f;</div>
@@ -1253,10 +1253,10 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span>  <span class="keyword">const</span> int64_t ahead = len - behind;</div>
 <div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span>  <span class="keywordflow">if</span>(ahead &gt;= crossing_frames || m_pass_feedback &gt;= 1.f)</div>
 <div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>    <span class="keywordflow">return</span> 0.f;</div>
-<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>  <span class="keyword">const</span> <span class="keyword">auto</span>&amp; top = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - 1];</div>
+<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>  <span class="keyword">const</span> <span class="keyword">auto</span>&amp; top = layers.layers[layers.count - 1];</div>
 <div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>  <span class="keywordflow">if</span>(top.muted || !layers.valid(top, at))</div>
 <div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>    <span class="keywordflow">return</span> 0.f;</div>
-<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>  <span class="keywordflow">return</span> layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aa5a509be09af71631634933877bbe47d">heard_gain</a>(top) * layers.data(top.slot, c)[at % layers.period_of(top)]</div>
+<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>  <span class="keywordflow">return</span> layers.heard_gain(top) * layers.data(top.slot, c)[at % layers.period_of(top)]</div>
 <div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>         * (1.f - m_pass_feedback) * (1.f - <span class="keywordtype">float</span>(ahead) / float(crossing_frames));</div>
 <div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>}</div>
 <div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span> </div>
@@ -1266,12 +1266,12 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> from = std::exchange(m_tail_open, -1);</div>
 <div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>  <span class="keywordflow">if</span>(from &lt; 0)</div>
 <div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> s = layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5cd216d4ebaeb318f49f2e7e93c0050e">resolve</a>(from);</div>
-<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a71a215cf8c6eb5f1b2b798f5e150d254">for_each_kept</a>([&amp;](Looper::audio_layer&amp; l) {</div>
+<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> s = layers.resolve(from);</div>
+<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>  layers.for_each_kept([&amp;](Looper::audio_layer&amp; l) {</div>
 <div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>    <span class="keywordflow">if</span>(l.slot == s &amp;&amp; l.tail.partner == <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Looper::audio_seam_end::pending</a>)</div>
 <div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>      l.tail.partner = -1;</div>
 <div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>  });</div>
-<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a47291a5730f1864fcce454d3b1ed837f">update_seams</a>();</div>
+<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>  layers.update_seams();</div>
 <div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span>}</div>
 <div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span> </div>
 <div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::fade_edges(<span class="keywordtype">int</span> slot, <span class="keywordtype">bool</span> end)</div>
@@ -1279,7 +1279,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; layers.channels; c++)</div>
 <div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>  {</div>
 <div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>    <span class="keywordtype">float</span>* chan = layers.data(slot, c);</div>
-<div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>    <span class="keyword">const</span> int64_t samples = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>    <span class="keyword">const</span> int64_t samples = layers.length;</div>
 <div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span>    <span class="keywordflow">if</span>(int64_t min_n = std::min(samples, int64_t(Looper::audio_layers::fade_frames));</div>
 <div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>       min_n &gt; 0)</div>
 <div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>    {</div>
@@ -1324,9 +1324,9 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::capture_into(int64_t end, int64_t n)</div>
 <div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>{</div>
 <div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>  cancel_export();</div>
-<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aaac5723be937cac76b53fde6aea0b4dc">begin_recording</a>();</div>
+<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>  layers.begin_recording();</div>
 <div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>  m_tail_open = -1;</div>
-<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> slot = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[0].slot;</div>
+<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> slot = layers.layers[0].slot;</div>
 <div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; layers.channels; c++)</div>
 <div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span>  {</div>
 <div class="line"><a id="l01306" name="l01306"></a><span class="lineno"> 1306</span>    <span class="keywordtype">float</span>* dst = layers.data(slot, c);</div>
@@ -1343,20 +1343,20 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>      layers.note_peak(slot, i, v);</div>
 <div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>    }</div>
 <div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span>  }</div>
-<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> = n;</div>
-<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[0].written = n;</div>
+<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>  layers.length = n;</div>
+<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>  layers.layers[0].written = n;</div>
 <div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span>  fade_edges(slot);</div>
 <div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span>  m_full = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>}</div>
 <div class="line"><a id="l01325" name="l01325"></a><span class="lineno"> 1325</span> </div>
 <div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::capture_layer_into(<span class="keyword">const</span> Looper::capture_window&amp; w)</div>
 <div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>{</div>
-<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>  <span class="keywordflow">if</span>(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">reserved_overwritten</a>)</div>
+<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>  <span class="keywordflow">if</span>(layers.reserved_overwritten)</div>
 <div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>    cancel_export();</div>
 <div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>  <span class="keyword">auto</span>* top = layers.top();</div>
 <div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span>  <span class="keywordflow">if</span>(!top)</div>
 <div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>  <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>  <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l01339" name="l01339"></a><span class="lineno"> 1339</span>  <span class="keyword">const</span> int64_t positions = w.positions();</div>
 <div class="line"><a id="l01340" name="l01340"></a><span class="lineno"> 1340</span>  <span class="keyword">const</span> <span class="keyword">auto</span> y_last = int64_t(std::floor(w.y_end));</div>
 <div class="line"><a id="l01341" name="l01341"></a><span class="lineno"> 1341</span>  <span class="keyword">const</span> int64_t first = w.end - w.n;</div>
@@ -1388,7 +1388,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01367" name="l01367"></a><span class="lineno"> 1367</span>  top-&gt;start = w.start();</div>
 <div class="line"><a id="l01368" name="l01368"></a><span class="lineno"> 1368</span>  top-&gt;written = positions;</div>
 <div class="line"><a id="l01369" name="l01369"></a><span class="lineno"> 1369</span>  <span class="keywordflow">if</span>(y_last - positions &lt; 0)</div>
-<div class="line"><a id="l01370" name="l01370"></a><span class="lineno"> 1370</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0c8134d858d870bab74cccbe2038cf43">decay</a>(std::clamp(inputs.feedback.value, 0.f, 1.f));</div>
+<div class="line"><a id="l01370" name="l01370"></a><span class="lineno"> 1370</span>    layers.decay(std::clamp(inputs.feedback.value, 0.f, 1.f));</div>
 <div class="line"><a id="l01371" name="l01371"></a><span class="lineno"> 1371</span>}</div>
 <div class="line"><a id="l01372" name="l01372"></a><span class="lineno"> 1372</span> </div>
 <div class="line"><a id="l01376" name="l01376"></a><span class="lineno"> 1376</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::load_file()</div>
@@ -1408,11 +1408,11 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01390" name="l01390"></a><span class="lineno"> 1390</span>    <span class="keywordflow">if</span>(m_file_target &lt;= 0)</div>
 <div class="line"><a id="l01391" name="l01391"></a><span class="lineno"> 1391</span>      <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01392" name="l01392"></a><span class="lineno"> 1392</span>    cancel_export();</div>
-<div class="line"><a id="l01393" name="l01393"></a><span class="lineno"> 1393</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aaac5723be937cac76b53fde6aea0b4dc">begin_recording</a>();</div>
+<div class="line"><a id="l01393" name="l01393"></a><span class="lineno"> 1393</span>    layers.begin_recording();</div>
 <div class="line"><a id="l01394" name="l01394"></a><span class="lineno"> 1394</span>    m_tail_open = -1;</div>
 <div class="line"><a id="l01395" name="l01395"></a><span class="lineno"> 1395</span>    m_switches.soloed.forget();</div>
 <div class="line"><a id="l01396" name="l01396"></a><span class="lineno"> 1396</span>    <span class="comment">// Nothing is heard until the whole file is in.</span></div>
-<div class="line"><a id="l01397" name="l01397"></a><span class="lineno"> 1397</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> = 0;</div>
+<div class="line"><a id="l01397" name="l01397"></a><span class="lineno"> 1397</span>    layers.count = 0;</div>
 <div class="line"><a id="l01398" name="l01398"></a><span class="lineno"> 1398</span>    m_file_pos = 0;</div>
 <div class="line"><a id="l01399" name="l01399"></a><span class="lineno"> 1399</span>    m_loading = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l01400" name="l01400"></a><span class="lineno"> 1400</span>    m_full = <span class="keyword">false</span>;</div>
@@ -1422,7 +1422,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01404" name="l01404"></a><span class="lineno"> 1404</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01405" name="l01405"></a><span class="lineno"> 1405</span> </div>
 <div class="line"><a id="l01406" name="l01406"></a><span class="lineno"> 1406</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> step = f.rate &gt; 0 ? double(f.rate) / m_rate : 1.;</div>
-<div class="line"><a id="l01407" name="l01407"></a><span class="lineno"> 1407</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> slot = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[0].slot;</div>
+<div class="line"><a id="l01407" name="l01407"></a><span class="lineno"> 1407</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> slot = layers.layers[0].slot;</div>
 <div class="line"><a id="l01408" name="l01408"></a><span class="lineno"> 1408</span>  <span class="keyword">const</span> int64_t end = std::min(m_file_target, m_file_pos + 65536);</div>
 <div class="line"><a id="l01409" name="l01409"></a><span class="lineno"> 1409</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; layers.channels; c++)</div>
 <div class="line"><a id="l01410" name="l01410"></a><span class="lineno"> 1410</span>  {</div>
@@ -1446,10 +1446,10 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span> </div>
 <div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span>  m_loading = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l01430" name="l01430"></a><span class="lineno"> 1430</span>  <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a> = m_tempo;</div>
-<div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> = m_file_target;</div>
-<div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[0].written = m_file_target;</div>
-<div class="line"><a id="l01433" name="l01433"></a><span class="lineno"> 1433</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> = 1;</div>
-<div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a1dfb1f1a733d7f720d25ae9bcddeba42">total</a> = 1;</div>
+<div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>  layers.length = m_file_target;</div>
+<div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>  layers.layers[0].written = m_file_target;</div>
+<div class="line"><a id="l01433" name="l01433"></a><span class="lineno"> 1433</span>  layers.count = 1;</div>
+<div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span>  layers.total = 1;</div>
 <div class="line"><a id="l01435" name="l01435"></a><span class="lineno"> 1435</span>  fade_edges(slot);</div>
 <div class="line"><a id="l01436" name="l01436"></a><span class="lineno"> 1436</span>  transport.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1transport.html#ada2682ef35537c48afbfbb237b1d58bf">play_captured</a>(0);</div>
 <div class="line"><a id="l01437" name="l01437"></a><span class="lineno"> 1437</span>  <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aad36d8555cc4b4f60b50f540e22d4b1f">m_origin</a> = m_tick_start;</div>
@@ -1473,7 +1473,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01457" name="l01457"></a><span class="lineno"> 1457</span> </div>
 <div class="line"><a id="l01458" name="l01458"></a><span class="lineno"> 1458</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::play_stretched_span(int64_t first_pos, int64_t samples)</div>
 <div class="line"><a id="l01459" name="l01459"></a><span class="lineno"> 1459</span>{</div>
-<div class="line"><a id="l01460" name="l01460"></a><span class="lineno"> 1460</span>  <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01460" name="l01460"></a><span class="lineno"> 1460</span>  <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l01461" name="l01461"></a><span class="lineno"> 1461</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> chans = layers.channels;</div>
 <div class="line"><a id="l01462" name="l01462"></a><span class="lineno"> 1462</span>  <span class="keywordflow">if</span>(!m_stretch_ready || transport.playbackPos % len != m_expected_pos</div>
 <div class="line"><a id="l01463" name="l01463"></a><span class="lineno"> 1463</span>     || m_stretch_speed != <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a> || m_stretch_reverse != m_reverse)</div>
@@ -1589,7 +1589,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01579" name="l01579"></a><span class="lineno"> 1579</span>  <span class="keyword">const</span> int64_t last = first_pos + samples;</div>
 <div class="line"><a id="l01580" name="l01580"></a><span class="lineno"> 1580</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> out_chans = p2.channels;</div>
 <div class="line"><a id="l01581" name="l01581"></a><span class="lineno"> 1581</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> loop_chans = std::min(layers.channels, out_chans);</div>
-<div class="line"><a id="l01582" name="l01582"></a><span class="lineno"> 1582</span>  <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01582" name="l01582"></a><span class="lineno"> 1582</span>  <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l01583" name="l01583"></a><span class="lineno"> 1583</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> s = <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>;</div>
 <div class="line"><a id="l01584" name="l01584"></a><span class="lineno"> 1584</span>  <span class="keywordtype">double</span> y = head_y(len);</div>
 <div class="line"><a id="l01585" name="l01585"></a><span class="lineno"> 1585</span>  <span class="comment">// Faster than x1, whole positions are gone over.</span></div>
@@ -1598,7 +1598,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01588" name="l01588"></a><span class="lineno"> 1588</span> </div>
 <div class="line"><a id="l01589" name="l01589"></a><span class="lineno"> 1589</span>  <span class="keywordflow">for</span>(int64_t j = first_pos; j &lt; last; j++)</div>
 <div class="line"><a id="l01590" name="l01590"></a><span class="lineno"> 1590</span>  {</div>
-<div class="line"><a id="l01591" name="l01591"></a><span class="lineno"> 1591</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce">now</a> = m_clock + (j - first_pos);</div>
+<div class="line"><a id="l01591" name="l01591"></a><span class="lineno"> 1591</span>    layers.now = m_clock + (j - first_pos);</div>
 <div class="line"><a id="l01592" name="l01592"></a><span class="lineno"> 1592</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop_chans; i++)</div>
 <div class="line"><a id="l01593" name="l01593"></a><span class="lineno"> 1593</span>      p2.samples[i][j] = read_span(i, y, s, len);</div>
 <div class="line"><a id="l01594" name="l01594"></a><span class="lineno"> 1594</span>    y += s;</div>
@@ -1618,7 +1618,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01608" name="l01608"></a><span class="lineno"> 1608</span>  <span class="keyword">const</span> int64_t last = first_pos + samples;</div>
 <div class="line"><a id="l01609" name="l01609"></a><span class="lineno"> 1609</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> out_chans = p2.channels;</div>
 <div class="line"><a id="l01610" name="l01610"></a><span class="lineno"> 1610</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> loop_chans = std::min(layers.channels, out_chans);</div>
-<div class="line"><a id="l01611" name="l01611"></a><span class="lineno"> 1611</span>  <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01611" name="l01611"></a><span class="lineno"> 1611</span>  <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l01612" name="l01612"></a><span class="lineno"> 1612</span>  <span class="keyword">const</span> int64_t start = transport.playbackPos % len;</div>
 <div class="line"><a id="l01613" name="l01613"></a><span class="lineno"> 1613</span> </div>
 <div class="line"><a id="l01614" name="l01614"></a><span class="lineno"> 1614</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop_chans; i++)</div>
@@ -1629,8 +1629,8 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01619" name="l01619"></a><span class="lineno"> 1619</span>    int64_t k = start;</div>
 <div class="line"><a id="l01620" name="l01620"></a><span class="lineno"> 1620</span>    <span class="keywordflow">for</span>(int64_t j = first_pos; j &lt; last; j++)</div>
 <div class="line"><a id="l01621" name="l01621"></a><span class="lineno"> 1621</span>    {</div>
-<div class="line"><a id="l01622" name="l01622"></a><span class="lineno"> 1622</span>      layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce">now</a> = m_clock + (j - first_pos);</div>
-<div class="line"><a id="l01623" name="l01623"></a><span class="lineno"> 1623</span>      out[j] = layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5d92d5a18fa5ad2f0dab5b7dbc8e3920">mix</a>(i, k);</div>
+<div class="line"><a id="l01622" name="l01622"></a><span class="lineno"> 1622</span>      layers.now = m_clock + (j - first_pos);</div>
+<div class="line"><a id="l01623" name="l01623"></a><span class="lineno"> 1623</span>      out[j] = layers.mix(i, k);</div>
 <div class="line"><a id="l01624" name="l01624"></a><span class="lineno"> 1624</span>      <span class="keywordflow">if</span>(++k == len)</div>
 <div class="line"><a id="l01625" name="l01625"></a><span class="lineno"> 1625</span>        k = 0;</div>
 <div class="line"><a id="l01626" name="l01626"></a><span class="lineno"> 1626</span>    }</div>
@@ -1704,7 +1704,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01696" name="l01696"></a><span class="lineno"> 1696</span>    <span class="comment">// A new recording: the passes go, and an export of them that was still</span></div>
 <div class="line"><a id="l01697" name="l01697"></a><span class="lineno"> 1697</span>    <span class="comment">// being flattened would read the new one.</span></div>
 <div class="line"><a id="l01698" name="l01698"></a><span class="lineno"> 1698</span>    cancel_export();</div>
-<div class="line"><a id="l01699" name="l01699"></a><span class="lineno"> 1699</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aaac5723be937cac76b53fde6aea0b4dc">begin_recording</a>();</div>
+<div class="line"><a id="l01699" name="l01699"></a><span class="lineno"> 1699</span>    layers.begin_recording();</div>
 <div class="line"><a id="l01700" name="l01700"></a><span class="lineno"> 1700</span>    m_tail_open = -1;</div>
 <div class="line"><a id="l01701" name="l01701"></a><span class="lineno"> 1701</span>    m_switches.soloed.forget();</div>
 <div class="line"><a id="l01702" name="l01702"></a><span class="lineno"> 1702</span>    m_seamless = <span class="keyword">false</span>;</div>
@@ -1715,8 +1715,8 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01707" name="l01707"></a><span class="lineno"> 1707</span>  }</div>
 <div class="line"><a id="l01708" name="l01708"></a><span class="lineno"> 1708</span>  transport.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1transport.html#a73e5954747638a0c22914d1736abce0f">taking</a>(LoopMode::Record);</div>
 <div class="line"><a id="l01709" name="l01709"></a><span class="lineno"> 1709</span> </div>
-<div class="line"><a id="l01710" name="l01710"></a><span class="lineno"> 1710</span>  <span class="keyword">auto</span>&amp; base = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[0];</div>
-<div class="line"><a id="l01711" name="l01711"></a><span class="lineno"> 1711</span>  <span class="keyword">const</span> int64_t pos = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01710" name="l01710"></a><span class="lineno"> 1710</span>  <span class="keyword">auto</span>&amp; base = layers.layers[0];</div>
+<div class="line"><a id="l01711" name="l01711"></a><span class="lineno"> 1711</span>  <span class="keyword">const</span> int64_t pos = layers.length;</div>
 <div class="line"><a id="l01712" name="l01712"></a><span class="lineno"> 1712</span>  <span class="keyword">const</span> int64_t room = std::max&lt;int64_t&gt;(0, layers.capacity - pos);</div>
 <div class="line"><a id="l01713" name="l01713"></a><span class="lineno"> 1713</span>  <span class="keyword">const</span> int64_t n = std::min(samples, room);</div>
 <div class="line"><a id="l01714" name="l01714"></a><span class="lineno"> 1714</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> chans = std::min(p1.channels, layers.channels);</div>
@@ -1739,9 +1739,9 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01731" name="l01731"></a><span class="lineno"> 1731</span>      std::fill_n(dst, n, 0.f);</div>
 <div class="line"><a id="l01732" name="l01732"></a><span class="lineno"> 1732</span>    }</div>
 <div class="line"><a id="l01733" name="l01733"></a><span class="lineno"> 1733</span>  }</div>
-<div class="line"><a id="l01734" name="l01734"></a><span class="lineno"> 1734</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> += n;</div>
-<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"> 1735</span>  base.written = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span>  transport.playbackPos = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01734" name="l01734"></a><span class="lineno"> 1734</span>  layers.length += n;</div>
+<div class="line"><a id="l01735" name="l01735"></a><span class="lineno"> 1735</span>  base.written = layers.length;</div>
+<div class="line"><a id="l01736" name="l01736"></a><span class="lineno"> 1736</span>  transport.playbackPos = layers.length;</div>
 <div class="line"><a id="l01737" name="l01737"></a><span class="lineno"> 1737</span> </div>
 <div class="line"><a id="l01738" name="l01738"></a><span class="lineno"> 1738</span>  echo ? through(first_pos, n) : silence(first_pos, n);</div>
 <div class="line"><a id="l01739" name="l01739"></a><span class="lineno"> 1739</span> </div>
@@ -1765,10 +1765,10 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01760" name="l01760"></a><span class="lineno"> 1760</span>    m_cutting = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l01761" name="l01761"></a><span class="lineno"> 1761</span>    <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a78c1068f669e12c41e1b290c39fb66f7">close_pass</a>(<span class="keyword">true</span>);</div>
 <div class="line"><a id="l01762" name="l01762"></a><span class="lineno"> 1762</span>    m_cutting = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">reserved_overwritten</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span>    <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a320ce60c3a51c0c489c568bb8ddc8d8b">begin_pass</a>(written_at(y, layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>));</div>
+<div class="line"><a id="l01763" name="l01763"></a><span class="lineno"> 1763</span>    layers.reserved_overwritten = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01764" name="l01764"></a><span class="lineno"> 1764</span>    <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a320ce60c3a51c0c489c568bb8ddc8d8b">begin_pass</a>(written_at(y, layers.length));</div>
 <div class="line"><a id="l01765" name="l01765"></a><span class="lineno"> 1765</span>    m_pass_in_place = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>    <span class="keywordflow">if</span>(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">reserved_overwritten</a>)</div>
+<div class="line"><a id="l01766" name="l01766"></a><span class="lineno"> 1766</span>    <span class="keywordflow">if</span>(layers.reserved_overwritten)</div>
 <div class="line"><a id="l01767" name="l01767"></a><span class="lineno"> 1767</span>      cancel_export();</div>
 <div class="line"><a id="l01768" name="l01768"></a><span class="lineno"> 1768</span>    <span class="comment">// It is not faded in where it meets the one before it.</span></div>
 <div class="line"><a id="l01769" name="l01769"></a><span class="lineno"> 1769</span>    m_pass_frames = continue_seam() ? Looper::audio_layers::fade_frames : 0;</div>
@@ -1777,14 +1777,14 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01772" name="l01772"></a><span class="lineno"> 1772</span>  <span class="keywordflow">if</span>(!t)</div>
 <div class="line"><a id="l01773" name="l01773"></a><span class="lineno"> 1773</span>    <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01774" name="l01774"></a><span class="lineno"> 1774</span>  <span class="keyword">auto</span>&amp; top = *t;</div>
-<div class="line"><a id="l01775" name="l01775"></a><span class="lineno"> 1775</span>  <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01775" name="l01775"></a><span class="lineno"> 1775</span>  <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l01776" name="l01776"></a><span class="lineno"> 1776</span>  <span class="keyword">const</span> int64_t k = written_at(y, len);</div>
 <div class="line"><a id="l01777" name="l01777"></a><span class="lineno"> 1777</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> first_time = !layers.valid(top, k);</div>
 <div class="line"><a id="l01778" name="l01778"></a><span class="lineno"> 1778</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> fade = Looper::audio_layers::fade_frames;</div>
 <div class="line"><a id="l01779" name="l01779"></a><span class="lineno"> 1779</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> ramp</div>
 <div class="line"><a id="l01780" name="l01780"></a><span class="lineno"> 1780</span>      = m_pass_frames &lt; fade ? float(m_pass_frames) / fade : 1.f;</div>
 <div class="line"><a id="l01781" name="l01781"></a><span class="lineno"> 1781</span>  m_pass_frames++;</div>
-<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> g = layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#aa5a509be09af71631634933877bbe47d">heard_gain</a>(top);</div>
+<div class="line"><a id="l01782" name="l01782"></a><span class="lineno"> 1782</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> g = layers.heard_gain(top);</div>
 <div class="line"><a id="l01783" name="l01783"></a><span class="lineno"> 1783</span>  <span class="keywordflow">if</span>(!first_time)</div>
 <div class="line"><a id="l01784" name="l01784"></a><span class="lineno"> 1784</span>    fade_peak(top.slot, k, feedback);</div>
 <div class="line"><a id="l01785" name="l01785"></a><span class="lineno"> 1785</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; layers.channels; c++)</div>
@@ -1804,7 +1804,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01799" name="l01799"></a><span class="lineno"> 1799</span>  m_last_n = std::min&lt;int&gt;(m_last_n + 1, Looper::audio_layers::fade_frames);</div>
 <div class="line"><a id="l01800" name="l01800"></a><span class="lineno"> 1800</span>  m_fresh_n = std::min(m_fresh_n + 1, last_frames);</div>
 <div class="line"><a id="l01801" name="l01801"></a><span class="lineno"> 1801</span>  m_lapped = m_lapped || !first_time;</div>
-<div class="line"><a id="l01802" name="l01802"></a><span class="lineno"> 1802</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#ae99b2f629e0bb16e373758560aebe022">cover</a>(top, k);</div>
+<div class="line"><a id="l01802" name="l01802"></a><span class="lineno"> 1802</span>  layers.cover(top, k);</div>
 <div class="line"><a id="l01803" name="l01803"></a><span class="lineno"> 1803</span>}</div>
 <div class="line"><a id="l01804" name="l01804"></a><span class="lineno"> 1804</span> </div>
 <div class="line"><a id="l01809" name="l01809"></a><span class="lineno"> 1809</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> Node::cycle_end(int64_t&amp; len, <span class="keywordtype">bool</span> extend, <span class="keywordtype">float</span> feedback)</div>
@@ -1812,16 +1812,16 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01811" name="l01811"></a><span class="lineno"> 1811</span>  <span class="comment">// A cycle is the loop&#39;s length when the overdub started: the loop growing</span></div>
 <div class="line"><a id="l01812" name="l01812"></a><span class="lineno"> 1812</span>  <span class="comment">// by one is a cycle gone round as well.</span></div>
 <div class="line"><a id="l01813" name="l01813"></a><span class="lineno"> 1813</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> per_cycle = inputs.passes.value == <a class="code hl_enumvalue" href="namespace_nodes_1_1_looper.html#aae9242fd1ac725a527ef0c0c58030791a98ce933876b8ca94d17d1f4f756b3e12">Looper::Passes::PerCycle</a>;</div>
-<div class="line"><a id="l01814" name="l01814"></a><span class="lineno"> 1814</span>  <span class="keywordflow">if</span>(extend &amp;&amp; layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#af5fca522b721cf775acb6e5d2fbccede">extend</a>(<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a>))</div>
+<div class="line"><a id="l01814" name="l01814"></a><span class="lineno"> 1814</span>  <span class="keywordflow">if</span>(extend &amp;&amp; layers.extend(<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a>))</div>
 <div class="line"><a id="l01815" name="l01815"></a><span class="lineno"> 1815</span>  {</div>
-<div class="line"><a id="l01816" name="l01816"></a><span class="lineno"> 1816</span>    len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01816" name="l01816"></a><span class="lineno"> 1816</span>    len = layers.length;</div>
 <div class="line"><a id="l01817" name="l01817"></a><span class="lineno"> 1817</span>    m_extended = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l01818" name="l01818"></a><span class="lineno"> 1818</span>    <span class="keywordflow">if</span>(per_cycle)</div>
 <div class="line"><a id="l01819" name="l01819"></a><span class="lineno"> 1819</span>      <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l01820" name="l01820"></a><span class="lineno"> 1820</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line"><a id="l01821" name="l01821"></a><span class="lineno"> 1821</span>  }</div>
 <div class="line"><a id="l01822" name="l01822"></a><span class="lineno"> 1822</span>  <span class="comment">// The gains glide while the playhead goes over the frames the seams weigh.</span></div>
-<div class="line"><a id="l01823" name="l01823"></a><span class="lineno"> 1823</span>  layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0c8134d858d870bab74cccbe2038cf43">decay</a>(</div>
+<div class="line"><a id="l01823" name="l01823"></a><span class="lineno"> 1823</span>  layers.decay(</div>
 <div class="line"><a id="l01824" name="l01824"></a><span class="lineno"> 1824</span>      feedback,</div>
 <div class="line"><a id="l01825" name="l01825"></a><span class="lineno"> 1825</span>      int64_t(std::ceil(<span class="keywordtype">double</span>(Looper::audio_layers::fade_frames) / std::max(1e-3, <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>))));</div>
 <div class="line"><a id="l01826" name="l01826"></a><span class="lineno"> 1826</span>  <span class="keywordflow">if</span>(per_cycle)</div>
@@ -1840,7 +1840,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01843" name="l01843"></a><span class="lineno"> 1843</span>  m_pass_frames = seamless ? Looper::audio_layers::fade_frames : 0;</div>
 <div class="line"><a id="l01844" name="l01844"></a><span class="lineno"> 1844</span>  <span class="comment">// Where the pass writes: backwards, not where the loop is read.</span></div>
 <div class="line"><a id="l01845" name="l01845"></a><span class="lineno"> 1845</span>  <span class="keyword">const</span> <span class="keyword">auto</span> k = int64_t(head_y(len));</div>
-<div class="line"><a id="l01846" name="l01846"></a><span class="lineno"> 1846</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> carried = span &gt; 0 &amp;&amp; span &lt; len &amp;&amp; k == span &amp;&amp; layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> == 1</div>
+<div class="line"><a id="l01846" name="l01846"></a><span class="lineno"> 1846</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> carried = span &gt; 0 &amp;&amp; span &lt; len &amp;&amp; k == span &amp;&amp; layers.count == 1</div>
 <div class="line"><a id="l01847" name="l01847"></a><span class="lineno"> 1847</span>                       &amp;&amp; <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a> == 1. &amp;&amp; len + span &lt;= layers.capacity;</div>
 <div class="line"><a id="l01848" name="l01848"></a><span class="lineno"> 1848</span>  m_fresh_k = -1;</div>
 <div class="line"><a id="l01849" name="l01849"></a><span class="lineno"> 1849</span>  m_fresh_n = 0;</div>
@@ -1851,9 +1851,9 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01854" name="l01854"></a><span class="lineno"> 1854</span>  <span class="keywordflow">else</span></div>
 <div class="line"><a id="l01855" name="l01855"></a><span class="lineno"> 1855</span>    end_open_tail();</div>
 <div class="line"><a id="l01856" name="l01856"></a><span class="lineno"> 1856</span>  <span class="keyword">auto</span>* top = layers.top();</div>
-<div class="line"><a id="l01857" name="l01857"></a><span class="lineno"> 1857</span>  <span class="keywordflow">if</span>(!carried || !top || layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> != 2)</div>
+<div class="line"><a id="l01857" name="l01857"></a><span class="lineno"> 1857</span>  <span class="keywordflow">if</span>(!carried || !top || layers.count != 2)</div>
 <div class="line"><a id="l01858" name="l01858"></a><span class="lineno"> 1858</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01859" name="l01859"></a><span class="lineno"> 1859</span>  <span class="keyword">const</span> <span class="keyword">auto</span>&amp; base = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[0];</div>
+<div class="line"><a id="l01859" name="l01859"></a><span class="lineno"> 1859</span>  <span class="keyword">const</span> <span class="keyword">auto</span>&amp; base = layers.layers[0];</div>
 <div class="line"><a id="l01860" name="l01860"></a><span class="lineno"> 1860</span>  <span class="keywordflow">for</span>(int64_t i = 0; i &lt; span; i++)</div>
 <div class="line"><a id="l01861" name="l01861"></a><span class="lineno"> 1861</span>  {</div>
 <div class="line"><a id="l01862" name="l01862"></a><span class="lineno"> 1862</span>    <span class="keyword">const</span> <span class="keywordtype">float</span> ramp = i &lt; fade ? float(i) / fade : 1.f;</div>
@@ -1864,7 +1864,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01867" name="l01867"></a><span class="lineno"> 1867</span>      layers.data(top-&gt;slot, c)[at] = v;</div>
 <div class="line"><a id="l01868" name="l01868"></a><span class="lineno"> 1868</span>      layers.note_peak(top-&gt;slot, at, v);</div>
 <div class="line"><a id="l01869" name="l01869"></a><span class="lineno"> 1869</span>    }</div>
-<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span>    layers.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1audio__layers.html#ae99b2f629e0bb16e373758560aebe022">cover</a>(*top, at);</div>
+<div class="line"><a id="l01870" name="l01870"></a><span class="lineno"> 1870</span>    layers.cover(*top, at);</div>
 <div class="line"><a id="l01871" name="l01871"></a><span class="lineno"> 1871</span>  }</div>
 <div class="line"><a id="l01872" name="l01872"></a><span class="lineno"> 1872</span>  m_pass_frames = std::max&lt;int64_t&gt;(m_pass_frames, span);</div>
 <div class="line"><a id="l01873" name="l01873"></a><span class="lineno"> 1873</span>}</div>
@@ -1888,13 +1888,13 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01891" name="l01891"></a><span class="lineno"> 1891</span>    <span class="keywordflow">return</span> c &lt; in_chans ? float(p1.samples[c][j]) : 0.f;</div>
 <div class="line"><a id="l01892" name="l01892"></a><span class="lineno"> 1892</span>  };</div>
 <div class="line"><a id="l01893" name="l01893"></a><span class="lineno"> 1893</span> </div>
-<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span>  int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01894" name="l01894"></a><span class="lineno"> 1894</span>  int64_t len = layers.length;</div>
 <div class="line"><a id="l01895" name="l01895"></a><span class="lineno"> 1895</span>  <span class="keywordflow">if</span>(!transport.is_taking())</div>
 <div class="line"><a id="l01896" name="l01896"></a><span class="lineno"> 1896</span>  {</div>
-<div class="line"><a id="l01897" name="l01897"></a><span class="lineno"> 1897</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">reserved_overwritten</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01897" name="l01897"></a><span class="lineno"> 1897</span>    layers.reserved_overwritten = <span class="keyword">false</span>;</div>
 <div class="line"><a id="l01898" name="l01898"></a><span class="lineno"> 1898</span>    begin_pass_carried(len);</div>
 <div class="line"><a id="l01899" name="l01899"></a><span class="lineno"> 1899</span>    <span class="comment">// No buffer was left but one a take being written still reads.</span></div>
-<div class="line"><a id="l01900" name="l01900"></a><span class="lineno"> 1900</span>    <span class="keywordflow">if</span>(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">reserved_overwritten</a>)</div>
+<div class="line"><a id="l01900" name="l01900"></a><span class="lineno"> 1900</span>    <span class="keywordflow">if</span>(layers.reserved_overwritten)</div>
 <div class="line"><a id="l01901" name="l01901"></a><span class="lineno"> 1901</span>      cancel_export();</div>
 <div class="line"><a id="l01902" name="l01902"></a><span class="lineno"> 1902</span>    <span class="comment">// An extending pass grows the loop by the loop it started over.</span></div>
 <div class="line"><a id="l01903" name="l01903"></a><span class="lineno"> 1903</span>    <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a> = len;</div>
@@ -1925,7 +1925,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01928" name="l01928"></a><span class="lineno"> 1928</span> </div>
 <div class="line"><a id="l01929" name="l01929"></a><span class="lineno"> 1929</span>  <span class="keywordflow">for</span>(int64_t j = first_pos; j &lt; last; j++)</div>
 <div class="line"><a id="l01930" name="l01930"></a><span class="lineno"> 1930</span>  {</div>
-<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce">now</a> = m_clock + (j - first_pos);</div>
+<div class="line"><a id="l01931" name="l01931"></a><span class="lineno"> 1931</span>    layers.now = m_clock + (j - first_pos);</div>
 <div class="line"><a id="l01932" name="l01932"></a><span class="lineno"> 1932</span>    m_hide_fresh = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l01933" name="l01933"></a><span class="lineno"> 1933</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> c = 0; c &lt; layers.channels; c++)</div>
 <div class="line"><a id="l01934" name="l01934"></a><span class="lineno"> 1934</span>    {</div>
@@ -1991,15 +1991,15 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l01994" name="l01994"></a><span class="lineno"> 1994</span> </div>
 <div class="line"><a id="l01997" name="l01997"></a><span class="lineno"> 1997</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::start_export(<span class="keywordtype">int</span> passes, <span class="keywordtype">bool</span> open, <span class="keywordtype">bool</span> recording)</div>
 <div class="line"><a id="l01998" name="l01998"></a><span class="lineno"> 1998</span>{</div>
-<div class="line"><a id="l01999" name="l01999"></a><span class="lineno"> 1999</span>  m_export_length = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01999" name="l01999"></a><span class="lineno"> 1999</span>  m_export_length = layers.length;</div>
 <div class="line"><a id="l02000" name="l02000"></a><span class="lineno"> 2000</span>  m_export_channels = layers.channels;</div>
 <div class="line"><a id="l02001" name="l02001"></a><span class="lineno"> 2001</span>  <span class="comment">// The passes as they are now: gains change with feedback, the loop&#39;s</span></div>
 <div class="line"><a id="l02002" name="l02002"></a><span class="lineno"> 2002</span>  <span class="comment">// length with undo, and new passes come while the files are written.</span></div>
 <div class="line"><a id="l02003" name="l02003"></a><span class="lineno"> 2003</span>  m_export_count = passes;</div>
-<div class="line"><a id="l02004" name="l02004"></a><span class="lineno"> 2004</span>  std::copy_n(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>.begin(), layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>, m_export_snapshot.begin());</div>
-<div class="line"><a id="l02005" name="l02005"></a><span class="lineno"> 2005</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5b2015cde90ec6cefe314016fa610be3">reserved</a> = 0;</div>
+<div class="line"><a id="l02004" name="l02004"></a><span class="lineno"> 2004</span>  std::copy_n(layers.layers.begin(), layers.count, m_export_snapshot.begin());</div>
+<div class="line"><a id="l02005" name="l02005"></a><span class="lineno"> 2005</span>  layers.reserved = 0;</div>
 <div class="line"><a id="l02006" name="l02006"></a><span class="lineno"> 2006</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; m_export_count; i++)</div>
-<div class="line"><a id="l02007" name="l02007"></a><span class="lineno"> 2007</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5b2015cde90ec6cefe314016fa610be3">reserved</a> |= uint64_t(1) &lt;&lt; m_export_snapshot[i].slot;</div>
+<div class="line"><a id="l02007" name="l02007"></a><span class="lineno"> 2007</span>    layers.reserved |= uint64_t(1) &lt;&lt; m_export_snapshot[i].slot;</div>
 <div class="line"><a id="l02008" name="l02008"></a><span class="lineno"> 2008</span>  start_export_item(m_export_first);</div>
 <div class="line"><a id="l02009" name="l02009"></a><span class="lineno"> 2009</span>  <span class="keywordflow">if</span>(open &amp;&amp; !recording)</div>
 <div class="line"><a id="l02010" name="l02010"></a><span class="lineno"> 2010</span>    copy_open_pass();</div>
@@ -2101,7 +2101,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l02112" name="l02112"></a><span class="lineno"> 2112</span>  <span class="keyword">const</span> int64_t period = <a class="code hl_function" href="struct_nodes_1_1_looper_1_1pass__stack.html#aa584c9171d5f06d9081aae89be4df290">Looper::audio_layers::period_in</a>(l, m_export_length);</div>
 <div class="line"><a id="l02113" name="l02113"></a><span class="lineno"> 2113</span>  <span class="keywordflow">if</span>(spare &lt; 0 || period &lt;= 0)</div>
 <div class="line"><a id="l02114" name="l02114"></a><span class="lineno"> 2114</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l02115" name="l02115"></a><span class="lineno"> 2115</span>  layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5b2015cde90ec6cefe314016fa610be3">reserved</a> |= uint64_t(1) &lt;&lt; spare;</div>
+<div class="line"><a id="l02115" name="l02115"></a><span class="lineno"> 2115</span>  layers.reserved |= uint64_t(1) &lt;&lt; spare;</div>
 <div class="line"><a id="l02116" name="l02116"></a><span class="lineno"> 2116</span>  m_copy_from = l.slot;</div>
 <div class="line"><a id="l02117" name="l02117"></a><span class="lineno"> 2117</span>  m_copy_to = spare;</div>
 <div class="line"><a id="l02118" name="l02118"></a><span class="lineno"> 2118</span>  l.slot = spare;</div>
@@ -2121,13 +2121,13 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l02137" name="l02137"></a><span class="lineno"> 2137</span> </div>
 <div class="line"><a id="l02138" name="l02138"></a><span class="lineno"> 2138</span>  <span class="keyword">auto</span>&amp; src = s.passes;</div>
 <div class="line"><a id="l02139" name="l02139"></a><span class="lineno"> 2139</span>  src.pool = layers.pool;</div>
-<div class="line"><a id="l02140" name="l02140"></a><span class="lineno"> 2140</span>  std::copy_n(layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>.begin(), layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>, src.passes.begin());</div>
-<div class="line"><a id="l02141" name="l02141"></a><span class="lineno"> 2141</span>  src.count = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>;</div>
+<div class="line"><a id="l02140" name="l02140"></a><span class="lineno"> 2140</span>  std::copy_n(layers.layers.begin(), layers.count, src.passes.begin());</div>
+<div class="line"><a id="l02141" name="l02141"></a><span class="lineno"> 2141</span>  src.count = layers.count;</div>
 <div class="line"><a id="l02142" name="l02142"></a><span class="lineno"> 2142</span>  src.channels = layers.channels;</div>
 <div class="line"><a id="l02143" name="l02143"></a><span class="lineno"> 2143</span>  src.capacity = layers.capacity;</div>
-<div class="line"><a id="l02144" name="l02144"></a><span class="lineno"> 2144</span>  src.length = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l02145" name="l02145"></a><span class="lineno"> 2145</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>; i++)</div>
-<div class="line"><a id="l02146" name="l02146"></a><span class="lineno"> 2146</span>    layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#a5ec63a52260e5f50a410b9a748a4837f">held</a> |= uint64_t(1) &lt;&lt; layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[i].slot;</div>
+<div class="line"><a id="l02144" name="l02144"></a><span class="lineno"> 2144</span>  src.length = layers.length;</div>
+<div class="line"><a id="l02145" name="l02145"></a><span class="lineno"> 2145</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; layers.count; i++)</div>
+<div class="line"><a id="l02146" name="l02146"></a><span class="lineno"> 2146</span>    layers.held |= uint64_t(1) &lt;&lt; layers.layers[i].slot;</div>
 <div class="line"><a id="l02147" name="l02147"></a><span class="lineno"> 2147</span>  <span class="comment">// The views are shown every pass, as the take has them.</span></div>
 <div class="line"><a id="l02148" name="l02148"></a><span class="lineno"> 2148</span>  scan_peaks(<span class="keyword">true</span>);</div>
 <div class="line"><a id="l02149" name="l02149"></a><span class="lineno"> 2149</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a88b9a2c79723feb1ce33b6963ec904fb">prepare_stop_notice</a>(s.notice, date);</div>
@@ -2138,7 +2138,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l02154" name="l02154"></a><span class="lineno"> 2154</span>  job.slot = claim_take_slot();</div>
 <div class="line"><a id="l02155" name="l02155"></a><span class="lineno"> 2155</span>  job.alone = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l02156" name="l02156"></a><span class="lineno"> 2156</span>  job.channels = layers.channels;</div>
-<div class="line"><a id="l02157" name="l02157"></a><span class="lineno"> 2157</span>  job.frames = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l02157" name="l02157"></a><span class="lineno"> 2157</span>  job.frames = layers.length;</div>
 <div class="line"><a id="l02158" name="l02158"></a><span class="lineno"> 2158</span>  job.rate = int(m_rate);</div>
 <div class="line"><a id="l02159" name="l02159"></a><span class="lineno"> 2159</span>  job.tempo = recording ? m_tempo : <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a>;</div>
 <div class="line"><a id="l02160" name="l02160"></a><span class="lineno"> 2160</span>  job.meter_numerator = m_signature.upper;</div>
@@ -2171,14 +2171,14 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l02193" name="l02193"></a><span class="lineno"> 2193</span>{</div>
 <div class="line"><a id="l02194" name="l02194"></a><span class="lineno"> 2194</span>  <span class="keyword">using </span>layers_t = Looper::audio_layers;</div>
 <div class="line"><a id="l02195" name="l02195"></a><span class="lineno"> 2195</span>  <span class="keyword">constexpr</span> <span class="keywordtype">int</span> bins = Looper::view_message::bins;</div>
-<div class="line"><a id="l02196" name="l02196"></a><span class="lineno"> 2196</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> count = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>;</div>
-<div class="line"><a id="l02197" name="l02197"></a><span class="lineno"> 2197</span>  <span class="keyword">const</span> int64_t len = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l02196" name="l02196"></a><span class="lineno"> 2196</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> count = layers.count;</div>
+<div class="line"><a id="l02197" name="l02197"></a><span class="lineno"> 2197</span>  <span class="keyword">const</span> int64_t len = layers.length;</div>
 <div class="line"><a id="l02198" name="l02198"></a><span class="lineno"> 2198</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> lanes = std::min(count, Looper::view_message::max_lanes);</div>
-<div class="line"><a id="l02199" name="l02199"></a><span class="lineno"> 2199</span>  <span class="keywordflow">if</span>(count != m_scan_count || len != m_scan_length || layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#aa25675df140829da8d5f807a5500986a">changes</a> != m_scan_changes)</div>
+<div class="line"><a id="l02199" name="l02199"></a><span class="lineno"> 2199</span>  <span class="keywordflow">if</span>(count != m_scan_count || len != m_scan_length || layers.changes != m_scan_changes)</div>
 <div class="line"><a id="l02200" name="l02200"></a><span class="lineno"> 2200</span>  {</div>
 <div class="line"><a id="l02201" name="l02201"></a><span class="lineno"> 2201</span>    m_scan_count = count;</div>
 <div class="line"><a id="l02202" name="l02202"></a><span class="lineno"> 2202</span>    m_scan_length = len;</div>
-<div class="line"><a id="l02203" name="l02203"></a><span class="lineno"> 2203</span>    m_scan_changes = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1audio__layers.html#aa25675df140829da8d5f807a5500986a">changes</a>;</div>
+<div class="line"><a id="l02203" name="l02203"></a><span class="lineno"> 2203</span>    m_scan_changes = layers.changes;</div>
 <div class="line"><a id="l02204" name="l02204"></a><span class="lineno"> 2204</span>    m_scan_layer = 0;</div>
 <div class="line"><a id="l02205" name="l02205"></a><span class="lineno"> 2205</span>    m_scan_pos = 0;</div>
 <div class="line"><a id="l02206" name="l02206"></a><span class="lineno"> 2206</span>    std::fill(m_scan_peaks.begin(), m_scan_peaks.end(), 0.f);</div>
@@ -2190,7 +2190,7 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="line"><a id="l02212" name="l02212"></a><span class="lineno"> 2212</span>  {</div>
 <div class="line"><a id="l02213" name="l02213"></a><span class="lineno"> 2213</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> i = m_scan_layer;</div>
 <div class="line"><a id="l02214" name="l02214"></a><span class="lineno"> 2214</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> lane = std::max(0, i - (count - lanes));</div>
-<div class="line"><a id="l02215" name="l02215"></a><span class="lineno"> 2215</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; l = layers.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">layers</a>[i];</div>
+<div class="line"><a id="l02215" name="l02215"></a><span class="lineno"> 2215</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; l = layers.layers[i];</div>
 <div class="line"><a id="l02216" name="l02216"></a><span class="lineno"> 2216</span>    <span class="keyword">const</span> <span class="keywordtype">float</span>* p = layers.peaks_of(l.slot);</div>
 <div class="line"><a id="l02217" name="l02217"></a><span class="lineno"> 2217</span>    <span class="keywordtype">float</span>* dst = m_scan_peaks.data() + lane * bins;</div>
 <div class="line"><a id="l02218" name="l02218"></a><span class="lineno"> 2218</span>    <span class="comment">// A pass shorter than the loop plays again over the rest of it.</span></div>
@@ -2257,32 +2257,9 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1after__overdub__selector_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1after__overdub__selector.html">Nodes::Looper::after_overdub_selector</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:374</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1after__record__selector_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1after__record__selector.html">Nodes::Looper::after_record_selector</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:162</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1at__max__layers__selector_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1at__max__layers__selector.html">Nodes::Looper::at_max_layers_selector</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:330</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layer_html_a12107413399c72c90a46645c82da748b"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layer.html#a12107413399c72c90a46645c82da748b">Nodes::Looper::audio_layer::written</a></div><div class="ttdeci">int64_t written</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:65</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html">Nodes::Looper::audio_layers</a></div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:98</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a0774d0b1a35113af789cb7c594adcd4b"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a0774d0b1a35113af789cb7c594adcd4b">Nodes::Looper::audio_layers::set_playing</a></div><div class="ttdeci">bool set_playing(int k, bool playing, int64_t glide=fade_frames) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:914</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a0bcb3cd21e36d74b77dc53ec03cd0c9f"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a0bcb3cd21e36d74b77dc53ec03cd0c9f">Nodes::Looper::audio_layers::reserved_overwritten</a></div><div class="ttdeci">bool reserved_overwritten</div><div class="ttdoc">Set when a new pass had to go into a reserved buffer after all.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:124</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a0c8134d858d870bab74cccbe2038cf43"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a0c8134d858d870bab74cccbe2038cf43">Nodes::Looper::audio_layers::decay</a></div><div class="ttdeci">void decay(float feedback, int64_t glide=fade_frames) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:900</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a31716500fff1582d1dbc7de43d602b36"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a31716500fff1582d1dbc7de43d602b36">Nodes::Looper::audio_layers::start_merge</a></div><div class="ttdeci">void start_merge(int at=0, bool undoable=false) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:716</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a379ffb7b799a1de37d12f6e1a89e85df"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a379ffb7b799a1de37d12f6e1a89e85df">Nodes::Looper::audio_layers::shift_earlier</a></div><div class="ttdeci">void shift_earlier(audio_layer &amp;l, int64_t frames) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:957</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a47291a5730f1864fcce454d3b1ed837f"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a47291a5730f1864fcce454d3b1ed837f">Nodes::Looper::audio_layers::update_seams</a></div><div class="ttdeci">void update_seams() noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:628</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a5b2015cde90ec6cefe314016fa610be3"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a5b2015cde90ec6cefe314016fa610be3">Nodes::Looper::audio_layers::reserved</a></div><div class="ttdeci">uint64_t reserved</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:119</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a5cd216d4ebaeb318f49f2e7e93c0050e"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a5cd216d4ebaeb318f49f2e7e93c0050e">Nodes::Looper::audio_layers::resolve</a></div><div class="ttdeci">int resolve(int s) const noexcept</div><div class="ttdoc">The buffer a merge forwarded buffer s to.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:518</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a5d92d5a18fa5ad2f0dab5b7dbc8e3920"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a5d92d5a18fa5ad2f0dab5b7dbc8e3920">Nodes::Looper::audio_layers::mix</a></div><div class="ttdeci">float mix(int c, int64_t k) const noexcept</div><div class="ttdoc">What the loop sounds like at position k of channel c.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:331</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a5deacf59e02b4bd20a352a7247550750"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a5deacf59e02b4bd20a352a7247550750">Nodes::Looper::audio_layers::allocate</a></div><div class="ttdeci">void allocate(int chans, int layer_count, int64_t frames)</div><div class="ttdoc">Main thread only.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:167</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a5ec63a52260e5f50a410b9a748a4837f"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a5ec63a52260e5f50a410b9a748a4837f">Nodes::Looper::audio_layers::held</a></div><div class="ttdeci">uint64_t held</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:122</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a6d26b2547223afb368ed2d01aba2bd1d"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a6d26b2547223afb368ed2d01aba2bd1d">Nodes::Looper::audio_layers::fade_out_top</a></div><div class="ttdeci">void fade_out_top() noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:934</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_a71a215cf8c6eb5f1b2b798f5e150d254"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#a71a215cf8c6eb5f1b2b798f5e150d254">Nodes::Looper::audio_layers::for_each_kept</a></div><div class="ttdeci">void for_each_kept(F &amp;&amp;f) noexcept</div><div class="ttdoc">Every pass kept: heard, brought back by redo, set aside or merged.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:501</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_aa25675df140829da8d5f807a5500986a"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#aa25675df140829da8d5f807a5500986a">Nodes::Looper::audio_layers::changes</a></div><div class="ttdeci">uint64_t changes</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:115</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_aa5a509be09af71631634933877bbe47d"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#aa5a509be09af71631634933877bbe47d">Nodes::Looper::audio_layers::heard_gain</a></div><div class="ttdeci">float heard_gain(const audio_layer &amp;l) const noexcept</div><div class="ttdoc">Gain pass l is heard with at frame now.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:323</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_aaac5723be937cac76b53fde6aea0b4dc"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#aaac5723be937cac76b53fde6aea0b4dc">Nodes::Looper::audio_layers::begin_recording</a></div><div class="ttdeci">void begin_recording() noexcept</div><div class="ttdoc">Forgets every pass and starts a recording in a free buffer.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:442</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_aad38b562cd00fb3290f52a4a8b6b17d3"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#aad38b562cd00fb3290f52a4a8b6b17d3">Nodes::Looper::audio_layers::begin_overdub</a></div><div class="ttdeci">void begin_overdub(int64_t start, bool oldest=true, int replace=-1) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:664</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_abacd5d74f43e6dc9866fb3b13fe773fa"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#abacd5d74f43e6dc9866fb3b13fe773fa">Nodes::Looper::audio_layers::index_in</a></div><div class="ttdeci">static int64_t index_in(const audio_layer &amp;l, int64_t k, int64_t loop_length) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:282</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_aceca9e95323d06a15bdb74626bd7b41b"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#aceca9e95323d06a15bdb74626bd7b41b">Nodes::Looper::audio_layers::peak_frames</a></div><div class="ttdeci">static constexpr int peak_frames</div><div class="ttdoc">Frames summed up into one point of the peak overview.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:105</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_adc1e90d0086d3945609980eea2a36fce"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#adc1e90d0086d3945609980eea2a36fce">Nodes::Looper::audio_layers::now</a></div><div class="ttdeci">int64_t now</div><div class="ttdoc">Frame counter of the processing: gains glide over frames of it.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:138</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_ae6dc44a83d89bf3141fb6faa1ea54e4c"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#ae6dc44a83d89bf3141fb6faa1ea54e4c">Nodes::Looper::audio_layers::merge_step</a></div><div class="ttdeci">void merge_step(int64_t frames) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:752</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_ae8b5980e7344d308816415405a3b10c0"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#ae8b5980e7344d308816415405a3b10c0">Nodes::Looper::audio_layers::open_seam</a></div><div class="ttdeci">void open_seam(audio_layer &amp;l, bool tail, int partner) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:576</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_ae99b2f629e0bb16e373758560aebe022"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#ae99b2f629e0bb16e373758560aebe022">Nodes::Looper::audio_layers::cover</a></div><div class="ttdeci">void cover(audio_layer &amp;l, int64_t k) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:390</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__layers_html_af5fca522b721cf775acb6e5d2fbccede"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__layers.html#af5fca522b721cf775acb6e5d2fbccede">Nodes::Looper::audio_layers::extend</a></div><div class="ttdeci">bool extend(int64_t unit) noexcept</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:439</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1audio__seam__end_html_a67989c8dd50aab49867b545f67c8045f"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a67989c8dd50aab49867b545f67c8045f">Nodes::Looper::audio_seam_end::pending</a></div><div class="ttdeci">static constexpr int pending</div><div class="ttdoc">The pass on the other side is not there yet.</div><div class="ttdef"><b>Definition</b> AudioLayers.hpp:23</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1double__speed__button_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1double__speed__button.html">Nodes::Looper::double_speed_button</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:499</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1enum__combobox_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1enum__combobox.html">Nodes::Looper::enum_combobox</a></div><div class="ttdoc">An enumeration shown as a combobox: compact where the choices are many.</div><div class="ttdef"><b>Definition</b> Switches.hpp:60</div></div>
@@ -2311,10 +2288,6 @@ $(document).ready(function(){initNavTree('_audio_looper_8hpp_source.html',''); i
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1new__layer__button_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1new__layer__button.html">Nodes::Looper::new_layer_button</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:420</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1next__layer__button_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1next__layer__button.html">Nodes::Looper::next_layer_button</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:445</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1overdub__button_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1overdub__button.html">Nodes::Looper::overdub_button</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:402</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1pass__stack_html_a1dfb1f1a733d7f720d25ae9bcddeba42"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1pass__stack.html#a1dfb1f1a733d7f720d25ae9bcddeba42">Nodes::Looper::pass_stack::total</a></div><div class="ttdeci">int total</div><div class="ttdoc">Passes kept, the ones past count being what redo brings back.</div><div class="ttdef"><b>Definition</b> PassStack.hpp:96</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1pass__stack_html_a450863526b7018b3f543a7563c7598c9"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">Nodes::Looper::pass_stack::length</a></div><div class="ttdeci">int64_t length</div><div class="ttdoc">Frames in the loop.</div><div class="ttdef"><b>Definition</b> PassStack.hpp:98</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1pass__stack_html_a5c9134746d5ee5d5579715d55e35a4b8"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">Nodes::Looper::pass_stack::count</a></div><div class="ttdeci">int count</div><div class="ttdoc">Passes heard.</div><div class="ttdef"><b>Definition</b> PassStack.hpp:94</div></div>
-<div class="ttc" id="astruct_nodes_1_1_looper_1_1pass__stack_html_a88b8019b79986f34d177b53197d6949e"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1pass__stack.html#a88b8019b79986f34d177b53197d6949e">Nodes::Looper::pass_stack::layers</a></div><div class="ttdeci">std::array&lt; Pass, max_passes+1 &gt; layers</div><div class="ttdoc">The passes heard, then the ones redo brings back.</div><div class="ttdef"><b>Definition</b> PassStack.hpp:92</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1pass__stack_html_aa584c9171d5f06d9081aae89be4df290"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1pass__stack.html#aa584c9171d5f06d9081aae89be4df290">Nodes::Looper::pass_stack&lt; audio_layers, audio_layer, max_audio_layers &gt;::period_in</a></div><div class="ttdeci">static int64_t period_in(const audio_layer &amp;l, int64_t loop_length) noexcept</div><div class="ttdoc">The length a pass repeats with in a loop of loop_length frames.</div><div class="ttdef"><b>Definition</b> PassStack.hpp:213</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1play__button_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1play__button.html">Nodes::Looper::play_button</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:410</div></div>
 <div class="ttc" id="astruct_nodes_1_1_looper_1_1play__stop__button_html"><div class="ttname"><a href="struct_nodes_1_1_looper_1_1play__stop__button.html">Nodes::Looper::play_stop_button</a></div><div class="ttdef"><b>Definition</b> Switches.hpp:388</div></div>

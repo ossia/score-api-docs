@@ -13,6 +13,7 @@ var dir_c1795678b349032337c770a7195025ac =
     [ "MidiSysexArena.hpp", "_midi_sysex_arena_8hpp_source.html", null ],
     [ "MinMaxFloatPort.hpp", "_min_max_float_port_8hpp_source.html", null ],
     [ "NodeItem.hpp", "_node_item_8hpp_source.html", null ],
+    [ "NodeItemGeometry.hpp", "_node_item_geometry_8hpp_source.html", null ],
     [ "Port.hpp", "_port_8hpp_source.html", null ],
     [ "PortAddressComboBox.hpp", "_port_address_combo_box_8hpp_source.html", null ],
     [ "PortFactory.hpp", "_port_factory_8hpp_source.html", null ],

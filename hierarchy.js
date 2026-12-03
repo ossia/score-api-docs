@@ -2440,6 +2440,7 @@ var hierarchy =
     [ "Process::LayoutBuilderBase", "struct_process_1_1_layout_builder_base.html", [
       [ "oscr::LayoutBuilder< Info >", "structoscr_1_1_layout_builder.html", null ]
     ] ],
+    [ "Scenario::LayoutEdge", "struct_scenario_1_1_layout_edge.html", null ],
     [ "score::gfx::LayoutResult", "structscore_1_1gfx_1_1_layout_result.html", null ],
     [ "score::LayoutSelection", "structscore_1_1_layout_selection.html", null ],
     [ "score::lazy_init_t", "structscore_1_1lazy__init__t.html", null ],
@@ -2780,6 +2781,8 @@ var hierarchy =
       [ "Pd::pd_process", "class_pd_1_1pd__process.html", null ],
       [ "oscr::CustomNodeProcess< Node >", "classoscr_1_1_custom_node_process.html", null ]
     ] ],
+    [ "Scenario::NodeGeometry", "struct_scenario_1_1_node_geometry.html", null ],
+    [ "Scenario::NodePlacement", "struct_scenario_1_1_node_placement.html", null ],
     [ "score::gfx::NodeRenderer", "classscore_1_1gfx_1_1_node_renderer.html", [
       [ "Gfx::Spout::SpoutInputNode::Renderer", "class_gfx_1_1_spout_1_1_spout_input_node_1_1_renderer.html", null ],
       [ "Gfx::WindowCapture::WindowCaptureNode::Renderer", "class_gfx_1_1_window_capture_1_1_window_capture_node_1_1_renderer.html", null ],
@@ -3106,8 +3109,8 @@ var hierarchy =
     [ "Path< Media::Sound::ProcessModel >", "class_path.html", null ],
     [ "Path< Media::Step::Model >", "class_path.html", null ],
     [ "Path< Midi::ProcessModel >", "class_path.html", null ],
-    [ "Path< model >", "class_path.html", null ],
     [ "Path< Model >", "class_path.html", null ],
+    [ "Path< model >", "class_path.html", null ],
     [ "Path< model_t >", "class_path.html", null ],
     [ "Path< Nodal::Model >", "class_path.html", null ],
     [ "Path< Note >", "class_path.html", null ],

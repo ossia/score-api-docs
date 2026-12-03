@@ -424,6 +424,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_scenario_1_1_layer_slot_presenter.html">LayerSlotPresenter</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_scenario_1_1_layout_edge.html">LayoutEdge</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_left_brace_view.html">LeftBraceView</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_light_bars.html">LightBars</a></td></tr>
@@ -512,6 +514,10 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_nodal_interval_view.html">NodalIntervalView</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_scenario_1_1_nodal_slot_presenter.html">NodalSlotPresenter</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_scenario_1_1_node_geometry.html">NodeGeometry</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_scenario_1_1_node_placement.html">NodePlacement</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_object_item_model.html">ObjectItemModel</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1333,6 +1339,14 @@ template&lt;typename T &gt; </td></tr>
 template&lt;typename T &gt; </td></tr>
 <tr class="memitem:a5deaeb5b96964a6f7c0383523e219e45"><td class="memTemplItemLeft" align="right" valign="top">T::view_type &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>view</b> (T &amp;obj)</td></tr>
 <tr class="separator:a5deaeb5b96964a6f7c0383523e219e45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0d204bffa75d56b6ca2f26c5d611698" id="r_aa0d204bffa75d56b6ca2f26c5d611698"><td class="memItemLeft" align="right" valign="top">std::vector&lt; QPointF &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#aa0d204bffa75d56b6ca2f26c5d611698">layeredLayout</a> (const std::vector&lt; QSizeF &gt; &amp;sizes, const std::vector&lt; <a class="el" href="struct_scenario_1_1_layout_edge.html">LayoutEdge</a> &gt; &amp;edges)</td></tr>
+<tr class="separator:aa0d204bffa75d56b6ca2f26c5d611698"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addfb066f9ff9b76bb51bdcd62ac73f1f" id="r_addfb066f9ff9b76bb51bdcd62ac73f1f"><td class="memItemLeft" align="right" valign="top">QRectF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#addfb066f9ff9b76bb51bdcd62ac73f1f">estimatedNodeBounds</a> (const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;proc)</td></tr>
+<tr class="separator:addfb066f9ff9b76bb51bdcd62ac73f1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aac30235546b66e048c11719a43fd5190" id="r_aac30235546b66e048c11719a43fd5190"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_scenario_1_1_node_placement.html">NodePlacement</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#aac30235546b66e048c11719a43fd5190">layoutNodes</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, std::vector&lt; const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * &gt; procs, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="struct_scenario_1_1_node_geometry.html">NodeGeometry</a> &amp;geometry)</td></tr>
+<tr class="separator:aac30235546b66e048c11719a43fd5190"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aafdcb33552fbe9acfc3d4662da41b584" id="r_aafdcb33552fbe9acfc3d4662da41b584"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#aafdcb33552fbe9acfc3d4662da41b584">autoLayoutNodes</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, std::vector&lt; const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * &gt; nodes, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="struct_scenario_1_1_node_geometry.html">NodeGeometry</a> &amp;geometry)</td></tr>
+<tr class="separator:aafdcb33552fbe9acfc3d4662da41b584"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3637fcafcd2a63cc51bb66d9ce78ed95" id="r_a3637fcafcd2a63cc51bb66d9ce78ed95"><td class="memItemLeft" align="right" valign="top"><a id="a3637fcafcd2a63cc51bb66d9ce78ed95" name="a3637fcafcd2a63cc51bb66d9ce78ed95"></a>
 <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>closestParentProcessBeforeInterval</b> (const QObject *obj)</td></tr>
 <tr class="separator:a3637fcafcd2a63cc51bb66d9ce78ed95"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1781,6 +1795,47 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
 <tr class="separator:a9898d19376399bc499a123b2105c93f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="aafdcb33552fbe9acfc3d4662da41b584" name="aafdcb33552fbe9acfc3d4662da41b584"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafdcb33552fbe9acfc3d4662da41b584">&#9670;&#160;</a></span>autoLayoutNodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Scenario::autoLayoutNodes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * &gt;&#160;</td>
+          <td class="paramname"><em>nodes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_scenario_1_1_node_geometry.html">NodeGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>geometry</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>layoutNodes, applied as one undoable command; nothing when no node moves. Whether anything moved. </p>
+
+</div>
+</div>
 <a id="accf27758d067db097769f47052425e38" name="accf27758d067db097769f47052425e38"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#accf27758d067db097769f47052425e38">&#9670;&#160;</a></span>canInsertProcessInCable()</h2>
 
@@ -1890,6 +1945,25 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
       </table>
 </div><div class="memdoc">
 <p>Creates the state for a cue dropped at pos: on the event of the nearby state, at the end of an interval after it, or standalone. </p>
+
+</div>
+</div>
+<a id="addfb066f9ff9b76bb51bdcd62ac73f1f" name="addfb066f9ff9b76bb51bdcd62ac73f1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addfb066f9ff9b76bb51bdcd62ac73f1f">&#9670;&#160;</a></span>estimatedNodeBounds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QRectF Scenario::estimatedNodeBounds </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>process</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The bounds a NodeItem draws a process with, relative to its position, estimated from the model alone. </p>
 
 </div>
 </div>
@@ -2078,6 +2152,76 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
       </table>
 </div><div class="memdoc">
 <p>Insert <code>proc</code> in <code>cbl</code> when it has both an inlet and an outlet of the cable's type; when only one end matches, leave the cable alone and just connect that end. </p>
+
+</div>
+</div>
+<a id="aa0d204bffa75d56b6ca2f26c5d611698" name="aa0d204bffa75d56b6ca2f26c5d611698"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0d204bffa75d56b6ca2f26c5d611698">&#9670;&#160;</a></span>layeredLayout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; QPointF &gt; Scenario::layeredLayout </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; QSizeF &gt; &amp;&#160;</td>
+          <td class="paramname"><em>sizes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="struct_scenario_1_1_layout_edge.html">LayoutEdge</a> &gt; &amp;&#160;</td>
+          <td class="paramname"><em>edges</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The top-left corners of nodes of these sizes in a layered (Sugiyama) layout, edges flowing left to right; the first node at (0, 0) or below. Connected nodes are laid out per component, components stacked by decreasing size; unconnected nodes go in rows below them. Deterministic: the result depends on the order of the nodes and edges only. </p>
+
+</div>
+</div>
+<a id="aac30235546b66e048c11719a43fd5190" name="aac30235546b66e048c11719a43fd5190"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac30235546b66e048c11719a43fd5190">&#9670;&#160;</a></span>layoutNodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="struct_scenario_1_1_node_placement.html">NodePlacement</a> &gt; Scenario::layoutNodes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * &gt;&#160;</td>
+          <td class="paramname"><em>nodes</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_scenario_1_1_node_geometry.html">NodeGeometry</a> &amp;&#160;</td>
+          <td class="paramname"><em>geometry</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Layered layout (layeredLayout) of the nodes of an interval, cables flowing left to right. <code>nodes</code> empty means every process of the interval; otherwise only those of them that belong to it are moved, keeping the top-left corner they occupy. </p>
 
 </div>
 </div>

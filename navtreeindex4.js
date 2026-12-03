@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"_looper_node_8hpp_source.html":[13,0,0,2,16,0,0,2],
 "_looper_view_8hpp_source.html":[13,0,0,2,16,0,0,3],
 "_loudness_8hpp_source.html":[13,0,0,2,37,0,3],
 "_m_c_u_device_8hpp_source.html":[13,0,0,2,29,0,11,0],
@@ -185,6 +186,8 @@ var NAVTREEINDEX4 =
 "_node_based_item_model_8hpp_source.html":[13,0,0,2,0,0,1,0],
 "_node_display_methods_8hpp_source.html":[13,0,0,2,0,0,1,1],
 "_node_item_8hpp_source.html":[13,0,0,2,3,4,3,12],
+"_node_item_geometry_8hpp_source.html":[13,0,0,2,3,4,3,13],
+"_node_layout_8hpp_source.html":[13,0,0,2,32,4,3,5,15],
 "_node_list_mime_serialization_8hpp_source.html":[13,0,0,2,0,0,3,1],
 "_node_renderer_8hpp_source.html":[13,0,0,2,17,1,4,36],
 "_node_update_proxy_8hpp_source.html":[13,0,0,2,13,0,2,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX4 =
 "_packed_bitfield_y_u_v_8hpp_source.html":[13,0,0,2,17,1,4,0,28],
 "_packed_r_g_b_8hpp_source.html":[13,0,0,2,17,1,4,1,10],
 "_paint_8hpp_source.html":[13,0,0,2,37,0,0,8],
-"_painter_8hpp_source.html":[13,0,0,2,8,3,21],
-"_painter_path_8hpp_source.html":[13,0,0,1,1,5,17],
-"_panel_delegate_8hpp_source.html":[13,0,0,1,1,8,2,0],
-"_panel_delegate_factory_8hpp_source.html":[13,0,0,1,1,8,2,1]
+"_painter_8hpp_source.html":[13,0,0,2,8,3,21]
 };

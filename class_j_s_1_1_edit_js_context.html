@@ -223,6 +223,15 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>savePreset</b> (QO
 <tr class="memitem:a9bcfb5e3e11f68ba578c46a8e67cb7f4" id="r_a9bcfb5e3e11f68ba578c46a8e67cb7f4"><td class="memItemLeft" align="right" valign="top"><a id="a9bcfb5e3e11f68ba578c46a8e67cb7f4" name="a9bcfb5e3e11f68ba578c46a8e67cb7f4"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setName</b> (QObject *sel, QString new_name)</td></tr>
 <tr class="separator:a9bcfb5e3e11f68ba578c46a8e67cb7f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5bd5a8100b9164f5476b74c8cb7c05b9" id="r_a5bd5a8100b9164f5476b74c8cb7c05b9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_edit_js_context.html#a5bd5a8100b9164f5476b74c8cb7c05b9">autoLayout</a> (QObject *interval, QVariantList <a class="el" href="class_j_s_1_1_edit_js_context.html#a6a76f2b6129eb113f6d1a85b53d37bbc">processes</a>)</td></tr>
+<tr class="separator:a5bd5a8100b9164f5476b74c8cb7c05b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af05dc797a81e42a2bbf5ea65cd476b7a" id="r_af05dc797a81e42a2bbf5ea65cd476b7a"><td class="memItemLeft" align="right" valign="top"><a id="af05dc797a81e42a2bbf5ea65cd476b7a" name="af05dc797a81e42a2bbf5ea65cd476b7a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>autoLayout</b> (QObject *interval)</td></tr>
+<tr class="separator:af05dc797a81e42a2bbf5ea65cd476b7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51402df91a997ed22e9f67089e1c7557" id="r_a51402df91a997ed22e9f67089e1c7557"><td class="memItemLeft" align="right" valign="top"><a id="a51402df91a997ed22e9f67089e1c7557" name="a51402df91a997ed22e9f67089e1c7557"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setFolded</b> (QObject *<a class="el" href="class_j_s_1_1_edit_js_context.html#ad0cb4d37d5910786bf52ae1854b29b59">process</a>, bool folded)</td></tr>
+<tr class="memdesc:a51402df91a997ed22e9f67089e1c7557"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw a process's node folded (title and ports only) or unfolded. <br /></td></tr>
+<tr class="separator:a51402df91a997ed22e9f67089e1c7557"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a69ceccd96f5fca6e83752ed1145bc4c4" id="r_a69ceccd96f5fca6e83752ed1145bc4c4"><td class="memItemLeft" align="right" valign="top"><a id="a69ceccd96f5fca6e83752ed1145bc4c4" name="a69ceccd96f5fca6e83752ed1145bc4c4"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setComment</b> (QObject *sel, QString comment)</td></tr>
 <tr class="memdesc:a69ceccd96f5fca6e83752ed1145bc4c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set an object's comment, as an undoable command. <br /></td></tr>
@@ -690,6 +699,35 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
       </table>
 </div><div class="memdoc">
 <p>As File &gt; Project files &gt; Archive: consolidates, saves, then writes the project into <code>zipPath</code>. Returns an empty string, or the error. </p>
+
+</div>
+</div>
+<a id="a5bd5a8100b9164f5476b74c8cb7c05b9" name="a5bd5a8100b9164f5476b74c8cb7c05b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5bd5a8100b9164f5476b74c8cb7c05b9">&#9670;&#160;</a></span>autoLayout()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void JS::EditJsContext::autoLayout </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QVariantList&#160;</td>
+          <td class="paramname"><em>processes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Layered left-to-right layout of an interval's nodes, as one undoable command; <code>processes</code> empty means all of them. </p>
 
 </div>
 </div>

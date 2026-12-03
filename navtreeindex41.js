@@ -1,5 +1,15 @@
 var NAVTREEINDEX41 =
 {
+"struct_nodes_1_1_looper_1_1speed__tab.html":[12,0,42,15,51],
+"struct_nodes_1_1_looper_1_1start__from__selector.html":[12,0,42,15,52],
+"struct_nodes_1_1_looper_1_1start__from__selector_1_1range.html":[12,0,42,15,52,0],
+"struct_nodes_1_1_looper_1_1stop__at__selector.html":[12,0,42,15,53],
+"struct_nodes_1_1_looper_1_1stop__at__selector_1_1range.html":[12,0,42,15,53,0],
+"struct_nodes_1_1_looper_1_1stop__button.html":[12,0,42,15,54],
+"struct_nodes_1_1_looper_1_1stop__layer__button.html":[12,0,42,15,55],
+"struct_nodes_1_1_looper_1_1stop__take__notice.html":[12,0,42,15,56],
+"struct_nodes_1_1_looper_1_1stop__take__notice.html#a03b3d77feaf226e5adc01f617fbed6fc":[12,0,42,15,56,2],
+"struct_nodes_1_1_looper_1_1stop__take__notice.html#a0a6e75fbe6e5c94bcb8147fa644607ee":[12,0,42,15,56,0],
 "struct_nodes_1_1_looper_1_1stop__take__notice.html#a5323c0109b5ac21a64f593fbca11684e":[12,0,42,15,56,1],
 "struct_nodes_1_1_looper_1_1switches.html":[12,0,42,15,57],
 "struct_nodes_1_1_looper_1_1switches.html#a010037e6315fab7ce7c40bc382180c4b":[12,0,42,15,57,10],
@@ -239,15 +249,5 @@ var NAVTREEINDEX41 =
 "struct_p_m_1_1_package.html":[12,0,47,1],
 "struct_p_m_1_1_package.html#a1730f425f182aaa5025ba3c44167b8e8":[12,0,47,1,0],
 "struct_path_1_1_unsafe_dynamic_creation.html":[12,0,223,0],
-"struct_patternist_1_1_field_range.html":[12,0,45,4],
-"struct_patternist_1_1_field_range.html#a29b825605aea43da00a4d8dbd91f08d9":[12,0,45,4,0],
-"struct_patternist_1_1_fit_layout.html":[12,0,45,5],
-"struct_patternist_1_1_fit_layout.html#a37b542c43ab423f7a991c30633f54b2e":[12,0,45,5,0],
-"struct_patternist_1_1_lane.html":[12,0,45,8],
-"struct_patternist_1_1_lane.html#a30d3f74b9554662bb94b184d23499688":[12,0,45,8,4],
-"struct_patternist_1_1_lane.html#ac594d19cf1b93b3172b3521926b25b72":[12,0,45,8,3],
-"struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39f":[12,0,45,8,0],
-"struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fa1034283d2a89b87819387151e4452aba":[12,0,45,8,0,1],
-"struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fa5e33747df6724520961a9ef7a42ed8df":[12,0,45,8,0,0],
-"struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fa9c3fb03c365573d9ab99a727e10d46c9":[12,0,45,8,0,2]
+"struct_patternist_1_1_field_range.html":[12,0,45,4]
 };

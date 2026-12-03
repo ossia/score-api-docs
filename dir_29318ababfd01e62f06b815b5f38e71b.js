@@ -14,6 +14,8 @@ var dir_29318ababfd01e62f06b815b5f38e71b =
     [ "IntervalPresenter.hpp", "_interval_presenter_8hpp_source.html", null ],
     [ "IntervalView.hpp", "_interval_view_8hpp_source.html", null ],
     [ "LayerData.hpp", "_layer_data_8hpp_source.html", null ],
+    [ "LayeredLayout.hpp", "_layered_layout_8hpp_source.html", null ],
+    [ "NodeLayout.hpp", "_node_layout_8hpp_source.html", null ],
     [ "Slot.hpp", "_slot_8hpp_source.html", null ],
     [ "SlotHeader.hpp", "_slot_header_8hpp_source.html", null ],
     [ "SlotPresenter.hpp", "_slot_presenter_8hpp_source.html", null ],

@@ -1,5 +1,8 @@
 var NAVTREEINDEX6 =
 {
+"_record_messages_manager_8hpp_source.html":[13,0,0,2,30,0,1,3],
+"_record_provider_factory_8hpp_source.html":[13,0,0,2,30,0,1,4],
+"_record_tools_8hpp_source.html":[13,0,0,2,30,0,1,5],
 "_recording_command_factory_8hpp_source.html":[13,0,0,2,30,0,0,1],
 "_rect_item_8hpp_source.html":[13,0,0,1,1,5,18],
 "_recursive_filter_proxy_8hpp_source.html":[13,0,0,2,21,0,15],
@@ -226,10 +229,10 @@ var NAVTREEINDEX6 =
 "_sink_node_8hpp_source.html":[13,0,0,2,17,1,4,66],
 "_skin_8hpp_source.html":[13,0,0,1,1,7,24],
 "_skin_editor_widget_8hpp_source.html":[13,0,0,2,32,4,10,4],
-"_slot_8hpp_source.html":[13,0,0,2,32,4,3,5,14],
-"_slot_header_8hpp_source.html":[13,0,0,2,32,4,3,5,15],
+"_slot_8hpp_source.html":[13,0,0,2,32,4,3,5,16],
+"_slot_header_8hpp_source.html":[13,0,0,2,32,4,3,5,17],
 "_slot_library_handler_8hpp_source.html":[13,0,0,2,32,4,7,0],
-"_slot_presenter_8hpp_source.html":[13,0,0,2,32,4,3,5,16],
+"_slot_presenter_8hpp_source.html":[13,0,0,2,32,4,3,5,18],
 "_slot_transitions_8hpp_source.html":[13,0,0,2,32,4,8,1,4],
 "_smooth_8hpp_source.html":[13,0,0,2,16,0,37],
 "_smooth__v2_8hpp_source.html":[13,0,0,2,16,0,38],
@@ -246,8 +249,5 @@ var NAVTREEINDEX6 =
 "_sound_model_8hpp_source.html":[13,0,0,2,24,0,5,6],
 "_sound_presenter_8hpp_source.html":[13,0,0,2,24,0,5,7],
 "_sound_set_8hpp_source.html":[13,0,0,2,8,3,26],
-"_sound_view_8hpp_source.html":[13,0,0,2,24,0,5,8],
-"_spammer_8hpp_source.html":[13,0,0,2,8,2,15],
-"_spectral_difference_8hpp_source.html":[13,0,0,2,5,0,13],
-"_spectral_difference___h_w_r_8hpp_source.html":[13,0,0,2,5,0,14]
+"_sound_view_8hpp_source.html":[13,0,0,2,24,0,5,8]
 };

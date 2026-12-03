@@ -1,6 +1,7 @@
 var class_j_s_1_1_edit_js_context =
 [
     [ "archive", "class_j_s_1_1_edit_js_context.html#a3fcfff663a1c1aa347b5a7f5ec4197cb", null ],
+    [ "autoLayout", "class_j_s_1_1_edit_js_context.html#a5bd5a8100b9164f5476b74c8cb7c05b9", null ],
     [ "automate", "class_j_s_1_1_edit_js_context.html#ae240ea0c3d93a675f6a9c1da78d8cad5", null ],
     [ "automate", "class_j_s_1_1_edit_js_context.html#a1ec214dd852860a1a4688d98b7c40e8b", null ],
     [ "availableProcesses", "class_j_s_1_1_edit_js_context.html#ad5ef4e904d7e120247326dd89d3274bd", null ],
@@ -42,6 +43,7 @@ var class_j_s_1_1_edit_js_context =
     [ "setComment", "class_j_s_1_1_edit_js_context.html#a69ceccd96f5fca6e83752ed1145bc4c4", null ],
     [ "setDocumentName", "class_j_s_1_1_edit_js_context.html#a59d3d5fd66f2d5aa4a08c51b194b1a07", null ],
     [ "setExpression", "class_j_s_1_1_edit_js_context.html#ab4f06dcb6ee406a82e985612df101023", null ],
+    [ "setFolded", "class_j_s_1_1_edit_js_context.html#a51402df91a997ed22e9f67089e1c7557", null ],
     [ "setNamespaces", "class_j_s_1_1_edit_js_context.html#a8da4408f6bb3effedc391c8386e64769", null ],
     [ "setProcessScriptEditorPlacement", "class_j_s_1_1_edit_js_context.html#a159876d0755fc2b71c8323aea08f68fa", null ],
     [ "setPropagate", "class_j_s_1_1_edit_js_context.html#ab445496e99c8217815aec3e5b5589c19", null ],
