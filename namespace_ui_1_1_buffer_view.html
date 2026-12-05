@@ -110,7 +110,7 @@ $(document).ready(function(){initNavTree('namespace_ui_1_1_buffer_view.html','')
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Shows what a GPU buffer holds: its elements as curves, a table, an image or histograms. The bytes say nothing of what they are: the element type, the components, the stride and the offset are the user's.</p>
+<div class="textblock"><p>Shows what a GPU buffer holds: its elements as curves, a table, an image, histograms or a cloud of points. The bytes say nothing of what they are: the element type, the components, the stride and the offset are the user's.</p>
 <p>While a view shows it, the node reads the buffer back at most at the rate the views refresh at, and decodes it into floats on the render thread. A compute pass first gathers the elements read into a buffer of their own, so that a readback holds them and nothing between them, at most 16 MiB; without compute shaders or for a buffer that is not a storage buffer, the range from the first to the last element is read, cut to 16 MiB. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -127,22 +127,85 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:a23f4d042a8255e8393a2fe00067b9e85" id="r_a23f4d042a8255e8393a2fe00067b9e85"><td class="memItemLeft" align="right" valign="top"><a id="a23f4d042a8255e8393a2fe00067b9e85" name="a23f4d042a8255e8393a2fe00067b9e85"></a>enum class &#160;</td><td class="memItemRight" valign="bottom"><b>Mode</b> { <b>Curves</b>
+<tr class="memitem:a23f4d042a8255e8393a2fe00067b9e85" id="r_a23f4d042a8255e8393a2fe00067b9e85"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85">Mode</a> { <br />
+&#160;&#160;<b>Curves</b>
 , <b>Table</b>
 , <b>Image</b>
 , <b>Histogram</b>
+, <br />
+&#160;&#160;<a class="el" href="namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a74c53bcd3dcb2bb79993b2fec37d362a">XY</a>
+, <a class="el" href="namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85ae65075d550f9b5bf9992fa1d71a131be">XYZ</a>
+, <a class="el" href="namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a889574aebacda6bfd3e534e2b49b8028">RGB</a>
+, <a class="el" href="namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a20cbfbba971f4c78fbb727f0a4673217">XYZRGB</a>
+<br />
  }</td></tr>
 <tr class="separator:a23f4d042a8255e8393a2fe00067b9e85"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
-<tr class="memitem:a9a58e3cde7eac7bf9a02eaac58742d64" id="r_a9a58e3cde7eac7bf9a02eaac58742d64"><td class="memItemLeft" align="right" valign="top"><a id="a9a58e3cde7eac7bf9a02eaac58742d64" name="a9a58e3cde7eac7bf9a02eaac58742d64"></a>
-constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><b>mode_names</b> [] {&quot;Curves&quot;, &quot;Table&quot;, &quot;Image&quot;, &quot;Histogram&quot;}</td></tr>
+<tr class="memitem:a9a58e3cde7eac7bf9a02eaac58742d64" id="r_a9a58e3cde7eac7bf9a02eaac58742d64"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_buffer_view.html#a9a58e3cde7eac7bf9a02eaac58742d64">mode_names</a> []</td></tr>
 <tr class="separator:a9a58e3cde7eac7bf9a02eaac58742d64"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a28f49fa446018088cd0c3f1fa4fec05e" id="r_a28f49fa446018088cd0c3f1fa4fec05e"><td class="memItemLeft" align="right" valign="top">constexpr std::string_view&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_buffer_view.html#a28f49fa446018088cd0c3f1fa4fec05e">type_names</a> []</td></tr>
 <tr class="separator:a28f49fa446018088cd0c3f1fa4fec05e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="a23f4d042a8255e8393a2fe00067b9e85" name="a23f4d042a8255e8393a2fe00067b9e85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23f4d042a8255e8393a2fe00067b9e85">&#9670;&#160;</a></span>Mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85">Ui::BufferView::Mode</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a23f4d042a8255e8393a2fe00067b9e85a74c53bcd3dcb2bb79993b2fec37d362a" name="a23f4d042a8255e8393a2fe00067b9e85a74c53bcd3dcb2bb79993b2fec37d362a"></a>XY&#160;</td><td class="fielddoc"><p>The elements as points: two components on a plane,. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a23f4d042a8255e8393a2fe00067b9e85ae65075d550f9b5bf9992fa1d71a131be" name="a23f4d042a8255e8393a2fe00067b9e85ae65075d550f9b5bf9992fa1d71a131be"></a>XYZ&#160;</td><td class="fielddoc"><p>three in space, </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a23f4d042a8255e8393a2fe00067b9e85a889574aebacda6bfd3e534e2b49b8028" name="a23f4d042a8255e8393a2fe00067b9e85a889574aebacda6bfd3e534e2b49b8028"></a>RGB&#160;</td><td class="fielddoc"><p>three as a colour, in the cube of the colours, </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a23f4d042a8255e8393a2fe00067b9e85a20cbfbba971f4c78fbb727f0a4673217" name="a23f4d042a8255e8393a2fe00067b9e85a20cbfbba971f4c78fbb727f0a4673217"></a>XYZRGB&#160;</td><td class="fielddoc"><p>six as a position and its colour </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <h2 class="groupheader">Variable Documentation</h2>
+<a id="a9a58e3cde7eac7bf9a02eaac58742d64" name="a9a58e3cde7eac7bf9a02eaac58742d64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a58e3cde7eac7bf9a02eaac58742d64">&#9670;&#160;</a></span>mode_names</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::string_view Ui::BufferView::mode_names[]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">{</div>
+<div class="line">    <span class="stringliteral">&quot;Curves&quot;</span>, <span class="stringliteral">&quot;Table&quot;</span>, <span class="stringliteral">&quot;Image&quot;</span>, <span class="stringliteral">&quot;Histogram&quot;</span>, <span class="stringliteral">&quot;XY&quot;</span>, <span class="stringliteral">&quot;XYZ&quot;</span>, <span class="stringliteral">&quot;RGB&quot;</span>, <span class="stringliteral">&quot;XYZRGB&quot;</span>}</div>
+</div><!-- fragment -->
+</div>
+</div>
 <a id="a28f49fa446018088cd0c3f1fa4fec05e" name="a28f49fa446018088cd0c3f1fa4fec05e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a28f49fa446018088cd0c3f1fa4fec05e">&#9670;&#160;</a></span>type_names</h2>
 

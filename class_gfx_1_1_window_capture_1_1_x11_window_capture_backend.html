@@ -129,6 +129,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a6cab6ffbaf5c52f21ff4120dba8fa5d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a832a2400ba96032091aa1a46bf1b6b58" id="r_a832a2400ba96032091aa1a46bf1b6b58"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_gfx_1_1_window_capture_1_1_capturable_screen.html">CapturableScreen</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html#a832a2400ba96032091aa1a46bf1b6b58">enumerateScreens</a> () override</td></tr>
 <tr class="separator:a832a2400ba96032091aa1a46bf1b6b58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d368537383775687093f7362886dc38" id="r_a7d368537383775687093f7362886dc38"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html#a7d368537383775687093f7362886dc38">problem</a> () const override</td></tr>
+<tr class="separator:a7d368537383775687093f7362886dc38"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2c665ccd955012ed25e915bb75e28817" id="r_a2c665ccd955012ed25e915bb75e28817"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html#a2c665ccd955012ed25e915bb75e28817">start</a> (const <a class="el" href="struct_gfx_1_1_window_capture_1_1_capture_target.html">CaptureTarget</a> &amp;target) override</td></tr>
 <tr class="separator:a2c665ccd955012ed25e915bb75e28817"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6504dff097169162f20d81a76b84e174" id="r_a6504dff097169162f20d81a76b84e174"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html#a6504dff097169162f20d81a76b84e174">stop</a> () override</td></tr>
@@ -248,6 +250,34 @@ static std::string&#160;</td><td class="memItemRight" valign="bottom"><b>getWind
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="struct_gfx_1_1_window_capture_1_1_window_capture_backend.html">Gfx::WindowCapture::WindowCaptureBackend</a>.</p>
+
+</div>
+</div>
+<a id="a7d368537383775687093f7362886dc38" name="a7d368537383775687093f7362886dc38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d368537383775687093f7362886dc38">&#9670;&#160;</a></span>problem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Gfx::WindowCapture::X11WindowCaptureBackend::problem </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Why the last start() or grab() gave nothing, in words for the user; empty when there is nothing to say. </p>
+
+<p>Reimplemented from <a class="el" href="struct_gfx_1_1_window_capture_1_1_window_capture_backend.html#acd5ff7e346b422a9a6943370adcf3aab">Gfx::WindowCapture::WindowCaptureBackend</a>.</p>
 
 </div>
 </div>

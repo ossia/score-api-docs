@@ -12,5 +12,6 @@ var searchData=
   ['replacemuted_9',['ReplaceMuted',['../namespace_nodes_1_1_looper.html#a4d824fa10b02c80faf460fd7b4a2fbe9a7bc030cb69109cf91ca3bb4b7abb4784',1,'Nodes::Looper']]],
   ['requirescustomdata_10',['RequiresCustomData',['../namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1ab9b5a3c3da10a3f0f7630363584a979e',1,'Process']]],
   ['retrigger_11',['Retrigger',['../namespace_nodes_1_1_looper.html#aaa11436bfa22ed14d29150ab0ee16996a77b485c84effe0679796236568dd5dde',1,'Nodes::Looper']]],
-  ['rggb_12',['RGGB',['../structscore_1_1gfx_1_1_bayer_decoder.html#a083415fa7af65d02f2588857b552dee6a849ff6e237167d8ad9f605c1ad01469f',1,'score::gfx::BayerDecoder']]]
+  ['rgb_12',['RGB',['../namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a889574aebacda6bfd3e534e2b49b8028',1,'Ui::BufferView']]],
+  ['rggb_13',['RGGB',['../structscore_1_1gfx_1_1_bayer_decoder.html#a083415fa7af65d02f2588857b552dee6a849ff6e237167d8ad9f605c1ad01469f',1,'score::gfx::BayerDecoder']]]
 ];

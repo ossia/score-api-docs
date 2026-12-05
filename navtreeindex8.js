@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"_vendor_dma_registrar_8hpp_source.html":[13,0,0,2,17,1,4,2,46],
+"_version_8hpp_source.html":[13,0,0,1,1,12,41],
 "_vertex_fallback_defaults_8hpp_source.html":[13,0,0,2,17,1,4,75],
 "_vertex_fallback_plan_8hpp_source.html":[13,0,0,2,17,1,4,76],
 "_vertex_fallback_pool_8hpp_source.html":[13,0,0,2,17,1,4,77],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "class_audio_1_1_audio_factory_list.html":[12,0,2,3],
 "class_audio_1_1_audio_preview_executor.html":[12,0,2,4],
 "class_audio_1_1_dummy_factory.html":[12,0,2,5],
-"class_audio_1_1_jack_factory.html":[12,0,2,6],
-"class_audio_1_1_port_audio_factory.html":[12,0,2,8],
-"class_audio_1_1_pulse_audio_factory.html":[12,0,2,10]
+"class_audio_1_1_jack_factory.html":[12,0,2,6]
 };

@@ -444,6 +444,7 @@ var namespacescore_1_1gfx =
     [ "widensGpuIndices", "namespacescore_1_1gfx.html#ab81e1d8361306f254009b8b97b63fc33", null ],
     [ "wireComputeSupports", "namespacescore_1_1gfx.html#a843aa4372e6afa53def5b752bfd8b08b", null ],
     [ "zeroTexture", "namespacescore_1_1gfx.html#aa2569ae1ea33f50408b2365cbd596109", null ],
+    [ "model_guide_vertex_floats", "namespacescore_1_1gfx.html#abc95c21aae665339765d96fa2cfe302a", null ],
     [ "rhiHasIndirectCommandBufferFlags", "namespacescore_1_1gfx.html#aa00d5d224ab0b6906c54625b26eb58e9", null ],
     [ "unsetSamplerField", "namespacescore_1_1gfx.html#acfa8f06258767b46428381c9aa0268c1", null ]
 ];

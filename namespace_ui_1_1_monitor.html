@@ -152,6 +152,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ui_1_1_monitor_1_1_tick.html">Tick</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ui_1_1_monitor_1_1_view_area.html">ViewArea</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -218,6 +220,11 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>boolValue</b> (const 
 <tr class="separator:a10c23f31579c3c75654ab686868451c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8fbb92e73c853650af069cb03ff6aa27" id="r_a8fbb92e73c853650af069cb03ff6aa27"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_monitor.html#a8fbb92e73c853650af069cb03ff6aa27">showInlet</a> (const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;p, std::size_t index, const <a class="el" href="struct_process_1_1_context.html">Process::Context</a> &amp;doc, QGraphicsItem *parent, QObject *owner, double y=<a class="el" href="namespace_ui_1_1_monitor.html#a19a1013b9d65e2ff8b847716a090f66c">firstInletY</a>)</td></tr>
 <tr class="separator:a8fbb92e73c853650af069cb03ff6aa27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4d3e0024e7c9d5d9f4629f2db4522da" id="r_ab4d3e0024e7c9d5d9f4629f2db4522da"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_monitor.html#ab4d3e0024e7c9d5d9f4629f2db4522da">compactView</a> (const QGraphicsItem &amp;view) noexcept</td></tr>
+<tr class="separator:ab4d3e0024e7c9d5d9f4629f2db4522da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adae08f7466efc0a0e08547954dd6033a" id="r_adae08f7466efc0a0e08547954dd6033a"><td class="memItemLeft" align="right" valign="top"><a id="adae08f7466efc0a0e08547954dd6033a" name="adae08f7466efc0a0e08547954dd6033a"></a>
+<a class="el" href="struct_ui_1_1_monitor_1_1_view_area.html">ViewArea</a>&#160;</td><td class="memItemRight" valign="bottom"><b>viewArea</b> (const QGraphicsItem &amp;view, double left, double top, double right, double bottom, int inlets=1) noexcept</td></tr>
+<tr class="separator:adae08f7466efc0a0e08547954dd6033a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23f88c8d23b0d1faf59dd8bda8388f35" id="r_a23f88c8d23b0d1faf59dd8bda8388f35"><td class="memTemplParams" colspan="2"><a id="a23f88c8d23b0d1faf59dd8bda8388f35" name="a23f88c8d23b0d1faf59dd8bda8388f35"></a>
 template&lt;typename Item , typename... C&gt; </td></tr>
 <tr class="memitem:a23f88c8d23b0d1faf59dd8bda8388f35"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>repaintOn</b> (Item *item, C *... controls)</td></tr>
@@ -364,6 +371,33 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>inletSpac
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="ab4d3e0024e7c9d5d9f4629f2db4522da" name="ab4d3e0024e7c9d5d9f4629f2db4522da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4d3e0024e7c9d5d9f4629f2db4522da">&#9670;&#160;</a></span>compactView()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Ui::Monitor::compactView </td>
+          <td>(</td>
+          <td class="paramtype">const QGraphicsItem &amp;&#160;</td>
+          <td class="paramname"><em>view</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether a view is too small for its mode switch, or, without one, lower than a view that would show it. </p>
+
+</div>
+</div>
 <a id="a9aee939d7a5c304faa161fc235a6fa6c" name="a9aee939d7a5c304faa161fc235a6fa6c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9aee939d7a5c304faa161fc235a6fa6c">&#9670;&#160;</a></span>controlInlet()</h2>
 
@@ -1049,8 +1083,8 @@ template&lt;typename T , typename V &gt; </div>
 <b>Initial value:</b><div class="fragment"><div class="line">= <a class="code hl_variable" href="struct_process_1_1_mode_switch.html#af5fb4f096a5599976aceb91d905a623f">Process::ModeSwitch::position</a>.y() + <a class="code hl_variable" href="struct_process_1_1_mode_switch.html#ae8deaca6fd3f2c8bf5ec5b6def88b2ee">Process::ModeSwitch::height</a> / 2.</div>
 <div class="line">      - <a class="code hl_function" href="class_dataflow_1_1_port_item.html#acee25e2176b15efb097579d42fb05436">Dataflow::PortItem::portCenter</a>().y()</div>
 <div class="ttc" id="aclass_dataflow_1_1_port_item_html_acee25e2176b15efb097579d42fb05436"><div class="ttname"><a href="class_dataflow_1_1_port_item.html#acee25e2176b15efb097579d42fb05436">Dataflow::PortItem::portCenter</a></div><div class="ttdeci">static constexpr QPointF portCenter() noexcept</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Dataflow/PortItem.hpp:91</div></div>
-<div class="ttc" id="astruct_process_1_1_mode_switch_html_ae8deaca6fd3f2c8bf5ec5b6def88b2ee"><div class="ttname"><a href="struct_process_1_1_mode_switch.html#ae8deaca6fd3f2c8bf5ec5b6def88b2ee">Process::ModeSwitch::height</a></div><div class="ttdeci">static constexpr double height</div><div class="ttdoc">The views draw from 18 px down or lower.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Monitoring/ModeSwitch.hpp:25</div></div>
-<div class="ttc" id="astruct_process_1_1_mode_switch_html_af5fb4f096a5599976aceb91d905a623f"><div class="ttname"><a href="struct_process_1_1_mode_switch.html#af5fb4f096a5599976aceb91d905a623f">Process::ModeSwitch::position</a></div><div class="ttdeci">static constexpr QPointF position</div><div class="ttdoc">Where views put it: right of the inlets of their top-left corner.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Monitoring/ModeSwitch.hpp:23</div></div>
+<div class="ttc" id="astruct_process_1_1_mode_switch_html_ae8deaca6fd3f2c8bf5ec5b6def88b2ee"><div class="ttname"><a href="struct_process_1_1_mode_switch.html#ae8deaca6fd3f2c8bf5ec5b6def88b2ee">Process::ModeSwitch::height</a></div><div class="ttdeci">static constexpr double height</div><div class="ttdoc">The views draw from 18 px down or lower.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Monitoring/ModeSwitch.hpp:27</div></div>
+<div class="ttc" id="astruct_process_1_1_mode_switch_html_af5fb4f096a5599976aceb91d905a623f"><div class="ttname"><a href="struct_process_1_1_mode_switch.html#af5fb4f096a5599976aceb91d905a623f">Process::ModeSwitch::position</a></div><div class="ttdeci">static constexpr QPointF position</div><div class="ttdoc">Where views put it: right of the inlets of their top-left corner.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Monitoring/ModeSwitch.hpp:25</div></div>
 </div><!-- fragment --><p>Where a fully custom item puts its first inlet: centered on the strip at its top where the mode switch is, as the inlets of a node with a title are on its title. </p>
 
 </div>

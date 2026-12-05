@@ -220,6 +220,10 @@ constexpr float&#160;</td><td class="memItemRight" valign="bottom"><b>unorderedF
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
+<tr class="memitem:a231891b53d9e894592e591c26a995d28" id="r_a231891b53d9e894592e591c26a995d28"><td class="memItemLeft" align="right" valign="top"><a id="a231891b53d9e894592e591c26a995d28" name="a231891b53d9e894592e591c26a995d28"></a>
+constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>max_components</b> = 6</td></tr>
+<tr class="memdesc:a231891b53d9e894592e591c26a995d28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Components an element has at most: a position and a colour. <br /></td></tr>
+<tr class="separator:a231891b53d9e894592e591c26a995d28"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8dd5840a5603c068f3cdadae4efa2503" id="r_a8dd5840a5603c068f3cdadae4efa2503"><td class="memItemLeft" align="right" valign="top"><a id="a8dd5840a5603c068f3cdadae4efa2503" name="a8dd5840a5603c068f3cdadae4efa2503"></a>
 constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>max_readback_bytes</b> = int64_t(16) &lt;&lt; 20</td></tr>
 <tr class="memdesc:a8dd5840a5603c068f3cdadae4efa2503"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bytes one readback holds at most, whatever the layout and the controls. <br /></td></tr>
@@ -230,6 +234,12 @@ constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>max_view
 <tr class="separator:a7363ed89fd9b9f68882fdb3818522bf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae65c4c4b81e546084f8ca3ff69a6c92d" id="r_ae65c4c4b81e546084f8ca3ff69a6c92d"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_monitor_1_1_buffer.html#ae65c4c4b81e546084f8ca3ff69a6c92d">gather_header_words</a> = 16</td></tr>
 <tr class="separator:ae65c4c4b81e546084f8ca3ff69a6c92d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc29d9f2fee20c8eb4ac7c065b766978" id="r_afc29d9f2fee20c8eb4ac7c065b766978"><td class="memItemLeft" align="right" valign="top"><a id="afc29d9f2fee20c8eb4ac7c065b766978" name="afc29d9f2fee20c8eb4ac7c065b766978"></a>
+constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>gather_header_hi</b> = <a class="el" href="namespace_ui_1_1_monitor_1_1_buffer.html#a231891b53d9e894592e591c26a995d28">max_components</a></td></tr>
+<tr class="separator:afc29d9f2fee20c8eb4ac7c065b766978"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a34ae0bf700fbd6bad69f422c84ffb93b" id="r_a34ae0bf700fbd6bad69f422c84ffb93b"><td class="memItemLeft" align="right" valign="top"><a id="a34ae0bf700fbd6bad69f422c84ffb93b" name="a34ae0bf700fbd6bad69f422c84ffb93b"></a>
+constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>gather_header_bad</b> = 2 * <a class="el" href="namespace_ui_1_1_monitor_1_1_buffer.html#a231891b53d9e894592e591c26a995d28">max_components</a></td></tr>
+<tr class="separator:a34ae0bf700fbd6bad69f422c84ffb93b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab05ef5c835e51c177e92ea0a10543364" id="r_ab05ef5c835e51c177e92ea0a10543364"><td class="memItemLeft" align="right" valign="top"><a id="ab05ef5c835e51c177e92ea0a10543364" name="ab05ef5c835e51c177e92ea0a10543364"></a>
 constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>gather_header_bytes</b> = <a class="el" href="namespace_ui_1_1_monitor_1_1_buffer.html#ae65c4c4b81e546084f8ca3ff69a6c92d">gather_header_words</a> * 4</td></tr>
 <tr class="separator:ab05ef5c835e51c177e92ea0a10543364"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -653,7 +663,7 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>gather_local
 </div><div class="memdoc">
 <b>Initial value:</b><div class="fragment"><div class="line">= int64_t(std::numeric_limits&lt;uint32_t&gt;::max())</div>
 <div class="line">      - <a class="code hl_variable" href="namespace_ui_1_1_monitor_1_1_buffer.html#aa519325347456c330d806417c54b3ce2">gather_max_groups</a> * gather_local_size</div>
-<div class="ttc" id="anamespace_ui_1_1_monitor_1_1_buffer_html_aa519325347456c330d806417c54b3ce2"><div class="ttname"><a href="namespace_ui_1_1_monitor_1_1_buffer.html#aa519325347456c330d806417c54b3ce2">Ui::Monitor::Buffer::gather_max_groups</a></div><div class="ttdeci">constexpr int64_t gather_max_groups</div><div class="ttdef"><b>Definition</b> BufferGather.hpp:67</div></div>
+<div class="ttc" id="anamespace_ui_1_1_monitor_1_1_buffer_html_aa519325347456c330d806417c54b3ce2"><div class="ttname"><a href="namespace_ui_1_1_monitor_1_1_buffer.html#aa519325347456c330d806417c54b3ce2">Ui::Monitor::Buffer::gather_max_groups</a></div><div class="ttdeci">constexpr int64_t gather_max_groups</div><div class="ttdef"><b>Definition</b> BufferGather.hpp:70</div></div>
 </div><!-- fragment -->
 <p>Elements one pass can measure: an invocation's index never wraps. </p>
 

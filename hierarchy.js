@@ -19,6 +19,9 @@ var hierarchy =
       [ "JSONReader", "class_j_s_o_n_reader.html", null ],
       [ "JSONWriter", "class_j_s_o_n_writer.html", null ]
     ] ],
+    [ "halp::accurate_span", null, [
+      [ "avnd_tools::MessageRate::input_port", "structavnd__tools_1_1_message_rate_1_1input__port.html", null ]
+    ] ],
     [ "Recording::WavStreamWriter::Acid", "struct_recording_1_1_wav_stream_writer_1_1_acid.html", null ],
     [ "Gfx::ACodecInfo", "struct_gfx_1_1_a_codec_info.html", null ],
     [ "Nodes::Looper::pass_stack< Store, Pass, MaxLayers >::action", "struct_nodes_1_1_looper_1_1pass__stack_1_1action.html", null ],
@@ -336,6 +339,8 @@ var hierarchy =
     [ "InterpState::Colors", "class_interp_state_1_1_colors.html", null ],
     [ "Mapping::Colors", "class_mapping_1_1_colors.html", null ],
     [ "score::gfx::RenderedCSFNode::GeometryBinding::AuxiliarySSBO::ColumnAttribute", "structscore_1_1gfx_1_1_rendered_c_s_f_node_1_1_geometry_binding_1_1_auxiliary_s_s_b_o_1_1_column_attribute.html", null ],
+    [ "Ui::SignalDisplay::ColumnEnvelope", "struct_ui_1_1_signal_display_1_1_column_envelope.html", null ],
+    [ "Ui::SignalDisplay::ColumnPolyline", "struct_ui_1_1_signal_display_1_1_column_polyline.html", null ],
     [ "score::gfx::GpuResourceRegistry::ColumnTableUploads", "structscore_1_1gfx_1_1_gpu_resource_registry_1_1_column_table_uploads.html", null ],
     [ "WidgetFactory::ComboBox", "struct_widget_factory_1_1_combo_box.html", null ],
     [ "Nodes::combobox_from_array< lit, array, init_idx >", "struct_nodes_1_1combobox__from__array.html", null ],
@@ -419,6 +424,7 @@ var hierarchy =
       [ "Explorer::Command::ReplaceDevice", "class_explorer_1_1_command_1_1_replace_device.html", null ],
       [ "Explorer::Command::UpdateAddressSettings", "class_explorer_1_1_command_1_1_update_address_settings.html", null ],
       [ "Explorer::Command::UpdateDeviceSettings", "class_explorer_1_1_command_1_1_update_device_settings.html", null ],
+      [ "Gfx::SetGeometryViewerOrbit", "class_gfx_1_1_set_geometry_viewer_orbit.html", null ],
       [ "Gradient::ChangeGradient", "class_gradient_1_1_change_gradient.html", null ],
       [ "Interpolation::ChangeAddress", "class_interpolation_1_1_change_address.html", null ],
       [ "JS::ScriptCommand", "class_j_s_1_1_script_command.html", null ],
@@ -1648,8 +1654,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Model >", "classid__base__t.html", null ],
+    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -1699,8 +1705,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
+    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -2451,6 +2457,7 @@ var hierarchy =
     [ "Nodes::Arpeggiator::v2::Latch", "struct_nodes_1_1_arpeggiator_1_1v2_1_1_latch.html", null ],
     [ "score::gfx::interop::CaptureSyncGroup::Latched", "structscore_1_1gfx_1_1interop_1_1_capture_sync_group_1_1_latched.html", null ],
     [ "Process::LatestValue< T >", "class_process_1_1_latest_value.html", null ],
+    [ "Process::LatestValue< Gfx::GeometryViewer::SceneMonitor::View >", "class_process_1_1_latest_value.html", null ],
     [ "Process::LatestValue< std::shared_ptr< const Gfx::GeometryViewer::SceneSummary > >", "class_process_1_1_latest_value.html", null ],
     [ "Process::LatestValue< Ui::BufferView::Frame >", "class_process_1_1_latest_value.html", null ],
     [ "Process::LatestValue< Ui::Loudness::Readings >", "class_process_1_1_latest_value.html", null ],
@@ -2631,6 +2638,7 @@ var hierarchy =
       [ "oscr::ProcessModel< Info >", "classoscr_1_1_process_model.html", null ]
     ] ],
     [ "Scenario::Command::MessagePairs", "struct_scenario_1_1_command_1_1_message_pairs.html", null ],
+    [ "avnd_tools::MessageRate", "structavnd__tools_1_1_message_rate.html", null ],
     [ "score::MetaAction< Action_T >", "structscore_1_1_meta_action.html", null ],
     [ "Process::MetaContextMenu< T >", "class_process_1_1_meta_context_menu.html", null ],
     [ "Metadata< Metadata_T, Object >", "struct_metadata.html", null ],
@@ -3147,6 +3155,7 @@ var hierarchy =
     [ "Path< FaustEffectModel >", "class_path.html", null ],
     [ "Path< Filter::Model >", "class_path.html", null ],
     [ "Path< GeometryFilter::Model >", "class_path.html", null ],
+    [ "Path< Gfx::GeometryViewer::Model >", "class_path.html", null ],
     [ "Path< IntervalModel >", "class_path.html", null ],
     [ "Path< JitEffectModel >", "class_path.html", null ],
     [ "Path< JS::ProcessModel >", "class_path.html", null ],
@@ -3154,8 +3163,8 @@ var hierarchy =
     [ "Path< Media::Sound::ProcessModel >", "class_path.html", null ],
     [ "Path< Media::Step::Model >", "class_path.html", null ],
     [ "Path< Midi::ProcessModel >", "class_path.html", null ],
-    [ "Path< Model >", "class_path.html", null ],
     [ "Path< model >", "class_path.html", null ],
+    [ "Path< Model >", "class_path.html", null ],
     [ "Path< model_t >", "class_path.html", null ],
     [ "Path< Nodal::Model >", "class_path.html", null ],
     [ "Path< Note >", "class_path.html", null ],
@@ -5865,11 +5874,13 @@ var hierarchy =
     [ "Recording::VideoPreset", "struct_recording_1_1_video_preset.html", null ],
     [ "Gfx::Video::VideoProps", "struct_gfx_1_1_video_1_1_video_props.html", null ],
     [ "Recording::VideoSettings", "struct_recording_1_1_video_settings.html", null ],
+    [ "Gfx::GeometryViewer::SceneMonitor::View", "struct_gfx_1_1_geometry_viewer_1_1_scene_monitor_1_1_view.html", null ],
     [ "view_impl_t", null, [
       [ "Media::AudioFile::ViewHandle", "struct_media_1_1_audio_file_1_1_view_handle.html", null ]
     ] ],
     [ "Nodes::Looper::view_message", "struct_nodes_1_1_looper_1_1view__message.html", null ],
     [ "Nodes::Looper::view_note", "struct_nodes_1_1_looper_1_1view__note.html", null ],
+    [ "Ui::Monitor::ViewArea", "struct_ui_1_1_monitor_1_1_view_area.html", null ],
     [ "Threedim::LiveLink::visibility_record", "struct_threedim_1_1_live_link_1_1visibility__record.html", null ],
     [ "visitor_abstract_entity_tag", "structvisitor__abstract__entity__tag.html", null ],
     [ "visitor_abstract_object_tag", "structvisitor__abstract__object__tag.html", null ],

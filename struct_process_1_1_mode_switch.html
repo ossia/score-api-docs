@@ -110,10 +110,14 @@ $(document).ready(function(){initNavTree('struct_process_1_1_mode_switch.html','
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The mode of a view, switched from the view itself: the combo box the inspector shows for the control, the same look and the same edits, at the top left of the view. </p>
+<div class="textblock"><p>The mode of a view, switched from the view itself: the combo box the inspector shows for the control, the same look and the same edits, at the top left of the view. A view too small to hold it next to what it draws does not show it: the inspector still switches the mode. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a2b76f2ea4759eee3bc324080232effde" id="r_a2b76f2ea4759eee3bc324080232effde"><td class="memItemLeft" align="right" valign="top"><a id="a2b76f2ea4759eee3bc324080232effde" name="a2b76f2ea4759eee3bc324080232effde"></a>
+static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>fits</b> (double view_w, double view_h, double switch_w) noexcept</td></tr>
+<tr class="memdesc:a2b76f2ea4759eee3bc324080232effde"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a view of that size has room for a switch that wide. <br /></td></tr>
+<tr class="separator:a2b76f2ea4759eee3bc324080232effde"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad855392c5779bfaa5327e3448a8b35bd" id="r_ad855392c5779bfaa5327e3448a8b35bd"><td class="memItemLeft" align="right" valign="top"><a id="ad855392c5779bfaa5327e3448a8b35bd" name="ad855392c5779bfaa5327e3448a8b35bd"></a>
 static const QFont &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>font</b> ()</td></tr>
 <tr class="memdesc:ad855392c5779bfaa5327e3448a8b35bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The small text of the monitoring views. <br /></td></tr>
@@ -137,6 +141,10 @@ static constexpr QPointF&#160;</td><td class="memItemRight" valign="bottom"><b>p
 static constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>height</b> = 16.</td></tr>
 <tr class="memdesc:ae8deaca6fd3f2c8bf5ec5b6def88b2ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">The views draw from 18 px down or lower. <br /></td></tr>
 <tr class="separator:ae8deaca6fd3f2c8bf5ec5b6def88b2ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad70ba118e6d40274fb717048e106b86c" id="r_ad70ba118e6d40274fb717048e106b86c"><td class="memItemLeft" align="right" valign="top"><a id="ad70ba118e6d40274fb717048e106b86c" name="ad70ba118e6d40274fb717048e106b86c"></a>
+static constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>min_view_height</b> = 48.</td></tr>
+<tr class="memdesc:ad70ba118e6d40274fb717048e106b86c"><td class="mdescLeft">&#160;</td><td class="mdescRight">A view lower than this keeps all of its height for what it draws. <br /></td></tr>
+<tr class="separator:ad70ba118e6d40274fb717048e106b86c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="score-lib-process_2_process_2_monitoring_2_mode_switch_8hpp_source.html">score-lib-process/Process/Monitoring/ModeSwitch.hpp</a></li>

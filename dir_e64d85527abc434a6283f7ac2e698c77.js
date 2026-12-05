@@ -25,6 +25,7 @@ var dir_e64d85527abc434a6283f7ac2e698c77 =
     [ "SimpleIO", "dir_7c401555e4cd7c3044d5f8d667b07a43.html", "dir_7c401555e4cd7c3044d5f8d667b07a43" ],
     [ "Wiimote", "dir_9b860792800701c4683414b4a77a0071.html", "dir_9b860792800701c4683414b4a77a0071" ],
     [ "WS", "dir_ec0fb10a2a8fc6289ba6216e63fd3c6c.html", "dir_ec0fb10a2a8fc6289ba6216e63fd3c6c" ],
+    [ "DeviceNodeAccess.hpp", "_device_node_access_8hpp_source.html", null ],
     [ "DNSSDDeviceEnumerator.hpp", "_d_n_s_s_d_device_enumerator_8hpp_source.html", null ],
     [ "LibraryDeviceEnumerator.hpp", "_library_device_enumerator_8hpp_source.html", null ],
     [ "MIDIUtils.hpp", "_m_i_d_i_utils_8hpp_source.html", null ],

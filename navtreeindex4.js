@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"_logger_8hpp_source.html":[13,0,0,2,8,0,2],
 "_long_input_control_8hpp_source.html":[13,0,0,2,17,1,42],
 "_looper_node_8hpp_source.html":[13,0,0,2,16,0,0,2],
 "_looper_view_8hpp_source.html":[13,0,0,2,16,0,0,3],
@@ -10,15 +11,15 @@ var NAVTREEINDEX4 =
 "_m_c_u_specific_settings_8hpp_source.html":[13,0,0,2,29,0,11,3],
 "_m_d_m_enrollment_detection_8hpp_source.html":[13,0,0,1,1,12,23],
 "_m_f_c_c_8hpp_source.html":[13,0,0,2,5,0,10],
-"_m_i_d_i_clock_engine_8hpp_source.html":[13,0,0,2,8,2,9],
+"_m_i_d_i_clock_engine_8hpp_source.html":[13,0,0,2,8,2,10],
 "_m_i_d_i_device_8hpp_source.html":[13,0,0,2,29,0,12,0],
 "_m_i_d_i_keyboard_event_filter_8linux_8hpp_source.html":[13,0,0,2,29,0,12,1],
 "_m_i_d_i_keyboard_event_filter_8macos_8hpp_source.html":[13,0,0,2,29,0,12,2],
 "_m_i_d_i_protocol_factory_8hpp_source.html":[13,0,0,2,29,0,12,3],
 "_m_i_d_i_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,12,4],
 "_m_i_d_i_specific_settings_8hpp_source.html":[13,0,0,2,29,0,12,5],
-"_m_i_d_i_sync_8hpp_source.html":[13,0,0,2,8,2,10],
-"_m_i_d_i_utils_8hpp_source.html":[13,0,0,2,29,0,27],
+"_m_i_d_i_sync_8hpp_source.html":[13,0,0,2,8,2,11],
+"_m_i_d_i_utils_8hpp_source.html":[13,0,0,2,29,0,28],
 "_m_m_e_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,17],
 "_m_q_t_t_device_8hpp_source.html":[13,0,0,2,29,0,15,0],
 "_m_q_t_t_protocol_factory_8hpp_source.html":[13,0,0,2,29,0,15,1],
@@ -71,6 +72,7 @@ var NAVTREEINDEX4 =
 "_message_item_model_algorithms_8hpp_source.html":[13,0,0,2,32,4,3,8,0,1],
 "_message_list_serialization_8hpp_source.html":[13,0,0,2,4,0,8],
 "_message_node_8hpp_source.html":[13,0,0,2,3,4,12,0],
+"_message_rate_8hpp_source.html":[13,0,0,2,8,2,9],
 "_message_tree_view_8hpp_source.html":[13,0,0,2,32,4,2,0],
 "_messages_panel_8hpp_source.html":[13,0,0,1,0,4,0],
 "_metadata_generator_8hpp_source.html":[13,0,0,2,19,2,13],
@@ -209,7 +211,7 @@ var NAVTREEINDEX4 =
 "_o_s_c_query_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,18,2],
 "_o_s_c_query_specific_settings_8hpp_source.html":[13,0,0,2,29,0,18,3],
 "_o_s_c_specific_settings_8hpp_source.html":[13,0,0,2,29,0,17,3],
-"_o_s_s_i_a_device_8hpp_source.html":[13,0,0,2,29,0,28],
+"_o_s_s_i_a_device_8hpp_source.html":[13,0,0,2,29,0,29],
 "_o_s_s_i_a_serialization_impl_8hpp_source.html":[13,0,0,2,4,0,9],
 "_object_editor_8hpp_source.html":[13,0,0,1,1,7,23],
 "_object_identifier_8hpp_source.html":[13,0,0,1,1,7,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX4 =
 "_paced_frame_pump_8hpp.html":[13,0,0,2,17,1,4,2,36],
 "_paced_frame_pump_8hpp_source.html":[13,0,0,2,17,1,4,2,36],
 "_packed_bitfield_8hpp.html":[13,0,0,2,17,1,4,0,27],
-"_packed_bitfield_8hpp.html#a5691789a21be9f5d8b380b7a16d18cba":[13,0,0,2,17,1,4,0,27,3],
-"_packed_bitfield_8hpp.html#a6e4b613ec7526e9fdc6040d7de00340e":[13,0,0,2,17,1,4,0,27,2],
-"_packed_bitfield_8hpp_source.html":[13,0,0,2,17,1,4,0,27]
+"_packed_bitfield_8hpp.html#a5691789a21be9f5d8b380b7a16d18cba":[13,0,0,2,17,1,4,0,27,3]
 };

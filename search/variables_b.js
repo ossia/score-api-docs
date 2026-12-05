@@ -34,7 +34,7 @@ var searchData=
   ['live_31',['live',['../struct_dataflow_1_1_waveform_item_state.html#a3f2f9ded37d0e54a0168ceecca155d54',1,'Dataflow::WaveformItemState']]],
   ['livenotes_32',['liveNotes',['../struct_recording_1_1_record_session_1_1_source.html#a3b4931c60bc14a9fca29714553c1e7b1',1,'Recording::RecordSession::Source']]],
   ['liveshift_33',['liveShift',['../struct_recording_1_1_record_session_1_1_source.html#aee0c24d7a393da8733fd0caa5138d019',1,'Recording::RecordSession::Source']]],
-  ['lo_34',['lo',['../struct_ui_1_1_monitor_1_1_buffer_1_1_gather_range.html#a596d5fb3764deb885ee8cf215df55bbf',1,'Ui::Monitor::Buffer::GatherRange']]],
+  ['lo_34',['lo',['../struct_ui_1_1_monitor_1_1_buffer_1_1_gather_range.html#a20f8e60c27284964d073850a908cace4',1,'Ui::Monitor::Buffer::GatherRange']]],
   ['loadlist_35',['loadList',['../structscore_1_1_application_settings.html#ac4485606b08677be4115260f2e30b241',1,'score::ApplicationSettings']]],
   ['local_36',['local',['../struct_ui_1_1_buffer_view_1_1_node_1_1_readback.html#aec3c5ec6c61b6dbccce53b5f3c2940d5',1,'Ui::BufferView::Node::Readback']]],
   ['lock_5fto_5fbars_37',['lock_to_bars',['../struct_nodes_1_1_l_f_o_1_1v3_1_1_node_1_1ins.html#a0d598fed3c4dba351b047a15a6233aa2',1,'Nodes::LFO::v3::Node::ins']]],

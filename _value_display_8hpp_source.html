@@ -424,7 +424,7 @@ $(document).ready(function(){initNavTree('_value_display_8hpp_source.html',''); 
 <div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>        QGraphicsItem* parent)</div>
 <div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>        : <a class="code hl_namespace" href="namespace_process.html">Process</a>::EffectLayerView{parent}</div>
 <div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>    {</div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>      setAcceptedMouseButtons(Qt::NoButton);</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>      setAcceptedMouseButtons(Qt::LeftButton);</div>
 <div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span> </div>
 <div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>      <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a8fbb92e73c853650af069cb03ff6aa27">Ui::Monitor::showInlet</a>(process, 0, doc, <span class="keyword">this</span>, <span class="keyword">this</span>);</div>
 <div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span> </div>
@@ -508,62 +508,77 @@ $(document).ready(function(){initNavTree('_value_display_8hpp_source.html',''); 
 <div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>    <span class="keywordtype">void</span> reset()</div>
 <div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>    {</div>
 <div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>      values.clear();</div>
-<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>      m_next_seq = 0;</div>
-<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>      rebuildText();</div>
-<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>    }</div>
-<div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span> </div>
-<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>    <span class="keywordtype">void</span> paint_impl(QPainter* p)<span class="keyword"> const override</span></div>
-<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; skin = score::Skin::instance();</div>
-<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>      <span class="keywordflow">if</span>(<span class="keyword">const</span> <span class="keywordtype">double</span> level = <a class="code hl_function" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a3098ebce46489a253ac0c7cf3c7d3959">flashLevel</a>(); level &gt; 0.)</div>
+<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>      rebuildText();</div>
+<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>    }</div>
+<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span> </div>
+<div class="foldopen" id="foldopen00402" data-start="{" data-end="}">
+<div class="line"><a id="l00402" name="l00402"></a><span class="lineno"><a class="line" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a526933ac20631fe2b8955054ceedb11e">  402</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a526933ac20631fe2b8955054ceedb11e">mousePressEvent</a>(QGraphicsSceneMouseEvent* ev)<span class="keyword"> override</span></div>
+<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>      <span class="keywordflow">if</span>(!m_doubleClick(*ev))</div>
 <div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span>      {</div>
-<div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>        QColor c = skin.Base4.main.brush.color();</div>
-<div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>        c.setAlphaF(level);</div>
-<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>        p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span>        p-&gt;setPen(Qt::NoPen);</div>
-<div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>        p-&gt;setBrush(c);</div>
-<div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span>        p-&gt;drawEllipse(<a class="code hl_function" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#ae79047ef0d618ce1f1f6658fd49eebc1">flashRect</a>());</div>
-<div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span>        p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>      }</div>
+<div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>        ev-&gt;ignore();</div>
+<div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>      }</div>
+<div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span>      ev-&gt;accept();</div>
+<div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>      reset();</div>
+<div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span>    }</div>
+</div>
+<div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span> </div>
+<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>    <a class="code hl_class" href="class_ui_1_1_monitor_1_1_double_click.html">Ui::Monitor::DoubleClick</a> m_doubleClick;</div>
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span> </div>
-<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>      <span class="keywordflow">if</span>(txt_cache.isEmpty())</div>
-<div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span> </div>
-<div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>      p-&gt;setFont(skin.MonoFontSmall);</div>
-<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>      p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>      p-&gt;setPen(skin.Light.main.pen1_solid_flat_miter);</div>
-<div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>      <span class="comment">// Between the inlet and the arrival light</span></div>
-<div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>      p-&gt;drawText(boundingRect().adjusted(12, 0, -10, 0), txt_cache);</div>
-<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>      p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>    }</div>
-<div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>  };</div>
+<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>    <span class="keywordtype">void</span> paint_impl(QPainter* p)<span class="keyword"> const override</span></div>
+<div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; skin = score::Skin::instance();</div>
+<div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>      <span class="keywordflow">if</span>(<span class="keyword">const</span> <span class="keywordtype">double</span> level = <a class="code hl_function" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a3098ebce46489a253ac0c7cf3c7d3959">flashLevel</a>(); level &gt; 0.)</div>
+<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>      {</div>
+<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>        QColor c = skin.Base4.main.brush.color();</div>
+<div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>        c.setAlphaF(level);</div>
+<div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>        p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>        p-&gt;setPen(Qt::NoPen);</div>
+<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>        p-&gt;setBrush(c);</div>
+<div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>        p-&gt;drawEllipse(<a class="code hl_function" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#ae79047ef0d618ce1f1f6658fd49eebc1">flashRect</a>());</div>
+<div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>        p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span>      }</div>
+<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span> </div>
+<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>      <span class="keywordflow">if</span>(txt_cache.isEmpty())</div>
+<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span> </div>
+<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>      p-&gt;setFont(skin.MonoFontSmall);</div>
+<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>      p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>      p-&gt;setPen(skin.Light.main.pen1_solid_flat_miter);</div>
+<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>      <span class="comment">// Between the inlet and the arrival light</span></div>
+<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>      p-&gt;drawText(boundingRect().adjusted(12, 0, -10, 0), txt_cache);</div>
+<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>      p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>    }</div>
+<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>  };</div>
 </div>
-<div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span> </div>
-<div class="foldopen" id="foldopen00427" data-start="{" data-end="};">
-<div class="line"><a id="l00427" name="l00427"></a><span class="lineno"><a class="line" href="struct_ui_1_1_value_display_1_1_node_1_1_presenter.html">  427</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_ui_1_1_value_display_1_1_node_1_1_presenter.html">Presenter</a> : <span class="keyword">public</span> <a class="code hl_class" href="class_process_1_1_effect_layer_presenter.html">Process::EffectLayerPresenter</a></div>
-<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>  {</div>
-<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>    <span class="keyword">using </span>Process::EffectLayerPresenter::EffectLayerPresenter;</div>
-<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>    <span class="keywordtype">void</span> fillContextMenu(</div>
-<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>        QMenu&amp; menu, QPoint pos, QPointF scenepos,</div>
-<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>        <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_layer_context_menu_manager.html">Process::LayerContextMenuManager</a>&amp;)<span class="keyword"> override</span></div>
-<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>      <span class="keyword">auto</span> cp = menu.addAction(tr(<span class="stringliteral">&quot;Copy value&quot;</span>));</div>
-<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>      connect(cp, &amp;QAction::triggered, <span class="keyword">this</span>, [<span class="keyword">this</span>] {</div>
-<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>        <span class="keyword">auto</span>&amp; v = *<span class="keyword">static_cast&lt;</span><a class="code hl_struct" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html">Layer</a>*<span class="keyword">&gt;</span>(this-&gt;m_view);</div>
-<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>        qApp-&gt;clipboard()-&gt;setText(v.txt_cache);</div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>      });</div>
-<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>    }</div>
-<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>  };</div>
+<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span> </div>
+<div class="foldopen" id="foldopen00441" data-start="{" data-end="};">
+<div class="line"><a id="l00441" name="l00441"></a><span class="lineno"><a class="line" href="struct_ui_1_1_value_display_1_1_node_1_1_presenter.html">  441</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_ui_1_1_value_display_1_1_node_1_1_presenter.html">Presenter</a> : <span class="keyword">public</span> <a class="code hl_class" href="class_process_1_1_effect_layer_presenter.html">Process::EffectLayerPresenter</a></div>
+<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span>  {</div>
+<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>    <span class="keyword">using </span>Process::EffectLayerPresenter::EffectLayerPresenter;</div>
+<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span>    <span class="keywordtype">void</span> fillContextMenu(</div>
+<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span>        QMenu&amp; menu, QPoint pos, QPointF scenepos,</div>
+<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span>        <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_layer_context_menu_manager.html">Process::LayerContextMenuManager</a>&amp;)<span class="keyword"> override</span></div>
+<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>      <span class="keyword">auto</span> cp = menu.addAction(tr(<span class="stringliteral">&quot;Copy value&quot;</span>));</div>
+<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>      connect(cp, &amp;QAction::triggered, <span class="keyword">this</span>, [<span class="keyword">this</span>] {</div>
+<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>        <span class="keyword">auto</span>&amp; v = *<span class="keyword">static_cast&lt;</span><a class="code hl_struct" href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html">Layer</a>*<span class="keyword">&gt;</span>(this-&gt;m_view);</div>
+<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>        qApp-&gt;clipboard()-&gt;setText(v.txt_cache);</div>
+<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>      });</div>
+<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>    }</div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>  };</div>
 </div>
-<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>};</div>
+<div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>};</div>
 </div>
-<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span>}</div>
+<div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>}</div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:247</div></div>
 <div class="ttc" id="aclass_process_1_1_control_outlet_html"><div class="ttname"><a href="class_process_1_1_control_outlet.html">Process::ControlOutlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:481</div></div>
 <div class="ttc" id="aclass_process_1_1_effect_layer_presenter_html"><div class="ttname"><a href="class_process_1_1_effect_layer_presenter.html">Process::EffectLayerPresenter</a></div><div class="ttdef"><b>Definition</b> EffectLayer.hpp:33</div></div>
 <div class="ttc" id="aclass_process_1_1_effect_layer_view_html"><div class="ttname"><a href="class_process_1_1_effect_layer_view.html">Process::EffectLayerView</a></div><div class="ttdef"><b>Definition</b> EffectLayer.hpp:17</div></div>
 <div class="ttc" id="aclass_process_1_1_layer_context_menu_manager_html"><div class="ttname"><a href="class_process_1_1_layer_context_menu_manager.html">Process::LayerContextMenuManager</a></div><div class="ttdef"><b>Definition</b> LayerContextMenu.hpp:38</div></div>
 <div class="ttc" id="aclass_process_1_1_process_model_html"><div class="ttname"><a href="class_process_1_1_process_model.html">Process::ProcessModel</a></div><div class="ttdoc">The Process class.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Process.hpp:82</div></div>
+<div class="ttc" id="aclass_ui_1_1_monitor_1_1_double_click_html"><div class="ttname"><a href="class_ui_1_1_monitor_1_1_double_click.html">Ui::Monitor::DoubleClick</a></div><div class="ttdef"><b>Definition</b> LayerHelpers.hpp:150</div></div>
 <div class="ttc" id="anamespace_process_html"><div class="ttname"><a href="namespace_process.html">Process</a></div><div class="ttdoc">Base classes and tools to implement processes and layers.</div><div class="ttdef"><b>Definition</b> JSONVisitor.hpp:1115</div></div>
 <div class="ttc" id="anamespace_state_html_a6f738dba6fda26380ce38161c33699b5"><div class="ttname"><a href="namespace_state.html#a6f738dba6fda26380ce38161c33699b5">State::printValue</a></div><div class="ttdeci">void printValue(std::string &amp;out, const ossia::value &amp;v)</div><div class="ttdoc">Single-line rendering of v, identical to fmt::format(&quot;{}&quot;, v), appended to out.</div><div class="ttdef"><b>Definition</b> ValuePrettyPrint.cpp:168</div></div>
 <div class="ttc" id="anamespace_state_html_a7cc58c26d518c94a6c433fe61e51415e"><div class="ttname"><a href="namespace_state.html#a7cc58c26d518c94a6c433fe61e51415e">State::prettyPrintValue</a></div><div class="ttdeci">void prettyPrintValue(std::string &amp;out, const ossia::value &amp;v, int depth, const PrettyPrintOptions &amp;opts)</div><div class="ttdoc">Appends a multi-line, indented rendering of v to out.</div><div class="ttdef"><b>Definition</b> ValuePrettyPrint.cpp:162</div></div>
@@ -571,9 +586,10 @@ $(document).ready(function(){initNavTree('_value_display_8hpp_source.html',''); 
 <div class="ttc" id="astruct_process_1_1_context_html"><div class="ttname"><a href="struct_process_1_1_context.html">Process::Context</a></div><div class="ttdef"><b>Definition</b> ProcessContext.hpp:12</div></div>
 <div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_layer_html"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html">Ui::ValueDisplay::Node::Layer</a></div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:252</div></div>
 <div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_layer_html_a3098ebce46489a253ac0c7cf3c7d3959"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a3098ebce46489a253ac0c7cf3c7d3959">Ui::ValueDisplay::Node::Layer::flashLevel</a></div><div class="ttdeci">double flashLevel() const noexcept</div><div class="ttdoc">1 when values just arrived, 0 once the flash has faded.</div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:386</div></div>
+<div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_layer_html_a526933ac20631fe2b8955054ceedb11e"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a526933ac20631fe2b8955054ceedb11e">Ui::ValueDisplay::Node::Layer::mousePressEvent</a></div><div class="ttdeci">void mousePressEvent(QGraphicsSceneMouseEvent *ev) override</div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:402</div></div>
 <div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_layer_html_a667f7c469270d84a2d6451bcc5303c91"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#a667f7c469270d84a2d6451bcc5303c91">Ui::ValueDisplay::Node::Layer::flash_ms</a></div><div class="ttdeci">static constexpr int flash_ms</div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:267</div></div>
 <div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_layer_html_ae79047ef0d618ce1f1f6658fd49eebc1"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_layer.html#ae79047ef0d618ce1f1f6658fd49eebc1">Ui::ValueDisplay::Node::Layer::flashRect</a></div><div class="ttdeci">QRectF flashRect() const noexcept</div><div class="ttdoc">The arrival light, in the top-right corner: the inlet takes the top-left.</div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:383</div></div>
-<div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_presenter_html"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_presenter.html">Ui::ValueDisplay::Node::Presenter</a></div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:428</div></div>
+<div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_1_1_presenter_html"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node_1_1_presenter.html">Ui::ValueDisplay::Node::Presenter</a></div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:442</div></div>
 <div class="ttc" id="astruct_ui_1_1_value_display_1_1_node_html"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1_node.html">Ui::ValueDisplay::Node</a></div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:55</div></div>
 <div class="ttc" id="astruct_ui_1_1_value_display_1_1raw__port_html"><div class="ttname"><a href="struct_ui_1_1_value_display_1_1raw__port.html">Ui::ValueDisplay::raw_port</a></div><div class="ttdef"><b>Definition</b> ValueDisplay.hpp:47</div></div>
 <div class="ttc" id="astructrange_html"><div class="ttname"><a href="structrange.html">range</a></div><div class="ttdef"><b>Definition</b> MIDISync.hpp:149</div></div>

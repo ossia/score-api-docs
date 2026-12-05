@@ -154,7 +154,7 @@ var NAVTREEINDEX1 =
 "_d_m_a_capture_input_node_8hpp_source.html":[13,0,0,2,17,1,4,11],
 "_d_m_x_fixture_instantiation_8hpp_source.html":[13,0,0,2,29,0,0,4],
 "_d_m_x_protocol_creation_8hpp_source.html":[13,0,0,2,29,0,0,5],
-"_d_n_s_s_d_device_enumerator_8hpp_source.html":[13,0,0,2,29,0,25],
+"_d_n_s_s_d_device_enumerator_8hpp_source.html":[13,0,0,2,29,0,26],
 "_d_r_m_prime_8hpp_source.html":[13,0,0,2,17,1,4,0,4],
 "_d_s_p_wrapper_8hpp_source.html":[13,0,0,2,15,0,2],
 "_d_x_v_8hpp_source.html":[13,0,0,2,17,1,4,0,5],
@@ -218,6 +218,7 @@ var NAVTREEINDEX1 =
 "_device_logging_8hpp_source.html":[13,0,0,2,13,0,11],
 "_device_model_provider_8hpp_source.html":[13,0,0,2,0,0,5,1],
 "_device_node_8hpp_source.html":[13,0,0,2,0,0,3,0],
+"_device_node_access_8hpp_source.html":[13,0,0,2,29,0,25],
 "_device_recorder_8hpp_source.html":[13,0,0,2,8,2,5],
 "_device_settings_8hpp_source.html":[13,0,0,2,0,0,4,1],
 "_direct_show_pixel_format_8hpp.html":[13,0,0,2,17,1,4,2,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "_do_for_selected_intervals_8hpp_source.html":[13,0,0,2,32,4,1,0,3],
 "_document_8hpp_source.html":[13,0,0,1,0,2,1],
 "_document_backup_manager_8hpp_source.html":[13,0,0,1,0,2,2],
-"_document_backups_8hpp_source.html":[13,0,0,1,0,2,3],
-"_document_builder_8hpp_source.html":[13,0,0,1,0,2,4]
+"_document_backups_8hpp_source.html":[13,0,0,1,0,2,3]
 };

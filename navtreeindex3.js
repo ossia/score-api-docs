@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,2,6],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a88183b946cc5f0e8c96b2e66e1c74a7e":[13,0,0,2,17,1,4,2,30,2,0],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a9f6290f4436e5a2351f12e03b6433c3c":[13,0,0,2,17,1,4,2,30,2,4],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4abfd16f84e6b719aba6717bf2f3eb3580":[13,0,0,2,17,1,4,2,30,2,3],
@@ -217,7 +218,7 @@ var NAVTREEINDEX3 =
 "_libav_settings_widget_8hpp_source.html":[13,0,0,2,17,1,7,6],
 "_libav_stream_input_8hpp_source.html":[13,0,0,2,24,2,9],
 "_libmapper_client_device_8hpp_source.html":[13,0,0,2,29,0,9,0],
-"_library_device_enumerator_8hpp_source.html":[13,0,0,2,29,0,26],
+"_library_device_enumerator_8hpp_source.html":[13,0,0,2,29,0,27],
 "_library_handler_8hpp_source.html":[13,0,0,2,20,0,10],
 "_library_interface_8hpp_source.html":[13,0,0,2,21,0,3],
 "_library_panel_delegate_8hpp_source.html":[13,0,0,2,21,0,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "_local_tree_2_process_component_8hpp_source.html":[13,0,0,2,3,2,0],
 "_local_tree_2_scenario_component_8hpp_source.html":[13,0,0,2,32,3,2],
 "_local_tree_component_8hpp_source.html":[13,0,0,2,2,0,3],
-"_local_tree_document_plugin_8hpp_source.html":[13,0,0,2,14,2,1],
-"_logger_8hpp_source.html":[13,0,0,2,8,0,2]
+"_local_tree_document_plugin_8hpp_source.html":[13,0,0,2,14,2,1]
 };

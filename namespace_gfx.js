@@ -92,6 +92,7 @@ var namespace_gfx =
     [ "S32IAudioFrameEncoder", "struct_gfx_1_1_s32_i_audio_frame_encoder.html", null ],
     [ "S32PAudioFrameEncoder", "struct_gfx_1_1_s32_p_audio_frame_encoder.html", null ],
     [ "ScaledRenderer", "class_gfx_1_1_scaled_renderer.html", null ],
+    [ "SetGeometryViewerOrbit", "class_gfx_1_1_set_geometry_viewer_orbit.html", null ],
     [ "sh4lt_output_device", "class_gfx_1_1sh4lt__output__device.html", null ],
     [ "Sh4ltOutputDevice", "class_gfx_1_1_sh4lt_output_device.html", null ],
     [ "Sh4ltOutputNode", "struct_gfx_1_1_sh4lt_output_node.html", "struct_gfx_1_1_sh4lt_output_node" ],

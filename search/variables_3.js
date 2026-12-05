@@ -18,7 +18,7 @@ var searchData=
   ['destination_15',['destination',['../structscore_1_1_file_placement_1_1_placement.html#a970b019c79d6a0cf10b591550e5ba105',1,'score::FilePlacement::Placement']]],
   ['destinationpath_16',['destinationPath',['../struct_process_1_1_file_entry.html#a8e15b06cb167180d8c4d42c848a424e5',1,'Process::FileEntry']]],
   ['destinationroots_17',['destinationRoots',['../struct_process_1_1_project_target.html#af61ff588faef64ac7efd92713c664771',1,'Process::ProjectTarget']]],
-  ['details_18',['details',['../struct_library_1_1_process_picker_1_1_impl.html#a1aae0166a5160aae596af0919618e460',1,'Library::ProcessPicker::Impl']]],
+  ['details_18',['details',['../struct_library_1_1_process_picker_1_1_impl.html#a01fd5df7957e96aafaf0a0b2e0be77ff',1,'Library::ProcessPicker::Impl']]],
   ['device_19',['device',['../structscore_1_1gfx_1_1_kms_output_settings.html#af034abe67a2ea1a2860928fc827052aa',1,'score::gfx::KmsOutputSettings']]],
   ['devices_20',['devices',['../struct_protocols_1_1_m_i_d_i_devices_1_1_protocol_settings.html#aaedeb6c3434f77b61e9e656f810e3c71',1,'Protocols::MIDIDevices::ProtocolSettings']]],
   ['dir_21',['dir',['../struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd',1,'JS::ApplicationPlugin::StartScript']]],
