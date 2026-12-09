@@ -1,5 +1,9 @@
 var NAVTREEINDEX40 =
 {
+"struct_l_v2_1_1lv2__node.html#a33fb87b892434da9371d58c9276f339a":[12,0,34,8,10],
+"struct_l_v2_1_1lv2__node.html#a3f127b428f0034d7a73f8bf610dd8ef3":[12,0,34,8,5],
+"struct_l_v2_1_1lv2__node.html#a406e80a6b2691d504bab2a17e94c0b4f":[12,0,34,8,2],
+"struct_l_v2_1_1lv2__node.html#a49eb102655030a7f580366133acf2554":[12,0,34,8,12],
 "struct_l_v2_1_1lv2__node.html#a644c05a76aaccfeae7354ffb566a73f4":[12,0,34,8,3],
 "struct_l_v2_1_1lv2__node.html#a6e19709747c81b209688d9fe6aaf7efa":[12,0,34,8,13],
 "struct_l_v2_1_1lv2__node.html#a74241ef1698e40b205c63ff423417303":[12,0,34,8,18],
@@ -245,9 +249,5 @@ var NAVTREEINDEX40 =
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#a6ff7861bb17650f57d211eb04c706c49":[12,0,42,0,2,2],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171":[12,0,42,0,2,0],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768":[12,0,42,0,2,1],
-"struct_nodes_1_1_arpeggiator_1_1_node.html":[12,0,42,0,3],
-"struct_nodes_1_1_arpeggiator_1_1_octave_mode.html":[12,0,42,0,4],
-"struct_nodes_1_1_arpeggiator_1_1_octave_mode_1_1range.html":[12,0,42,0,4,0],
-"struct_nodes_1_1_arpeggiator_1_1v2_1_1_arpeggios.html":[12,0,42,0,0,0],
-"struct_nodes_1_1_arpeggiator_1_1v2_1_1_arpeggios_1_1range.html":[12,0,42,0,0,0,0]
+"struct_nodes_1_1_arpeggiator_1_1_node.html":[12,0,42,0,3]
 };

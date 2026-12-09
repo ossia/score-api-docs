@@ -1207,6 +1207,12 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:ad3c77f46dd71b488760b74509143376a"><td class="mdescLeft">&#160;</td><td class="mdescRight">How a platform plug-in of Qt turns a pixmap cursor into the one on screen.  <a href="namespacescore.html#ad3c77f46dd71b488760b74509143376a">More...</a><br /></td></tr>
 <tr class="separator:ad3c77f46dd71b488760b74509143376a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c2305e8359e14e345fd90e3f73578fc" id="r_a7c2305e8359e14e345fd90e3f73578fc"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">DragCursorLayout</a> : uint8_t { <a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca398124682999fe955755feb5cfccf031">Centred</a>
+, <a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca91b6d4ac642086fe6575c357993d111a">TopLeftPixels</a>
+, <a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca66a890df0b0c6c8282f8b1a15712a201">TopLeftPoints</a>
+ }</td></tr>
+<tr class="memdesc:a7c2305e8359e14e345fd90e3f73578fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a platform's drag puts the pointer on a QDrag::dragCursor pixmap.  <a href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">More...</a><br /></td></tr>
+<tr class="separator:a7c2305e8359e14e345fd90e3f73578fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3834cbcd77e334a4ab6ebfd20d4e61d" id="r_ad3834cbcd77e334a4ab6ebfd20d4e61d"><td class="memItemLeft" align="right" valign="top"><a id="ad3834cbcd77e334a4ab6ebfd20d4e61d" name="ad3834cbcd77e334a4ab6ebfd20d4e61d"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>TimeMode</b> { <b>Bars</b>
 , <b>Seconds</b>
 , <b>Flicks</b>
@@ -1722,8 +1728,11 @@ const <a class="el" href="structscore_1_1_cursor_artwork_info.html">CursorArtwor
 <tr class="separator:a05e089d78c6f7965c343c4143d4e700d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac8e61108bbe9e381ae60c25441c07328" id="r_ac8e61108bbe9e381ae60c25441c07328"><td class="memItemLeft" align="right" valign="top">QImage&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#ac8e61108bbe9e381ae60c25441c07328">renderCursorArtwork</a> (<a class="el" href="namespacescore.html#afa69978ed6986d498fce6c42f43f11db">CursorArtwork</a> a, const <a class="el" href="structscore_1_1_cursor_geometry.html">CursorGeometry</a> &amp;g)</td></tr>
 <tr class="separator:ac8e61108bbe9e381ae60c25441c07328"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adbe097a303f340f1427126ece18d22dd" id="r_adbe097a303f340f1427126ece18d22dd"><td class="memItemLeft" align="right" valign="top">QPixmap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#adbe097a303f340f1427126ece18d22dd">renderDragCursor</a> (<a class="el" href="namespacescore.html#afa69978ed6986d498fce6c42f43f11db">CursorArtwork</a> a, const <a class="el" href="structscore_1_1_cursor_geometry.html">CursorGeometry</a> &amp;g, bool topLeft)</td></tr>
-<tr class="separator:adbe097a303f340f1427126ece18d22dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5d7e837e44e5e5ac82052f6511cdb7b" id="r_ae5d7e837e44e5e5ac82052f6511cdb7b"><td class="memItemLeft" align="right" valign="top"><a id="ae5d7e837e44e5e5ac82052f6511cdb7b" name="ae5d7e837e44e5e5ac82052f6511cdb7b"></a>
+<a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">DragCursorLayout</a>&#160;</td><td class="memItemRight" valign="bottom"><b>dragCursorLayout</b> (const QString &amp;platformName) noexcept</td></tr>
+<tr class="separator:ae5d7e837e44e5e5ac82052f6511cdb7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ff075ad00e0d883d800d842ae2f3dfa" id="r_a7ff075ad00e0d883d800d842ae2f3dfa"><td class="memItemLeft" align="right" valign="top">QPixmap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a7ff075ad00e0d883d800d842ae2f3dfa">renderDragCursor</a> (<a class="el" href="namespacescore.html#afa69978ed6986d498fce6c42f43f11db">CursorArtwork</a> a, const <a class="el" href="structscore_1_1_cursor_geometry.html">CursorGeometry</a> &amp;g, <a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">DragCursorLayout</a> layout)</td></tr>
+<tr class="separator:a7ff075ad00e0d883d800d842ae2f3dfa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1d05677a7fd7a13e881907faaf83b42a" id="r_a1d05677a7fd7a13e881907faaf83b42a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescore.html#afa69978ed6986d498fce6c42f43f11db">CursorArtwork</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a1d05677a7fd7a13e881907faaf83b42a">windowsHitTestCursor</a> (int hitTest, bool windowBlocked) noexcept</td></tr>
 <tr class="separator:a1d05677a7fd7a13e881907faaf83b42a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a757b876a48b8d1af3a32d00cdfab86ed" id="r_a757b876a48b8d1af3a32d00cdfab86ed"><td class="memItemLeft" align="right" valign="top"><a id="a757b876a48b8d1af3a32d00cdfab86ed" name="a757b876a48b8d1af3a32d00cdfab86ed"></a>
@@ -1889,6 +1898,38 @@ TimeMode&#160;</td><td class="memItemRight" valign="bottom"><b>globalTimeMode</b
 <tr><td class="fieldname"><a id="ad3c77f46dd71b488760b74509143376aa0a5b7edb55b772c60bfa8af868b679cf" name="ad3c77f46dd71b488760b74509143376aa0a5b7edb55b772c60bfa8af868b679cf"></a>MacOS&#160;</td><td class="fielddoc"><p>cocoa: the cursor measures the pixmap's size over its device pixel ratio in points, the hotspot is in points. </p>
 </td></tr>
 <tr><td class="fieldname"><a id="ad3c77f46dd71b488760b74509143376aabd9c6c9ca372721e187caeb1654b4209" name="ad3c77f46dd71b488760b74509143376aabd9c6c9ca372721e187caeb1654b4209"></a>Wayland&#160;</td><td class="fielddoc"><p>wayland: the buffer scale is the integer part of the pixmap's device pixel ratio, the hotspot is in surface coordinates (multiplied by the fractional part of the ratio if there is one). </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a7c2305e8359e14e345fd90e3f73578fc" name="a7c2305e8359e14e345fd90e3f73578fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c2305e8359e14e345fd90e3f73578fc">&#9670;&#160;</a></span>DragCursorLayout</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">score::DragCursorLayout</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where a platform's drag puts the pointer on a QDrag::dragCursor pixmap. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a7c2305e8359e14e345fd90e3f73578fca398124682999fe955755feb5cfccf031" name="a7c2305e8359e14e345fd90e3f73578fca398124682999fe955755feb5cfccf031"></a>Centred&#160;</td><td class="fielddoc"><p>QBasicDrag (X11, Wayland and the other plug-ins built on it) makes a QCursor of it with the default hotspot, the centre. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a7c2305e8359e14e345fd90e3f73578fca91b6d4ac642086fe6575c357993d111a" name="a7c2305e8359e14e345fd90e3f73578fca91b6d4ac642086fe6575c357993d111a"></a>TopLeftPixels&#160;</td><td class="fielddoc"><p>QWindowsDrag shows it pixel for pixel, its top left at the pointer. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a7c2305e8359e14e345fd90e3f73578fca66a890df0b0c6c8282f8b1a15712a201" name="a7c2305e8359e14e345fd90e3f73578fca66a890df0b0c6c8282f8b1a15712a201"></a>TopLeftPoints&#160;</td><td class="fielddoc"><p>QCocoaDrag (qnsview_dragging.mm) makes an NSCursor of it, its size in points, with the hotspot at NSZeroPoint: its top left at the pointer. </p>
 </td></tr>
 </table>
 
@@ -3596,8 +3637,8 @@ template&lt;typename T &gt; </div>
 
 </div>
 </div>
-<a id="adbe097a303f340f1427126ece18d22dd" name="adbe097a303f340f1427126ece18d22dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adbe097a303f340f1427126ece18d22dd">&#9670;&#160;</a></span>renderDragCursor()</h2>
+<a id="a7ff075ad00e0d883d800d842ae2f3dfa" name="a7ff075ad00e0d883d800d842ae2f3dfa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ff075ad00e0d883d800d842ae2f3dfa">&#9670;&#160;</a></span>renderDragCursor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -3617,8 +3658,8 @@ template&lt;typename T &gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>topLeft</em>&#160;</td>
+          <td class="paramtype"><a class="el" href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">DragCursorLayout</a>&#160;</td>
+          <td class="paramname"><em>layout</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -3627,7 +3668,7 @@ template&lt;typename T &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Pixmap for QDrag::setDragCursor. QBasicDrag (X11, Wayland and the other plug-ins built on it) makes a QCursor of it with the default hotspot, the centre, so the artwork is laid out around its hotspot. QWindowsDrag shows it pixel for pixel with its top left corner at the pointer (<code>topLeft</code>): the artwork starts at its own top left, which is the apex for the arrows. Its device pixel ratio is then 1, and its size the one for the screen the pointer is on. </p>
+<p>Pixmap for QDrag::setDragCursor. Centred, the artwork is laid out around its hotspot. At the top left, it starts at its own top left, which is the apex for the arrows; its device pixel ratio is then 1 for QWindowsDrag and the geometry's for QCocoaDrag, and its size the one for the screen the pointer is on. </p>
 
 </div>
 </div>

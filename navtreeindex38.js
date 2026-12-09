@@ -1,5 +1,9 @@
 var NAVTREEINDEX38 =
 {
+"struct_curve_1_1_style_interface.html":[11,0,1,50],
+"struct_curve_1_1_tool_palette___t.html":[12,0,11,54],
+"struct_curve_1_1_tool_palette___t.html":[11,0,1,52],
+"struct_data_stream_input.html":[12,0,119],
 "struct_data_stream_output.html":[12,0,120],
 "struct_dataflow_1_1_address_propagation_item.html":[12,0,12,0],
 "struct_dataflow_1_1_audio_inlet_factory.html":[12,0,12,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "struct_gfx_1_1_geometry_viewer_1_1_scene_row.html":[12,0,22,4,14],
 "struct_gfx_1_1_geometry_viewer_1_1_scene_row.html#a3646af13beb7d70b66ab45229ba818b9":[12,0,22,4,14,1],
 "struct_gfx_1_1_geometry_viewer_1_1_scene_row.html#a94bcd8561ec2403428ad16d6ccf219e8":[12,0,22,4,14,0],
-"struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html":[12,0,22,4,15],
-"struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html#ae181e0ec3c3073fe6d7b4ca75208867a":[12,0,22,4,15,0],
-"struct_gfx_1_1_i_s_f_helpers.html":[12,0,22,78],
-"struct_gfx_1_1_i_s_f_helpers.html":[11,0,5,52],
-"struct_gfx_1_1_image_cache.html":[11,0,5,49]
+"struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html":[12,0,22,4,15]
 };

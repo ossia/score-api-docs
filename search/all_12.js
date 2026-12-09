@@ -284,7 +284,7 @@ var searchData=
   ['render_281',['render',['../classscore_1_1gfx_1_1_render_list.html#a12dab51c09ccd361eacca3355545b9dc',1,'score::gfx::RenderList::render()'],['../classscore_1_1gfx_1_1_video_own_texture.html#aab91a5e5aa81fc0767ca244f3b3233b3',1,'score::gfx::VideoOwnTexture::render()'],['../struct_ui_1_1_monitor_1_1_density_image.html#a3538c54cd8548f28f8cb06e376f9ffdf',1,'Ui::Monitor::DensityImage::render(QColor color, float full, float gamma=0.5f)'],['../struct_ui_1_1_monitor_1_1_density_image.html#a57ff87f6ae1d5a2b678e2d2f1012a776',1,'Ui::Monitor::DensityImage::render(ColorMap cmap, float full, float gamma=0.5f)']]],
   ['renderclock_282',['RenderClock',['../classscore_1_1gfx_1_1_render_clock.html',1,'score::gfx']]],
   ['rendercursorartwork_283',['renderCursorArtwork',['../namespacescore.html#ac8e61108bbe9e381ae60c25441c07328',1,'score']]],
-  ['renderdragcursor_284',['renderDragCursor',['../namespacescore.html#adbe097a303f340f1427126ece18d22dd',1,'score']]],
+  ['renderdragcursor_284',['renderDragCursor',['../namespacescore.html#a7ff075ad00e0d883d800d842ae2f3dfa',1,'score']]],
   ['rendered_285',['Rendered',['../structscore_1_1gfx_1_1_texgen_node_1_1_rendered.html',1,'score::gfx::TexgenNode']]],
   ['renderedcsfnode_286',['RenderedCSFNode',['../structscore_1_1gfx_1_1_rendered_c_s_f_node.html',1,'score::gfx']]],
   ['renderedflattenedscenefilternode_287',['RenderedFlattenedSceneFilterNode',['../structscore_1_1gfx_1_1_rendered_flattened_scene_filter_node.html',1,'score::gfx']]],

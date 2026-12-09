@@ -1,5 +1,9 @@
 var NAVTREEINDEX44 =
 {
+"struct_process_1_1_control_presentation.html#a1ec58468cd5cbd8154753fa6a577ca7d":[12,0,48,25,1],
+"struct_process_1_1_control_presentation.html#a1ec58468cd5cbd8154753fa6a577ca7d":[11,0,10,26,1],
+"struct_process_1_1_control_setup.html":[12,0,48,26],
+"struct_process_1_1_control_setup.html":[11,0,10,27],
 "struct_process_1_1_default_control_layouts.html":[11,0,10,30],
 "struct_process_1_1_default_control_layouts.html":[12,0,48,29],
 "struct_process_1_1_descriptor.html":[11,0,10,36],
@@ -245,9 +249,5 @@ var NAVTREEINDEX44 =
 "struct_protocols_1_1_m_i_d_i_devices_1_1_layer.html#ac9d7910e0eb525bdb7dcd2766969aa1b":[12,0,49,2,9,0],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_mapped_device.html":[12,0,49,2,10],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_mapped_device.html#a81f0e83a291157ba83b81dfb60c8b25d":[12,0,49,2,10,0],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_mapped_device.html#abe82dc905f8768736955b37e38678155":[12,0,49,2,10,1],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html":[12,0,49,2,11],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a06723e7cf1b35ac2c6be58bdfda13eb8":[12,0,49,2,11,0],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a21115eaa04448c719a099f856a12c82c":[12,0,49,2,11,1],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a642623d209c3be105d40e0152f7b3f13":[12,0,49,2,11,4]
+"struct_protocols_1_1_m_i_d_i_devices_1_1_mapped_device.html#abe82dc905f8768736955b37e38678155":[12,0,49,2,10,1]
 };

@@ -130,7 +130,7 @@ var searchData=
   ['renamesection_127',['renameSection',['../class_inspector_1_1_inspector_section_widget.html#ae8df40fa5b455f46caf68903a18cd1bd',1,'Inspector::InspectorSectionWidget']]],
   ['render_128',['render',['../classscore_1_1gfx_1_1_render_list.html#a12dab51c09ccd361eacca3355545b9dc',1,'score::gfx::RenderList::render()'],['../classscore_1_1gfx_1_1_video_own_texture.html#aab91a5e5aa81fc0767ca244f3b3233b3',1,'score::gfx::VideoOwnTexture::render()'],['../struct_ui_1_1_monitor_1_1_density_image.html#a3538c54cd8548f28f8cb06e376f9ffdf',1,'Ui::Monitor::DensityImage::render(QColor color, float full, float gamma=0.5f)'],['../struct_ui_1_1_monitor_1_1_density_image.html#a57ff87f6ae1d5a2b678e2d2f1012a776',1,'Ui::Monitor::DensityImage::render(ColorMap cmap, float full, float gamma=0.5f)']]],
   ['rendercursorartwork_129',['renderCursorArtwork',['../namespacescore.html#ac8e61108bbe9e381ae60c25441c07328',1,'score']]],
-  ['renderdragcursor_130',['renderDragCursor',['../namespacescore.html#adbe097a303f340f1427126ece18d22dd',1,'score']]],
+  ['renderdragcursor_130',['renderDragCursor',['../namespacescore.html#a7ff075ad00e0d883d800d842ae2f3dfa',1,'score']]],
   ['renderednodeschanged_131',['renderedNodesChanged',['../classscore_1_1gfx_1_1_node.html#aefe3301b3b662a8eb8c0276a348a5fa3',1,'score::gfx::Node']]],
   ['renderedspan_132',['renderedSpan',['../class_media_1_1_sound_1_1_layer_view.html#a45d1845697b920ccec85928ab6ef791e',1,'Media::Sound::LayerView']]],
   ['renderframes_133',['renderframes',['../class_gfx_1_1_gfx_context.html#a0612cd2012de29ef69b2fce1e16d4f68',1,'Gfx::GfxContext::renderFrames()'],['../class_gfx_1_1_window_device.html#a4944762a2a0a679681e82fbf31bdd6e0',1,'Gfx::WindowDevice::renderFrames()']]],

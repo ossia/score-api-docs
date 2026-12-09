@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"struct_ui_1_1_buffer_view_1_1_buffer_monitor.html#a47e9f056047254b63a01c0532ebb8e91":[12,0,64,1,0,0],
+"struct_ui_1_1_buffer_view_1_1_frame.html":[12,0,64,1,1],
+"struct_ui_1_1_buffer_view_1_1_frame.html#a1c639fd85e2464b960ce923fe3421f05":[12,0,64,1,1,3],
+"struct_ui_1_1_buffer_view_1_1_frame.html#a1f96dd40be7106b97583da9192ddea46":[12,0,64,1,1,7],
 "struct_ui_1_1_buffer_view_1_1_frame.html#a396e3a018c22e924003a3a20ec36d4b1":[12,0,64,1,1,0],
 "struct_ui_1_1_buffer_view_1_1_frame.html#a3b6f21d3e8d9fd2a62f166051b922fbd":[12,0,64,1,1,8],
 "struct_ui_1_1_buffer_view_1_1_frame.html#a40edced88eb7f766416f8373d8b37ce2":[12,0,64,1,1,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX48 =
 "struct_widget_factory_1_1_file_chooser.html":[12,0,68,4],
 "struct_widget_factory_1_1_fixed_normalizer.html":[12,0,68,5],
 "struct_widget_factory_1_1_float_control.html":[12,0,68,6],
-"struct_widget_factory_1_1_float_range_slider.html":[12,0,68,7],
-"struct_widget_factory_1_1_float_range_spin_box.html":[12,0,68,8],
-"struct_widget_factory_1_1_float_spin_box.html":[12,0,68,9],
-"struct_widget_factory_1_1_folder_chooser.html":[12,0,68,10],
-"struct_widget_factory_1_1_graphics_list_control.html":[12,0,68,11]
+"struct_widget_factory_1_1_float_range_slider.html":[12,0,68,7]
 };

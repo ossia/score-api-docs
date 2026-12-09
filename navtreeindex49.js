@@ -1,5 +1,9 @@
 var NAVTREEINDEX49 =
 {
+"struct_widget_factory_1_1_float_range_spin_box.html":[12,0,68,8],
+"struct_widget_factory_1_1_float_spin_box.html":[12,0,68,9],
+"struct_widget_factory_1_1_folder_chooser.html":[12,0,68,10],
+"struct_widget_factory_1_1_graphics_list_control.html":[12,0,68,11],
 "struct_widget_factory_1_1_grid_chooser.html":[12,0,68,12],
 "struct_widget_factory_1_1_h_s_v_slider.html":[12,0,68,13],
 "struct_widget_factory_1_1_impulse_button.html":[12,0,68,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX49 =
 "structin__relationship.html":[12,0,160],
 "structincrease__timer__precision.html":[12,0,161],
 "structinvisible__window.html":[12,0,164],
-"structis__shared__ptr.html":[12,0,166],
-"structis__shared__ptr_3_01std_1_1shared__ptr_3_01_t_01_4_01_4.html":[12,0,167],
-"structjk_1_1value.html":[12,0,30,0],
-"structmagic__enum_1_1customize_1_1enum__range_3_01_nodes_1_1_midi_util_1_1scale__type_01_4.html":[12,0,35,0,0],
-"structmatches.html":[12,0,178]
+"structis__shared__ptr.html":[12,0,166]
 };

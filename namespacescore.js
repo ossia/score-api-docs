@@ -419,6 +419,11 @@ var namespacescore =
       [ "MacOS", "namespacescore.html#ad3c77f46dd71b488760b74509143376aa0a5b7edb55b772c60bfa8af868b679cf", null ],
       [ "Wayland", "namespacescore.html#ad3c77f46dd71b488760b74509143376aabd9c6c9ca372721e187caeb1654b4209", null ]
     ] ],
+    [ "DragCursorLayout", "namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc", [
+      [ "Centred", "namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca398124682999fe955755feb5cfccf031", null ],
+      [ "TopLeftPixels", "namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca91b6d4ac642086fe6575c357993d111a", null ],
+      [ "TopLeftPoints", "namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca66a890df0b0c6c8282f8b1a15712a201", null ]
+    ] ],
     [ "FileKind", "namespacescore.html#a9d767484f95a8d8c0f1b6e31aee76ec9", [
       [ "Unknown", "namespacescore.html#a9d767484f95a8d8c0f1b6e31aee76ec9a88183b946cc5f0e8c96b2e66e1c74a7e", null ],
       [ "Audio", "namespacescore.html#a9d767484f95a8d8c0f1b6e31aee76ec9ab22f0418e8ac915eb66f829d262d14a2", null ],
@@ -513,7 +518,7 @@ var namespacescore =
     [ "relativizeFilePath", "namespacescore.html#aed5a0183b4501783c177e506781cec28", null ],
     [ "relativizePresetPaths", "namespacescore.html#a999fa8f2f7c1a027fe38b7c0df64a234", null ],
     [ "renderCursorArtwork", "namespacescore.html#ac8e61108bbe9e381ae60c25441c07328", null ],
-    [ "renderDragCursor", "namespacescore.html#adbe097a303f340f1427126ece18d22dd", null ],
+    [ "renderDragCursor", "namespacescore.html#a7ff075ad00e0d883d800d842ae2f3dfa", null ],
     [ "resolvePresetPaths", "namespacescore.html#a01847fa91b25b95cca78bb06a4333460", null ],
     [ "resolvePresetPaths", "namespacescore.html#ac7d962dce2b6b53be1f804804261053e", null ],
     [ "retargetInputMethod", "namespacescore.html#a0953a774cc82c9bbc6d93776c447e5d7", null ],

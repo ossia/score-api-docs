@@ -1,5 +1,9 @@
 var NAVTREEINDEX45 =
 {
+"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html":[12,0,49,2,11],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a06723e7cf1b35ac2c6be58bdfda13eb8":[12,0,49,2,11,0],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a21115eaa04448c719a099f856a12c82c":[12,0,49,2,11,1],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a642623d209c3be105d40e0152f7b3f13":[12,0,49,2,11,4],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#adbe0b46f965324db123dcffa551b063b":[12,0,49,2,11,3],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#aedd3bfe6632fce71068d503bb18ec6f3":[12,0,49,2,11,2],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_preset.html":[12,0,49,2,12],
@@ -245,9 +249,5 @@ var NAVTREEINDEX45 =
 "struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_interval_model_01_4.html":[11,0,11,79],
 "struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_interval_model_01_4.html":[12,0,54,81],
 "struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_state_model_01_4.html":[11,0,11,80],
-"struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_state_model_01_4.html":[12,0,54,82],
-"struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_time_sync_model_01_4.html":[11,0,11,81],
-"struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_time_sync_model_01_4.html":[12,0,54,83],
-"struct_scenario_1_1_element_traits_3_01_scenario_1_1_scenario_interface_00_01_event_model_01_4.html":[11,0,11,82],
-"struct_scenario_1_1_element_traits_3_01_scenario_1_1_scenario_interface_00_01_event_model_01_4.html":[12,0,54,84]
+"struct_scenario_1_1_element_traits_3_01_base_scenario_container_00_01_state_model_01_4.html":[12,0,54,82]
 };

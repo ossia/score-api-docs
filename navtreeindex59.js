@@ -1,5 +1,9 @@
 var NAVTREEINDEX59 =
 {
+"structscore_1_1gfx_1_1interop_1_1_borrowed_slot_tracker.html#a625d76a68af28e8b97239c748badcbd1":[12,0,55,2,2,5,1],
+"structscore_1_1gfx_1_1interop_1_1_borrowed_slot_tracker.html#a761211f8d5614f7774197c64c6a1b9c4":[12,0,55,2,2,5,2],
+"structscore_1_1gfx_1_1interop_1_1_borrowed_slot_tracker.html#a9533c38057a5a5a418d204f99d2a6ff9":[12,0,55,2,2,5,0],
+"structscore_1_1gfx_1_1interop_1_1_borrowed_slot_tracker.html#ae010e3e1e360e7f702205936f6d2cdf1":[12,0,55,2,2,5,3],
 "structscore_1_1gfx_1_1interop_1_1_capture_frame_set.html":[12,0,55,2,2,7],
 "structscore_1_1gfx_1_1interop_1_1_capture_frame_set.html#a4023d8e1352d898226fabfe84ed9fcc2":[12,0,55,2,2,7,0],
 "structscore_1_1gfx_1_1interop_1_1_capture_frame_set.html#a952ea8e30872810af568d7e3881211aa":[12,0,55,2,2,7,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX59 =
 "structstd_1_1hash_3_01score_1_1_loaded_plugin_versions_01_4.html":[11,0,14,4],
 "structstd_1_1hash_3_01score_1_1uuid__t_01_4.html":[11,0,14,5],
 "structstd_1_1hash_3_01score_1_1uuid__t_01_4.html":[12,0,61,5],
-"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[11,0,14,10],
-"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[12,0,61,10],
-"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[11,0,14,9],
-"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[12,0,61,9],
-"structstd_1_1hash_3_01std_1_1tuple_3_01_q_string_00_01_q_string_00_01_q_string_00_01_q_string_01_4_01_4.html":[12,0,61,11]
+"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[11,0,14,10]
 };
