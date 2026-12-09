@@ -381,6 +381,32 @@ QDebug &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator&lt;&
 <tr class="memitem:af985045816edccfc22e48b46600313ae" id="r_af985045816edccfc22e48b46600313ae"><td class="memItemLeft" align="right" valign="top"><a id="af985045816edccfc22e48b46600313ae" name="af985045816edccfc22e48b46600313ae"></a>
 std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>parseValue</b> (std::string_view input)</td></tr>
 <tr class="separator:af985045816edccfc22e48b46600313ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa527eec77127b1c3281da17081ae2085" id="r_aa527eec77127b1c3281da17081ae2085"><td class="memItemLeft" align="right" valign="top"><a id="aa527eec77127b1c3281da17081ae2085" name="aa527eec77127b1c3281da17081ae2085"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>valueClipboardText</b> (const ossia::value &amp;v)</td></tr>
+<tr class="memdesc:aa527eec77127b1c3281da17081ae2085"><td class="mdescLeft">&#160;</td><td class="mdescRight">The readable form of a value: what a text editor gets. <br /></td></tr>
+<tr class="separator:aa527eec77127b1c3281da17081ae2085"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25cb653f4d3756e562a518b832f44b83" id="r_a25cb653f4d3756e562a518b832f44b83"><td class="memItemLeft" align="right" valign="top"><a id="a25cb653f4d3756e562a518b832f44b83" name="a25cb653f4d3756e562a518b832f44b83"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setValueMimeData</b> (QMimeData &amp;mime, const ossia::value &amp;v)</td></tr>
+<tr class="memdesc:a25cb653f4d3756e562a518b832f44b83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Puts v in mime: exactly, under score::mime::value(), and as text. <br /></td></tr>
+<tr class="separator:a25cb653f4d3756e562a518b832f44b83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d1b011376fca123ac7ae83ff6f13696" id="r_a0d1b011376fca123ac7ae83ff6f13696"><td class="memItemLeft" align="right" valign="top"><a id="a0d1b011376fca123ac7ae83ff6f13696" name="a0d1b011376fca123ac7ae83ff6f13696"></a>
+std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>parseValueText</b> (const QString &amp;text)</td></tr>
+<tr class="memdesc:a0d1b011376fca123ac7ae83ff6f13696"><td class="mdescLeft">&#160;</td><td class="mdescRight">What text reads as: a value parseValue understands, else the text itself. <br /></td></tr>
+<tr class="separator:a0d1b011376fca123ac7ae83ff6f13696"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ffd8ae3c6bf9104c1a95646dffcff71" id="r_a5ffd8ae3c6bf9104c1a95646dffcff71"><td class="memItemLeft" align="right" valign="top"><a id="a5ffd8ae3c6bf9104c1a95646dffcff71" name="a5ffd8ae3c6bf9104c1a95646dffcff71"></a>
+std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>valueFromMimeData</b> (const QMimeData *mime)</td></tr>
+<tr class="memdesc:a5ffd8ae3c6bf9104c1a95646dffcff71"><td class="mdescLeft">&#160;</td><td class="mdescRight">The value a clipboard holds: score's own value, or text. Nothing for other score data (nodes, processes...) or empty text. <br /></td></tr>
+<tr class="separator:a5ffd8ae3c6bf9104c1a95646dffcff71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64505b7d3f66a8526c7a61d8e79cc7b5" id="r_a64505b7d3f66a8526c7a61d8e79cc7b5"><td class="memItemLeft" align="right" valign="top"><a id="a64505b7d3f66a8526c7a61d8e79cc7b5" name="a64505b7d3f66a8526c7a61d8e79cc7b5"></a>
+std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>conformValue</b> (ossia::value v, const ossia::value &amp;current, const ossia::domain &amp;domain, ossia::bounding_mode mode)</td></tr>
+<tr class="memdesc:a64505b7d3f66a8526c7a61d8e79cc7b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">v made into what a parameter holding <code>current</code> accepts: the same type and, unless <code>mode</code> is FREE, inside <code>domain</code>. Nothing when it cannot be. <br /></td></tr>
+<tr class="separator:a64505b7d3f66a8526c7a61d8e79cc7b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a442528443d45efe2b6df57324535f56d" id="r_a442528443d45efe2b6df57324535f56d"><td class="memItemLeft" align="right" valign="top"><a id="a442528443d45efe2b6df57324535f56d" name="a442528443d45efe2b6df57324535f56d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>copyValueToClipboard</b> (const ossia::value &amp;v)</td></tr>
+<tr class="separator:a442528443d45efe2b6df57324535f56d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3dd38cef6f87315addffabae37e5ec3" id="r_ac3dd38cef6f87315addffabae37e5ec3"><td class="memItemLeft" align="right" valign="top"><a id="ac3dd38cef6f87315addffabae37e5ec3" name="ac3dd38cef6f87315addffabae37e5ec3"></a>
+std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>valueFromClipboard</b> ()</td></tr>
+<tr class="separator:ac3dd38cef6f87315addffabae37e5ec3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7cc58c26d518c94a6c433fe61e51415e" id="r_a7cc58c26d518c94a6c433fe61e51415e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_state.html#a7cc58c26d518c94a6c433fe61e51415e">prettyPrintValue</a> (std::string &amp;out, const ossia::value &amp;v, int depth=0, const <a class="el" href="struct_state_1_1_pretty_print_options.html">PrettyPrintOptions</a> &amp;opts={})</td></tr>
 <tr class="memdesc:a7cc58c26d518c94a6c433fe61e51415e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a multi-line, indented rendering of v to out.  <br /></td></tr>
 <tr class="separator:a7cc58c26d518c94a6c433fe61e51415e"><td class="memSeparator" colspan="2">&#160;</td></tr>

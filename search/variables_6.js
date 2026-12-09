@@ -19,5 +19,6 @@ var searchData=
   ['gpuva_16',['gpuVA',['../structscore_1_1gfx_1_1interop_1_1_rdma_gpu_slot.html#aa02d630195985896c06e7d37fbd8941b',1,'score::gfx::interop::RdmaGpuSlot']]],
   ['group_17',['group',['../structscore_1_1_online_example.html#ac1a0bfaa1c8589b05b8e8796277840f5',1,'score::OnlineExample::group'],['../struct_protocols_1_1_m_i_d_i_devices_1_1_control.html#aec5da732bb5f3f9aeb2819ac1b455073',1,'Protocols::MIDIDevices::Control::group']]],
   ['grouprole_18',['GroupRole',['../class_dataflow_1_1_connections_widget.html#a5342a58405954c7997e640b98c154a5f',1,'Dataflow::ConnectionsWidget']]],
-  ['gui_19',['gui',['../structscore_1_1_application_settings.html#a0a48ca49dc5cfd09a2534d2f3168c192',1,'score::ApplicationSettings']]]
+  ['groups_5fx_19',['groups_x',['../struct_ui_1_1_monitor_1_1_buffer_1_1_gather_params.html#adafa480ffc5b15d6b687dbbcea725881',1,'Ui::Monitor::Buffer::GatherParams']]],
+  ['gui_20',['gui',['../structscore_1_1_application_settings.html#a0a48ca49dc5cfd09a2534d2f3168c192',1,'score::ApplicationSettings']]]
 ];

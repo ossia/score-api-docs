@@ -241,6 +241,7 @@ var namespace_process =
       [ "MoveAside", "namespace_process.html#a638dbd1936d3a77ce9c5a1714ec58772a86e59cb0e7ac1dd044debada2d26f0ba", null ],
       [ "Delete", "namespace_process.html#a638dbd1936d3a77ce9c5a1714ec58772af2a6c498fb90ee345d997f888fce3b18", null ]
     ] ],
+    [ "addControlValueActions", "namespace_process.html#a9724a9d6a4c26a47c32f42a11269e624", null ],
     [ "analyzeMediaTrim", "namespace_process.html#adc8f4f4c22b731009c4282f5a72d5808", null ],
     [ "analyzeProjectFiles", "namespace_process.html#a900fceb4750481868342ff35b85f4cc0", null ],
     [ "analyzeUnusedFiles", "namespace_process.html#ac4d5ca7121464907494e54af7cd18f7b", null ],
@@ -275,6 +276,8 @@ var namespace_process =
     [ "nodeKindOf", "namespace_process.html#af523bfd4ba2e7d329eeda0153f3db154", null ],
     [ "normalizeWaveform", "namespace_process.html#a961f0c160caac46ba0c3911b855dbd97", null ],
     [ "overlayScriptStyle", "namespace_process.html#aab76f50b1565a0629c69b905653a702e", null ],
+    [ "pastableControlValue", "namespace_process.html#a439b21074203118b511dc0cc4dcea4b8", null ],
+    [ "pasteControlValue", "namespace_process.html#a9bb3408855d40c158e6a7b2508f61d61", null ],
     [ "prepareWaveform", "namespace_process.html#a5d59116900b974c145797caaf881764d", null ],
     [ "prepareWaveform", "namespace_process.html#afe5d0a0a270438e251a5a091714ae510", null ],
     [ "presetCategoryPath", "namespace_process.html#aa258ad0941f1bae338a92ef81b56af1d", null ],

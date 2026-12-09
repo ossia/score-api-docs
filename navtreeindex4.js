@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"_local_tree_document_plugin_8hpp_source.html":[13,0,0,2,14,2,1],
 "_logger_8hpp_source.html":[13,0,0,2,8,0,2],
 "_long_input_control_8hpp_source.html":[13,0,0,2,17,1,42],
 "_looper_node_8hpp_source.html":[13,0,0,2,16,0,0,2],
@@ -87,6 +88,7 @@ var NAVTREEINDEX4 =
 "_metro_node_8hpp_source.html":[13,0,0,2,24,0,4,4],
 "_metronome_8hpp_source.html":[13,0,0,2,30,0,1,2],
 "_micro_mapping_8hpp_source.html":[13,0,0,2,16,0,26],
+"_midi_apis_8hpp_source.html":[13,0,0,2,29,0,21,1],
 "_midi_bar_grid_8hpp_source.html":[13,0,0,2,25,0,2],
 "_midi_device_database_8hpp_source.html":[13,0,0,2,29,0,13,0],
 "_midi_device_map_8hpp_source.html":[13,0,0,2,29,0,13,1],
@@ -110,7 +112,7 @@ var NAVTREEINDEX4 =
 "_midi_process_metadata_8hpp_source.html":[13,0,0,2,25,0,11],
 "_midi_recorder_8hpp_source.html":[13,0,0,2,30,0,1,3],
 "_midi_style_8hpp_source.html":[13,0,0,2,25,0,12],
-"_midi_sysex_arena_8hpp_source.html":[13,0,0,2,3,4,3,10],
+"_midi_sysex_arena_8hpp_source.html":[13,0,0,2,3,4,3,11],
 "_midi_take_8hpp_source.html":[13,0,0,2,16,0,0,6],
 "_midi_text_8hpp_source.html":[13,0,0,2,37,0,0,6],
 "_midi_to_array_8hpp_source.html":[13,0,0,2,16,0,28],
@@ -120,7 +122,7 @@ var NAVTREEINDEX4 =
 "_mime_visitor_8hpp_source.html":[13,0,0,1,1,10,11],
 "_min_g_w_c_o_f_f_platform_8hpp_source.html":[13,0,0,2,19,2,0,2],
 "_min_max_commands_8hpp_source.html":[13,0,0,2,23,0,0,2],
-"_min_max_float_port_8hpp_source.html":[13,0,0,2,3,4,3,11],
+"_min_max_float_port_8hpp_source.html":[13,0,0,2,3,4,3,12],
 "_mini_scenario_view_8hpp_source.html":[13,0,0,2,32,4,9,1],
 "_minimal_application_8hpp_source.html":[13,0,0,1,0,0,4],
 "_minimap_8hpp_source.html":[13,0,0,2,32,4,3,6,0],
@@ -191,8 +193,8 @@ var NAVTREEINDEX4 =
 "_nodal_interval_view_8hpp_source.html":[13,0,0,2,32,4,3,5,0,3],
 "_node_based_item_model_8hpp_source.html":[13,0,0,2,0,0,1,0],
 "_node_display_methods_8hpp_source.html":[13,0,0,2,0,0,1,1],
-"_node_item_8hpp_source.html":[13,0,0,2,3,4,3,12],
-"_node_item_geometry_8hpp_source.html":[13,0,0,2,3,4,3,13],
+"_node_item_8hpp_source.html":[13,0,0,2,3,4,3,13],
+"_node_item_geometry_8hpp_source.html":[13,0,0,2,3,4,3,14],
 "_node_layout_8hpp_source.html":[13,0,0,2,32,4,3,5,15],
 "_node_list_mime_serialization_8hpp_source.html":[13,0,0,2,0,0,3,1],
 "_node_renderer_8hpp_source.html":[13,0,0,2,17,1,4,36],
@@ -247,7 +249,5 @@ var NAVTREEINDEX4 =
 "_p_b_r_mesh_8hpp_source.html":[13,0,0,2,35,0,54],
 "_p_c_l_to_geometry_8hpp_source.html":[13,0,0,2,35,0,55],
 "_paced_frame_pump_8hpp.html":[13,0,0,2,17,1,4,2,36],
-"_paced_frame_pump_8hpp_source.html":[13,0,0,2,17,1,4,2,36],
-"_packed_bitfield_8hpp.html":[13,0,0,2,17,1,4,0,27],
-"_packed_bitfield_8hpp.html#a5691789a21be9f5d8b380b7a16d18cba":[13,0,0,2,17,1,4,0,27,3]
+"_paced_frame_pump_8hpp_source.html":[13,0,0,2,17,1,4,2,36]
 };

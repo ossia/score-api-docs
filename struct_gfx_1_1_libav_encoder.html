@@ -130,6 +130,8 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>add_frame</b> (const u
 <tr class="memitem:a017d2b1e4e06bd1fcdd466d4d6ef3188" id="r_a017d2b1e4e06bd1fcdd466d4d6ef3188"><td class="memItemLeft" align="right" valign="top"><a id="a017d2b1e4e06bd1fcdd466d4d6ef3188" name="a017d2b1e4e06bd1fcdd466d4d6ef3188"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>add_frame_converted</b> (const unsigned char *const planes[], const int strides[], int planeCount, int width, int height)</td></tr>
 <tr class="separator:a017d2b1e4e06bd1fcdd466d4d6ef3188"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a19ee467d27813a820973a27a8fd92e1a" id="r_a19ee467d27813a820973a27a8fd92e1a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_libav_encoder.html#a19ee467d27813a820973a27a8fd92e1a">start_video_clock</a> (std::chrono::steady_clock::time_point t0)</td></tr>
+<tr class="separator:a19ee467d27813a820973a27a8fd92e1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aadced8c8cb511cacb7aeaf9c3ab5a90f" id="r_aadced8c8cb511cacb7aeaf9c3ab5a90f"><td class="memItemLeft" align="right" valign="top"><a id="aadced8c8cb511cacb7aeaf9c3ab5a90f" name="aadced8c8cb511cacb7aeaf9c3ab5a90f"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>stop</b> ()</td></tr>
 <tr class="separator:aadced8c8cb511cacb7aeaf9c3ab5a90f"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -161,6 +163,26 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>audio_stream_index</b>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>video_stream_index</b> = -1</td></tr>
 <tr class="separator:a3fa6f17c4bedbf4711b6ec70befcf652"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a19ee467d27813a820973a27a8fd92e1a" name="a19ee467d27813a820973a27a8fd92e1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19ee467d27813a820973a27a8fd92e1a">&#9670;&#160;</a></span>start_video_clock()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::LibavEncoder::start_video_clock </td>
+          <td>(</td>
+          <td class="paramtype">std::chrono::steady_clock::time_point&#160;</td>
+          <td class="paramname"><em>t0</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The video starts at t0 rather than at its first frame: the time until that frame comes is part of what is recorded </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following files:<ul>
 <li><a class="el" href="_libav_encoder_8hpp_source.html">LibavEncoder.hpp</a></li>
 <li><b>LibavEncoder.cpp</b></li>

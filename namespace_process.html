@@ -767,6 +767,16 @@ template&lt;typename T &gt; </td></tr>
 template&lt;typename T &gt; </td></tr>
 <tr class="memitem:a535ec17ce025a333d025095707fb450f"><td class="memTemplItemLeft" align="right" valign="top">Dataflow::SerializedCables&#160;</td><td class="memTemplItemRight" valign="bottom"><b>cablesToCopy</b> (const std::vector&lt; T * &gt; &amp;array, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
 <tr class="separator:a535ec17ce025a333d025095707fb450f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a439b21074203118b511dc0cc4dcea4b8" id="r_a439b21074203118b511dc0cc4dcea4b8"><td class="memItemLeft" align="right" valign="top"><a id="a439b21074203118b511dc0cc4dcea4b8" name="a439b21074203118b511dc0cc4dcea4b8"></a>
+std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>pastableControlValue</b> (const <a class="el" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a> &amp;inlet, const QMimeData *mime)</td></tr>
+<tr class="memdesc:a439b21074203118b511dc0cc4dcea4b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The value a control would take from mime, converted to its type and range. <br /></td></tr>
+<tr class="separator:a439b21074203118b511dc0cc4dcea4b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9bb3408855d40c158e6a7b2508f61d61" id="r_a9bb3408855d40c158e6a7b2508f61d61"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a9bb3408855d40c158e6a7b2508f61d61">pasteControlValue</a> (const <a class="el" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a> &amp;inlet, const QMimeData *mime, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
+<tr class="separator:a9bb3408855d40c158e6a7b2508f61d61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9724a9d6a4c26a47c32f42a11269e624" id="r_a9724a9d6a4c26a47c32f42a11269e624"><td class="memItemLeft" align="right" valign="top"><a id="a9724a9d6a4c26a47c32f42a11269e624" name="a9724a9d6a4c26a47c32f42a11269e624"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>addControlValueActions</b> (QMenu &amp;menu, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
+<tr class="memdesc:a9724a9d6a4c26a47c32f42a11269e624"><td class="mdescLeft">&#160;</td><td class="mdescRight">"Copy value" for a control inlet or outlet, "Paste value" for an inlet. <br /></td></tr>
+<tr class="separator:a9724a9d6a4c26a47c32f42a11269e624"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7e62e347c8ec4a4395abfd0feca5d8d6" id="r_a7e62e347c8ec4a4395abfd0feca5d8d6"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a7e62e347c8ec4a4395abfd0feca5d8d6">displayName</a> (const <a class="el" href="class_process_1_1_port.html">Port</a> &amp;port)</td></tr>
 <tr class="separator:a7e62e347c8ec4a4395abfd0feca5d8d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a203e68b2fafa3a09eb57fe648f497a7b" id="r_a203e68b2fafa3a09eb57fe648f497a7b"><td class="memItemLeft" align="right" valign="top"><a id="a203e68b2fafa3a09eb57fe648f497a7b" name="a203e68b2fafa3a09eb57fe648f497a7b"></a>
@@ -2262,6 +2272,41 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
       </table>
 </div><div class="memdoc">
 <p>The same theme for an editor drawn over a preview: no background behind the text and the line numbers, a barely visible current line. </p>
+
+</div>
+</div>
+<a id="a9bb3408855d40c158e6a7b2508f61d61" name="a9bb3408855d40c158e6a7b2508f61d61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bb3408855d40c158e6a7b2508f61d61">&#9670;&#160;</a></span>pasteControlValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Process::pasteControlValue </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a> &amp;&#160;</td>
+          <td class="paramname"><em>inlet</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QMimeData *&#160;</td>
+          <td class="paramname"><em>mime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Sets the control from mime through the command stack. False if mime has no value the control can take. </p>
 
 </div>
 </div>

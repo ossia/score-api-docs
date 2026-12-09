@@ -41,10 +41,11 @@ var searchData=
   ['notify_5fstopped_38',['notify_stopped',['../class_clap_1_1clap__node__base.html#a700ebd95b5b59415e74a7d1f05cc59b5',1,'Clap::clap_node_base']]],
   ['nudge_5ffactor_39',['nudge_factor',['../namespacemtk_1_1midi__clock.html#a4561e6e9024c0ea3842587f99eadb299',1,'mtk::midi_clock']]],
   ['numeric_40',['numeric',['../structavnd__tools_1_1_pattern_combiner.html#a4cb98d3f681a54fc1f28af361cccbaaa',1,'avnd_tools::PatternCombiner']]],
-  ['numworkgroupsthroughuniform_41',['numWorkGroupsThroughUniform',['../namespacescore_1_1gfx.html#a3ec9a52852733c1b66fa033273e11e00',1,'score::gfx']]],
-  ['nv12externaloesusable_42',['nv12ExternalOesUsable',['../namespacescore_1_1gfx.html#ad7a3269925ffc4b0f8364b3831b7d06a',1,'score::gfx']]],
-  ['nv16decoder_43',['NV16Decoder',['../structscore_1_1gfx_1_1_n_v16_decoder.html#a86769c17839b393b22362ae2e2deda5b',1,'score::gfx::NV16Decoder']]],
-  ['nvidiaglxlibraryversion_44',['nvidiaGlxLibraryVersion',['../namespacescore.html#a87b75d461c3aa93ed454203205b6389b',1,'score']]],
-  ['nvidiaglxvendorstate_45',['nvidiaglxvendorstate',['../namespacescore.html#ae1a928d1f6cb2b6e53691dacc09d35f3',1,'score::nvidiaGlxVendorState(const QString &amp;kernelVersion, const QString &amp;libraryVersion) noexcept'],['../namespacescore.html#aa8377ab63902f2e44d4a7611977802d7',1,'score::nvidiaGlxVendorState() noexcept']]],
-  ['nvidiakerneldriverversion_46',['nvidiaKernelDriverVersion',['../namespacescore.html#a6d0b2758c8733d55a80aaed00b1cb4e6',1,'score']]]
+  ['numworkgroupsfromdispatchargs_41',['numWorkGroupsFromDispatchArgs',['../namespacescore_1_1gfx.html#ad610bdc3ab22c7f3de4346df9a221c8e',1,'score::gfx']]],
+  ['numworkgroupsthroughuniform_42',['numWorkGroupsThroughUniform',['../namespacescore_1_1gfx.html#a3ec9a52852733c1b66fa033273e11e00',1,'score::gfx']]],
+  ['nv12externaloesusable_43',['nv12ExternalOesUsable',['../namespacescore_1_1gfx.html#ad7a3269925ffc4b0f8364b3831b7d06a',1,'score::gfx']]],
+  ['nv16decoder_44',['NV16Decoder',['../structscore_1_1gfx_1_1_n_v16_decoder.html#a86769c17839b393b22362ae2e2deda5b',1,'score::gfx::NV16Decoder']]],
+  ['nvidiaglxlibraryversion_45',['nvidiaGlxLibraryVersion',['../namespacescore.html#a87b75d461c3aa93ed454203205b6389b',1,'score']]],
+  ['nvidiaglxvendorstate_46',['nvidiaglxvendorstate',['../namespacescore.html#ae1a928d1f6cb2b6e53691dacc09d35f3',1,'score::nvidiaGlxVendorState(const QString &amp;kernelVersion, const QString &amp;libraryVersion) noexcept'],['../namespacescore.html#aa8377ab63902f2e44d4a7611977802d7',1,'score::nvidiaGlxVendorState() noexcept']]],
+  ['nvidiakerneldriverversion_47',['nvidiaKernelDriverVersion',['../namespacescore.html#a6d0b2758c8733d55a80aaed00b1cb4e6',1,'score']]]
 ];

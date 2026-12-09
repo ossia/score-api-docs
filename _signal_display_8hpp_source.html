@@ -1055,331 +1055,343 @@ $(document).ready(function(){initNavTree('_signal_display_8hpp_source.html','');
 <div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>      <span class="keywordflow">if</span>(m_recent.empty() || m_components == 0)</div>
 <div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span>      p-&gt;save();</div>
-<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [area, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(28, 20, 2, 14);</div>
-<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> rows = std::min(m_components, 16);</div>
-<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> rh = area.height() / rows;</div>
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> now = m_recent.back().time;</div>
-<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> span = history();</div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> row = 0; row &lt; rows; row++)</div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>      {</div>
-<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>        <span class="keyword">const</span> QRectF r{area.left(), area.top() + row * rh, area.width(), rh};</div>
-<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(row);</div>
-<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>        p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>        p-&gt;setPen(gridColor());</div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>        p-&gt;drawLine(r.bottomLeft(), r.bottomRight());</div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>        <span class="comment">// The top of each row, and its bottom when there is room between the</span></div>
-<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>        <span class="comment">// two and the next row&#39;s top</span></div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>        <span class="keywordflow">if</span>(rh &gt;= 16 &amp;&amp; !compact)</div>
-<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>          <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(0, r.top(), area.left() - 2, 10), Qt::AlignRight | Qt::AlignTop, QString::number(hi, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
-<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>        <span class="keywordflow">if</span>(rh &gt;= 40 &amp;&amp; !compact)</div>
-<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>          <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(0, r.bottom() - 12, area.left() - 2, 10), Qt::AlignRight | Qt::AlignBottom, QString::number(lo, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
-<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span>        <span class="keyword">const</span> <span class="keyword">auto</span> place = [&amp;](<span class="keyword">const</span> Sample&amp; s) {</div>
-<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>          <span class="keywordflow">return</span> QPointF{</div>
-<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>              r.right() - (now - s.time) / span * r.width(),</div>
-<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>              r.bottom() - std::clamp((s.v[row] - lo) / (hi - lo), 0.f, 1.f) * r.height()};</div>
-<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>        };</div>
-<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>        <span class="comment">// A column of pixels at a time: thousands of values come in a second</span></div>
-<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>        <span class="keywordflow">if</span>(<span class="keywordtype">double</span>(m_recent.size()) &gt; envelope_density * r.width())</div>
-<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>        {</div>
-<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>          <span class="keyword">auto</span>&amp; spans = m_spans;</div>
-<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>          spans.resize(0);</div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>          ColumnEnvelope columns{spans, <span class="keyword">true</span>};</div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>          <span class="keywordtype">bool</span> any = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>          <span class="keywordtype">double</span> last_y = 0.;</div>
-<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>          <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
-<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>          {</div>
-<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>            <span class="keywordflow">if</span>(s.count &lt;= row)</div>
-<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>              <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>            <span class="keyword">const</span> QPointF pt = place(s);</div>
-<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>            columns.add(pt.x(), pt.y());</div>
-<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>            any = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>            last_y = pt.y();</div>
-<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span>          }</div>
-<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>          <span class="keywordflow">if</span>(any)</div>
-<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>            columns.add(r.right(), last_y);</div>
-<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>          columns.flush();</div>
-<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>          p-&gt;setRenderHint(QPainter::Antialiasing, rows &lt;= antialiased_curves);</div>
-<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>          p-&gt;setPen(QPen(<a class="code hl_function" href="namespace_ui_1_1_monitor.html#a07c4a92d3180e973a2250ec4c9c44d63">channelColor</a>(row), 1.));</div>
-<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>          p-&gt;drawLines(spans);</div>
-<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>        }</div>
-<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span> </div>
-<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>        <span class="keyword">auto</span>&amp; line = m_polyline;</div>
-<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>        line.resize(0);</div>
-<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>        ColumnPolyline columns{line};</div>
-<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>        <span class="keywordtype">bool</span> held = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>        <span class="keywordtype">double</span> held_y = 0.;</div>
-<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>        <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
-<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>        {</div>
-<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span>          <span class="keywordflow">if</span>(s.count &lt;= row)</div>
-<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>            <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span>          <span class="keyword">const</span> QPointF pt = place(s);</div>
-<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>          <span class="comment">// Held values are steps: a value stays until the next one comes</span></div>
-<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>          <span class="keywordflow">if</span>(held)</div>
-<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>            columns.add(pt.x(), held_y);</div>
-<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>          columns.add(pt.x(), pt.y());</div>
-<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>          held = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>          held_y = pt.y();</div>
-<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span>        }</div>
-<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span>        <span class="keywordflow">if</span>(held)</div>
-<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>          columns.add(r.right(), held_y);</div>
-<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span>        columns.flush();</div>
-<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>        p-&gt;setRenderHint(QPainter::Antialiasing, rows &lt;= antialiased_curves);</div>
-<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>        p-&gt;setPen(QPen(<a class="code hl_function" href="namespace_ui_1_1_monitor.html#a07c4a92d3180e973a2250ec4c9c44d63">channelColor</a>(row), 1.2));</div>
-<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>        p-&gt;drawPolyline(line);</div>
-<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>      }</div>
-<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span>      <span class="keywordflow">if</span>(!compact)</div>
-<div class="line"><a id="l01019" name="l01019"></a><span class="lineno"> 1019</span>      {</div>
-<div class="line"><a id="l01020" name="l01020"></a><span class="lineno"> 1020</span>        <span class="keyword">auto</span> times = <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a3b7f18dae9d6fc39887de28f0da9180b">linearTicks</a>(0., span, area.width(), 50., <span class="stringliteral">&quot; s&quot;</span>);</div>
-<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"> 1021</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; t : times)</div>
-<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>          t.label = t.value == 0 ? QStringLiteral(<span class="stringliteral">&quot;now&quot;</span>) : <span class="stringliteral">&quot;-&quot;</span> + t.label;</div>
-<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7418b807487ec673f5bf3cc5c8350ac5">drawXAxisLabels</a>(</div>
-<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>            *p, area, times, [&amp;](<span class="keywordtype">double</span> v) { <span class="keywordflow">return</span> area.right() - v / span * area.width(); });</div>
-<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>      }</div>
-<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>      p-&gt;restore();</div>
-<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>    }</div>
-<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span> </div>
-<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>    <span class="keywordtype">void</span> paintXY(QPainter* p)<span class="keyword"> const</span></div>
-<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
-<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>      <span class="keywordflow">if</span>(m_recent.empty() || m_components &lt; 2)</div>
-<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span>      {</div>
-<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, boundingRect(), Qt::AlignCenter, QStringLiteral(<span class="stringliteral">&quot;XY needs two components&quot;</span>));</div>
-<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>      }</div>
-<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>      p-&gt;save();</div>
-<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>      p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>      <span class="keyword">const</span> QRectF b = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(4, 20, 4, 4).rect;</div>
-<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> side = std::min(b.width(), b.height());</div>
-<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>      <span class="keyword">const</span> QRectF r{b.center().x() - side / 2, b.center().y() - side / 2, side, side};</div>
-<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>      <span class="keyword">const</span> <span class="keywordtype">bool</span> three = m_components &gt;= 3;</div>
-<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>      <span class="keyword">const</span> <span class="keyword">auto</span> rx = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(0), ry = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(1), rz = three ? <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(2) : <a class="code hl_namespace" href="namespacestd.html">std</a>::pair{0.f, 1.f};</div>
-<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>      <span class="keyword">auto</span> norm = [](<span class="keywordtype">float</span> v, std::pair&lt;float, float&gt; rr) {</div>
-<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>        <span class="keywordflow">return</span> std::clamp((v - rr.first) / (rr.second - rr.first), 0.f, 1.f) * 2.f - 1.f;</div>
-<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>      };</div>
-<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>      <span class="comment">// Three components: an isometric view of the unit cube</span></div>
-<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>      <span class="keyword">auto</span> project = [&amp;](<span class="keywordtype">float</span> x, <span class="keywordtype">float</span> y, <span class="keywordtype">float</span> z) {</div>
-<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>        <span class="keywordflow">if</span>(!three)</div>
-<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>          <span class="keywordflow">return</span> QPointF{r.center().x() + x * side / 2, r.center().y() - y * side / 2};</div>
-<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> s = side * 0.32;</div>
-<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>        <span class="keywordflow">return</span> QPointF{</div>
-<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>            r.center().x() + (x - z) * 0.866 * s, r.center().y() - (y + (x + z) * 0.5) * s * 0.9};</div>
-<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>      };</div>
-<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>      p-&gt;setPen(gridColor());</div>
-<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>      <span class="keywordflow">if</span>(three)</div>
-<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>      {</div>
-<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>        <span class="keywordflow">for</span>(<span class="keywordtype">float</span> a : {-1.f, 1.f})</div>
-<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>          <span class="keywordflow">for</span>(<span class="keywordtype">float</span> c : {-1.f, 1.f})</div>
-<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>          {</div>
-<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>            p-&gt;drawLine(project(-1, a, c), project(1, a, c));</div>
-<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>            p-&gt;drawLine(project(a, -1, c), project(a, 1, c));</div>
-<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>            p-&gt;drawLine(project(a, c, -1), project(a, c, 1));</div>
-<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>          }</div>
-<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>      }</div>
-<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span>      {</div>
-<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span>        p-&gt;drawRect(r);</div>
-<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span>        p-&gt;drawLine(QPointF{r.center().x(), r.top()}, QPointF{r.center().x(), r.bottom()});</div>
-<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span>        p-&gt;drawLine(QPointF{r.left(), r.center().y()}, QPointF{r.right(), r.center().y()});</div>
-<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>      }</div>
-<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span>      <span class="comment">// Older segments fade, by steps: one pen and one call per step</span></div>
-<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> now = m_recent.back().time, span = history();</div>
-<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; b : m_fade)</div>
-<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span>        b.resize(0);</div>
-<div class="line"><a id="l01076" name="l01076"></a><span class="lineno"> 1076</span>      QPointF prev;</div>
-<div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>      <span class="keywordtype">bool</span> has_prev = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>      <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
+<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> rows = std::min(m_components, 16);</div>
+<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>      <span class="keywordtype">double</span> labels = 0.;</div>
+<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>      {</div>
+<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>        <span class="keyword">const</span> QFontMetricsF fm{smallFont()};</div>
+<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>        <span class="keywordflow">for</span>(<span class="keywordtype">int</span> row = 0; row &lt; rows; row++)</div>
+<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>        {</div>
+<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>          <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(row);</div>
+<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>          labels = std::max(</div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>              {labels, fm.horizontalAdvance(QString::number(hi, <span class="charliteral">&#39;g&#39;</span>, 3)),</div>
+<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>               fm.horizontalAdvance(QString::number(lo, <span class="charliteral">&#39;g&#39;</span>, 3))});</div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>        }</div>
+<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>      }</div>
+<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [area, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(std::ceil(labels) + 4., 20, 2, 14);</div>
+<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> rh = area.height() / rows;</div>
+<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> now = m_recent.back().time;</div>
+<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> span = history();</div>
+<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> row = 0; row &lt; rows; row++)</div>
+<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>      {</div>
+<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span>        <span class="keyword">const</span> QRectF r{area.left(), area.top() + row * rh, area.width(), rh};</div>
+<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(row);</div>
+<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>        p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>        p-&gt;setPen(gridColor());</div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>        p-&gt;drawLine(r.bottomLeft(), r.bottomRight());</div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>        p-&gt;drawLine(r.topLeft(), r.bottomLeft());</div>
+<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>        <span class="comment">// The top of each row, and its bottom when there is room between the</span></div>
+<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>        <span class="comment">// two and the next row&#39;s top</span></div>
+<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>        <span class="keywordflow">if</span>(rh &gt;= 16 &amp;&amp; !compact)</div>
+<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>          <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(0, r.top(), area.left() - 2, 10), Qt::AlignRight | Qt::AlignTop, QString::number(hi, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>        <span class="keywordflow">if</span>(rh &gt;= 40 &amp;&amp; !compact)</div>
+<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>          <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(0, r.bottom() - 12, area.left() - 2, 10), Qt::AlignRight | Qt::AlignBottom, QString::number(lo, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>        <span class="keyword">const</span> <span class="keyword">auto</span> place = [&amp;](<span class="keyword">const</span> Sample&amp; s) {</div>
+<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>          <span class="keywordflow">return</span> QPointF{</div>
+<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>              r.right() - (now - s.time) / span * r.width(),</div>
+<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>              r.bottom() - std::clamp((s.v[row] - lo) / (hi - lo), 0.f, 1.f) * r.height()};</div>
+<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>        };</div>
+<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>        <span class="comment">// A column of pixels at a time: thousands of values come in a second</span></div>
+<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>        <span class="keywordflow">if</span>(<span class="keywordtype">double</span>(m_recent.size()) &gt; envelope_density * r.width())</div>
+<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>        {</div>
+<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>          <span class="keyword">auto</span>&amp; spans = m_spans;</div>
+<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span>          spans.resize(0);</div>
+<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>          ColumnEnvelope columns{spans, <span class="keyword">true</span>};</div>
+<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>          <span class="keywordtype">bool</span> any = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>          <span class="keywordtype">double</span> last_y = 0.;</div>
+<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>          <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
+<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>          {</div>
+<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>            <span class="keywordflow">if</span>(s.count &lt;= row)</div>
+<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>              <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>            <span class="keyword">const</span> QPointF pt = place(s);</div>
+<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>            columns.add(pt.x(), pt.y());</div>
+<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>            any = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>            last_y = pt.y();</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>          }</div>
+<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>          <span class="keywordflow">if</span>(any)</div>
+<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>            columns.add(r.right(), last_y);</div>
+<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>          columns.flush();</div>
+<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>          p-&gt;setRenderHint(QPainter::Antialiasing, rows &lt;= antialiased_curves);</div>
+<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span>          p-&gt;setPen(QPen(<a class="code hl_function" href="namespace_ui_1_1_monitor.html#a07c4a92d3180e973a2250ec4c9c44d63">channelColor</a>(row), 1.));</div>
+<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>          p-&gt;drawLines(spans);</div>
+<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>        }</div>
+<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span> </div>
+<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>        <span class="keyword">auto</span>&amp; line = m_polyline;</div>
+<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>        line.resize(0);</div>
+<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>        ColumnPolyline columns{line};</div>
+<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>        <span class="keywordtype">bool</span> held = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span>        <span class="keywordtype">double</span> held_y = 0.;</div>
+<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span>        <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
+<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>        {</div>
+<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span>          <span class="keywordflow">if</span>(s.count &lt;= row)</div>
+<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>            <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>          <span class="keyword">const</span> QPointF pt = place(s);</div>
+<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>          <span class="comment">// Held values are steps: a value stays until the next one comes</span></div>
+<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>          <span class="keywordflow">if</span>(held)</div>
+<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span>            columns.add(pt.x(), held_y);</div>
+<div class="line"><a id="l01019" name="l01019"></a><span class="lineno"> 1019</span>          columns.add(pt.x(), pt.y());</div>
+<div class="line"><a id="l01020" name="l01020"></a><span class="lineno"> 1020</span>          held = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01021" name="l01021"></a><span class="lineno"> 1021</span>          held_y = pt.y();</div>
+<div class="line"><a id="l01022" name="l01022"></a><span class="lineno"> 1022</span>        }</div>
+<div class="line"><a id="l01023" name="l01023"></a><span class="lineno"> 1023</span>        <span class="keywordflow">if</span>(held)</div>
+<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span>          columns.add(r.right(), held_y);</div>
+<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>        columns.flush();</div>
+<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>        p-&gt;setRenderHint(QPainter::Antialiasing, rows &lt;= antialiased_curves);</div>
+<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>        p-&gt;setPen(QPen(<a class="code hl_function" href="namespace_ui_1_1_monitor.html#a07c4a92d3180e973a2250ec4c9c44d63">channelColor</a>(row), 1.2));</div>
+<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>        p-&gt;drawPolyline(line);</div>
+<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>      }</div>
+<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span>      <span class="keywordflow">if</span>(!compact)</div>
+<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>      {</div>
+<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>        <span class="keyword">auto</span> times = <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a3b7f18dae9d6fc39887de28f0da9180b">linearTicks</a>(0., span, area.width(), 50., <span class="stringliteral">&quot; s&quot;</span>);</div>
+<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; t : times)</div>
+<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>          t.label = t.value == 0 ? QStringLiteral(<span class="stringliteral">&quot;now&quot;</span>) : <span class="stringliteral">&quot;-&quot;</span> + t.label;</div>
+<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7418b807487ec673f5bf3cc5c8350ac5">drawXAxisLabels</a>(</div>
+<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>            *p, area, times, [&amp;](<span class="keywordtype">double</span> v) { <span class="keywordflow">return</span> area.right() - v / span * area.width(); });</div>
+<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>      }</div>
+<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>      p-&gt;restore();</div>
+<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>    }</div>
+<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span> </div>
+<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>    <span class="keywordtype">void</span> paintXY(QPainter* p)<span class="keyword"> const</span></div>
+<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
+<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>      <span class="keywordflow">if</span>(m_recent.empty() || m_components &lt; 2)</div>
+<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>      {</div>
+<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, boundingRect(), Qt::AlignCenter, QStringLiteral(<span class="stringliteral">&quot;XY needs two components&quot;</span>));</div>
+<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>      }</div>
+<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>      p-&gt;save();</div>
+<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>      p-&gt;setRenderHint(QPainter::Antialiasing, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>      <span class="keyword">const</span> QRectF b = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(4, 20, 4, 4).rect;</div>
+<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> side = std::min(b.width(), b.height());</div>
+<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>      <span class="keyword">const</span> QRectF r{b.center().x() - side / 2, b.center().y() - side / 2, side, side};</div>
+<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>      <span class="keyword">const</span> <span class="keywordtype">bool</span> three = m_components &gt;= 3;</div>
+<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>      <span class="keyword">const</span> <span class="keyword">auto</span> rx = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(0), ry = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(1), rz = three ? <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(2) : <a class="code hl_namespace" href="namespacestd.html">std</a>::pair{0.f, 1.f};</div>
+<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>      <span class="keyword">auto</span> norm = [](<span class="keywordtype">float</span> v, std::pair&lt;float, float&gt; rr) {</div>
+<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>        <span class="keywordflow">return</span> std::clamp((v - rr.first) / (rr.second - rr.first), 0.f, 1.f) * 2.f - 1.f;</div>
+<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>      };</div>
+<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>      <span class="comment">// Three components: an isometric view of the unit cube</span></div>
+<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>      <span class="keyword">auto</span> project = [&amp;](<span class="keywordtype">float</span> x, <span class="keywordtype">float</span> y, <span class="keywordtype">float</span> z) {</div>
+<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>        <span class="keywordflow">if</span>(!three)</div>
+<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>          <span class="keywordflow">return</span> QPointF{r.center().x() + x * side / 2, r.center().y() - y * side / 2};</div>
+<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> s = side * 0.32;</div>
+<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>        <span class="keywordflow">return</span> QPointF{</div>
+<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>            r.center().x() + (x - z) * 0.866 * s, r.center().y() - (y + (x + z) * 0.5) * s * 0.9};</div>
+<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span>      };</div>
+<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span>      p-&gt;setPen(gridColor());</div>
+<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span>      <span class="keywordflow">if</span>(three)</div>
+<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span>      {</div>
+<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span>        <span class="keywordflow">for</span>(<span class="keywordtype">float</span> a : {-1.f, 1.f})</div>
+<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>          <span class="keywordflow">for</span>(<span class="keywordtype">float</span> c : {-1.f, 1.f})</div>
+<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span>          {</div>
+<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>            p-&gt;drawLine(project(-1, a, c), project(1, a, c));</div>
+<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>            p-&gt;drawLine(project(a, -1, c), project(a, 1, c));</div>
+<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span>            p-&gt;drawLine(project(a, c, -1), project(a, c, 1));</div>
+<div class="line"><a id="l01076" name="l01076"></a><span class="lineno"> 1076</span>          }</div>
+<div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>      }</div>
+<div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>      <span class="keywordflow">else</span></div>
 <div class="line"><a id="l01079" name="l01079"></a><span class="lineno"> 1079</span>      {</div>
-<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>        <span class="keywordflow">if</span>(s.count &lt; 2)</div>
-<div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>        <span class="keyword">const</span> <span class="keyword">auto</span> pt = project(norm(s.v[0], rx), norm(s.v[1], ry), three ? norm(s.v[2], rz) : 0.f);</div>
-<div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span>        <span class="keywordflow">if</span>(has_prev)</div>
-<div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>        {</div>
-<div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>          <span class="keyword">const</span> <span class="keywordtype">double</span> alpha = std::clamp(1. - (now - s.time) / span, 0.05, 1.);</div>
-<div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span>          m_fade[std::min(<span class="keywordtype">int</span>(alpha * <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a>), <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a> - 1)].append(QLineF{prev, pt});</div>
-<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>        }</div>
-<div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>        prev = pt;</div>
-<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>        has_prev = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>      }</div>
-<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a>; i++)</div>
-<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>      {</div>
-<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>        <span class="keywordflow">if</span>(m_fade[i].isEmpty())</div>
-<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>        QColor c = traceColor();</div>
-<div class="line"><a id="l01096" name="l01096"></a><span class="lineno"> 1096</span>        c.setAlphaF((i + 1.) / <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a>);</div>
-<div class="line"><a id="l01097" name="l01097"></a><span class="lineno"> 1097</span>        p-&gt;setPen(QPen(c, 1.5));</div>
-<div class="line"><a id="l01098" name="l01098"></a><span class="lineno"> 1098</span>        p-&gt;drawLines(m_fade[i]);</div>
-<div class="line"><a id="l01099" name="l01099"></a><span class="lineno"> 1099</span>      }</div>
-<div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>      p-&gt;setPen(Qt::NoPen);</div>
-<div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>      p-&gt;setBrush(warnColor());</div>
-<div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span>      p-&gt;drawEllipse(prev, 4, 4);</div>
-<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; last = m_recent.back();</div>
-<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>      QStringList info{QStringLiteral(<span class="stringliteral">&quot;x %1&quot;</span>).arg(last.v[0], 0, <span class="charliteral">&#39;g&#39;</span>, 4), QStringLiteral(<span class="stringliteral">&quot;y %1&quot;</span>).arg(last.v[1], 0, <span class="charliteral">&#39;g&#39;</span>, 4)};</div>
-<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span>      <span class="keywordflow">if</span>(three)</div>
-<div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>        info &lt;&lt; QStringLiteral(<span class="stringliteral">&quot;z %1&quot;</span>).arg(last.v[2], 0, <span class="charliteral">&#39;g&#39;</span>, 4);</div>
-<div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span>      <span class="keywordflow">if</span>(isUnderMouse())</div>
-<div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a83b8e43e9ff7034839f6a281f0f616bd">drawReadout</a>(*p, b.topLeft(), info);</div>
-<div class="line"><a id="l01109" name="l01109"></a><span class="lineno"> 1109</span>      p-&gt;restore();</div>
-<div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span>    }</div>
-<div class="line"><a id="l01111" name="l01111"></a><span class="lineno"> 1111</span> </div>
-<div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span>    <span class="keywordtype">void</span> paintBars(QPainter* p)<span class="keyword"> const</span></div>
-<div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l01114" name="l01114"></a><span class="lineno"> 1114</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
-<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>      <span class="keywordflow">if</span>(m_recent.empty())</div>
-<div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; s = m_recent.back();</div>
-<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>      <span class="keywordflow">if</span>(s.count == 0)</div>
-<div class="line"><a id="l01119" name="l01119"></a><span class="lineno"> 1119</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>      p-&gt;save();</div>
-<div class="line"><a id="l01121" name="l01121"></a><span class="lineno"> 1121</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [r, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(4, 20, 4, 14);</div>
-<div class="line"><a id="l01122" name="l01122"></a><span class="lineno"> 1122</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> bw = r.width() / s.count;</div>
-<div class="line"><a id="l01123" name="l01123"></a><span class="lineno"> 1123</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; s.count; i++)</div>
-<div class="line"><a id="l01124" name="l01124"></a><span class="lineno"> 1124</span>      {</div>
-<div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(i);</div>
-<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> t = std::clamp((s.v[i] - lo) / (hi - lo), 0.f, 1.f);</div>
-<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>        <span class="comment">// From zero when the range holds it, else from the bottom</span></div>
-<div class="line"><a id="l01128" name="l01128"></a><span class="lineno"> 1128</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> zero = (lo &lt; 0 &amp;&amp; hi &gt; 0) ? (-lo) / (hi - lo) : 0.;</div>
-<div class="line"><a id="l01129" name="l01129"></a><span class="lineno"> 1129</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> y0 = r.bottom() - zero * r.height(), y1 = r.bottom() - t * r.height();</div>
-<div class="line"><a id="l01130" name="l01130"></a><span class="lineno"> 1130</span>        <span class="keyword">const</span> QRectF bar{r.left() + i * bw + 1, std::min(y0, y1), std::max(1., bw - 2), std::abs(y1 - y0)};</div>
-<div class="line"><a id="l01131" name="l01131"></a><span class="lineno"> 1131</span>        p-&gt;fillRect(QRectF(r.left() + i * bw + 1, r.top(), std::max(1., bw - 2), r.height()), QColor(30, 30, 32));</div>
-<div class="line"><a id="l01132" name="l01132"></a><span class="lineno"> 1132</span>        p-&gt;fillRect(bar, <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a07c4a92d3180e973a2250ec4c9c44d63">channelColor</a>(i));</div>
-<div class="line"><a id="l01133" name="l01133"></a><span class="lineno"> 1133</span>        <span class="keywordflow">if</span>(bw &gt;= 28 &amp;&amp; !compact)</div>
-<div class="line"><a id="l01134" name="l01134"></a><span class="lineno"> 1134</span>          <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(r.left() + i * bw, r.bottom() + 1, bw, 12), Qt::AlignHCenter | Qt::AlignTop,</div>
-<div class="line"><a id="l01135" name="l01135"></a><span class="lineno"> 1135</span>                    QString::number(s.v[i], <span class="charliteral">&#39;g&#39;</span>, 3));</div>
-<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>      }</div>
-<div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>      p-&gt;restore();</div>
-<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>    }</div>
-<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span> </div>
-<div class="foldopen" id="foldopen01140" data-start="{" data-end="};">
-<div class="line"><a id="l01140" name="l01140"></a><span class="lineno"><a class="line" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html"> 1140</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html">Grid</a></div>
-<div class="line"><a id="l01141" name="l01141"></a><span class="lineno"> 1141</span>    {</div>
-<div class="line"><a id="l01142" name="l01142"></a><span class="lineno"> 1142</span>      <span class="keywordtype">int</span> cols{}, rows{};</div>
-<div class="line"><a id="l01144" name="l01144"></a><span class="lineno"><a class="line" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html#a91c93ce6c432a485419574f6b5fd7250"> 1144</a></span>      <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html#a91c93ce6c432a485419574f6b5fd7250">cell</a>{};</div>
-<div class="line"><a id="l01145" name="l01145"></a><span class="lineno"> 1145</span>      <span class="keywordtype">double</span> cell_w{}, cell_h{};</div>
-<div class="line"><a id="l01146" name="l01146"></a><span class="lineno"> 1146</span>      QRectF area;</div>
-<div class="line"><a id="l01147" name="l01147"></a><span class="lineno"> 1147</span>    };</div>
+<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>        p-&gt;drawRect(r);</div>
+<div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>        p-&gt;drawLine(QPointF{r.center().x(), r.top()}, QPointF{r.center().x(), r.bottom()});</div>
+<div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>        p-&gt;drawLine(QPointF{r.left(), r.center().y()}, QPointF{r.right(), r.center().y()});</div>
+<div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span>      }</div>
+<div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>      <span class="comment">// Older segments fade, by steps: one pen and one call per step</span></div>
+<div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> now = m_recent.back().time, span = history();</div>
+<div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; b : m_fade)</div>
+<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>        b.resize(0);</div>
+<div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>      QPointF prev;</div>
+<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>      <span class="keywordtype">bool</span> has_prev = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>      <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
+<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>      {</div>
+<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>        <span class="keywordflow">if</span>(s.count &lt; 2)</div>
+<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>        <span class="keyword">const</span> <span class="keyword">auto</span> pt = project(norm(s.v[0], rx), norm(s.v[1], ry), three ? norm(s.v[2], rz) : 0.f);</div>
+<div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>        <span class="keywordflow">if</span>(has_prev)</div>
+<div class="line"><a id="l01096" name="l01096"></a><span class="lineno"> 1096</span>        {</div>
+<div class="line"><a id="l01097" name="l01097"></a><span class="lineno"> 1097</span>          <span class="keyword">const</span> <span class="keywordtype">double</span> alpha = std::clamp(1. - (now - s.time) / span, 0.05, 1.);</div>
+<div class="line"><a id="l01098" name="l01098"></a><span class="lineno"> 1098</span>          m_fade[std::min(<span class="keywordtype">int</span>(alpha * <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a>), <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a> - 1)].append(QLineF{prev, pt});</div>
+<div class="line"><a id="l01099" name="l01099"></a><span class="lineno"> 1099</span>        }</div>
+<div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>        prev = pt;</div>
+<div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>        has_prev = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span>      }</div>
+<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a>; i++)</div>
+<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>      {</div>
+<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span>        <span class="keywordflow">if</span>(m_fade[i].isEmpty())</div>
+<div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span>        QColor c = traceColor();</div>
+<div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span>        c.setAlphaF((i + 1.) / <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#abc6ff8681918fbb2c30ead9a77556462">fade_steps</a>);</div>
+<div class="line"><a id="l01109" name="l01109"></a><span class="lineno"> 1109</span>        p-&gt;setPen(QPen(c, 1.5));</div>
+<div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span>        p-&gt;drawLines(m_fade[i]);</div>
+<div class="line"><a id="l01111" name="l01111"></a><span class="lineno"> 1111</span>      }</div>
+<div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span>      p-&gt;setPen(Qt::NoPen);</div>
+<div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span>      p-&gt;setBrush(warnColor());</div>
+<div class="line"><a id="l01114" name="l01114"></a><span class="lineno"> 1114</span>      p-&gt;drawEllipse(prev, 4, 4);</div>
+<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; last = m_recent.back();</div>
+<div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>      QStringList info{QStringLiteral(<span class="stringliteral">&quot;x %1&quot;</span>).arg(last.v[0], 0, <span class="charliteral">&#39;g&#39;</span>, 4), QStringLiteral(<span class="stringliteral">&quot;y %1&quot;</span>).arg(last.v[1], 0, <span class="charliteral">&#39;g&#39;</span>, 4)};</div>
+<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>      <span class="keywordflow">if</span>(three)</div>
+<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>        info &lt;&lt; QStringLiteral(<span class="stringliteral">&quot;z %1&quot;</span>).arg(last.v[2], 0, <span class="charliteral">&#39;g&#39;</span>, 4);</div>
+<div class="line"><a id="l01119" name="l01119"></a><span class="lineno"> 1119</span>      <span class="keywordflow">if</span>(isUnderMouse())</div>
+<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a83b8e43e9ff7034839f6a281f0f616bd">drawReadout</a>(*p, b.topLeft(), info);</div>
+<div class="line"><a id="l01121" name="l01121"></a><span class="lineno"> 1121</span>      p-&gt;restore();</div>
+<div class="line"><a id="l01122" name="l01122"></a><span class="lineno"> 1122</span>    }</div>
+<div class="line"><a id="l01123" name="l01123"></a><span class="lineno"> 1123</span> </div>
+<div class="line"><a id="l01124" name="l01124"></a><span class="lineno"> 1124</span>    <span class="keywordtype">void</span> paintBars(QPainter* p)<span class="keyword"> const</span></div>
+<div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
+<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>      <span class="keywordflow">if</span>(m_recent.empty())</div>
+<div class="line"><a id="l01128" name="l01128"></a><span class="lineno"> 1128</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01129" name="l01129"></a><span class="lineno"> 1129</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; s = m_recent.back();</div>
+<div class="line"><a id="l01130" name="l01130"></a><span class="lineno"> 1130</span>      <span class="keywordflow">if</span>(s.count == 0)</div>
+<div class="line"><a id="l01131" name="l01131"></a><span class="lineno"> 1131</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01132" name="l01132"></a><span class="lineno"> 1132</span>      p-&gt;save();</div>
+<div class="line"><a id="l01133" name="l01133"></a><span class="lineno"> 1133</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [r, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(4, 20, 4, 14);</div>
+<div class="line"><a id="l01134" name="l01134"></a><span class="lineno"> 1134</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> bw = r.width() / s.count;</div>
+<div class="line"><a id="l01135" name="l01135"></a><span class="lineno"> 1135</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; s.count; i++)</div>
+<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>      {</div>
+<div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>        <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(i);</div>
+<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> t = std::clamp((s.v[i] - lo) / (hi - lo), 0.f, 1.f);</div>
+<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>        <span class="comment">// From zero when the range holds it, else from the bottom</span></div>
+<div class="line"><a id="l01140" name="l01140"></a><span class="lineno"> 1140</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> zero = (lo &lt; 0 &amp;&amp; hi &gt; 0) ? (-lo) / (hi - lo) : 0.;</div>
+<div class="line"><a id="l01141" name="l01141"></a><span class="lineno"> 1141</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> y0 = r.bottom() - zero * r.height(), y1 = r.bottom() - t * r.height();</div>
+<div class="line"><a id="l01142" name="l01142"></a><span class="lineno"> 1142</span>        <span class="keyword">const</span> QRectF bar{r.left() + i * bw + 1, std::min(y0, y1), std::max(1., bw - 2), std::abs(y1 - y0)};</div>
+<div class="line"><a id="l01143" name="l01143"></a><span class="lineno"> 1143</span>        p-&gt;fillRect(QRectF(r.left() + i * bw + 1, r.top(), std::max(1., bw - 2), r.height()), QColor(30, 30, 32));</div>
+<div class="line"><a id="l01144" name="l01144"></a><span class="lineno"> 1144</span>        p-&gt;fillRect(bar, <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a07c4a92d3180e973a2250ec4c9c44d63">channelColor</a>(i));</div>
+<div class="line"><a id="l01145" name="l01145"></a><span class="lineno"> 1145</span>        <span class="keywordflow">if</span>(bw &gt;= 28 &amp;&amp; !compact)</div>
+<div class="line"><a id="l01146" name="l01146"></a><span class="lineno"> 1146</span>          <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(r.left() + i * bw, r.bottom() + 1, bw, 12), Qt::AlignHCenter | Qt::AlignTop,</div>
+<div class="line"><a id="l01147" name="l01147"></a><span class="lineno"> 1147</span>                    QString::number(s.v[i], <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l01148" name="l01148"></a><span class="lineno"> 1148</span>      }</div>
+<div class="line"><a id="l01149" name="l01149"></a><span class="lineno"> 1149</span>      p-&gt;restore();</div>
+<div class="line"><a id="l01150" name="l01150"></a><span class="lineno"> 1150</span>    }</div>
+<div class="line"><a id="l01151" name="l01151"></a><span class="lineno"> 1151</span> </div>
+<div class="foldopen" id="foldopen01152" data-start="{" data-end="};">
+<div class="line"><a id="l01152" name="l01152"></a><span class="lineno"><a class="line" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html"> 1152</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html">Grid</a></div>
+<div class="line"><a id="l01153" name="l01153"></a><span class="lineno"> 1153</span>    {</div>
+<div class="line"><a id="l01154" name="l01154"></a><span class="lineno"> 1154</span>      <span class="keywordtype">int</span> cols{}, rows{};</div>
+<div class="line"><a id="l01156" name="l01156"></a><span class="lineno"><a class="line" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html#a91c93ce6c432a485419574f6b5fd7250"> 1156</a></span>      <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html#a91c93ce6c432a485419574f6b5fd7250">cell</a>{};</div>
+<div class="line"><a id="l01157" name="l01157"></a><span class="lineno"> 1157</span>      <span class="keywordtype">double</span> cell_w{}, cell_h{};</div>
+<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>      QRectF area;</div>
+<div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>    };</div>
 </div>
-<div class="line"><a id="l01148" name="l01148"></a><span class="lineno"> 1148</span>    Grid arrayGrid()<span class="keyword"> const</span></div>
-<div class="line"><a id="l01149" name="l01149"></a><span class="lineno"> 1149</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l01150" name="l01150"></a><span class="lineno"> 1150</span>      Grid g;</div>
-<div class="line"><a id="l01151" name="l01151"></a><span class="lineno"> 1151</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [area, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(2, 20, 2, 2);</div>
-<div class="line"><a id="l01152" name="l01152"></a><span class="lineno"> 1152</span>      g.area = area;</div>
-<div class="line"><a id="l01153" name="l01153"></a><span class="lineno"> 1153</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> n = std::max(1, m_array.count);</div>
-<div class="line"><a id="l01154" name="l01154"></a><span class="lineno"> 1154</span>      <span class="keywordtype">int</span> cols = m_columns ? ossia::convert&lt;int&gt;(m_columns-&gt;value()) : 0;</div>
-<div class="line"><a id="l01155" name="l01155"></a><span class="lineno"> 1155</span>      <span class="keywordflow">if</span>(cols &lt;= 0)</div>
-<div class="line"><a id="l01156" name="l01156"></a><span class="lineno"> 1156</span>        cols = n == 512 ? 32 : std::max(1, <span class="keywordtype">int</span>(std::ceil(std::sqrt(n * g.area.width() / std::max(1., g.area.height())))));</div>
-<div class="line"><a id="l01157" name="l01157"></a><span class="lineno"> 1157</span>      g.cols = cols;</div>
-<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>      g.rows = (n + cols - 1) / cols;</div>
-<div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>      g.cell = std::max(1., std::min(g.area.width() / g.cols, g.area.height() / g.rows));</div>
-<div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span>      g.cell_w = g.cell_h = g.cell;</div>
-<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>      <span class="comment">// Without room to spare, cells take all of it instead of being square</span></div>
-<div class="line"><a id="l01162" name="l01162"></a><span class="lineno"> 1162</span>      <span class="keywordflow">if</span>(compact)</div>
-<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>      {</div>
-<div class="line"><a id="l01164" name="l01164"></a><span class="lineno"> 1164</span>        g.cell_w = std::max(1., g.area.width() / g.cols);</div>
-<div class="line"><a id="l01165" name="l01165"></a><span class="lineno"> 1165</span>        g.cell_h = std::max(1., g.area.height() / g.rows);</div>
-<div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>      }</div>
-<div class="line"><a id="l01167" name="l01167"></a><span class="lineno"> 1167</span>      <span class="keywordflow">return</span> g;</div>
-<div class="line"><a id="l01168" name="l01168"></a><span class="lineno"> 1168</span>    }</div>
-<div class="line"><a id="l01169" name="l01169"></a><span class="lineno"> 1169</span> </div>
-<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"> 1170</span>    <span class="keywordtype">void</span> paintArray(QPainter* p)<span class="keyword"> const</span></div>
-<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
-<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>      <span class="keywordflow">if</span>(m_array.count == 0)</div>
-<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01175" name="l01175"></a><span class="lineno"> 1175</span>      p-&gt;save();</div>
-<div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>      <span class="keyword">const</span> <span class="keyword">auto</span> g = arrayGrid();</div>
-<div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = arrayRange();</div>
-<div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; lut = palette();</div>
-<div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> gap = g.cell &gt;= 8 ? 1 : 0;</div>
-<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>      <span class="keywordtype">int</span> hovered = -1;</div>
-<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>      QFont f = smallFont();</div>
-<div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span>      f.setPixelSize(<span class="keywordtype">int</span>(std::clamp(g.cell * 0.4, 6., 10.)));</div>
-<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span>      p-&gt;setFont(f);</div>
-<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; m_array.count; i++)</div>
-<div class="line"><a id="l01185" name="l01185"></a><span class="lineno"> 1185</span>      {</div>
-<div class="line"><a id="l01186" name="l01186"></a><span class="lineno"> 1186</span>        <span class="keyword">const</span> QRectF cell{</div>
-<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>            g.area.left() + (i % g.cols) * g.cell_w, g.area.top() + (i / g.cols) * g.cell_h,</div>
-<div class="line"><a id="l01188" name="l01188"></a><span class="lineno"> 1188</span>            g.cell_w - gap, g.cell_h - gap};</div>
-<div class="line"><a id="l01189" name="l01189"></a><span class="lineno"> 1189</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> idx = std::clamp(<span class="keywordtype">int</span>((m_array.v[i] - lo) / (hi - lo) * 255.f), 0, 255);</div>
-<div class="line"><a id="l01190" name="l01190"></a><span class="lineno"> 1190</span>        p-&gt;fillRect(cell, QColor::fromRgb(lut[idx]));</div>
-<div class="line"><a id="l01191" name="l01191"></a><span class="lineno"> 1191</span>        <span class="keywordflow">if</span>(g.cell &gt;= 22)</div>
-<div class="line"><a id="l01192" name="l01192"></a><span class="lineno"> 1192</span>        {</div>
-<div class="line"><a id="l01193" name="l01193"></a><span class="lineno"> 1193</span>          p-&gt;setPen(qGray(lut[idx]) &gt; 140 ? Qt::black : Qt::white);</div>
-<div class="line"><a id="l01194" name="l01194"></a><span class="lineno"> 1194</span>          p-&gt;drawText(cell, Qt::AlignCenter, QString::number(m_array.v[i], <span class="charliteral">&#39;g&#39;</span>, 3));</div>
-<div class="line"><a id="l01195" name="l01195"></a><span class="lineno"> 1195</span>        }</div>
-<div class="line"><a id="l01196" name="l01196"></a><span class="lineno"> 1196</span>        <span class="keywordflow">if</span>(m_hover &amp;&amp; cell.contains(*m_hover))</div>
-<div class="line"><a id="l01197" name="l01197"></a><span class="lineno"> 1197</span>          hovered = i;</div>
-<div class="line"><a id="l01198" name="l01198"></a><span class="lineno"> 1198</span>      }</div>
-<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>      QString head = QStringLiteral(<span class="stringliteral">&quot;%1 values, %2 to %3&quot;</span>).arg(m_array.count).arg(lo).arg(hi);</div>
-<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>      <span class="keywordflow">if</span>(hovered &gt;= 0)</div>
-<div class="line"><a id="l01201" name="l01201"></a><span class="lineno"> 1201</span>        head = QStringLiteral(<span class="stringliteral">&quot;[%1] = %2&quot;</span>).arg(hovered).arg(m_array.v[hovered], 0, <span class="charliteral">&#39;g&#39;</span>, 6);</div>
-<div class="line"><a id="l01202" name="l01202"></a><span class="lineno"> 1202</span>      <span class="keywordflow">if</span>(isUnderMouse() &amp;&amp; !<a class="code hl_function" href="namespace_ui_1_1_monitor.html#ab4d3e0024e7c9d5d9f4629f2db4522da">compactView</a>(*<span class="keyword">this</span>))</div>
-<div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(2, 0, boundingRect().width() - 6, 13), Qt::AlignRight | Qt::AlignVCenter, head);</div>
-<div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span>      p-&gt;restore();</div>
-<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>    }</div>
-<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span> </div>
-<div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>    <span class="keywordtype">void</span> paintWaterfall(QPainter* p)<span class="keyword"> const</span></div>
-<div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
-<div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>      <span class="keywordflow">if</span>(m_waterfall.isNull())</div>
-<div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span>      <span class="keyword">const</span> QRectF r = waterfallArea();</div>
-<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>      <span class="comment">// Newest row at the top: from it to the end of the image, then the</span></div>
-<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>      <span class="comment">// rows from the start of the image, which are the oldest</span></div>
-<div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> h = m_waterfall.height(), w = m_waterfall.width();</div>
-<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> newest = m_waterfall_row, upper = h - newest;</div>
-<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>      p-&gt;drawImage(QRectF(r.left(), r.top(), w, upper), m_waterfall, QRectF(0, newest, w, upper));</div>
-<div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>      <span class="keywordflow">if</span>(newest &gt; 0)</div>
-<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>        p-&gt;drawImage(</div>
-<div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span>            QRectF(r.left(), r.top() + upper, w, newest), m_waterfall, QRectF(0, 0, w, newest));</div>
-<div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>    }</div>
-<div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span> </div>
-<div class="line"><a id="l01223" name="l01223"></a><span class="lineno"> 1223</span>    <span class="keywordtype">void</span> paintHistogram(QPainter* p)<span class="keyword"> const</span></div>
-<div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span><span class="keyword">    </span>{</div>
-<div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
-<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>      <span class="keywordflow">if</span>(m_recent.empty())</div>
-<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>      p-&gt;save();</div>
-<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [r, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(4, 20, 4, 14);</div>
-<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(0);</div>
-<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>      std::array&lt;int, 64&gt; bins{};</div>
-<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>      <span class="keywordtype">double</span> sum = 0, sum2 = 0;</div>
-<div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>      <span class="keywordtype">int</span> n = 0;</div>
-<div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span>      <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
-<div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span>      {</div>
-<div class="line"><a id="l01236" name="l01236"></a><span class="lineno"> 1236</span>        <span class="keywordflow">if</span>(s.count == 0)</div>
-<div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span>          <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>        <span class="keyword">const</span> <span class="keywordtype">float</span> v = s.v[0];</div>
-<div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>        bins[std::clamp(<span class="keywordtype">int</span>((v - lo) / (hi - lo) * bins.size()), 0, <span class="keywordtype">int</span>(bins.size()) - 1)]++;</div>
-<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>        sum += v;</div>
-<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>        sum2 += v * v;</div>
-<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>        n++;</div>
-<div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>      }</div>
-<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> peak = std::max(1, *std::max_element(bins.begin(), bins.end()));</div>
-<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> bw = r.width() / bins.size();</div>
-<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>      <span class="keywordflow">for</span>(std::size_t i = 0; i &lt; bins.size(); i++)</div>
+<div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span>    Grid arrayGrid()<span class="keyword"> const</span></div>
+<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l01162" name="l01162"></a><span class="lineno"> 1162</span>      Grid g;</div>
+<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [area, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(2, 20, 2, 2);</div>
+<div class="line"><a id="l01164" name="l01164"></a><span class="lineno"> 1164</span>      g.area = area;</div>
+<div class="line"><a id="l01165" name="l01165"></a><span class="lineno"> 1165</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> n = std::max(1, m_array.count);</div>
+<div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>      <span class="keywordtype">int</span> cols = m_columns ? ossia::convert&lt;int&gt;(m_columns-&gt;value()) : 0;</div>
+<div class="line"><a id="l01167" name="l01167"></a><span class="lineno"> 1167</span>      <span class="keywordflow">if</span>(cols &lt;= 0)</div>
+<div class="line"><a id="l01168" name="l01168"></a><span class="lineno"> 1168</span>        cols = n == 512 ? 32 : std::max(1, <span class="keywordtype">int</span>(std::ceil(std::sqrt(n * g.area.width() / std::max(1., g.area.height())))));</div>
+<div class="line"><a id="l01169" name="l01169"></a><span class="lineno"> 1169</span>      g.cols = cols;</div>
+<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"> 1170</span>      g.rows = (n + cols - 1) / cols;</div>
+<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span>      g.cell = std::max(1., std::min(g.area.width() / g.cols, g.area.height() / g.rows));</div>
+<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span>      g.cell_w = g.cell_h = g.cell;</div>
+<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>      <span class="comment">// Without room to spare, cells take all of it instead of being square</span></div>
+<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span>      <span class="keywordflow">if</span>(compact)</div>
+<div class="line"><a id="l01175" name="l01175"></a><span class="lineno"> 1175</span>      {</div>
+<div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>        g.cell_w = std::max(1., g.area.width() / g.cols);</div>
+<div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>        g.cell_h = std::max(1., g.area.height() / g.rows);</div>
+<div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>      }</div>
+<div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span>      <span class="keywordflow">return</span> g;</div>
+<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>    }</div>
+<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span> </div>
+<div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span>    <span class="keywordtype">void</span> paintArray(QPainter* p)<span class="keyword"> const</span></div>
+<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
+<div class="line"><a id="l01185" name="l01185"></a><span class="lineno"> 1185</span>      <span class="keywordflow">if</span>(m_array.count == 0)</div>
+<div class="line"><a id="l01186" name="l01186"></a><span class="lineno"> 1186</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>      p-&gt;save();</div>
+<div class="line"><a id="l01188" name="l01188"></a><span class="lineno"> 1188</span>      <span class="keyword">const</span> <span class="keyword">auto</span> g = arrayGrid();</div>
+<div class="line"><a id="l01189" name="l01189"></a><span class="lineno"> 1189</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = arrayRange();</div>
+<div class="line"><a id="l01190" name="l01190"></a><span class="lineno"> 1190</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; lut = palette();</div>
+<div class="line"><a id="l01191" name="l01191"></a><span class="lineno"> 1191</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> gap = g.cell &gt;= 8 ? 1 : 0;</div>
+<div class="line"><a id="l01192" name="l01192"></a><span class="lineno"> 1192</span>      <span class="keywordtype">int</span> hovered = -1;</div>
+<div class="line"><a id="l01193" name="l01193"></a><span class="lineno"> 1193</span>      QFont f = smallFont();</div>
+<div class="line"><a id="l01194" name="l01194"></a><span class="lineno"> 1194</span>      f.setPixelSize(<span class="keywordtype">int</span>(std::clamp(g.cell * 0.4, 6., 10.)));</div>
+<div class="line"><a id="l01195" name="l01195"></a><span class="lineno"> 1195</span>      p-&gt;setFont(f);</div>
+<div class="line"><a id="l01196" name="l01196"></a><span class="lineno"> 1196</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; m_array.count; i++)</div>
+<div class="line"><a id="l01197" name="l01197"></a><span class="lineno"> 1197</span>      {</div>
+<div class="line"><a id="l01198" name="l01198"></a><span class="lineno"> 1198</span>        <span class="keyword">const</span> QRectF cell{</div>
+<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>            g.area.left() + (i % g.cols) * g.cell_w, g.area.top() + (i / g.cols) * g.cell_h,</div>
+<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>            g.cell_w - gap, g.cell_h - gap};</div>
+<div class="line"><a id="l01201" name="l01201"></a><span class="lineno"> 1201</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> idx = std::clamp(<span class="keywordtype">int</span>((m_array.v[i] - lo) / (hi - lo) * 255.f), 0, 255);</div>
+<div class="line"><a id="l01202" name="l01202"></a><span class="lineno"> 1202</span>        p-&gt;fillRect(cell, QColor::fromRgb(lut[idx]));</div>
+<div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span>        <span class="keywordflow">if</span>(g.cell &gt;= 22)</div>
+<div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span>        {</div>
+<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>          p-&gt;setPen(qGray(lut[idx]) &gt; 140 ? Qt::black : Qt::white);</div>
+<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>          p-&gt;drawText(cell, Qt::AlignCenter, QString::number(m_array.v[i], <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>        }</div>
+<div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>        <span class="keywordflow">if</span>(m_hover &amp;&amp; cell.contains(*m_hover))</div>
+<div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>          hovered = i;</div>
+<div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>      }</div>
+<div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span>      QString head = QStringLiteral(<span class="stringliteral">&quot;%1 values, %2 to %3&quot;</span>).arg(m_array.count).arg(lo).arg(hi);</div>
+<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span>      <span class="keywordflow">if</span>(hovered &gt;= 0)</div>
+<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>        head = QStringLiteral(<span class="stringliteral">&quot;[%1] = %2&quot;</span>).arg(hovered).arg(m_array.v[hovered], 0, <span class="charliteral">&#39;g&#39;</span>, 6);</div>
+<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>      <span class="keywordflow">if</span>(isUnderMouse() &amp;&amp; !<a class="code hl_function" href="namespace_ui_1_1_monitor.html#ab4d3e0024e7c9d5d9f4629f2db4522da">compactView</a>(*<span class="keyword">this</span>))</div>
+<div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(2, 0, boundingRect().width() - 6, 13), Qt::AlignRight | Qt::AlignVCenter, head);</div>
+<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>      p-&gt;restore();</div>
+<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>    }</div>
+<div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span> </div>
+<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>    <span class="keywordtype">void</span> paintWaterfall(QPainter* p)<span class="keyword"> const</span></div>
+<div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
+<div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span>      <span class="keywordflow">if</span>(m_waterfall.isNull())</div>
+<div class="line"><a id="l01223" name="l01223"></a><span class="lineno"> 1223</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span>      <span class="keyword">const</span> QRectF r = waterfallArea();</div>
+<div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span>      <span class="comment">// Newest row at the top: from it to the end of the image, then the</span></div>
+<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>      <span class="comment">// rows from the start of the image, which are the oldest</span></div>
+<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> h = m_waterfall.height(), w = m_waterfall.width();</div>
+<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> newest = m_waterfall_row, upper = h - newest;</div>
+<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>      p-&gt;drawImage(QRectF(r.left(), r.top(), w, upper), m_waterfall, QRectF(0, newest, w, upper));</div>
+<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>      <span class="keywordflow">if</span>(newest &gt; 0)</div>
+<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>        p-&gt;drawImage(</div>
+<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>            QRectF(r.left(), r.top() + upper, w, newest), m_waterfall, QRectF(0, 0, w, newest));</div>
+<div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>    }</div>
+<div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span> </div>
+<div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span>    <span class="keywordtype">void</span> paintHistogram(QPainter* p)<span class="keyword"> const</span></div>
+<div class="line"><a id="l01236" name="l01236"></a><span class="lineno"> 1236</span><span class="keyword">    </span>{</div>
+<div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span>      <span class="keyword">using namespace </span><a class="code hl_namespace" href="namespace_ui_1_1_monitor.html">Ui::Monitor</a>;</div>
+<div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>      <span class="keywordflow">if</span>(m_recent.empty())</div>
+<div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>      p-&gt;save();</div>
+<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [r, compact] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a5c6288fb83c07054c4359c84ffc050de">viewArea</a>(4, 20, 4, 14);</div>
+<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>      <span class="keyword">const</span> <span class="keyword">auto</span> [lo, hi] = <a class="code hl_function" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a3b439467eb33d2fcb47c6f4d5fc15fec">rangeOf</a>(0);</div>
+<div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>      std::array&lt;int, 64&gt; bins{};</div>
+<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>      <span class="keywordtype">double</span> sum = 0, sum2 = 0;</div>
+<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>      <span class="keywordtype">int</span> n = 0;</div>
+<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>      <span class="keywordflow">for</span>(<span class="keyword">const</span> <span class="keyword">auto</span>&amp; s : m_recent)</div>
 <div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span>      {</div>
-<div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> h = double(bins[i]) / peak * r.height();</div>
-<div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>        p-&gt;fillRect(QRectF(r.left() + i * bw, r.bottom() - h, std::max(1., bw - 1), h), traceColor());</div>
-<div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>      }</div>
-<div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>      <span class="keywordflow">if</span>(!compact)</div>
-<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>      {</div>
-<div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(r.left(), r.bottom() + 1, 80, 12), Qt::AlignLeft | Qt::AlignTop, QString::number(lo, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
-<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(r.right() - 80, r.bottom() + 1, 80, 12), Qt::AlignRight | Qt::AlignTop, QString::number(hi, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span>        <span class="keywordflow">if</span>(s.count == 0)</div>
+<div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>          <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>        <span class="keyword">const</span> <span class="keywordtype">float</span> v = s.v[0];</div>
+<div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>        bins[std::clamp(<span class="keywordtype">int</span>((v - lo) / (hi - lo) * bins.size()), 0, <span class="keywordtype">int</span>(bins.size()) - 1)]++;</div>
+<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>        sum += v;</div>
+<div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>        sum2 += v * v;</div>
+<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>        n++;</div>
 <div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>      }</div>
-<div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> mean = n ? sum / n : 0, sd = n ? std::sqrt(std::max(0., sum2 / n - mean * mean)) : 0;</div>
-<div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>      <span class="keywordflow">if</span>(isUnderMouse())</div>
-<div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a83b8e43e9ff7034839f6a281f0f616bd">drawReadout</a>(*p, r.topLeft(),</div>
-<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>                  {QStringLiteral(<span class="stringliteral">&quot;n %1&quot;</span>).arg(n), QStringLiteral(<span class="stringliteral">&quot;mean %1&quot;</span>).arg(mean, 0, <span class="stringliteral">&#39;g&#39;</span>, 4),</div>
-<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>                   QStringLiteral(<span class="stringliteral">&quot;sd %1&quot;</span>).arg(sd, 0, <span class="stringliteral">&#39;g&#39;</span>, 4),</div>
-<div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>                   QStringLiteral(<span class="stringliteral">&quot;min %1  max %2&quot;</span>).arg(m_seen_min[0], 0, <span class="stringliteral">&#39;g&#39;</span>, 4).arg(m_seen_max[0], 0, <span class="stringliteral">&#39;g&#39;</span>, 4)});</div>
-<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>      p-&gt;restore();</div>
-<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>    }</div>
-<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>  };</div>
+<div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> peak = std::max(1, *std::max_element(bins.begin(), bins.end()));</div>
+<div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> bw = r.width() / bins.size();</div>
+<div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>      <span class="keywordflow">for</span>(std::size_t i = 0; i &lt; bins.size(); i++)</div>
+<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>      {</div>
+<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> h = double(bins[i]) / peak * r.height();</div>
+<div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>        p-&gt;fillRect(QRectF(r.left() + i * bw, r.bottom() - h, std::max(1., bw - 1), h), traceColor());</div>
+<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>      }</div>
+<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>      <span class="keywordflow">if</span>(!compact)</div>
+<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>      {</div>
+<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(r.left(), r.bottom() + 1, 80, 12), Qt::AlignLeft | Qt::AlignTop, QString::number(lo, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l01266" name="l01266"></a><span class="lineno"> 1266</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a7702bd93d0de096fbe366aadbfc98443">drawLabel</a>(*p, QRectF(r.right() - 80, r.bottom() + 1, 80, 12), Qt::AlignRight | Qt::AlignTop, QString::number(hi, <span class="charliteral">&#39;g&#39;</span>, 3));</div>
+<div class="line"><a id="l01267" name="l01267"></a><span class="lineno"> 1267</span>      }</div>
+<div class="line"><a id="l01268" name="l01268"></a><span class="lineno"> 1268</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> mean = n ? sum / n : 0, sd = n ? std::sqrt(std::max(0., sum2 / n - mean * mean)) : 0;</div>
+<div class="line"><a id="l01269" name="l01269"></a><span class="lineno"> 1269</span>      <span class="keywordflow">if</span>(isUnderMouse())</div>
+<div class="line"><a id="l01270" name="l01270"></a><span class="lineno"> 1270</span>        <a class="code hl_function" href="namespace_ui_1_1_monitor.html#a83b8e43e9ff7034839f6a281f0f616bd">drawReadout</a>(*p, r.topLeft(),</div>
+<div class="line"><a id="l01271" name="l01271"></a><span class="lineno"> 1271</span>                  {QStringLiteral(<span class="stringliteral">&quot;n %1&quot;</span>).arg(n), QStringLiteral(<span class="stringliteral">&quot;mean %1&quot;</span>).arg(mean, 0, <span class="stringliteral">&#39;g&#39;</span>, 4),</div>
+<div class="line"><a id="l01272" name="l01272"></a><span class="lineno"> 1272</span>                   QStringLiteral(<span class="stringliteral">&quot;sd %1&quot;</span>).arg(sd, 0, <span class="stringliteral">&#39;g&#39;</span>, 4),</div>
+<div class="line"><a id="l01273" name="l01273"></a><span class="lineno"> 1273</span>                   QStringLiteral(<span class="stringliteral">&quot;min %1  max %2&quot;</span>).arg(m_seen_min[0], 0, <span class="stringliteral">&#39;g&#39;</span>, 4).arg(m_seen_max[0], 0, <span class="stringliteral">&#39;g&#39;</span>, 4)});</div>
+<div class="line"><a id="l01274" name="l01274"></a><span class="lineno"> 1274</span>      p-&gt;restore();</div>
+<div class="line"><a id="l01275" name="l01275"></a><span class="lineno"> 1275</span>    }</div>
+<div class="line"><a id="l01276" name="l01276"></a><span class="lineno"> 1276</span>  };</div>
 </div>
-<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span>};</div>
+<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>};</div>
 </div>
-<div class="line"><a id="l01266" name="l01266"></a><span class="lineno"> 1266</span>}</div>
+<div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span>}</div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:247</div></div>
 <div class="ttc" id="aclass_process_1_1_effect_layer_view_html"><div class="ttname"><a href="class_process_1_1_effect_layer_view.html">Process::EffectLayerView</a></div><div class="ttdef"><b>Definition</b> EffectLayer.hpp:17</div></div>
 <div class="ttc" id="aclass_process_1_1_event_ring_html"><div class="ttname"><a href="class_process_1_1_event_ring.html">Process::EventRing</a></div><div class="ttdef"><b>Definition</b> EventRing.hpp:27</div></div>
@@ -1412,8 +1424,8 @@ $(document).ready(function(){initNavTree('_signal_display_8hpp_source.html','');
 <div class="ttc" id="astruct_ui_1_1_signal_display_1_1_column_envelope_html_a0d2c8567ef28b8a526999c8e1f7fe679"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_column_envelope.html#a0d2c8567ef28b8a526999c8e1f7fe679">Ui::SignalDisplay::ColumnEnvelope::steps</a></div><div class="ttdeci">bool steps</div><div class="ttdoc">A value is held until the next one, instead of joined to it by a line.</div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:134</div></div>
 <div class="ttc" id="astruct_ui_1_1_signal_display_1_1_column_envelope_html_ab37cebd866650ecfe9b50e10c090c959"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_column_envelope.html#ab37cebd866650ecfe9b50e10c090c959">Ui::SignalDisplay::ColumnEnvelope::flush</a></div><div class="ttdeci">void flush()</div><div class="ttdoc">Ends the line: the next point starts another.</div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:174</div></div>
 <div class="ttc" id="astruct_ui_1_1_signal_display_1_1_column_polyline_html"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_column_polyline.html">Ui::SignalDisplay::ColumnPolyline</a></div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:79</div></div>
-<div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid_html"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html">Ui::SignalDisplay::Node::Layer::Grid</a></div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:1141</div></div>
-<div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid_html_a91c93ce6c432a485419574f6b5fd7250"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html#a91c93ce6c432a485419574f6b5fd7250">Ui::SignalDisplay::Node::Layer::Grid::cell</a></div><div class="ttdeci">double cell</div><div class="ttdoc">Side of a square cell, then what a cell actually takes.</div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:1144</div></div>
+<div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid_html"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html">Ui::SignalDisplay::Node::Layer::Grid</a></div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:1153</div></div>
+<div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid_html_a91c93ce6c432a485419574f6b5fd7250"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html#a91c93ce6c432a485419574f6b5fd7250">Ui::SignalDisplay::Node::Layer::Grid::cell</a></div><div class="ttdeci">double cell</div><div class="ttdoc">Side of a square cell, then what a cell actually takes.</div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:1156</div></div>
 <div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_html"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html">Ui::SignalDisplay::Node::Layer</a></div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:403</div></div>
 <div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_html_a0349cd52f1d08602f7a7bda9fbfcc32d"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a0349cd52f1d08602f7a7bda9fbfcc32d">Ui::SignalDisplay::Node::Layer::mousePressEvent</a></div><div class="ttdeci">void mousePressEvent(QGraphicsSceneMouseEvent *ev) override</div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:538</div></div>
 <div class="ttc" id="astruct_ui_1_1_signal_display_1_1_node_1_1_layer_html_a14df6e7b75b2d2ab333409d7ad02e9ad"><div class="ttname"><a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a14df6e7b75b2d2ab333409d7ad02e9ad">Ui::SignalDisplay::Node::Layer::fitRanges</a></div><div class="ttdeci">void fitRanges()</div><div class="ttdoc">What each component spans over the history shown.</div><div class="ttdef"><b>Definition</b> SignalDisplay.hpp:672</div></div>

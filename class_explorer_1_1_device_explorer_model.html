@@ -242,6 +242,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>canDropMimeData</b> (
 <tr class="memitem:a417d091504a48a74bd18cc5b55c4ff4a" id="r_a417d091504a48a74bd18cc5b55c4ff4a"><td class="memItemLeft" align="right" valign="top"><a id="a417d091504a48a74bd18cc5b55c4ff4a" name="a417d091504a48a74bd18cc5b55c4ff4a"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>dropMimeData</b> (const QMimeData *mimeData, Qt::DropAction action, int row, int column, const QModelIndex &amp;parent) override</td></tr>
 <tr class="separator:a417d091504a48a74bd18cc5b55c4ff4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9167583b5ba55de9f7de45111f3c673" id="r_ad9167583b5ba55de9f7de45111f3c673"><td class="memItemLeft" align="right" valign="top">QMimeData *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_device_explorer_model.html#ad9167583b5ba55de9f7de45111f3c673">copyMimeData</a> (const QModelIndexList &amp;indexes) const</td></tr>
+<tr class="separator:ad9167583b5ba55de9f7de45111f3c673"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec2259ebbb6141223682ff007e669e70" id="r_aec2259ebbb6141223682ff007e669e70"><td class="memItemLeft" align="right" valign="top"><a id="aec2259ebbb6141223682ff007e669e70" name="aec2259ebbb6141223682ff007e669e70"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>pasteValue</b> (const QModelIndexList &amp;indexes, const QMimeData *mime)</td></tr>
+<tr class="memdesc:aec2259ebbb6141223682ff007e669e70"><td class="mdescLeft">&#160;</td><td class="mdescRight">The parameters at <code>indexes</code> take the value mime holds; false if none can. <br /></td></tr>
+<tr class="separator:aec2259ebbb6141223682ff007e669e70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa42ceba96a48533fc9554ff8e353a252" id="r_aa42ceba96a48533fc9554ff8e353a252"><td class="memItemLeft" align="right" valign="top"><a id="aa42ceba96a48533fc9554ff8e353a252" name="aa42ceba96a48533fc9554ff8e353a252"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>canPasteValue</b> (const QModelIndexList &amp;indexes, const QMimeData *mime) const</td></tr>
+<tr class="separator:aa42ceba96a48533fc9554ff8e353a252"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71b9ca3998597300dd3f0d7c57b8306d" id="r_a71b9ca3998597300dd3f0d7c57b8306d"><td class="memItemLeft" align="right" valign="top"><a id="a71b9ca3998597300dd3f0d7c57b8306d" name="a71b9ca3998597300dd3f0d7c57b8306d"></a>
 <a class="el" href="struct_explorer_1_1_selected_nodes.html">SelectedNodes</a>&#160;</td><td class="memItemRight" valign="bottom"><b>uniqueSelectedNodes</b> (const QModelIndexList &amp;indexes) const</td></tr>
 <tr class="separator:a71b9ca3998597300dd3f0d7c57b8306d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -315,6 +324,25 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>node_type</b> = <a c
 <tr class="separator:a582970ec35a6cec4fd58ca90af7e37d7 inherit pub_types_class_tree_node_based_item_model"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ad9167583b5ba55de9f7de45111f3c673" name="ad9167583b5ba55de9f7de45111f3c673"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad9167583b5ba55de9f7de45111f3c673">&#9670;&#160;</a></span>copyMimeData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMimeData * Explorer::DeviceExplorerModel::copyMimeData </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndexList &amp;&#160;</td>
+          <td class="paramname"><em>indexes</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What Copy puts on the clipboard for the nodes at <code>indexes</code>: the nodes, their addresses as text, and the value of a single parameter. </p>
+
+</div>
+</div>
 <a id="a79915a7b544470337526207ccdb47999" name="a79915a7b544470337526207ccdb47999"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a79915a7b544470337526207ccdb47999">&#9670;&#160;</a></span>deviceTreeAboutToChange()</h2>
 

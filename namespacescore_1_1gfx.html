@@ -1264,9 +1264,8 @@ std::vector&lt; <a class="el" href="structscore_1_1gfx_1_1_sampler.html">Sampler
 <tr class="memitem:a584e58d0fb4a7139d3bbdadb7221ccc6" id="r_a584e58d0fb4a7139d3bbdadb7221ccc6"><td class="memItemLeft" align="right" valign="top">QImage&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#a584e58d0fb4a7139d3bbdadb7221ccc6">adaptImageFormat</a> (QImage img, QRhiTexture::Format fmt)</td></tr>
 <tr class="memdesc:a584e58d0fb4a7139d3bbdadb7221ccc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Put an image in the byte order <a class="el" href="namespacescore_1_1gfx.html#a1afad5e820974bb9d839a320a2325f08" title="Texture format to use for images uploaded from the CPU.">imageTextureFormat()</a> asks for.  <br /></td></tr>
 <tr class="separator:a584e58d0fb4a7139d3bbdadb7221ccc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a51d0c36026bff40f7ebecc5a7e74fe60" id="r_a51d0c36026bff40f7ebecc5a7e74fe60"><td class="memItemLeft" align="right" valign="top"><a id="a51d0c36026bff40f7ebecc5a7e74fe60" name="a51d0c36026bff40f7ebecc5a7e74fe60"></a>
-std::shared_ptr&lt; <a class="el" href="structscore_1_1gfx_1_1_render_state.html">RenderState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>createRenderState</b> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a> graphicsApi, QSize sz, QWindow *window, <a class="el" href="namespacescore_1_1gfx.html#aa2eb0e55dd6a208a978fef7bc88983ec">SharedDeviceMode</a> deviceMode=SharedDeviceMode::Owned)</td></tr>
-<tr class="separator:a51d0c36026bff40f7ebecc5a7e74fe60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a967911874caea79092cbf84181ffa9dc" id="r_a967911874caea79092cbf84181ffa9dc"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="structscore_1_1gfx_1_1_render_state.html">RenderState</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#a967911874caea79092cbf84181ffa9dc">createRenderState</a> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a> graphicsApi, QSize sz, QWindow *window, <a class="el" href="namespacescore_1_1gfx.html#aa2eb0e55dd6a208a978fef7bc88983ec">SharedDeviceMode</a> deviceMode=SharedDeviceMode::Owned, const QSurfaceFormat *windowFormat=nullptr)</td></tr>
+<tr class="separator:a967911874caea79092cbf84181ffa9dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acc4480df8a5f44cc9a234dd5865065b7" id="r_acc4480df8a5f44cc9a234dd5865065b7"><td class="memItemLeft" align="right" valign="top">QRhiBuffer::UsageFlags&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#acc4480df8a5f44cc9a234dd5865065b7">compatibleBufferUsage</a> (QRhi &amp;rhi, QRhiBuffer::UsageFlags usage) noexcept</td></tr>
 <tr class="memdesc:acc4480df8a5f44cc9a234dd5865065b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Drop a StorageBuffer usage the backend cannot actually honour.  <br /></td></tr>
 <tr class="separator:acc4480df8a5f44cc9a234dd5865065b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1281,6 +1280,9 @@ std::shared_ptr&lt; <a class="el" href="structscore_1_1gfx_1_1_render_state.html
 <tr class="memitem:a3ec9a52852733c1b66fa033273e11e00" id="r_a3ec9a52852733c1b66fa033273e11e00"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#a3ec9a52852733c1b66fa033273e11e00">numWorkGroupsThroughUniform</a> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a> api) noexcept</td></tr>
 <tr class="memdesc:a3ec9a52852733c1b66fa033273e11e00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a compute shader reads gl_NumWorkGroups from the NUMWORKGROUPS_ uniform rather than the built-in.  <br /></td></tr>
 <tr class="separator:a3ec9a52852733c1b66fa033273e11e00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad610bdc3ab22c7f3de4346df9a221c8e" id="r_ad610bdc3ab22c7f3de4346df9a221c8e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#ad610bdc3ab22c7f3de4346df9a221c8e">numWorkGroupsFromDispatchArgs</a> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a> api) noexcept</td></tr>
+<tr class="memdesc:ad610bdc3ab22c7f3de4346df9a221c8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether an INDIRECT compute pass reads gl_NumWorkGroups from a copy of its dispatch arguments.  <br /></td></tr>
+<tr class="separator:ad610bdc3ab22c7f3de4346df9a221c8e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab01aa7e56a74f71fb64d7c5f2c2003d5" id="r_ab01aa7e56a74f71fb64d7c5f2c2003d5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#ab01aa7e56a74f71fb64d7c5f2c2003d5">viewIndexNeedsPassIndexFallback</a> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a> api, const QShaderVersion &amp;version, int multiViewCount) noexcept</td></tr>
 <tr class="memdesc:ab01aa7e56a74f71fb64d7c5f2c2003d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether MULTIVIEW must be emulated with one pass per view.  <br /></td></tr>
 <tr class="separator:ab01aa7e56a74f71fb64d7c5f2c2003d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1426,6 +1428,12 @@ QRhiTexture *&#160;</td><td class="memItemRight" valign="bottom"><b>loadAndUploa
 <tr class="memitem:a1f0d7e357276cf85af7839c891c1028d" id="r_a1f0d7e357276cf85af7839c891c1028d"><td class="memItemLeft" align="right" valign="top"><a id="a1f0d7e357276cf85af7839c891c1028d" name="a1f0d7e357276cf85af7839c891c1028d"></a>
 QRhiTexture *&#160;</td><td class="memItemRight" valign="bottom"><b>loadAndUploadTexture</b> (QRhi &amp;rhi, QRhiResourceUpdateBatch &amp;batch, const QByteArray &amp;bytes, const QString &amp;mime_hint, bool srgb)</td></tr>
 <tr class="separator:a1f0d7e357276cf85af7839c891c1028d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f7df2f385a5c067421eb356525707ee" id="r_a0f7df2f385a5c067421eb356525707ee"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#a0f7df2f385a5c067421eb356525707ee">multisampleTextureSupported</a> (QRhi &amp;rhi) noexcept</td></tr>
+<tr class="memdesc:a0f7df2f385a5c067421eb356525707ee"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a texture with more than one sample can be created.  <br /></td></tr>
+<tr class="separator:a0f7df2f385a5c067421eb356525707ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad820fc1e6ba331f8290bd3d1d4d6cd23" id="r_ad820fc1e6ba331f8290bd3d1d4d6cd23"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#ad820fc1e6ba331f8290bd3d1d4d6cd23">multiviewSupported</a> (QRhi &amp;rhi) noexcept</td></tr>
+<tr class="memdesc:ad820fc1e6ba331f8290bd3d1d4d6cd23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a pipeline can render several views in one draw.  <br /></td></tr>
+<tr class="separator:ad820fc1e6ba331f8290bd3d1d4d6cd23"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a51bb4eaee676109688bc83de5e6eaa2a" id="r_a51bb4eaee676109688bc83de5e6eaa2a"><td class="memItemLeft" align="right" valign="top"><a id="a51bb4eaee676109688bc83de5e6eaa2a" name="a51bb4eaee676109688bc83de5e6eaa2a"></a>
 <a class="el" href="structscore_1_1gfx_1_1_texture_render_target.html">TextureRenderTarget</a>&#160;</td><td class="memItemRight" valign="bottom"><b>createRenderTarget</b> (const <a class="el" href="structscore_1_1gfx_1_1_render_state.html">RenderState</a> &amp;state, QRhiTexture *tex, int samples, bool depth, bool samplableDepth=false)</td></tr>
 <tr class="memdesc:a51bb4eaee676109688bc83de5e6eaa2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a render target from a texture. <br /></td></tr>
@@ -1679,6 +1687,9 @@ constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>rhiHasDispa
 <tr class="memitem:a34c7ec5889a2d83ee2f5163bb8efb8f4" id="r_a34c7ec5889a2d83ee2f5163bb8efb8f4"><td class="memItemLeft" align="right" valign="top"><a id="a34c7ec5889a2d83ee2f5163bb8efb8f4" name="a34c7ec5889a2d83ee2f5163bb8efb8f4"></a>
 constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>texture_kind_count</b> = 4</td></tr>
 <tr class="separator:a34c7ec5889a2d83ee2f5163bb8efb8f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd617f149241984ba4be9827f7c796b2" id="r_abd617f149241984ba4be9827f7c796b2"><td class="memItemLeft" align="right" valign="top"><a id="abd617f149241984ba4be9827f7c796b2" name="abd617f149241984ba4be9827f7c796b2"></a>
+const char&#160;</td><td class="memItemRight" valign="bottom"><b>model_display_bounds_shader</b> []</td></tr>
+<tr class="separator:abd617f149241984ba4be9827f7c796b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abc95c21aae665339765d96fa2cfe302a" id="r_abc95c21aae665339765d96fa2cfe302a"><td class="memItemLeft" align="right" valign="top">constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#abc95c21aae665339765d96fa2cfe302a">model_guide_vertex_floats</a> = 10</td></tr>
 <tr class="separator:abc95c21aae665339765d96fa2cfe302a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -3312,6 +3323,58 @@ else if (usage &amp; IndirectBuffer) targetForDataOps = GL_DRAW_INDIRECT_BUFFER;
 
 </div>
 </div>
+<a id="a967911874caea79092cbf84181ffa9dc" name="a967911874caea79092cbf84181ffa9dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a967911874caea79092cbf84181ffa9dc">&#9670;&#160;</a></span>createRenderState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; <a class="el" href="structscore_1_1gfx_1_1_render_state.html">RenderState</a> &gt; score::gfx::createRenderState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a>&#160;</td>
+          <td class="paramname"><em>graphicsApi</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QSize&#160;</td>
+          <td class="paramname"><em>sz</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QWindow *&#160;</td>
+          <td class="paramname"><em>window</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacescore_1_1gfx.html#aa2eb0e55dd6a208a978fef7bc88983ec">SharedDeviceMode</a>&#160;</td>
+          <td class="paramname"><em>deviceMode</em> = <code>SharedDeviceMode::Owned</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QSurfaceFormat *&#160;</td>
+          <td class="paramname"><em>windowFormat</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">windowFormat</td><td>With no <code>window:</code> the format of the windows the state will present to. An OpenGL context only becomes current on a surface of its own configuration. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="afd369167c62119471d4e47fdcd901a43" name="afd369167c62119471d4e47fdcd901a43"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afd369167c62119471d4e47fdcd901a43">&#9670;&#160;</a></span>createRenderTarget() <span class="overload">[1/2]</span></h2>
 
@@ -4848,6 +4911,93 @@ template&lt;typename CB  = QRhiCommandBuffer&gt; </div>
 
 </div>
 </div>
+<a id="a0f7df2f385a5c067421eb356525707ee" name="a0f7df2f385a5c067421eb356525707ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f7df2f385a5c067421eb356525707ee">&#9670;&#160;</a></span>multisampleTextureSupported()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::multisampleTextureSupported </td>
+          <td>(</td>
+          <td class="paramtype">QRhi &amp;&#160;</td>
+          <td class="paramname"><em>rhi</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether a texture with more than one sample can be created. </p>
+<p>Stricter than QRhi::MultisampleTexture on OpenGL, where the backend allocates them with glTexStorage2DMultisample (GL 4.3 / ES 3.1) whatever the context version. </p>
+
+</div>
+</div>
+<a id="ad820fc1e6ba331f8290bd3d1d4d6cd23" name="ad820fc1e6ba331f8290bd3d1d4d6cd23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad820fc1e6ba331f8290bd3d1d4d6cd23">&#9670;&#160;</a></span>multiviewSupported()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::multiviewSupported </td>
+          <td>(</td>
+          <td class="paramtype">QRhi &amp;&#160;</td>
+          <td class="paramname"><em>rhi</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether a pipeline can render several views in one draw. </p>
+<p>Stricter than QRhi::MultiView on OpenGL, where the shader also has to compile (<a class="el" href="namespacescore.html#aa7f7ef3d074465bee058b55bbec149c1">score::openGLCompilesMultiviewShaders</a>). </p>
+
+</div>
+</div>
+<a id="ad610bdc3ab22c7f3de4346df9a221c8e" name="ad610bdc3ab22c7f3de4346df9a221c8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad610bdc3ab22c7f3de4346df9a221c8e">&#9670;&#160;</a></span>numWorkGroupsFromDispatchArgs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::numWorkGroupsFromDispatchArgs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a>&#160;</td>
+          <td class="paramname"><em>api</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether an INDIRECT compute pass reads gl_NumWorkGroups from a copy of its dispatch arguments. </p>
+<p>Where <a class="el" href="namespacescore_1_1gfx.html#a3ec9a52852733c1b66fa033273e11e00" title="Whether a compute shader reads gl_NumWorkGroups from the NUMWORKGROUPS_ uniform rather than the built...">numWorkGroupsThroughUniform()</a> holds because HLSL has no built-in, <a class="el" href="structscore_1_1gfx_1_1_rendered_c_s_f_node.html">RenderedCSFNode</a> copies each INDIRECT dispatch's {x, y, z} into a storage buffer on the GPU just before the dispatch, and the pass reads gl_NumWorkGroups from that buffer. </p>
+
+</div>
+</div>
 <a id="a3ec9a52852733c1b66fa033273e11e00" name="a3ec9a52852733c1b66fa033273e11e00"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3ec9a52852733c1b66fa033273e11e00">&#9670;&#160;</a></span>numWorkGroupsThroughUniform()</h2>
 
@@ -4873,7 +5023,7 @@ template&lt;typename CB  = QRhiCommandBuffer&gt; </div>
 </div><div class="memdoc">
 
 <p>Whether a compute shader reads gl_NumWorkGroups from the NUMWORKGROUPS_ uniform rather than the built-in. </p>
-<p>SPIRV-Cross cannot emit the built-in for HLSL, so on D3D libisf's alias routes it through a uniform the CSF node fills before each dispatch. An INDIRECT dispatch's count is decided on the GPU, so there the uniform can only hold the WORKGROUPS ceiling (shader board C33): every other backend keeps the built-in, which <a class="el" href="structscore_1_1gfx_1_1_shader_cache.html" title="Cache of baked QShader instances.">ShaderCache</a> restores. <a class="el" href="structscore_1_1gfx_1_1_rendered_c_s_f_node.html">RenderedCSFNode</a> asks the same function to warn when an INDIRECT pass reads it through the uniform. SCORE_GFX_NO_NATIVE_NUM_WORKGROUPS forces the uniform everywhere. </p>
+<p>SPIRV-Cross cannot emit the built-in for HLSL, so on D3D libisf's alias routes it through a uniform the CSF node fills before each dispatch. An INDIRECT dispatch's count is decided on the GPU, so there the uniform can only hold the WORKGROUPS ceiling (shader board C33): every other backend keeps the built-in, which <a class="el" href="structscore_1_1gfx_1_1_shader_cache.html" title="Cache of baked QShader instances.">ShaderCache</a> restores. On D3D an INDIRECT pass reads it from a copy of its dispatch arguments instead, see <a class="el" href="namespacescore_1_1gfx.html#ad610bdc3ab22c7f3de4346df9a221c8e" title="Whether an INDIRECT compute pass reads gl_NumWorkGroups from a copy of its dispatch arguments.">numWorkGroupsFromDispatchArgs()</a>. <a class="el" href="structscore_1_1gfx_1_1_rendered_c_s_f_node.html">RenderedCSFNode</a> asks the same function to warn when an INDIRECT pass reads it through the uniform. SCORE_GFX_NO_NATIVE_NUM_WORKGROUPS forces the uniform everywhere, INDIRECT passes on D3D included. </p>
 
 </div>
 </div>

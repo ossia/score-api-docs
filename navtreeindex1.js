@@ -62,13 +62,14 @@ var NAVTREEINDEX1 =
 "_containers_accessors_8hpp_source.html":[13,0,0,2,32,4,9,0,2],
 "_context_8hpp_source.html":[13,0,0,2,22,0,1],
 "_contexts.html":[2],
+"_control_clipboard_8hpp_source.html":[13,0,0,2,3,4,3,8],
 "_control_inlet_item_8hpp_source.html":[13,0,0,2,12,0,4],
 "_control_outlet_item_8hpp_source.html":[13,0,0,2,12,0,5],
 "_control_tree_8hpp.html":[13,0,0,2,17,1,28],
 "_control_tree_8hpp.html#a74373eb8764903bca22079d5e5fb4797":[13,0,0,2,17,1,28,1],
 "_control_tree_8hpp_source.html":[13,0,0,2,17,1,28],
 "_control_views_8hpp_source.html":[13,0,0,2,8,3,2],
-"_control_widget_domains_8hpp_source.html":[13,0,0,2,3,4,3,8],
+"_control_widget_domains_8hpp_source.html":[13,0,0,2,3,4,3,9],
 "_controls_8hpp_source.html":[13,0,0,2,8,0,0],
 "_core_actions_8hpp_source.html":[13,0,0,1,0,6,2],
 "_core_application_plugin_8hpp_source.html":[13,0,0,1,0,6,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "_dma_lock_policy_8hpp_source.html":[13,0,0,2,17,1,4,2,17],
 "_do_for_selected_intervals_8hpp_source.html":[13,0,0,2,32,4,1,0,3],
 "_document_8hpp_source.html":[13,0,0,1,0,2,1],
-"_document_backup_manager_8hpp_source.html":[13,0,0,1,0,2,2],
-"_document_backups_8hpp_source.html":[13,0,0,1,0,2,3]
+"_document_backup_manager_8hpp_source.html":[13,0,0,1,0,2,2]
 };

@@ -194,7 +194,36 @@ QVariant&#160;</td><td class="memItemRight" valign="bottom"><b>valueColumnData</
 <tr class="memitem:a9b6b1b53c20e6752719ef2500614e1a8" id="r_a9b6b1b53c20e6752719ef2500614e1a8"><td class="memItemLeft" align="right" valign="top"><a id="a9b6b1b53c20e6752719ef2500614e1a8" name="a9b6b1b53c20e6752719ef2500614e1a8"></a>
 QVariant&#160;</td><td class="memItemRight" valign="bottom"><b>data</b> (const QModelIndex &amp;index, int role) const override</td></tr>
 <tr class="separator:a9b6b1b53c20e6752719ef2500614e1a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9dd6ff875a9b952e98043e6b6a158469" id="r_a9dd6ff875a9b952e98043e6b6a158469"><td class="memItemLeft" align="right" valign="top">QMimeData *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_address_item_model.html#a9dd6ff875a9b952e98043e6b6a158469">copyMimeData</a> (const QModelIndex &amp;index) const</td></tr>
+<tr class="separator:a9dd6ff875a9b952e98043e6b6a158469"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2cd7302d952d13cfbeb805cf9dcf03d5" id="r_a2cd7302d952d13cfbeb805cf9dcf03d5"><td class="memItemLeft" align="right" valign="top"><a id="a2cd7302d952d13cfbeb805cf9dcf03d5" name="a2cd7302d952d13cfbeb805cf9dcf03d5"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>paste</b> (const QModelIndex &amp;index, const QMimeData *mime)</td></tr>
+<tr class="memdesc:a2cd7302d952d13cfbeb805cf9dcf03d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the row of <code>index</code> from mime, as an edit of it would. <br /></td></tr>
+<tr class="separator:a2cd7302d952d13cfbeb805cf9dcf03d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e089d7c9a0f363e939fdef9a42f1b8f" id="r_a0e089d7c9a0f363e939fdef9a42f1b8f"><td class="memItemLeft" align="right" valign="top"><a id="a0e089d7c9a0f363e939fdef9a42f1b8f" name="a0e089d7c9a0f363e939fdef9a42f1b8f"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>canPaste</b> (const QModelIndex &amp;index, const QMimeData *mime) const</td></tr>
+<tr class="separator:a0e089d7c9a0f363e939fdef9a42f1b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a9dd6ff875a9b952e98043e6b6a158469" name="a9dd6ff875a9b952e98043e6b6a158469"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dd6ff875a9b952e98043e6b6a158469">&#9670;&#160;</a></span>copyMimeData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMimeData * Explorer::AddressItemModel::copyMimeData </td>
+          <td>(</td>
+          <td class="paramtype">const QModelIndex &amp;&#160;</td>
+          <td class="paramname"><em>index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The row of <code>index</code> for the clipboard: the value of a value row, its text otherwise. Null for an empty row. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_address_item_model_8hpp_source.html">AddressItemModel.hpp</a></li>
 <li><b>AddressItemModel.cpp</b></li>

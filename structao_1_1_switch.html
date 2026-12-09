@@ -106,6 +106,7 @@ $(document).ready(function(){initNavTree('structao_1_1_switch.html',''); initRes
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="structao_1_1_switch-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ao::Switch Struct Reference</div></div>
@@ -121,6 +122,14 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
+<tr class="memitem:aac840b7f0e21c05a3e6fdc5b757e7699" id="r_aac840b7f0e21c05a3e6fdc5b757e7699"><td class="memItemLeft" align="right" valign="top"><a id="aac840b7f0e21c05a3e6fdc5b757e7699" name="aac840b7f0e21c05a3e6fdc5b757e7699"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>Mode</b> { <b>ByValue</b>
+, <b>ByIndex</b>
+ }</td></tr>
+<tr class="separator:aac840b7f0e21c05a3e6fdc5b757e7699"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ca08e9ad095ef7ae7e3dcbb14db2eb1" id="r_a2ca08e9ad095ef7ae7e3dcbb14db2eb1"><td class="memItemLeft" align="right" valign="top"><a id="a2ca08e9ad095ef7ae7e3dcbb14db2eb1" name="a2ca08e9ad095ef7ae7e3dcbb14db2eb1"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>Output</b> { <b>SendInput</b>
+, <b>SendCase</b>
+ }</td></tr>
+<tr class="separator:a2ca08e9ad095ef7ae7e3dcbb14db2eb1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5afb0363c4d66b0dca923196a5e1a78a" id="r_a5afb0363c4d66b0dca923196a5e1a78a"><td class="memItemLeft" align="right" valign="top"><a id="a5afb0363c4d66b0dca923196a5e1a78a" name="a5afb0363c4d66b0dca923196a5e1a78a"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>tick</b> = ossia::token_request</td></tr>
 <tr class="separator:a5afb0363c4d66b0dca923196a5e1a78a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -133,19 +142,28 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af2c33a45a60cf7a874d393c86f854b44" id="r_af2c33a45a60cf7a874d393c86f854b44"><td class="memItemLeft" align="right" valign="top"><a id="af2c33a45a60cf7a874d393c86f854b44" name="af2c33a45a60cf7a874d393c86f854b44"></a>
 avnd_switch&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (category, &quot;Control/Mappings&quot;) halp_meta(author</td></tr>
 <tr class="separator:af2c33a45a60cf7a874d393c86f854b44"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae647e5e279b70574ffe7c967f5f5bc76" id="r_ae647e5e279b70574ffe7c967f5f5bc76"><td class="memItemLeft" align="right" valign="top"><a id="ae647e5e279b70574ffe7c967f5f5bc76" name="ae647e5e279b70574ffe7c967f5f5bc76"></a>
-avnd_switch ossia score&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (description, &quot;Route each event to the first matching case: a number, true, false, null &quot; &quot;(<a class="el" href="structmatches.html">matches</a> impulse), or a string, quoted or not. Strings and booleans match &quot; &quot;without coercion; numbers compare exactly after promotion to double. &quot; &quot;Invalid literals never match. Row identities keep cables through reordering.&quot;) halp_meta(uuid</td></tr>
-<tr class="separator:ae647e5e279b70574ffe7c967f5f5bc76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6006bf514848a5ff5b0497d812c64d70" id="r_a6006bf514848a5ff5b0497d812c64d70"><td class="memItemLeft" align="right" valign="top"><a id="a6006bf514848a5ff5b0497d812c64d70" name="a6006bf514848a5ff5b0497d812c64d70"></a>
+avnd_switch ossia score&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (description, &quot;Route each event to the first matching case: a number, true, false, null &quot; &quot;(<a class="el" href="structmatches.html">matches</a> impulse), or a string, quoted or not. Strings and booleans match &quot; &quot;without coercion; numbers compare exactly after promotion to double. &quot; &quot;Invalid literals never match. By index, a number selects the case at that &quot; &quot;position instead. Matched sends the selected case's value, Index its &quot; &quot;position. The case outlets send the input as received, or the selected &quot; &quot;case's value. Row identities keep cables through reordering.&quot;) halp_meta(uuid</td></tr>
+<tr class="separator:a6006bf514848a5ff5b0497d812c64d70"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae8f0b327bb98ba87e83db6ba38191221" id="r_ae8f0b327bb98ba87e83db6ba38191221"><td class="memItemLeft" align="right" valign="top"><a id="ae8f0b327bb98ba87e83db6ba38191221" name="ae8f0b327bb98ba87e83db6ba38191221"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>compile</b> ()</td></tr>
 <tr class="separator:ae8f0b327bb98ba87e83db6ba38191221"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cf293a2acbd48e3dc194962f1fab9bf" id="r_a3cf293a2acbd48e3dc194962f1fab9bf"><td class="memItemLeft" align="right" valign="top"><a id="a3cf293a2acbd48e3dc194962f1fab9bf" name="a3cf293a2acbd48e3dc194962f1fab9bf"></a>
+std::optional&lt; std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>select</b> (const ossia::value &amp;value) const</td></tr>
+<tr class="separator:a3cf293a2acbd48e3dc194962f1fab9bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a08eebd722a7aa9f62b5c081874575bb0" id="r_a08eebd722a7aa9f62b5c081874575bb0"><td class="memItemLeft" align="right" valign="top"><a id="a08eebd722a7aa9f62b5c081874575bb0" name="a08eebd722a7aa9f62b5c081874575bb0"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>operator()</b> (const tick &amp;t)</td></tr>
 <tr class="separator:a08eebd722a7aa9f62b5c081874575bb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a934d9febc8a88d6cb7299d3a8c29a6a1" id="r_a934d9febc8a88d6cb7299d3a8c29a6a1"><td class="memItemLeft" align="right" valign="top"><a id="a934d9febc8a88d6cb7299d3a8c29a6a1" name="a934d9febc8a88d6cb7299d3a8c29a6a1"></a>
+static std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>to_value</b> (const rapidjson::Value &amp;json)</td></tr>
+<tr class="separator:a934d9febc8a88d6cb7299d3a8c29a6a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a73d3c563a64525b93e2baeef935efcbe" id="r_a73d3c563a64525b93e2baeef935efcbe"><td class="memItemLeft" ><a id="a73d3c563a64525b93e2baeef935efcbe" name="a73d3c563a64525b93e2baeef935efcbe"></a>
+<tr class="memitem:a7df041d295c8997b29f7c2ce12d696c4" id="r_a7df041d295c8997b29f7c2ce12d696c4"><td class="memItemLeft" ><a id="a7df041d295c8997b29f7c2ce12d696c4" name="a7df041d295c8997b29f7c2ce12d696c4"></a>
 struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7f3305cd44898c1c221047d3fd24fdc1" id="r_a7f3305cd44898c1c221047d3fd24fdc1"><td class="memItemLeft" >
@@ -156,16 +174,38 @@ struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="memitem:ad84024cff627e7c5e52b873fdec1447b" id="r_ad84024cff627e7c5e52b873fdec1447b"><td class="memItemLeft" >
 &#160;&#160;&#160;&#160;&#160;&#160;<b>cases</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:ad84024cff627e7c5e52b873fdec1447b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a73d3c563a64525b93e2baeef935efcbe" id="r_a73d3c563a64525b93e2baeef935efcbe"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>inputs</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a73d3c563a64525b93e2baeef935efcbe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a850e100f676adc7c7524a4973bda7641" id="r_a850e100f676adc7c7524a4973bda7641"><td class="memItemLeft" align="right" valign="top"><a id="a850e100f676adc7c7524a4973bda7641" name="a850e100f676adc7c7524a4973bda7641"></a>
+struct <a class="el" href="structrange.html">range</a>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a850e100f676adc7c7524a4973bda7641"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5885b0621596c23658bcf63dce7cede" id="r_ae5885b0621596c23658bcf63dce7cede"><td class="memItemLeft" >
+&#160;&#160;&#160;&#160;&#160;&#160;<b>mode</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:ae5885b0621596c23658bcf63dce7cede"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab11bb72475a07dafd2695b920524790f" id="r_ab11bb72475a07dafd2695b920524790f"><td class="memItemLeft" align="right" valign="top"><a id="ab11bb72475a07dafd2695b920524790f" name="ab11bb72475a07dafd2695b920524790f"></a>
+struct <a class="el" href="structrange.html">range</a>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:ab11bb72475a07dafd2695b920524790f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae30834ca81b2b037185b06143e58b787" id="r_ae30834ca81b2b037185b06143e58b787"><td class="memItemLeft" >
+&#160;&#160;&#160;&#160;&#160;&#160;<b>output</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:ae30834ca81b2b037185b06143e58b787"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7df041d295c8997b29f7c2ce12d696c4" id="r_a7df041d295c8997b29f7c2ce12d696c4"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>inputs</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a7df041d295c8997b29f7c2ce12d696c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad95e517e5c1ff68e039c3dc64baa95c5" id="r_ad95e517e5c1ff68e039c3dc64baa95c5"><td class="memItemLeft" ><a id="ad95e517e5c1ff68e039c3dc64baa95c5" name="ad95e517e5c1ff68e039c3dc64baa95c5"></a>
 struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6ee156b69ee44a7a7c9747a1c18f29f" id="r_ae6ee156b69ee44a7a7c9747a1c18f29f"><td class="memItemLeft" >
+<tr class="memitem:a627354268fcde5e7382f2c6b000da008" id="r_a627354268fcde5e7382f2c6b000da008"><td class="memItemLeft" >
 &#160;&#160;&#160;struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a71b64e6f81413ea819d18ba8164509b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae6ee156b69ee44a7a7c9747a1c18f29f" id="r_ae6ee156b69ee44a7a7c9747a1c18f29f"><td class="memItemLeft" valign="top">&#160;&#160;&#160;}&#160;&#160;&#160;<b>unmatched</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:ae6ee156b69ee44a7a7c9747a1c18f29f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:a117899f509397e500914be2d65288e35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a627354268fcde5e7382f2c6b000da008" id="r_a627354268fcde5e7382f2c6b000da008"><td class="memItemLeft" valign="top">&#160;&#160;&#160;}&#160;&#160;&#160;<b>matched</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a627354268fcde5e7382f2c6b000da008"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a972426ca914e64c56d743a668986d3d9" id="r_a972426ca914e64c56d743a668986d3d9"><td class="memItemLeft" >
+&#160;&#160;&#160;struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a863caaa2b6ff750c4b8c2f8883f4a0a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a972426ca914e64c56d743a668986d3d9" id="r_a972426ca914e64c56d743a668986d3d9"><td class="memItemLeft" valign="top">&#160;&#160;&#160;}&#160;&#160;&#160;<b>unmatched</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a972426ca914e64c56d743a668986d3d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a202bd2355e07d8650efa8500b75739c9" id="r_a202bd2355e07d8650efa8500b75739c9"><td class="memItemLeft" >
+&#160;&#160;&#160;struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:ab65d52d29d99b28a9f1b39fb868b108b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a202bd2355e07d8650efa8500b75739c9" id="r_a202bd2355e07d8650efa8500b75739c9"><td class="memItemLeft" valign="top">&#160;&#160;&#160;}&#160;&#160;&#160;<b>index</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a202bd2355e07d8650efa8500b75739c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a22830dc9264457355ba25445a5e14554" id="r_a22830dc9264457355ba25445a5e14554"><td class="memItemLeft" >
 &#160;&#160;&#160;halp::keyed_dynamic_port&lt; <a class="el" href="structao_1_1_switch_1_1case__port.html">case_port</a> &gt;&#160;&#160;&#160;<b>cases</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:a22830dc9264457355ba25445a5e14554"><td class="memSeparator" colspan="2">&#160;</td></tr>

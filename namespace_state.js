@@ -33,11 +33,16 @@ var namespace_state =
     [ "VecEditBase", "struct_state_1_1_vec_edit_base.html", null ],
     [ "VecWidget", "class_state_1_1_vec_widget.html", null ],
     [ "anchors", "namespace_state.html#a3b1edca54826d17b634a0488a4c9b4f7", null ],
+    [ "conformValue", "namespace_state.html#a64505b7d3f66a8526c7a61d8e79cc7b5", null ],
     [ "identical", "namespace_state.html#aaf23ca2ffbee8cc3e5960cfcf9996246", null ],
     [ "isTrueExpression", "namespace_state.html#a1580ad4d2787babcd9df7b897f9e9aa1", null ],
+    [ "parseValueText", "namespace_state.html#a0d1b011376fca123ac7ae83ff6f13696", null ],
     [ "prettyPrintValue", "namespace_state.html#a7cc58c26d518c94a6c433fe61e51415e", null ],
     [ "printValue", "namespace_state.html#a6f738dba6fda26380ce38161c33699b5", null ],
     [ "saveAnchors", "namespace_state.html#a3ae4a7e60c09812760c6c0e31c59b05a", null ],
     [ "setAnchors", "namespace_state.html#aaf21d229fe9166a360043a07d5475114", null ],
+    [ "setValueMimeData", "namespace_state.html#a25cb653f4d3756e562a518b832f44b83", null ],
+    [ "valueClipboardText", "namespace_state.html#aa527eec77127b1c3281da17081ae2085", null ],
+    [ "valueFromMimeData", "namespace_state.html#a5ffd8ae3c6bf9104c1a95646dffcff71", null ],
     [ "writeAnchor", "namespace_state.html#a0998a1ea6fe6916653da4199c28f6399", null ]
 ];

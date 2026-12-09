@@ -14,6 +14,7 @@ var dir_8484db1e75aadb3aea19ef01bc6e5ef6 =
     [ "Unit.hpp", "_unit_8hpp_source.html", null ],
     [ "UpdateAddress.hpp", "_update_address_8hpp_source.html", null ],
     [ "Value.hpp", "_value_8hpp_source.html", null ],
+    [ "ValueClipboard.hpp", "_value_clipboard_8hpp_source.html", null ],
     [ "ValueConversion.hpp", "_value_conversion_8hpp_source.html", null ],
     [ "ValueParser.hpp", "_value_parser_8hpp_source.html", null ],
     [ "ValuePrettyPrint.hpp", "_value_pretty_print_8hpp_source.html", null ],

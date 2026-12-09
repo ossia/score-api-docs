@@ -140,6 +140,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a3143ebd5ce304cca2e4c3fb8ec68fab5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af4a07d46fc9631180e4ac16e255845fa" id="r_af4a07d46fc9631180e4ac16e255845fa"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_trimmer.html#af4a07d46fc9631180e4ac16e255845fa">trim</a> (const QString &amp;source, const QString &amp;destination, <a class="el" href="struct_process_1_1_media_range.html">Process::MediaRange</a> <a class="el" href="structrange.html">range</a>) const override</td></tr>
 <tr class="separator:af4a07d46fc9631180e4ac16e255845fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af52143123d8378769fbca97a23cab209" id="r_af52143123d8378769fbca97a23cab209"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_trimmer.html#af52143123d8378769fbca97a23cab209">release</a> (const QString &amp;absolutePath) const override</td></tr>
+<tr class="separator:af52143123d8378769fbca97a23cab209"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_base"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_base')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_base.html">score::InterfaceBase</a></td></tr>
 <tr class="memitem:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base" id="r_a993744914ec2a9cdf05f07f6f1643d55"><td class="memItemLeft" align="right" valign="top">
 virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td class="memItemRight" valign="bottom"><b>interfaceKey</b> () const noexcept=0</td></tr>
@@ -243,6 +245,35 @@ virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td 
 <p>The extension the trimmed file must take, without the dot. </p>
 
 <p>Implements <a class="el" href="class_process_1_1_media_trimmer.html#a177197422f90cc01fe8afa143ce7188d">Process::MediaTrimmer</a>.</p>
+
+</div>
+</div>
+<a id="af52143123d8378769fbca97a23cab209" name="af52143123d8378769fbca97a23cab209"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af52143123d8378769fbca97a23cab209">&#9670;&#160;</a></span>release()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Media::AudioTrimmer::release </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>absolutePath</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Let go of a file the document no longer reads, before it is deleted or moved: Windows refuses both for a file kept open or mapped. </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_media_trimmer.html#ae287af678665fec36b0f2e4d04572e39">Process::MediaTrimmer</a>.</p>
 
 </div>
 </div>

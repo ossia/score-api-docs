@@ -137,6 +137,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>close</b> (AVFormatCo
 <tr class="memitem:aaf7b20f7af03a0cd1cad9112a9d6d9c6" id="r_aaf7b20f7af03a0cd1cad9112a9d6d9c6"><td class="memItemLeft" align="right" valign="top"><a id="aaf7b20f7af03a0cd1cad9112a9d6d9c6" name="aaf7b20f7af03a0cd1cad9112a9d6d9c6"></a>
 AVFrame *&#160;</td><td class="memItemRight" valign="bottom"><b>get_video_frame</b> ()</td></tr>
 <tr class="separator:aaf7b20f7af03a0cd1cad9112a9d6d9c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4782cc02a34b90b50de0e3c033ca3603" id="r_a4782cc02a34b90b50de0e3c033ca3603"><td class="memItemLeft" align="right" valign="top"><a id="a4782cc02a34b90b50de0e3c033ca3603" name="a4782cc02a34b90b50de0e3c033ca3603"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>start_video_clock</b> (std::chrono::steady_clock::time_point t0)</td></tr>
+<tr class="memdesc:a4782cc02a34b90b50de0e3c033ca3603"><td class="mdescLeft">&#160;</td><td class="mdescRight">Time zero of the video: the first frame's time when not called. <br /></td></tr>
+<tr class="separator:a4782cc02a34b90b50de0e3c033ca3603"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af817304532c1e9234c7a682a3fc37d04" id="r_af817304532c1e9234c7a682a3fc37d04"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_output_stream.html#af817304532c1e9234c7a682a3fc37d04">take_video_pts</a> ()</td></tr>
+<tr class="separator:af817304532c1e9234c7a682a3fc37d04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a726af48eb11bb4929bd8ae7b521feea9" id="r_a726af48eb11bb4929bd8ae7b521feea9"><td class="memItemLeft" align="right" valign="top"><a id="a726af48eb11bb4929bd8ae7b521feea9" name="a726af48eb11bb4929bd8ae7b521feea9"></a>
 AVFrame *&#160;</td><td class="memItemRight" valign="bottom"><b>get_audio_frame</b> ()</td></tr>
 <tr class="separator:a726af48eb11bb4929bd8ae7b521feea9"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -176,6 +182,12 @@ int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>next_pts</b> {}</t
 <tr class="memitem:a0295a4024096901495877f0ded48072d" id="r_a0295a4024096901495877f0ded48072d"><td class="memItemLeft" align="right" valign="top"><a id="a0295a4024096901495877f0ded48072d" name="a0295a4024096901495877f0ded48072d"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>samples_count</b> {}</td></tr>
 <tr class="separator:a0295a4024096901495877f0ded48072d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6da1355ae7e957f92a9f1e56b55b9815" id="r_a6da1355ae7e957f92a9f1e56b55b9815"><td class="memItemLeft" align="right" valign="top"><a id="a6da1355ae7e957f92a9f1e56b55b9815" name="a6da1355ae7e957f92a9f1e56b55b9815"></a>
+std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><b>video_start</b> {}</td></tr>
+<tr class="separator:a6da1355ae7e957f92a9f1e56b55b9815"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ecbb982d4908b7f077299681f9d7eda" id="r_a3ecbb982d4908b7f077299681f9d7eda"><td class="memItemLeft" align="right" valign="top"><a id="a3ecbb982d4908b7f077299681f9d7eda" name="a3ecbb982d4908b7f077299681f9d7eda"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>video_started</b> {}</td></tr>
+<tr class="separator:a3ecbb982d4908b7f077299681f9d7eda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac3ca1efadfe49f720d87976fffec5e03" id="r_ac3ca1efadfe49f720d87976fffec5e03"><td class="memItemLeft" align="right" valign="top"><a id="ac3ca1efadfe49f720d87976fffec5e03" name="ac3ca1efadfe49f720d87976fffec5e03"></a>
 AVFrame *&#160;</td><td class="memItemRight" valign="bottom"><b>cache_input_frame</b> {}</td></tr>
 <tr class="separator:ac3ca1efadfe49f720d87976fffec5e03"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -204,6 +216,33 @@ std::vector&lt; ossia::float_vector &gt;&#160;</td><td class="memItemRight" vali
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_valid</b> {}</td></tr>
 <tr class="separator:add226b65e3fce0fff73f5df2e9eb6a61"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="af817304532c1e9234c7a682a3fc37d04" name="af817304532c1e9234c7a682a3fc37d04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af817304532c1e9234c7a682a3fc37d04">&#9670;&#160;</a></span>take_video_pts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t Gfx::OutputStream::take_video_pts </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The presentation time of a frame handed over now: frames that come slower than the stream's rate keep their place in time. The first frame is shown from time zero. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_libav_output_stream_8hpp_source.html">LibavOutputStream.hpp</a></li>
 </ul>

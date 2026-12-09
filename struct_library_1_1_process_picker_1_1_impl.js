@@ -10,7 +10,7 @@ var struct_library_1_1_process_picker_1_1_impl =
     [ "refresh", "struct_library_1_1_process_picker_1_1_impl.html#a9adca6710cf0a7215a2fdb67c9762ef2", null ],
     [ "accepted", "struct_library_1_1_process_picker_1_1_impl.html#a605d13da38d6e7384bf7d056fe7bb848", null ],
     [ "chosenPreset", "struct_library_1_1_process_picker_1_1_impl.html#a226336531d6beb7c9df2b57f79467b77", null ],
-    [ "details", "struct_library_1_1_process_picker_1_1_impl.html#a01fd5df7957e96aafaf0a0b2e0be77ff", null ],
+    [ "details", "struct_library_1_1_process_picker_1_1_impl.html#aec2a99ad24b441fa47168c2d8f28c977", null ],
     [ "portChip", "struct_library_1_1_process_picker_1_1_impl.html#a84aa02f2b66562488328fe7b4b3d5257", null ],
     [ "snapshot", "struct_library_1_1_process_picker_1_1_impl.html#a0dc869c3824fd67a1259abb57165f64f", null ],
     [ "words", "struct_library_1_1_process_picker_1_1_impl.html#ada286749a4d2f9ef0b25cfc23696c024", null ]

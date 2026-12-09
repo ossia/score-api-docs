@@ -1,5 +1,8 @@
 var NAVTREEINDEX8 =
 {
+"_vel_to_note_8hpp_source.html":[13,0,0,2,16,0,41],
+"_vel_to_note_core_8hpp_source.html":[13,0,0,2,16,0,42],
+"_vendor_dma_registrar_8hpp.html":[13,0,0,2,17,1,4,2,46],
 "_vendor_dma_registrar_8hpp_source.html":[13,0,0,2,17,1,4,2,46],
 "_version_8hpp_source.html":[13,0,0,1,1,12,41],
 "_vertex_fallback_defaults_8hpp_source.html":[13,0,0,2,17,1,4,75],
@@ -174,7 +177,7 @@ var NAVTREEINDEX8 =
 "_waveform_inlet_8hpp_source.html":[13,0,0,2,12,0,14],
 "_waveform_renderer_8hpp_source.html":[13,0,0,2,24,0,5,10],
 "_waveform_summary_8hpp_source.html":[13,0,0,2,24,0,20],
-"_wavetable_8hpp_source.html":[13,0,0,2,3,4,3,28],
+"_wavetable_8hpp_source.html":[13,0,0,2,3,4,3,29],
 "_web_camera_input_8hpp_source.html":[13,0,0,2,24,2,18],
 "_web_socket_view_8hpp_source.html":[13,0,0,2,32,4,3,7,14],
 "_websocket_client_widget_8hpp_source.html":[13,0,0,2,29,0,16,7],
@@ -182,7 +185,7 @@ var NAVTREEINDEX8 =
 "_widget_8hpp_source.html":[13,0,0,2,34,0,5],
 "_widget_arg_types_8hpp_source.html":[13,0,0,1,0,9,3],
 "_widget_inlet_factory_8hpp_source.html":[13,0,0,2,12,0,15],
-"_widget_inlets_8hpp_source.html":[13,0,0,2,3,4,3,29],
+"_widget_inlets_8hpp_source.html":[13,0,0,2,3,4,3,30],
 "_widget_presentation_8hpp_source.html":[13,0,0,1,1,5,22],
 "_widget_wrapper_8hpp_source.html":[13,0,0,1,1,13,36],
 "_wiimote_device_8hpp_source.html":[13,0,0,2,29,0,23,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX8 =
 "class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb":[12,0,2,1,2],
 "class_audio_1_1_application_plugin.html#adfa17aa5c24f81772d551042e50f74a2":[12,0,2,1,3],
 "class_audio_1_1_audio_factory.html":[12,0,2,2],
-"class_audio_1_1_audio_factory_list.html":[12,0,2,3],
-"class_audio_1_1_audio_preview_executor.html":[12,0,2,4],
-"class_audio_1_1_dummy_factory.html":[12,0,2,5],
-"class_audio_1_1_jack_factory.html":[12,0,2,6]
+"class_audio_1_1_audio_factory_list.html":[12,0,2,3]
 };

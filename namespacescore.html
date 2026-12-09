@@ -1237,6 +1237,10 @@ const <a class="el" href="classscore_1_1_application_components.html">Applicatio
 <tr class="memitem:ad0f4898a20607f5006e5959152d777f5" id="r_ad0f4898a20607f5006e5959152d777f5"><td class="memItemLeft" align="right" valign="top"><a id="ad0f4898a20607f5006e5959152d777f5" name="ad0f4898a20607f5006e5959152d777f5"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setQApplicationMetadata</b> ()</td></tr>
 <tr class="separator:ad0f4898a20607f5006e5959152d777f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfd9792a642debb4fa9dbbb66de77835" id="r_acfd9792a642debb4fa9dbbb66de77835"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#acfd9792a642debb4fa9dbbb66de77835">defaultLibraryRootPath</a> ()</td></tr>
+<tr class="separator:acfd9792a642debb4fa9dbbb66de77835"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09a81f20b52db3de61d6b72d02751ad6" id="r_a09a81f20b52db3de61d6b72d02751ad6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a09a81f20b52db3de61d6b72d02751ad6">setSettingsPathFromEnvironment</a> ()</td></tr>
+<tr class="separator:a09a81f20b52db3de61d6b72d02751ad6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd2ab52263ded5efdf91da445639eec3" id="r_afd2ab52263ded5efdf91da445639eec3"><td class="memTemplParams" colspan="2"><a id="afd2ab52263ded5efdf91da445639eec3" name="afd2ab52263ded5efdf91da445639eec3"></a>
 template&lt;typename RedoFun &gt; </td></tr>
 <tr class="memitem:afd2ab52263ded5efdf91da445639eec3"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>loadCommandStack</b> (const <a class="el" href="classscore_1_1_application_components.html">score::ApplicationComponents</a> &amp;components, <a class="el" href="class_data_stream_writer.html">DataStreamWriter</a> &amp;writer, <a class="el" href="classscore_1_1_command_stack.html">score::CommandStack</a> &amp;stack, RedoFun redo_fun)</td></tr>
@@ -1280,6 +1284,8 @@ std::vector&lt; <a class="el" href="structscore_1_1_license_info.html">LicenseIn
 <tr class="separator:ae1a928d1f6cb2b6e53691dacc09d35f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa8377ab63902f2e44d4a7611977802d7" id="r_aa8377ab63902f2e44d4a7611977802d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacescore.html#a462d170c9a5df05d2e41fe25c1b61853">NvidiaGlxVendorState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#aa8377ab63902f2e44d4a7611977802d7">nvidiaGlxVendorState</a> () noexcept</td></tr>
 <tr class="separator:aa8377ab63902f2e44d4a7611977802d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa7f7ef3d074465bee058b55bbec149c1" id="r_aa7f7ef3d074465bee058b55bbec149c1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#aa7f7ef3d074465bee058b55bbec149c1">openGLCompilesMultiviewShaders</a> () noexcept</td></tr>
+<tr class="separator:aa7f7ef3d074465bee058b55bbec149c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad7a6d8d6e96eda1c09013deb90ea06a3" id="r_ad7a6d8d6e96eda1c09013deb90ea06a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#ad7a6d8d6e96eda1c09013deb90ea06a3">setupDefaultOpenGLFormat</a> () noexcept</td></tr>
 <tr class="separator:ad7a6d8d6e96eda1c09013deb90ea06a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac05198736a85d566e2658c9fd550312b" id="r_ac05198736a85d566e2658c9fd550312b"><td class="memItemLeft" align="right" valign="top"><a id="ac05198736a85d566e2658c9fd550312b" name="ac05198736a85d566e2658c9fd550312b"></a>
@@ -2307,6 +2313,24 @@ template&lt;typename T &gt; </div>
 
 </div>
 </div>
+<a id="acfd9792a642debb4fa9dbbb66de77835" name="acfd9792a642debb4fa9dbbb66de77835"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfd9792a642debb4fa9dbbb66de77835">&#9670;&#160;</a></span>defaultLibraryRootPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString score::defaultLibraryRootPath </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The library root of an installation that never stored one: SCORE_CUSTOM_APP_LIBRARY_PATH, or the folder of the application in the user's documents. Empty without a documents folder. </p>
+
+</div>
+</div>
 <a id="afb13d1368d74ea8146c71a2b4f47b5b0" name="afb13d1368d74ea8146c71a2b4f47b5b0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afb13d1368d74ea8146c71a2b4f47b5b0">&#9670;&#160;</a></span>displayedVersion()</h2>
 
@@ -3123,6 +3147,32 @@ template&lt;typename Type , typename Object &gt; </div>
 
 </div>
 </div>
+<a id="aa7f7ef3d074465bee058b55bbec149c1" name="aa7f7ef3d074465bee058b55bbec149c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa7f7ef3d074465bee058b55bbec149c1">&#9670;&#160;</a></span>openGLCompilesMultiviewShaders()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::openGLCompilesMultiviewShaders </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the OpenGL the application gets compiles a vertex shader that enables GL_OVR_multiview2. Listing the extension is not enough: Mesa lists it in a desktop context whose GLSL compiler refuses it. </p>
+
+</div>
+</div>
 <a id="af5b703cc8728ecd74cdeebfc9148b8cc" name="af5b703cc8728ecd74cdeebfc9148b8cc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af5b703cc8728ecd74cdeebfc9148b8cc">&#9670;&#160;</a></span>parseJsonField()</h2>
 
@@ -3883,6 +3933,24 @@ template&lt;typename T &gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Marks an item of a <a class="el" href="classscore_1_1_graphics_h_box_layout.html">GraphicsHBoxLayout</a> as a stretch: it takes whatever width the row has beyond its content, which puts the items after it at the row's right edge. </p>
+
+</div>
+</div>
+<a id="a09a81f20b52db3de61d6b72d02751ad6" name="a09a81f20b52db3de61d6b72d02751ad6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09a81f20b52db3de61d6b72d02751ad6">&#9670;&#160;</a></span>setSettingsPathFromEnvironment()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::setSettingsPathFromEnvironment </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>With SCORE_CUSTOM_APP_SETTINGS_PATH set, the settings are ini files under that folder on every platform, instead of the native store of the application name (preferences domain, registry). </p>
 
 </div>
 </div>

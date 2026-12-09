@@ -5,7 +5,7 @@ var namespace_device =
     [ "AddressSettingsCommon", "struct_device_1_1_address_settings_common.html", null ],
     [ "DeviceCapas", "struct_device_1_1_device_capas.html", "struct_device_1_1_device_capas" ],
     [ "DeviceCompleter", "class_device_1_1_device_completer.html", null ],
-    [ "DeviceEnumerator", "class_device_1_1_device_enumerator.html", null ],
+    [ "DeviceEnumerator", "class_device_1_1_device_enumerator.html", "class_device_1_1_device_enumerator" ],
     [ "DeviceExplorerNode", "class_device_1_1_device_explorer_node.html", null ],
     [ "DeviceInterface", "class_device_1_1_device_interface.html", "class_device_1_1_device_interface" ],
     [ "DeviceList", "class_device_1_1_device_list.html", null ],

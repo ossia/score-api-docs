@@ -127,6 +127,10 @@ std::shared_ptr&lt; <a class="el" href="struct_media_1_1_audio_file.html">AudioF
 <tr class="separator:a2611f722629a5e39e99063fc0ce82749"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3da3560ce1c4a0ae146f921b376eb2f" id="r_ad3da3560ce1c4a0ae146f921b376eb2f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_file_manager.html#ad3da3560ce1c4a0ae146f921b376eb2f">invalidate</a> (const QString &amp;absolutePath)</td></tr>
 <tr class="separator:ad3da3560ce1c4a0ae146f921b376eb2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73344d5b10a5a38da034f9f5808329e5" id="r_a73344d5b10a5a38da034f9f5808329e5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_file_manager.html#a73344d5b10a5a38da034f9f5808329e5">releaseUnusedMappings</a> ()</td></tr>
+<tr class="separator:a73344d5b10a5a38da034f9f5808329e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7bc4cd2185c81a4689fd7cbc8325a9d5" id="r_a7bc4cd2185c81a4689fd7cbc8325a9d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_file_manager.html#a7bc4cd2185c81a4689fd7cbc8325a9d5">release</a> (const QString &amp;absolutePath)</td></tr>
+<tr class="separator:a7bc4cd2185c81a4689fd7cbc8325a9d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -151,6 +155,43 @@ static <a class="el" href="class_media_1_1_audio_file_manager.html">AudioFileMan
       </table>
 </div><div class="memdoc">
 <p>Forgets every stream of a file, e.g. one a recording is about to rewrite: the next get() loads it again. Handles already given out keep the data they have. </p>
+
+</div>
+</div>
+<a id="a7bc4cd2185c81a4689fd7cbc8325a9d5" name="a7bc4cd2185c81a4689fd7cbc8325a9d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bc4cd2185c81a4689fd7cbc8325a9d5">&#9670;&#160;</a></span>release()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Media::AudioFileManager::release </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>absolutePath</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Forgets a file about to be deleted or moved, and on Windows gives what was still reading it on other threads the time to let go of it. </p>
+
+</div>
+</div>
+<a id="a73344d5b10a5a38da034f9f5808329e5" name="a73344d5b10a5a38da034f9f5808329e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73344d5b10a5a38da034f9f5808329e5">&#9670;&#160;</a></span>releaseUnusedMappings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Media::AudioFileManager::releaseUnusedMappings </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Forgets the files mapped in memory that nothing reads any more: Windows does not delete, move or overwrite a file while it is mapped. </p>
 
 </div>
 </div>
