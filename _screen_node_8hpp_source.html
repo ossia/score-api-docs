@@ -196,16 +196,17 @@ $(document).ready(function(){initNavTree('_screen_node_8hpp_source.html',''); in
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  std::optional&lt;QPoint&gt; m_pos{};</div>
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  std::optional&lt;QSize&gt; m_sz{};</div>
 <div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  std::optional&lt;QSize&gt; m_renderSz{};</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  std::function&lt;void()&gt; m_vsyncCallback;</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  Gfx::SwapchainFlag m_swapchainFlag{};</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  Gfx::SwapchainFormat m_swapchainFormat{};</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  <span class="keywordtype">bool</span> m_embedded{};</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <span class="keywordtype">bool</span> m_fullScreen{};</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <span class="keywordtype">bool</span> m_ownsWindow{};</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>};</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  std::optional&lt;QRect&gt; m_normalGeometry{};</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>  std::function&lt;void()&gt; m_vsyncCallback;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  Gfx::SwapchainFlag m_swapchainFlag{};</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  Gfx::SwapchainFormat m_swapchainFormat{};</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <span class="keywordtype">bool</span> m_embedded{};</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <span class="keywordtype">bool</span> m_fullScreen{};</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keywordtype">bool</span> m_ownsWindow{};</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>};</div>
 </div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>}</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_output_node_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a></div><div class="ttdoc">Base class for sink nodes (QWindow, spout, syphon, NDI output, ...)</div><div class="ttdef"><b>Definition</b> OutputNode.hpp:56</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_output_node_renderer_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_output_node_renderer.html">score::gfx::OutputNodeRenderer</a></div><div class="ttdef"><b>Definition</b> OutputNode.hpp:38</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:36</div></div>

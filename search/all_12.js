@@ -318,7 +318,7 @@ var searchData=
   ['repeat_5ftime_5fvalue_315',['repeat_time_value',['../class_patternist_1_1pattern__node.html#ac61a26474d2b44cff083a6df666ed360',1,'Patternist::pattern_node']]],
   ['repeat_5fweight_316',['repeat_weight',['../struct_nodes_1_1_looper_1_1audio__layers.html#a31ae49425816628ffba8a1a5ada87835',1,'Nodes::Looper::audio_layers']]],
   ['repeattime_317',['repeatTime',['../class_patternist_1_1_process_model.html#abd1f1164e6e36b0a03d58ef510588662',1,'Patternist::ProcessModel']]],
-  ['replace_318',['replace',['../namespace_nodes_1_1_looper.html#abdc79053258c6bc8edd85cb95972c7eda0ebe6df8a3ac338e0512acc741823fdb',1,'Nodes::Looper::Replace'],['../structao_1_1_regex.html#af0427d9378f66010ddad956c35d07597a7593255a798c69cf9a28537658a35cc6',1,'ao::Regex::Replace'],['../struct_recording_1_1_record_options.html#a2dfa909bc93f3b0fe224b15f3e9baea2',1,'Recording::RecordOptions::replace']]],
+  ['replace_318',['replace',['../namespace_nodes_1_1_looper.html#abdc79053258c6bc8edd85cb95972c7eda0ebe6df8a3ac338e0512acc741823fdb',1,'Nodes::Looper::Replace'],['../struct_recording_1_1_record_options.html#a2dfa909bc93f3b0fe224b15f3e9baea2',1,'Recording::RecordOptions::replace'],['../structao_1_1_regex.html#af0427d9378f66010ddad956c35d07597a7593255a798c69cf9a28537658a35cc6',1,'ao::Regex::Replace']]],
   ['replace_5fpatterns_319',['replace_patterns',['../class_patternist_1_1pattern__node.html#aeda49c74bbcab9123b405ee192a1e8aa',1,'Patternist::pattern_node']]],
   ['replaceaddresses_320',['ReplaceAddresses',['../class_scenario_1_1_command_1_1_replace_addresses.html',1,'Scenario::Command']]],
   ['replaceallnodes_321',['ReplaceAllNodes',['../class_nodal_1_1_replace_all_nodes.html',1,'Nodal']]],
