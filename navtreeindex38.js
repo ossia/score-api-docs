@@ -1,5 +1,7 @@
 var NAVTREEINDEX38 =
 {
+"struct_curve_1_1_style.html":[11,0,1,49],
+"struct_curve_1_1_style_interface.html":[12,0,11,52],
 "struct_curve_1_1_style_interface.html":[11,0,1,50],
 "struct_curve_1_1_tool_palette___t.html":[12,0,11,54],
 "struct_curve_1_1_tool_palette___t.html":[11,0,1,52],
@@ -247,7 +249,5 @@ var NAVTREEINDEX38 =
 "struct_gfx_1_1_geometry_viewer_1_1_scene_monitor_1_1_view.html#a43aa5f23f2da8ad0fcc3e216cfc46a4a":[12,0,22,4,13,0,1],
 "struct_gfx_1_1_geometry_viewer_1_1_scene_monitor_1_1_view.html#aa0ff8a756329f4c483fb8f55989dd608":[12,0,22,4,13,0,0],
 "struct_gfx_1_1_geometry_viewer_1_1_scene_row.html":[12,0,22,4,14],
-"struct_gfx_1_1_geometry_viewer_1_1_scene_row.html#a3646af13beb7d70b66ab45229ba818b9":[12,0,22,4,14,1],
-"struct_gfx_1_1_geometry_viewer_1_1_scene_row.html#a94bcd8561ec2403428ad16d6ccf219e8":[12,0,22,4,14,0],
-"struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html":[12,0,22,4,15]
+"struct_gfx_1_1_geometry_viewer_1_1_scene_row.html#a3646af13beb7d70b66ab45229ba818b9":[12,0,22,4,14,1]
 };

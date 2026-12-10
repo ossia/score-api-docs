@@ -1,5 +1,7 @@
 var NAVTREEINDEX48 =
 {
+"struct_ui_1_1_audio_scope_1_1_scope_monitor.html":[12,0,64,0,2],
+"struct_ui_1_1_buffer_view_1_1_buffer_monitor.html":[12,0,64,1,0],
 "struct_ui_1_1_buffer_view_1_1_buffer_monitor.html#a47e9f056047254b63a01c0532ebb8e91":[12,0,64,1,0,0],
 "struct_ui_1_1_buffer_view_1_1_frame.html":[12,0,64,1,1],
 "struct_ui_1_1_buffer_view_1_1_frame.html#a1c639fd85e2464b960ce923fe3421f05":[12,0,64,1,1,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX48 =
 "struct_widget_factory_1_1_combo_box.html":[12,0,68,2],
 "struct_widget_factory_1_1_enum.html":[12,0,68,3],
 "struct_widget_factory_1_1_file_chooser.html":[12,0,68,4],
-"struct_widget_factory_1_1_fixed_normalizer.html":[12,0,68,5],
-"struct_widget_factory_1_1_float_control.html":[12,0,68,6],
-"struct_widget_factory_1_1_float_range_slider.html":[12,0,68,7]
+"struct_widget_factory_1_1_fixed_normalizer.html":[12,0,68,5]
 };

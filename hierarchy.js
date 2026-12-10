@@ -4416,6 +4416,7 @@ var hierarchy =
       [ "Recording::RecordSession", "class_recording_1_1_record_session.html", null ],
       [ "Recording::TextureRecorder", "class_recording_1_1_texture_recorder.html", null ],
       [ "RemoteApplication", "class_remote_application.html", null ],
+      [ "RemoteControl::ApplicationPlugin", "class_remote_control_1_1_application_plugin.html", null ],
       [ "RemoteControl::WS::Receiver", "struct_remote_control_1_1_w_s_1_1_receiver.html", null ],
       [ "RemoveEventTest", "class_remove_event_test.html", null ],
       [ "RemoveIntervalTest", "class_remove_interval_test.html", null ],

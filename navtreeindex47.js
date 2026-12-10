@@ -1,5 +1,7 @@
 var NAVTREEINDEX47 =
 {
+"struct_t_serializer_3_01_data_stream_00_01std_1_1pair_3_01_t_00_01_u_01_4_01_4.html":[12,0,352],
+"struct_t_serializer_3_01_data_stream_00_01std_1_1shared__ptr_3_01_t_01_4_01_4.html":[12,0,353],
 "struct_t_serializer_3_01_data_stream_00_01std_1_1unordered__map_3_01_t_00_01_u_00_01_h_00_01_e_00_01_a_01_4_01_4.html":[12,0,354],
 "struct_t_serializer_3_01_data_stream_00_01std_1_1vector_3_01_t_00_01_alloc_01_4_01_4.html":[12,0,357],
 "struct_t_serializer_3_01_data_stream_00_01std_1_1vector_3_01_t_01_5_00_01_alloc_01_4_01_4.html":[12,0,356],
@@ -247,7 +249,5 @@ var NAVTREEINDEX47 =
 "struct_ui_1_1_audio_scope_1_1_layer.html":[12,0,64,0,0],
 "struct_ui_1_1_audio_scope_1_1_layer.html#abebc3a7ce657640892d223fe18afb5cb":[12,0,64,0,0,0],
 "struct_ui_1_1_audio_scope_1_1_node.html":[12,0,64,0,1],
-"struct_ui_1_1_audio_scope_1_1_node.html#aad40f56e350d5f737723546d6ac324c1":[12,0,64,0,1,0],
-"struct_ui_1_1_audio_scope_1_1_scope_monitor.html":[12,0,64,0,2],
-"struct_ui_1_1_buffer_view_1_1_buffer_monitor.html":[12,0,64,1,0]
+"struct_ui_1_1_audio_scope_1_1_node.html#aad40f56e350d5f737723546d6ac324c1":[12,0,64,0,1,0]
 };

@@ -149,8 +149,11 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>runStartScripts</b> (
 <tr class="memitem:ad8b1b6f83368eaee9798081aa80a7c5a" id="r_ad8b1b6f83368eaee9798081aa80a7c5a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_application_plugin.html#ad8b1b6f83368eaee9798081aa80a7c5a">on_newDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;doc) override</td></tr>
 <tr class="memdesc:ad8b1b6f83368eaee9798081aa80a7c5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">on_newDocument Will be called only when a new, empty document is created; classes inheriting from SerializableDocumentPlugin should be instantiated and added to the document at this point.  <br /></td></tr>
 <tr class="separator:ad8b1b6f83368eaee9798081aa80a7c5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa6a9534edf625c47ce4c3b786b42eb70" id="r_aa6a9534edf625c47ce4c3b786b42eb70"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_application_plugin.html#aa6a9534edf625c47ce4c3b786b42eb70">registerCommandHandler</a> (const QString &amp;name, const QJSValue &amp;fn, QJSEngine *engine)</td></tr>
-<tr class="memdesc:aa6a9534edf625c47ce4c3b786b42eb70"><td class="mdescLeft">&#160;</td><td class="mdescRight"><code>engine</code> is the one <code>fn</code> belongs to; the payload is built there.  <br /></td></tr>
+<tr class="memitem:a56635aa82d3048242f63630d3ee1e382" id="r_a56635aa82d3048242f63630d3ee1e382"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_application_plugin.html#a56635aa82d3048242f63630d3ee1e382">evaluateFromNetwork</a> (const QString &amp;code)</td></tr>
+<tr class="memdesc:a56635aa82d3048242f63630d3ee1e382"><td class="mdescLeft">&#160;</td><td class="mdescRight"><code>engine</code> is the one <code>fn</code> belongs to; the payload is built there.  <br /></td></tr>
+<tr class="separator:a56635aa82d3048242f63630d3ee1e382"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6a9534edf625c47ce4c3b786b42eb70" id="r_aa6a9534edf625c47ce4c3b786b42eb70"><td class="memItemLeft" align="right" valign="top"><a id="aa6a9534edf625c47ce4c3b786b42eb70" name="aa6a9534edf625c47ce4c3b786b42eb70"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>registerCommandHandler</b> (const QString &amp;name, const QJSValue &amp;fn, QJSEngine *engine)</td></tr>
 <tr class="separator:aa6a9534edf625c47ce4c3b786b42eb70"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afcfb54a3964b38cf7d6aff089d82a039" id="r_afcfb54a3964b38cf7d6aff089d82a039"><td class="memItemLeft" align="right" valign="top"><a id="afcfb54a3964b38cf7d6aff089d82a039" name="afcfb54a3964b38cf7d6aff089d82a039"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>callCommandHandler</b> (const QString &amp;name, const QByteArray &amp;payload)</td></tr>
@@ -282,6 +285,29 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>GUIElements</b> = <a
 
 </div>
 </div>
+<a id="a56635aa82d3048242f63630d3ee1e382" name="a56635aa82d3048242f63630d3ee1e382"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56635aa82d3048242f63630d3ee1e382">&#9670;&#160;</a></span>evaluateFromNetwork()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void JS::ApplicationPlugin::evaluateFromNetwork </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>code</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>engine</code> is the one <code>fn</code> belongs to; the payload is built there. </p>
+<p>Handlers for <a class="el" href="class_j_s_1_1_script_command.html" title="An undoable edit performed by a script.">JS::ScriptCommand</a>, by name.</p>
+<p>A script registers one with Score.registerCommandHandler() and then pushes edits against it with Score.pushCommand(); the command stores only the name and the payloads, so it stays serializable. Registering a name twice replaces the handler - reloading a script must not leave the old one behind. Runs <code>code</code> in the console engine, from any thread.</p>
+<p>Only the "/script" node of the local device calls this, and only when the remote control settings allow it: whoever can reach the local OSC port can run anything score can. </p>
+
+</div>
+</div>
 <a id="ab8626a7da8866e1d24153c6afd878963" name="ab8626a7da8866e1d24153c6afd878963"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab8626a7da8866e1d24153c6afd878963">&#9670;&#160;</a></span>importModule()</h2>
 
@@ -409,44 +435,6 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>GUIElements</b> = <a
 <p>on_newDocument Will be called only when a new, empty document is created; classes inheriting from SerializableDocumentPlugin should be instantiated and added to the document at this point. </p>
 
 <p>Reimplemented from <a class="el" href="classscore_1_1_g_u_i_application_plugin.html#a6eb40d143abe1b1232d9ba277cdbae26">score::GUIApplicationPlugin</a>.</p>
-
-</div>
-</div>
-<a id="aa6a9534edf625c47ce4c3b786b42eb70" name="aa6a9534edf625c47ce4c3b786b42eb70"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa6a9534edf625c47ce4c3b786b42eb70">&#9670;&#160;</a></span>registerCommandHandler()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void JS::ApplicationPlugin::registerCommandHandler </td>
-          <td>(</td>
-          <td class="paramtype">const QString &amp;&#160;</td>
-          <td class="paramname"><em>name</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const QJSValue &amp;&#160;</td>
-          <td class="paramname"><em>fn</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">QJSEngine *&#160;</td>
-          <td class="paramname"><em>engine</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>engine</code> is the one <code>fn</code> belongs to; the payload is built there. </p>
-<p>Handlers for <a class="el" href="class_j_s_1_1_script_command.html" title="An undoable edit performed by a script.">JS::ScriptCommand</a>, by name.</p>
-<p>A script registers one with Score.registerCommandHandler() and then pushes edits against it with Score.pushCommand(); the command stores only the name and the payloads, so it stays serializable. Registering a name twice replaces the handler - reloading a script must not leave the old one behind. </p>
 
 </div>
 </div>

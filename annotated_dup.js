@@ -2140,7 +2140,7 @@ var annotated_dup =
         [ "HttpServer", "class_remote_control_1_1_http_server_1_1_http_server.html", null ]
       ] ],
       [ "Settings", null, [
-        [ "Model", "class_remote_control_1_1_settings_1_1_model.html", null ],
+        [ "Model", "class_remote_control_1_1_settings_1_1_model.html", "class_remote_control_1_1_settings_1_1_model" ],
         [ "Presenter", "class_remote_control_1_1_settings_1_1_presenter.html", null ],
         [ "View", "class_remote_control_1_1_settings_1_1_view.html", null ]
       ] ],

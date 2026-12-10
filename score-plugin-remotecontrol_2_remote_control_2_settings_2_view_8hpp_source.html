@@ -138,29 +138,32 @@ $(document).ready(function(){initNavTree('score-plugin-remotecontrol_2_remote_co
 <div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  <span class="keywordtype">void</span> setServerAddress(<span class="keyword">const</span> QString&amp;);</div>
 <div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordtype">void</span> setServerPort(<span class="keywordtype">unsigned</span> <span class="keywordtype">short</span>);</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keywordtype">void</span> setServerEnabled(<span class="keywordtype">bool</span>);</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="keywordtype">void</span> enabledChanged(<span class="keywordtype">bool</span> b) W_SIGNAL(enabledChanged, b);</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  <span class="keywordtype">void</span> webUiPathChanged(QString s) W_SIGNAL(webUiPathChanged, s);</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keywordtype">void</span> serverAddressChanged(QString s) W_SIGNAL(serverAddressChanged, s);</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keywordtype">void</span> serverPortChanged(<span class="keywordtype">unsigned</span> <span class="keywordtype">short</span> s) W_SIGNAL(serverPortChanged, s);</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keywordtype">void</span> serverEnabledChanged(<span class="keywordtype">bool</span> b) W_SIGNAL(serverEnabledChanged, b);</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  QWidget* getWidget() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <a class="code hl_class" href="classscore_1_1_form_widget.html">score::FormWidget</a>* m_widg{};</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  QCheckBox* m_enabled{};</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="keywordtype">void</span> setScriptNode(<span class="keywordtype">bool</span>);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  <span class="keywordtype">void</span> enabledChanged(<span class="keywordtype">bool</span> b) W_SIGNAL(enabledChanged, b);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keywordtype">void</span> webUiPathChanged(QString s) W_SIGNAL(webUiPathChanged, s);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keywordtype">void</span> serverAddressChanged(QString s) W_SIGNAL(serverAddressChanged, s);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keywordtype">void</span> serverPortChanged(<span class="keywordtype">unsigned</span> <span class="keywordtype">short</span> s) W_SIGNAL(serverPortChanged, s);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keywordtype">void</span> serverEnabledChanged(<span class="keywordtype">bool</span> b) W_SIGNAL(serverEnabledChanged, b);</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <span class="keywordtype">void</span> scriptNodeChanged(<span class="keywordtype">bool</span> b) W_SIGNAL(scriptNodeChanged, b);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  QWidget* getWidget() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <a class="code hl_class" href="classscore_1_1_form_widget.html">score::FormWidget</a>* m_widg{};</div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <a class="code hl_class" href="classscore_1_1_form_widget.html">score::FormWidget</a>* m_web_ui{};</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  QLineEdit* m_web_ui_path{};</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  QLineEdit* m_server_address{};</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  QSpinBox* m_server_port{};</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  QCheckBox* m_server_enabled{};</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>};</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  QCheckBox* m_enabled{};</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  <a class="code hl_class" href="classscore_1_1_form_widget.html">score::FormWidget</a>* m_web_ui{};</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  QLineEdit* m_web_ui_path{};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  QLineEdit* m_server_address{};</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  QSpinBox* m_server_port{};</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  QCheckBox* m_server_enabled{};</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  QCheckBox* m_script_node{};</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>};</div>
 </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>}</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
 <div class="ttc" id="aclass_remote_control_1_1_settings_1_1_view_html"><div class="ttname"><a href="class_remote_control_1_1_settings_1_1_view.html">RemoteControl::Settings::View</a></div><div class="ttdef"><b>Definition</b> score-plugin-remotecontrol/RemoteControl/Settings/View.hpp:19</div></div>
 <div class="ttc" id="aclassscore_1_1_form_widget_html"><div class="ttname"><a href="classscore_1_1_form_widget.html">score::FormWidget</a></div><div class="ttdef"><b>Definition</b> FormWidget.hpp:11</div></div>
 <div class="ttc" id="aclassscore_1_1_settings_delegate_view_html"><div class="ttname"><a href="classscore_1_1_settings_delegate_view.html">score::SettingsDelegateView</a></div><div class="ttdef"><b>Definition</b> SettingsDelegateView.hpp:18</div></div>

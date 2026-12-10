@@ -157,58 +157,61 @@ $(document).ready(function(){initNavTree('score-plugin-js_2_j_s_2_application_pl
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
 <div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  <span class="keyword">static</span> QJSValue importModule(QQmlEngine&amp; engine, <span class="keyword">const</span> QString&amp; path);</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  <span class="keywordtype">void</span> registerCommandHandler(<span class="keyword">const</span> QString&amp; name, <span class="keyword">const</span> QJSValue&amp; fn, QJSEngine* engine);</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  <span class="keywordtype">void</span> callCommandHandler(<span class="keyword">const</span> QString&amp; name, <span class="keyword">const</span> QByteArray&amp; payload);</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <span class="comment">// Used for processing whatever comes from the console</span></div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  QQmlEngine m_consoleEngine;</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="comment">// Used for instantiating JS::Script* to verify that the script is valid</span></div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  <span class="comment">// before updating, as well as for running JS UI scripts.</span></div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  QQmlEngine m_scriptProcessUIEngine;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  QQmlComponent* m_comp{};</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  QQuickWindow* m_window{};</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  std::atomic_bool m_processMessages{};</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  std::thread m_asioThread;</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  ossia::net::network_context_ptr m_asioContext;</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
-<div class="foldopen" id="foldopen00086" data-start="{" data-end="};">
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html">   86</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_j_s_1_1_application_plugin_1_1_start_script.html">StartScript</a></div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  {</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a188b2ca28f6db42702efb9dd94f34267">   88</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a188b2ca28f6db42702efb9dd94f34267">source</a>; </div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a301f099a4e482baf9e430b05ba5ba2f1">   89</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a301f099a4e482baf9e430b05ba5ba2f1">name</a>;   </div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#abf267b8a91c739e4e9a80eca890b827e">   90</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#abf267b8a91c739e4e9a80eca890b827e">file</a>;   </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd">   91</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd">dir</a>;    </div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a5f5549b0aa3c5298fb26bf9c6e8e32b8">   92</a></span>    <span class="keywordtype">bool</span> <span class="keyword">module</span>{};  </div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  };</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keywordtype">void</span> evaluateFromNetwork(<span class="keyword">const</span> QString&amp; code);</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  <span class="keywordtype">void</span> registerCommandHandler(<span class="keyword">const</span> QString&amp; name, <span class="keyword">const</span> QJSValue&amp; fn, QJSEngine* engine);</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  <span class="keywordtype">void</span> callCommandHandler(<span class="keyword">const</span> QString&amp; name, <span class="keyword">const</span> QByteArray&amp; payload);</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="comment">// Used for processing whatever comes from the console</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  QQmlEngine m_consoleEngine;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="comment">// Used for instantiating JS::Script* to verify that the script is valid</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="comment">// before updating, as well as for running JS UI scripts.</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  QQmlEngine m_scriptProcessUIEngine;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  QQmlComponent* m_comp{};</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  QQuickWindow* m_window{};</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  std::atomic_bool m_processMessages{};</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  std::thread m_asioThread;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>  ossia::net::network_context_ptr m_asioContext;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="foldopen" id="foldopen00094" data-start="{" data-end="};">
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html">   94</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_j_s_1_1_application_plugin_1_1_start_script.html">StartScript</a></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  {</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a188b2ca28f6db42702efb9dd94f34267">   96</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a188b2ca28f6db42702efb9dd94f34267">source</a>; </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a301f099a4e482baf9e430b05ba5ba2f1">   97</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a301f099a4e482baf9e430b05ba5ba2f1">name</a>;   </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#abf267b8a91c739e4e9a80eca890b827e">   98</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#abf267b8a91c739e4e9a80eca890b827e">file</a>;   </div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd">   99</a></span>    QString <a class="code hl_variable" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd">dir</a>;    </div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a5f5549b0aa3c5298fb26bf9c6e8e32b8">  100</a></span>    <span class="keywordtype">bool</span> <span class="keyword">module</span>{};  </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  };</div>
 </div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">   97</a></span>  std::vector&lt;StartScript&gt; <a class="code hl_variable" href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">m_start_scripts</a>;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  <span class="keywordtype">bool</span> m_start_script_failed{};</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
-<div class="foldopen" id="foldopen00100" data-start="{" data-end="};">
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_command_handler.html">  100</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_j_s_1_1_application_plugin_1_1_command_handler.html">CommandHandler</a></div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  {</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    QJSValue fn;</div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>    QPointer&lt;QJSEngine&gt; engine;</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  };</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno"><a class="line" href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">  105</a></span>  std::vector&lt;StartScript&gt; <a class="code hl_variable" href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">m_start_scripts</a>;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  <span class="keywordtype">bool</span> m_start_script_failed{};</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="foldopen" id="foldopen00108" data-start="{" data-end="};">
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="struct_j_s_1_1_application_plugin_1_1_command_handler.html">  108</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_j_s_1_1_application_plugin_1_1_command_handler.html">CommandHandler</a></div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  {</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    QJSValue fn;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>    QPointer&lt;QJSEngine&gt; engine;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>  };</div>
 </div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  QHash&lt;QString, CommandHandler&gt; m_commandHandlers;</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  QSet&lt;QString&gt; m_reportedMissingHandlers;</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>};</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  QHash&lt;QString, CommandHandler&gt; m_commandHandlers;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  QSet&lt;QString&gt; m_reportedMissingHandlers;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>};</div>
 </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>}</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>}</div>
 <div class="ttc" id="aclass_j_s_1_1_application_plugin_html"><div class="ttname"><a href="class_j_s_1_1_application_plugin.html">JS::ApplicationPlugin</a></div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:33</div></div>
-<div class="ttc" id="aclass_j_s_1_1_application_plugin_html_a7ba85de850800a38059fea53dbba4c60"><div class="ttname"><a href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">JS::ApplicationPlugin::m_start_scripts</a></div><div class="ttdeci">std::vector&lt; StartScript &gt; m_start_scripts</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:97</div></div>
+<div class="ttc" id="aclass_j_s_1_1_application_plugin_html_a7ba85de850800a38059fea53dbba4c60"><div class="ttname"><a href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">JS::ApplicationPlugin::m_start_scripts</a></div><div class="ttdeci">std::vector&lt; StartScript &gt; m_start_scripts</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:105</div></div>
 <div class="ttc" id="aclassscore_1_1_document_html"><div class="ttname"><a href="classscore_1_1_document.html">score::Document</a></div><div class="ttdoc">The Document class is the central part of the software.</div><div class="ttdef"><b>Definition</b> Document.hpp:51</div></div>
 <div class="ttc" id="aclassscore_1_1_g_u_i_application_plugin_html"><div class="ttname"><a href="classscore_1_1_g_u_i_application_plugin.html">score::GUIApplicationPlugin</a></div><div class="ttdoc">Used to extend the software with application-wide data.</div><div class="ttdef"><b>Definition</b> GUIApplicationPlugin.hpp:97</div></div>
-<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_command_handler_html"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_command_handler.html">JS::ApplicationPlugin::CommandHandler</a></div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:101</div></div>
-<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html">JS::ApplicationPlugin::StartScript</a></div><div class="ttdoc">One –script argument.</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:87</div></div>
-<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_a188b2ca28f6db42702efb9dd94f34267"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a188b2ca28f6db42702efb9dd94f34267">JS::ApplicationPlugin::StartScript::source</a></div><div class="ttdeci">QString source</div><div class="ttdoc">inline source or file contents; empty for a module</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:88</div></div>
-<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_a301f099a4e482baf9e430b05ba5ba2f1"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a301f099a4e482baf9e430b05ba5ba2f1">JS::ApplicationPlugin::StartScript::name</a></div><div class="ttdeci">QString name</div><div class="ttdoc">path as given, for diagnostics; empty when inline</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:89</div></div>
-<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_ab36dcfa3e5f5dc7e79fb5bdff695dfdd"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd">JS::ApplicationPlugin::StartScript::dir</a></div><div class="ttdeci">QString dir</div><div class="ttdoc">the script's folder, added as a QML import path</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:91</div></div>
-<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_abf267b8a91c739e4e9a80eca890b827e"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#abf267b8a91c739e4e9a80eca890b827e">JS::ApplicationPlugin::StartScript::file</a></div><div class="ttdeci">QString file</div><div class="ttdoc">canonical path, what importModule() is given</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:90</div></div>
+<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_command_handler_html"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_command_handler.html">JS::ApplicationPlugin::CommandHandler</a></div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:109</div></div>
+<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html">JS::ApplicationPlugin::StartScript</a></div><div class="ttdoc">One –script argument.</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:95</div></div>
+<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_a188b2ca28f6db42702efb9dd94f34267"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a188b2ca28f6db42702efb9dd94f34267">JS::ApplicationPlugin::StartScript::source</a></div><div class="ttdeci">QString source</div><div class="ttdoc">inline source or file contents; empty for a module</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:96</div></div>
+<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_a301f099a4e482baf9e430b05ba5ba2f1"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#a301f099a4e482baf9e430b05ba5ba2f1">JS::ApplicationPlugin::StartScript::name</a></div><div class="ttdeci">QString name</div><div class="ttdoc">path as given, for diagnostics; empty when inline</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:97</div></div>
+<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_ab36dcfa3e5f5dc7e79fb5bdff695dfdd"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#ab36dcfa3e5f5dc7e79fb5bdff695dfdd">JS::ApplicationPlugin::StartScript::dir</a></div><div class="ttdeci">QString dir</div><div class="ttdoc">the script's folder, added as a QML import path</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:99</div></div>
+<div class="ttc" id="astruct_j_s_1_1_application_plugin_1_1_start_script_html_abf267b8a91c739e4e9a80eca890b827e"><div class="ttname"><a href="struct_j_s_1_1_application_plugin_1_1_start_script.html#abf267b8a91c739e4e9a80eca890b827e">JS::ApplicationPlugin::StartScript::file</a></div><div class="ttdeci">QString file</div><div class="ttdoc">canonical path, what importModule() is given</div><div class="ttdef"><b>Definition</b> score-plugin-js/JS/ApplicationPlugin.hpp:98</div></div>
 <div class="ttc" id="astructscore_1_1_g_u_i_application_context_html"><div class="ttname"><a href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a></div><div class="ttdoc">Specializes ApplicationContext with the QMainWindow.</div><div class="ttdef"><b>Definition</b> GUIApplicationContext.hpp:15</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

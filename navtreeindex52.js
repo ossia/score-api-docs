@@ -1,5 +1,7 @@
 var NAVTREEINDEX52 =
 {
+"structscore_1_1_focus_facade.html":[12,0,55,134],
+"structscore_1_1_focus_manager.html":[11,0,12,130],
 "structscore_1_1_focus_manager.html":[12,0,55,135],
 "structscore_1_1_g_l_capabilities.html":[12,0,55,142],
 "structscore_1_1_g_l_capabilities.html":[11,0,12,137],
@@ -247,7 +249,5 @@ var NAVTREEINDEX52 =
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#aaea24859dc9b830b7b6f09321cb72c8f":[11,0,12,0,9,2],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ad5a2b043fdb73af6e5109eedf1f51c0a":[12,0,55,2,12,1],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ad5a2b043fdb73af6e5109eedf1f51c0a":[11,0,12,0,9,1],
-"structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ae6be4a81802de802bc078bb393876a83":[11,0,12,0,9,6],
-"structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ae6be4a81802de802bc078bb393876a83":[12,0,55,2,12,6],
-"structscore_1_1gfx_1_1_background_node.html":[12,0,55,2,7]
+"structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ae6be4a81802de802bc078bb393876a83":[11,0,12,0,9,6]
 };

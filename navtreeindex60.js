@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"structstd_1_1hash_3_01score_1_1uuid__t_01_4.html":[12,0,61,5],
+"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[11,0,14,10],
 "structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[12,0,61,10],
 "structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[11,0,14,9],
 "structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[12,0,61,9],
