@@ -1,5 +1,8 @@
 var NAVTREEINDEX47 =
 {
+"struct_t_serializer_3_01_data_stream_00_01score_1_1uuid__t_01_4.html":[12,0,348],
+"struct_t_serializer_3_01_data_stream_00_01std_1_1array_3_01_t_00_01_n_01_4_01_4.html":[12,0,350],
+"struct_t_serializer_3_01_data_stream_00_01std_1_1optional_3_01_t_01_4_01_4.html":[12,0,351],
 "struct_t_serializer_3_01_data_stream_00_01std_1_1pair_3_01_t_00_01_u_01_4_01_4.html":[12,0,352],
 "struct_t_serializer_3_01_data_stream_00_01std_1_1shared__ptr_3_01_t_01_4_01_4.html":[12,0,353],
 "struct_t_serializer_3_01_data_stream_00_01std_1_1unordered__map_3_01_t_00_01_u_00_01_h_00_01_e_00_01_a_01_4_01_4.html":[12,0,354],
@@ -246,8 +249,5 @@ var NAVTREEINDEX47 =
 "struct_threedim_1_1tracker__bundle__6.html":[12,0,62,94],
 "struct_threedim_1_1tracker__pose.html":[12,0,62,95],
 "struct_time_val.html":[12,0,301],
-"struct_ui_1_1_audio_scope_1_1_layer.html":[12,0,64,0,0],
-"struct_ui_1_1_audio_scope_1_1_layer.html#abebc3a7ce657640892d223fe18afb5cb":[12,0,64,0,0,0],
-"struct_ui_1_1_audio_scope_1_1_node.html":[12,0,64,0,1],
-"struct_ui_1_1_audio_scope_1_1_node.html#aad40f56e350d5f737723546d6ac324c1":[12,0,64,0,1,0]
+"struct_ui_1_1_audio_scope_1_1_layer.html":[12,0,64,0,0]
 };

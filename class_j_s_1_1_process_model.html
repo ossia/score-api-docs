@@ -210,6 +210,10 @@ const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>rootFi
 <tr class="separator:af56d5bc91f4ceb52b0cacfa4b041aeb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa23e4e5fc9a19262aaee168ab98e9dbe" id="r_aa23e4e5fc9a19262aaee168ab98e9dbe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classscore_1_1_command.html">score::Command</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_process_model.html#aa23e4e5fc9a19262aaee168ab98e9dbe">refreshFromExternalSource</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const override</td></tr>
 <tr class="separator:aa23e4e5fc9a19262aaee168ab98e9dbe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15174abd307f92fb63e62a551a7c94d3" id="r_a15174abd307f92fb63e62a551a7c94d3"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_process_model.html#a15174abd307f92fb63e62a551a7c94d3">rootHash</a> () const noexcept</td></tr>
+<tr class="separator:a15174abd307f92fb63e62a551a7c94d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36b2571e6bd442acacf952f4764f8767" id="r_a36b2571e6bd442acacf952f4764f8767"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_process_model.html#a36b2571e6bd442acacf952f4764f8767">setRootHash</a> (uint64_t h) noexcept</td></tr>
+<tr class="separator:a36b2571e6bd442acacf952f4764f8767"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac22d422f6ff2c6e8cdce7dc61ed16e9a" id="r_ac22d422f6ff2c6e8cdce7dc61ed16e9a"><td class="memItemLeft" align="right" valign="top"><a id="ac22d422f6ff2c6e8cdce7dc61ed16e9a" name="ac22d422f6ff2c6e8cdce7dc61ed16e9a"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>validate</b> (const std::vector&lt; QString &gt; &amp;str) const noexcept</td></tr>
 <tr class="separator:ac22d422f6ff2c6e8cdce7dc61ed16e9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -553,6 +557,8 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>serialize_imp
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a1f9fb73951b0fc2b85592737850f998e" id="r_a1f9fb73951b0fc2b85592737850f998e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_j_s_1_1_qml_source.html">QmlSource</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_process_model.html#a1f9fb73951b0fc2b85592737850f998e">readProgramFromFile</a> (const QString &amp;qmlPath) noexcept</td></tr>
 <tr class="separator:a1f9fb73951b0fc2b85592737850f998e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a686a0a852b58a5fc7f81e594abc19ba3" id="r_a686a0a852b58a5fc7f81e594abc19ba3"><td class="memItemLeft" align="right" valign="top">static uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_process_model.html#a686a0a852b58a5fc7f81e594abc19ba3">sourceHash</a> (const <a class="el" href="struct_j_s_1_1_qml_source.html">QmlSource</a> &amp;source) noexcept</td></tr>
+<tr class="separator:a686a0a852b58a5fc7f81e594abc19ba3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4e893c90dd0c45c7c86c597e1165b18a" id="r_a4e893c90dd0c45c7c86c597e1165b18a"><td class="memItemLeft" align="right" valign="top"><a id="a4e893c90dd0c45c7c86c597e1165b18a" name="a4e893c90dd0c45c7c86c597e1165b18a"></a>
 static QString&#160;</td><td class="memItemRight" valign="bottom"><b>uiPathFor</b> (const QString &amp;qmlPath) noexcept</td></tr>
 <tr class="memdesc:a4e893c90dd0c45c7c86c597e1165b18a"><td class="mdescLeft">&#160;</td><td class="mdescRight">"foo.qml" -&gt; "foo.ui.qml". Empty if the name is not a .qml at all. <br /></td></tr>
@@ -676,7 +682,7 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setDurationAn
   </tr>
 </table>
 </div><div class="memdoc">
-<p>For a process carrying the ExternalSourceRefreshable flag: whether the source it was copied from holds something else than what the document does. The answer must be cheap &ndash; callers may ask on every repaint &ndash; so implementations cache it rather than looking at the disk each time. </p>
+<p>True once the file holds something else than the version the program was taken from. Editing the program does not make it so, however different the edit: only a new version of the file does. </p>
 
 <p>Reimplemented from <a class="el" href="class_process_1_1_process_model.html#aade83e078da656d15ced5f20d0fd981e">Process::ProcessModel</a>.</p>
 
@@ -818,6 +824,86 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setDurationAn
 <p>The command bringing the document's copy back in line with that source. Null when there is nothing to update to. </p>
 
 <p>Reimplemented from <a class="el" href="class_process_1_1_process_model.html#a5fc601322e437e1f337678fa8a5bfb2a">Process::ProcessModel</a>.</p>
+
+</div>
+</div>
+<a id="a15174abd307f92fb63e62a551a7c94d3" name="a15174abd307f92fb63e62a551a7c94d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15174abd307f92fb63e62a551a7c94d3">&#9670;&#160;</a></span>rootHash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t JS::ProcessModel::rootHash </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The version of the root file the program was taken from, as <a class="el" href="class_j_s_1_1_process_model.html#a686a0a852b58a5fc7f81e594abc19ba3">sourceHash()</a> gives it. Follows the file while the program is still that file's. </p>
+
+</div>
+</div>
+<a id="a36b2571e6bd442acacf952f4764f8767" name="a36b2571e6bd442acacf952f4764f8767"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36b2571e6bd442acacf952f4764f8767">&#9670;&#160;</a></span>setRootHash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void JS::ProcessModel::setRootHash </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>h</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Takes effect with the next program change, which recomputes <a class="el" href="class_j_s_1_1_process_model.html#af56d5bc91f4ceb52b0cacfa4b041aeb6">externalSourceOutOfDate()</a>. </p>
+
+</div>
+</div>
+<a id="a686a0a852b58a5fc7f81e594abc19ba3" name="a686a0a852b58a5fc7f81e594abc19ba3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a686a0a852b58a5fc7f81e594abc19ba3">&#9670;&#160;</a></span>sourceHash()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t JS::ProcessModel::sourceHash </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_j_s_1_1_qml_source.html">QmlSource</a> &amp;&#160;</td>
+          <td class="paramname"><em>source</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Identifies a version of a program: what <a class="el" href="class_j_s_1_1_process_model.html#a15174abd307f92fb63e62a551a7c94d3">rootHash()</a> holds. Stable across runs and machines, since documents and presets store it. </p>
 
 </div>
 </div>

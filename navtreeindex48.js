@@ -1,5 +1,8 @@
 var NAVTREEINDEX48 =
 {
+"struct_ui_1_1_audio_scope_1_1_layer.html#abebc3a7ce657640892d223fe18afb5cb":[12,0,64,0,0,0],
+"struct_ui_1_1_audio_scope_1_1_node.html":[12,0,64,0,1],
+"struct_ui_1_1_audio_scope_1_1_node.html#aad40f56e350d5f737723546d6ac324c1":[12,0,64,0,1,0],
 "struct_ui_1_1_audio_scope_1_1_scope_monitor.html":[12,0,64,0,2],
 "struct_ui_1_1_buffer_view_1_1_buffer_monitor.html":[12,0,64,1,0],
 "struct_ui_1_1_buffer_view_1_1_buffer_monitor.html#a47e9f056047254b63a01c0532ebb8e91":[12,0,64,1,0,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX48 =
 "struct_web_socket_handler.html":[12,0,437],
 "struct_widget_factory_1_1_button.html":[12,0,68,0],
 "struct_widget_factory_1_1_chooser_toggle.html":[12,0,68,1],
-"struct_widget_factory_1_1_combo_box.html":[12,0,68,2],
-"struct_widget_factory_1_1_enum.html":[12,0,68,3],
-"struct_widget_factory_1_1_file_chooser.html":[12,0,68,4],
-"struct_widget_factory_1_1_fixed_normalizer.html":[12,0,68,5]
+"struct_widget_factory_1_1_combo_box.html":[12,0,68,2]
 };

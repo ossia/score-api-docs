@@ -8,7 +8,7 @@
         <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
         <meta name="generator" content="Doxygen 1.9.8"/>
         <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-        <title>score: score::StaticPropertyCommand&lt; JS::ProcessModel::p_program &gt; Struct Reference</title>
+        <title>score: JS::UpdateScriptFromFile Class Reference</title>
         <!--<link href="tabs.css" rel="stylesheet" type="text/css"/>-->
         <script type="text/javascript" src="dynsections.js"></script>
         <link href="navtree.css" rel="stylesheet" type="text/css"/>
@@ -76,7 +76,7 @@ $(function() {
 </div>
 <script type="text/javascript">
 /* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('structscore_1_1_static_property_command_3_01_j_s_1_1_process_model_1_1p__program_01_4.html',''); initResizable(); });
+$(document).ready(function(){initNavTree('class_j_s_1_1_update_script_from_file.html',''); initResizable(); });
 /* @license-end */
 </script>
 <div id="doc-content">
@@ -103,28 +103,29 @@ $(document).ready(function(){initNavTree('structscore_1_1_static_property_comman
 
 <div class="header">
   <div class="summary">
-<a href="structscore_1_1_static_property_command_3_01_j_s_1_1_process_model_1_1p__program_01_4-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">score::StaticPropertyCommand&lt; JS::ProcessModel::p_program &gt; Struct Reference</div></div>
+<a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="class_j_s_1_1_update_script_from_file-members.html">List of all members</a>  </div>
+  <div class="headertitle"><div class="title">JS::UpdateScriptFromFile Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 <div class="dynheader">
-Inheritance diagram for score::StaticPropertyCommand&lt; JS::ProcessModel::p_program &gt;:</div>
+Inheritance diagram for JS::UpdateScriptFromFile:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="structscore_1_1_static_property_command_3_01_j_s_1_1_process_model_1_1p__program_01_4.png" usemap="#score::StaticPropertyCommand_3C_20JS::ProcessModel::p_5Fprogram_20_3E_map" alt=""/>
-  <map id="score::StaticPropertyCommand_3C_20JS::ProcessModel::p_5Fprogram_20_3E_map" name="score::StaticPropertyCommand_3C_20JS::ProcessModel::p_5Fprogram_20_3E_map">
-<area href="class_j_s_1_1_edit_script.html" alt="JS::EditScript" shape="rect" coords="0,112,427,136"/>
+  <img src="class_j_s_1_1_update_script_from_file.png" usemap="#JS::UpdateScriptFromFile_map" alt=""/>
+  <map id="JS::UpdateScriptFromFile_map" name="JS::UpdateScriptFromFile_map">
 <area href="class_scenario_1_1_edit_script.html" alt="Scenario::EditScript&lt; JS::ProcessModel, JS::ProcessModel::p_program &gt;" shape="rect" coords="0,56,427,80"/>
 <area href="classscore_1_1_command.html" title="The Command class." alt="score::Command" shape="rect" coords="0,0,427,24"/>
   </map>
 </div></div>
-<table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
-<tr class="inherit_header pub_types_class_scenario_1_1_edit_script"><td colspan="2" onclick="javascript:toggleInherit('pub_types_class_scenario_1_1_edit_script')"><img src="closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript&lt; JS::ProcessModel, JS::ProcessModel::p_program &gt;</a></td></tr>
-<tr class="memitem:a9542b185e2f8c71fc5420417b451e7d9 inherit pub_types_class_scenario_1_1_edit_script" id="r_a9542b185e2f8c71fc5420417b451e7d9"><td class="memItemLeft" align="right" valign="top">
-using&#160;</td><td class="memItemRight" valign="bottom"><b>param_type</b> = typename Property_T::param_type</td></tr>
-<tr class="separator:a9542b185e2f8c71fc5420417b451e7d9 inherit pub_types_class_scenario_1_1_edit_script"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Takes the current version of the file a script came from. Undoing it goes back to the version the script was taken from before, as well as to its text, so that the update is offered again. </p>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Public Member Functions</h2></td></tr>
+<tr class="memitem:aa55b5134c9cb0b2d5d48b9dea53d894a" id="r_aa55b5134c9cb0b2d5d48b9dea53d894a"><td class="memItemLeft" align="right" valign="top"><a id="aa55b5134c9cb0b2d5d48b9dea53d894a" name="aa55b5134c9cb0b2d5d48b9dea53d894a"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>UpdateScriptFromFile</b> (const <a class="el" href="class_j_s_1_1_process_model.html">JS::ProcessModel</a> &amp;model, const <a class="el" href="struct_j_s_1_1_qml_source.html">JS::QmlSource</a> &amp;fromFile, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
+<tr class="separator:aa55b5134c9cb0b2d5d48b9dea53d894a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_class_scenario_1_1_edit_script"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_class_scenario_1_1_edit_script')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript&lt; JS::ProcessModel, JS::ProcessModel::p_program &gt;</a></td></tr>
 <tr class="memitem:a4174b02e25fa234ab88da0278f521e21 inherit pub_methods_class_scenario_1_1_edit_script" id="r_a4174b02e25fa234ab88da0278f521e21"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>EditScript</b> (const <a class="el" href="class_j_s_1_1_process_model.html">JS::ProcessModel</a> &amp;model, param_type newScript, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
@@ -145,8 +146,15 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>deserialize</b> (cons
 <tr class="memitem:ab1e282d4b8859dc705d421975534baff inherit pub_methods_classscore_1_1_command" id="r_ab1e282d4b8859dc705d421975534baff"><td class="memItemLeft" align="right" valign="top">
 virtual QString&#160;</td><td class="memItemRight" valign="bottom"><b>description</b> () const =0</td></tr>
 <tr class="separator:ab1e282d4b8859dc705d421975534baff inherit pub_methods_classscore_1_1_command"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_types_class_scenario_1_1_edit_script"><td colspan="2" onclick="javascript:toggleInherit('pub_types_class_scenario_1_1_edit_script')"><img src="closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript&lt; JS::ProcessModel, JS::ProcessModel::p_program &gt;</a></td></tr>
+<tr class="memitem:a9542b185e2f8c71fc5420417b451e7d9 inherit pub_types_class_scenario_1_1_edit_script" id="r_a9542b185e2f8c71fc5420417b451e7d9"><td class="memItemLeft" align="right" valign="top">
+using&#160;</td><td class="memItemRight" valign="bottom"><b>param_type</b> = typename Property_T::param_type</td></tr>
+<tr class="separator:a9542b185e2f8c71fc5420417b451e7d9 inherit pub_types_class_scenario_1_1_edit_script"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<hr/>The documentation for this struct was generated from the following file:<ul>
+<hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="score-plugin-js_2_j_s_2_commands_2_edit_script_8hpp_source.html">score-plugin-js/JS/Commands/EditScript.hpp</a></li>
 </ul>
 </div><!-- contents -->

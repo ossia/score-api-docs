@@ -105,6 +105,7 @@ $(document).ready(function(){initNavTree('class_scenario_1_1_edit_script.html','
   <div class="summary">
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="class_scenario_1_1_edit_script-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Scenario::EditScript&lt; Process_T, Property_T &gt; Class Template Reference</div></div>
 </div><!--header-->
@@ -147,9 +148,138 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>deserialize</b> (cons
 virtual QString&#160;</td><td class="memItemRight" valign="bottom"><b>description</b> () const =0</td></tr>
 <tr class="separator:ab1e282d4b8859dc705d421975534baff inherit pub_methods_classscore_1_1_command"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
-Additional Inherited Members</h2></td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a8e91136d050d0336d35f53187daeea82" id="r_a8e91136d050d0336d35f53187daeea82"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_edit_script.html#a8e91136d050d0336d35f53187daeea82">undo</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const override</td></tr>
+<tr class="separator:a8e91136d050d0336d35f53187daeea82"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b3c8798be7adf0aa185b0b8776e020b" id="r_a1b3c8798be7adf0aa185b0b8776e020b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_edit_script.html#a1b3c8798be7adf0aa185b0b8776e020b">redo</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const override</td></tr>
+<tr class="separator:a1b3c8798be7adf0aa185b0b8776e020b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3e1a1f249669274c2376fbf15cc83d5" id="r_ad3e1a1f249669274c2376fbf15cc83d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_edit_script.html#ad3e1a1f249669274c2376fbf15cc83d5">serializeImpl</a> (<a class="el" href="struct_data_stream_input.html">DataStreamInput</a> &amp;s) const override</td></tr>
+<tr class="separator:ad3e1a1f249669274c2376fbf15cc83d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04ba8b6397dbcba8bce8e7a0933d3861" id="r_a04ba8b6397dbcba8bce8e7a0933d3861"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_edit_script.html#a04ba8b6397dbcba8bce8e7a0933d3861">deserializeImpl</a> (<a class="el" href="struct_data_stream_output.html">DataStreamOutput</a> &amp;s) override</td></tr>
+<tr class="separator:a04ba8b6397dbcba8bce8e7a0933d3861"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a04ba8b6397dbcba8bce8e7a0933d3861" name="a04ba8b6397dbcba8bce8e7a0933d3861"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a04ba8b6397dbcba8bce8e7a0933d3861">&#9670;&#160;</a></span>deserializeImpl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Process_T , typename Property_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript</a>&lt; Process_T, Property_T &gt;::deserializeImpl </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_data_stream_output.html">DataStreamOutput</a> &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classscore_1_1_command.html">score::Command</a>.</p>
+
+</div>
+</div>
+<a id="a1b3c8798be7adf0aa185b0b8776e020b" name="a1b3c8798be7adf0aa185b0b8776e020b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b3c8798be7adf0aa185b0b8776e020b">&#9670;&#160;</a></span>redo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Process_T , typename Property_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript</a>&lt; Process_T, Property_T &gt;::redo </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classscore_1_1_command.html">score::Command</a>.</p>
+
+</div>
+</div>
+<a id="ad3e1a1f249669274c2376fbf15cc83d5" name="ad3e1a1f249669274c2376fbf15cc83d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3e1a1f249669274c2376fbf15cc83d5">&#9670;&#160;</a></span>serializeImpl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Process_T , typename Property_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript</a>&lt; Process_T, Property_T &gt;::serializeImpl </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_data_stream_input.html">DataStreamInput</a> &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classscore_1_1_command.html">score::Command</a>.</p>
+
+</div>
+</div>
+<a id="a8e91136d050d0336d35f53187daeea82" name="a8e91136d050d0336d35f53187daeea82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e91136d050d0336d35f53187daeea82">&#9670;&#160;</a></span>undo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Process_T , typename Property_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_scenario_1_1_edit_script.html">Scenario::EditScript</a>&lt; Process_T, Property_T &gt;::undo </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implements <a class="el" href="classscore_1_1_command.html">score::Command</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="_script_edit_command_8hpp_source.html">ScriptEditCommand.hpp</a></li>
 </ul>

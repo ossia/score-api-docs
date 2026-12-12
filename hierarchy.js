@@ -382,9 +382,8 @@ var hierarchy =
         ] ]
       ] ],
       [ "Scenario::EditScript< JS::ProcessModel, JS::ProcessModel::p_program >", "class_scenario_1_1_edit_script.html", [
-        [ "JS::EditScript", "class_j_s_1_1_edit_script.html", [
-          [ "score::StaticPropertyCommand< JS::ProcessModel::p_program >", "structscore_1_1_static_property_command_3_01_j_s_1_1_process_model_1_1p__program_01_4.html", null ]
-        ] ]
+        [ "JS::EditScript", "class_j_s_1_1_edit_script.html", null ],
+        [ "JS::UpdateScriptFromFile", "class_j_s_1_1_update_script_from_file.html", null ]
       ] ],
       [ "Scenario::EditScript< BytebeatModel, BytebeatModel::p_script >", "class_scenario_1_1_edit_script.html", [
         [ "Jit::EditBytebeat", "class_jit_1_1_edit_bytebeat.html", [
@@ -1654,8 +1653,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Model >", "classid__base__t.html", null ],
+    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],

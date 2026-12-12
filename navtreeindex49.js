@@ -1,5 +1,8 @@
 var NAVTREEINDEX49 =
 {
+"struct_widget_factory_1_1_enum.html":[12,0,68,3],
+"struct_widget_factory_1_1_file_chooser.html":[12,0,68,4],
+"struct_widget_factory_1_1_fixed_normalizer.html":[12,0,68,5],
 "struct_widget_factory_1_1_float_control.html":[12,0,68,6],
 "struct_widget_factory_1_1_float_range_slider.html":[12,0,68,7],
 "struct_widget_factory_1_1_float_range_spin_box.html":[12,0,68,8],
@@ -246,8 +249,5 @@ var NAVTREEINDEX49 =
 "structgraphics__item__ptr.html":[12,0,143],
 "structhas__base.html":[12,0,146],
 "structhas__no__base.html":[12,0,147],
-"structhas__ui.html":[12,0,148],
-"structhas__ui_3_01_t_01_4.html":[12,0,149],
-"structin__relationship.html":[12,0,160],
-"structincrease__timer__precision.html":[12,0,161]
+"structhas__ui.html":[12,0,148]
 };
