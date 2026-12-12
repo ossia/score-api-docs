@@ -123,6 +123,11 @@ int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>samplesAt</b> (dou
 <tr class="memitem:af42f89fa12742ab5a5af18a79ab9080b" id="r_af42f89fa12742ab5a5af18a79ab9080b"><td class="memItemLeft" align="right" valign="top"><a id="af42f89fa12742ab5a5af18a79ab9080b" name="af42f89fa12742ab5a5af18a79ab9080b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>run</b> (const ossia::audio_tick_state &amp;t)</td></tr>
 <tr class="separator:af42f89fa12742ab5a5af18a79ab9080b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88b5effdfc18edbcfe5debb174584cda" id="r_a88b5effdfc18edbcfe5debb174584cda"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_execution_1_1_manual_clock_1_1_step_gate.html#a88b5effdfc18edbcfe5debb174584cda">release</a> ()</td></tr>
+<tr class="separator:a88b5effdfc18edbcfe5debb174584cda"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a716d4befc4858fcae0c8ab1e92e745bb" id="r_a716d4befc4858fcae0c8ab1e92e745bb"><td class="memItemLeft" align="right" valign="top"><a id="a716d4befc4858fcae0c8ab1e92e745bb" name="a716d4befc4858fcae0c8ab1e92e745bb"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>arm</b> ()</td></tr>
+<tr class="separator:a716d4befc4858fcae0c8ab1e92e745bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af3c0ce57a12da37778e4efdd2e4ccdc4" id="r_af3c0ce57a12da37778e4efdd2e4ccdc4"><td class="memItemLeft" align="right" valign="top"><a id="af3c0ce57a12da37778e4efdd2e4ccdc4" name="af3c0ce57a12da37778e4efdd2e4ccdc4"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>waitFor</b> (int64_t target, const ossia::audio_engine &amp;engine)</td></tr>
 <tr class="separator:af3c0ce57a12da37778e4efdd2e4ccdc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -156,7 +161,43 @@ std::atomic&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom">
 <tr class="memitem:a96da5e3d033244d2c2d7d973830679ef" id="r_a96da5e3d033244d2c2d7d973830679ef"><td class="memItemLeft" align="right" valign="top"><a id="a96da5e3d033244d2c2d7d973830679ef" name="a96da5e3d033244d2c2d7d973830679ef"></a>
 std::atomic&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>done</b> {}</td></tr>
 <tr class="separator:a96da5e3d033244d2c2d7d973830679ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a978b633c9430f989c4564351b93cee75" id="r_a978b633c9430f989c4564351b93cee75"><td class="memItemLeft" align="right" valign="top"><a id="a978b633c9430f989c4564351b93cee75" name="a978b633c9430f989c4564351b93cee75"></a>
+std::mutex&#160;</td><td class="memItemRight" valign="bottom"><b>wakeMutex</b></td></tr>
+<tr class="separator:a978b633c9430f989c4564351b93cee75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f16935de191baef7b188228434d4f46" id="r_a6f16935de191baef7b188228434d4f46"><td class="memItemLeft" align="right" valign="top"><a id="a6f16935de191baef7b188228434d4f46" name="a6f16935de191baef7b188228434d4f46"></a>
+std::condition_variable&#160;</td><td class="memItemRight" valign="bottom"><b>wake</b></td></tr>
+<tr class="separator:a6f16935de191baef7b188228434d4f46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56d08fe01cc0239c4d2d028809ccf759" id="r_a56d08fe01cc0239c4d2d028809ccf759"><td class="memItemLeft" align="right" valign="top"><a id="a56d08fe01cc0239c4d2d028809ccf759" name="a56d08fe01cc0239c4d2d028809ccf759"></a>
+std::atomic&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>released</b> {}</td></tr>
+<tr class="separator:a56d08fe01cc0239c4d2d028809ccf759"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a88b5effdfc18edbcfe5debb174584cda" name="a88b5effdfc18edbcfe5debb174584cda"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88b5effdfc18edbcfe5debb174584cda">&#9670;&#160;</a></span>release()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Execution::ManualClock::StepGate::release </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Makes run() return without lingering, until arm(). Called around audio_engine::set_tick(), which waits for the audio thread to come back from the tick it is in. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_manual_clock_8hpp_source.html">ManualClock.hpp</a></li>
 </ul>

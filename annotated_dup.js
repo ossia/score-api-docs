@@ -366,7 +366,7 @@ var annotated_dup =
       [ "ManualClock", null, [
         [ "Clock", "class_execution_1_1_manual_clock_1_1_clock.html", null ],
         [ "ClockFactory", "class_execution_1_1_manual_clock_1_1_clock_factory.html", null ],
-        [ "StepGate", "struct_execution_1_1_manual_clock_1_1_step_gate.html", null ],
+        [ "StepGate", "struct_execution_1_1_manual_clock_1_1_step_gate.html", "struct_execution_1_1_manual_clock_1_1_step_gate" ],
         [ "TimeWidget", "class_execution_1_1_manual_clock_1_1_time_widget.html", null ]
       ] ],
       [ "Settings", null, [

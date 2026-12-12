@@ -1,5 +1,6 @@
 var NAVTREEINDEX49 =
 {
+"struct_widget_factory_1_1_combo_box.html":[12,0,68,2],
 "struct_widget_factory_1_1_enum.html":[12,0,68,3],
 "struct_widget_factory_1_1_file_chooser.html":[12,0,68,4],
 "struct_widget_factory_1_1_fixed_normalizer.html":[12,0,68,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX49 =
 "structgpp_1_1qrhi_1_1handle__update.html":[12,0,23,0,4],
 "structgraphics__item__ptr.html":[12,0,143],
 "structhas__base.html":[12,0,146],
-"structhas__no__base.html":[12,0,147],
-"structhas__ui.html":[12,0,148]
+"structhas__no__base.html":[12,0,147]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"structscore_1_1gfx_1_1_g_p_u_strided_copy_1_1_prepared_op.html":[12,0,55,2,59,1],
 "structscore_1_1gfx_1_1_g_p_u_video_decoder_1_1_plane_rows.html":[12,0,55,2,61,0],
 "structscore_1_1gfx_1_1_g_p_u_video_decoder_1_1_plane_rows.html":[11,0,12,0,58,0],
 "structscore_1_1gfx_1_1_g_p_u_video_encoder.html":[12,0,55,2,62],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "structscore_1_1gfx_1_1_kms_output_settings.html#abcdd19cc32f8eabc849f935682fda356":[11,0,12,0,83,1],
 "structscore_1_1gfx_1_1_kms_output_settings.html#af034abe67a2ea1a2860928fc827052aa":[11,0,12,0,83,2],
 "structscore_1_1gfx_1_1_kms_output_settings.html#af034abe67a2ea1a2860928fc827052aa":[12,0,55,2,86,2],
-"structscore_1_1gfx_1_1_kms_output_settings.html#afbd636919ef77d8fa37bf74d5e89ebcd":[12,0,55,2,86,4],
-"structscore_1_1gfx_1_1_kms_output_settings.html#afbd636919ef77d8fa37bf74d5e89ebcd":[11,0,12,0,83,4]
+"structscore_1_1gfx_1_1_kms_output_settings.html#afbd636919ef77d8fa37bf74d5e89ebcd":[12,0,55,2,86,4]
 };

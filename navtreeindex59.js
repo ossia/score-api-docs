@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"structscore_1_1gfx_1_1interop_1_1_borrowed_host_import_capture.html#aa68fc9d1eb321503d7a294bb6ae7e329":[12,0,55,2,2,4,1],
 "structscore_1_1gfx_1_1interop_1_1_borrowed_host_import_capture.html#aec920a73074f0f4dec5b5aec744df239":[12,0,55,2,2,4,5],
 "structscore_1_1gfx_1_1interop_1_1_borrowed_host_import_capture.html#af0b457906acdefc1235f8013c51c8e93":[12,0,55,2,2,4,0],
 "structscore_1_1gfx_1_1interop_1_1_borrowed_slot_tracker.html":[12,0,55,2,2,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "structstd_1_1hash_3_01_uuid_key_3_01_t_01_4_01_4.html":[11,0,14,14],
 "structstd_1_1hash_3_01ossia_1_1unit__variant_01_4.html":[11,0,14,2],
 "structstd_1_1hash_3_01ossia_1_1unit__variant_01_4.html":[12,0,61,2],
-"structstd_1_1hash_3_01score_1_1_loaded_plugin_versions_01_4.html":[11,0,14,4],
-"structstd_1_1hash_3_01score_1_1_loaded_plugin_versions_01_4.html":[12,0,61,4]
+"structstd_1_1hash_3_01score_1_1_loaded_plugin_versions_01_4.html":[11,0,14,4]
 };

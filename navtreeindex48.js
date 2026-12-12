@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"struct_ui_1_1_audio_scope_1_1_layer.html":[12,0,64,0,0],
 "struct_ui_1_1_audio_scope_1_1_layer.html#abebc3a7ce657640892d223fe18afb5cb":[12,0,64,0,0,0],
 "struct_ui_1_1_audio_scope_1_1_node.html":[12,0,64,0,1],
 "struct_ui_1_1_audio_scope_1_1_node.html#aad40f56e350d5f737723546d6ac324c1":[12,0,64,0,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "struct_visitor_variant.html":[12,0,436],
 "struct_web_socket_handler.html":[12,0,437],
 "struct_widget_factory_1_1_button.html":[12,0,68,0],
-"struct_widget_factory_1_1_chooser_toggle.html":[12,0,68,1],
-"struct_widget_factory_1_1_combo_box.html":[12,0,68,2]
+"struct_widget_factory_1_1_chooser_toggle.html":[12,0,68,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ad5a2b043fdb73af6e5109eedf1f51c0a":[12,0,55,2,12,1],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ae6be4a81802de802bc078bb393876a83":[12,0,55,2,12,6],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#ae6be4a81802de802bc078bb393876a83":[11,0,12,0,9,6],
 "structscore_1_1gfx_1_1_background_node.html":[12,0,55,2,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "structscore_1_1gfx_1_1_g_p_u_index_widen_1_1_prepared_op.html":[12,0,55,2,56,1],
 "structscore_1_1gfx_1_1_g_p_u_strided_copy_1_1_params.html":[11,0,12,0,56,0],
 "structscore_1_1gfx_1_1_g_p_u_strided_copy_1_1_params.html":[12,0,55,2,59,0],
-"structscore_1_1gfx_1_1_g_p_u_strided_copy_1_1_prepared_op.html":[11,0,12,0,56,1],
-"structscore_1_1gfx_1_1_g_p_u_strided_copy_1_1_prepared_op.html":[12,0,55,2,59,1]
+"structscore_1_1gfx_1_1_g_p_u_strided_copy_1_1_prepared_op.html":[11,0,12,0,56,1]
 };

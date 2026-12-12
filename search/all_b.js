@@ -14,7 +14,7 @@ var searchData=
   ['keypoint_5f3d_11',['keypoint_3d',['../struct_threedim_1_1keypoint__3d.html',1,'Threedim']]],
   ['keypoint_5fstream_12',['keypoint_stream',['../struct_threedim_1_1keypoint__stream.html',1,'Threedim']]],
   ['keypressevent_13',['keyPressEvent',['../classscore_1_1_plugin_window.html#ab796f60d1361f22f8cfbcb12c8c94b2b',1,'score::PluginWindow']]],
-  ['kind_14',['kind',['../class_j_s_1_1_scriptable_names.html#a7505008956f61d55ab12229004948cff',1,'JS::ScriptableNames::kind()'],['../struct_local_tree_1_1_scriptable_snapshot_1_1_entry.html#ae8716cdb762af8cacb8e74a53f20b0b3',1,'LocalTree::ScriptableSnapshot::Entry::kind'],['../struct_process_1_1_address_status.html#ad4c1455b3c5143ae1a8b189423fc3b19',1,'Process::AddressStatus::Kind']]],
+  ['kind_14',['kind',['../struct_process_1_1_address_status.html#ad4c1455b3c5143ae1a8b189423fc3b19',1,'Process::AddressStatus::Kind'],['../class_j_s_1_1_scriptable_names.html#a7505008956f61d55ab12229004948cff',1,'JS::ScriptableNames::kind()'],['../struct_local_tree_1_1_scriptable_snapshot_1_1_entry.html#ae8716cdb762af8cacb8e74a53f20b0b3',1,'LocalTree::ScriptableSnapshot::Entry::kind']]],
   ['kindcolumn_15',['KindColumn',['../class_dataflow_1_1_connections_widget.html#a4a9005c63df0007fb7f174f433e2a22eaa4f3d6a162b2e83241c99baa4ee52786',1,'Dataflow::ConnectionsWidget']]],
   ['kinect2_5fcamera_16',['kinect2_camera',['../struct_gfx_1_1_kinect2_1_1kinect2__camera.html',1,'Gfx::Kinect2']]],
   ['kinect2_5fdecoder_17',['kinect2_decoder',['../class_gfx_1_1_kinect2_1_1kinect2__decoder.html',1,'Gfx::Kinect2']]],
