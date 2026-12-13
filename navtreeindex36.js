@@ -1,5 +1,7 @@
 var NAVTREEINDEX36 =
 {
+"namespacescore_1_1gfx.html#a877909a193ffdee07d9af327bffbf6d2":[11,0,12,0,262],
+"namespacescore_1_1gfx.html#a886bcc79c40f05f5850b8af8264bba51":[11,0,12,0,335],
 "namespacescore_1_1gfx.html#a88bbc0ddff2a0ede77eaa961c9b3aa64":[11,0,12,0,340],
 "namespacescore_1_1gfx.html#a88fac52ca08db346817ce888cc043220":[11,0,12,0,308],
 "namespacescore_1_1gfx.html#a890a0b33e509badc0750b4dd6001db7f":[11,0,12,0,255],
@@ -195,7 +197,7 @@ var NAVTREEINDEX36 =
 "score-plugin-avnd_2_avnd_processes_2_utils_8hpp_source.html":[13,0,0,2,8,2,24],
 "score-plugin-avnd_2_avnd_processes_2_value_serialization_8hpp_source.html":[13,0,0,2,8,2,25],
 "score-plugin-avnd_2_crousti_2_executor_8hpp_source.html":[13,0,0,2,8,3,5],
-"score-plugin-avnd_2_crousti_2_g_p_u_node_8hpp_source.html":[13,0,0,2,8,3,14],
+"score-plugin-avnd_2_crousti_2_gpu_node_8hpp_source.html":[13,0,0,2,8,3,14],
 "score-plugin-avnd_2_crousti_2_layer_8hpp_source.html":[13,0,0,2,8,3,17],
 "score-plugin-avnd_2_crousti_2_process_model_8hpp_source.html":[13,0,0,2,8,3,22],
 "score-plugin-clap_2_clap_2_application_plugin_8hpp_source.html":[13,0,0,2,9,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX36 =
 "score-plugin-gfx_2_gfx_2_text_2_executor_8hpp_source.html":[13,0,0,2,17,1,15,0],
 "score-plugin-gfx_2_gfx_2_text_2_layer_8hpp_source.html":[13,0,0,2,17,1,15,1],
 "score-plugin-gfx_2_gfx_2_text_2_process_8hpp_source.html":[13,0,0,2,17,1,15,3],
-"score-plugin-gfx_2_gfx_2_v_s_a_2_executor_8hpp_source.html":[13,0,0,2,17,1,17,0],
-"score-plugin-gfx_2_gfx_2_v_s_a_2_layer_8hpp_source.html":[13,0,0,2,17,1,17,1],
-"score-plugin-gfx_2_gfx_2_v_s_a_2_library_8hpp_source.html":[13,0,0,2,17,1,17,2]
+"score-plugin-gfx_2_gfx_2_v_s_a_2_executor_8hpp_source.html":[13,0,0,2,17,1,17,0]
 };

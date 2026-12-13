@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"struct_nodes_1_1_arpeggiator_1_1_arpeggios_1_1range.html":[12,0,42,0,1,0],
+"struct_nodes_1_1_arpeggiator_1_1_engine.html":[12,0,42,0,2],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#a1e8356e3e09c6065b0449b72ed18eea8":[12,0,42,0,2,3],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#a4023e44c4da30e7be2e322775e92a9ef":[12,0,42,0,2,4],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#a6ff7861bb17650f57d211eb04c706c49":[12,0,42,0,2,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "struct_nodes_1_1_looper_1_1looper__node.html#afd1cdc9e230b7bda68528a986951f81c":[12,0,42,15,23,15],
 "struct_nodes_1_1_looper_1_1looper__view.html":[12,0,42,15,24],
 "struct_nodes_1_1_looper_1_1looper__view.html#a09f937fc89ea6cd679ed67ed5f6eb711":[12,0,42,15,24,37],
-"struct_nodes_1_1_looper_1_1looper__view.html#a14c576b1b9d19d2ec62c181ac192af7e":[12,0,42,15,24,2],
-"struct_nodes_1_1_looper_1_1looper__view.html#a16c31d143bd1195cd10787ce24da8fa7":[12,0,42,15,24,39],
-"struct_nodes_1_1_looper_1_1looper__view.html#a1999a1d4957c07fc5801af6757cd3831":[12,0,42,15,24,31]
+"struct_nodes_1_1_looper_1_1looper__view.html#a14c576b1b9d19d2ec62c181ac192af7e":[12,0,42,15,24,2]
 };

@@ -2382,319 +2382,343 @@ $(document).ready(function(){initNavTree('_gpu_utils_8hpp_source.html',''); init
 <div class="line"><a id="l02311" name="l02311"></a><span class="lineno"> 2311</span>  };</div>
 <div class="line"><a id="l02312" name="l02312"></a><span class="lineno"> 2312</span>  sent_transform transforms[avnd::geometry_output_introspection&lt;T&gt;::size];</div>
 <div class="line"><a id="l02313" name="l02313"></a><span class="lineno"> 2313</span> </div>
-<div class="line"><a id="l02314" name="l02314"></a><span class="lineno"> 2314</span>  <span class="keyword">template</span> &lt;avnd::geometry_port Field&gt;</div>
-<div class="line"><a id="l02315" name="l02315"></a><span class="lineno"> 2315</span>  <span class="keywordtype">void</span> reload_mesh(Field&amp; ctrl, ossia::geometry_spec&amp; spc)</div>
-<div class="line"><a id="l02316" name="l02316"></a><span class="lineno"> 2316</span>  {</div>
-<div class="line"><a id="l02317" name="l02317"></a><span class="lineno"> 2317</span>    spc.meshes = std::make_shared&lt;ossia::mesh_list&gt;();</div>
-<div class="line"><a id="l02318" name="l02318"></a><span class="lineno"> 2318</span>    <span class="keyword">auto</span>&amp; ossia_meshes = *spc.meshes;</div>
-<div class="line"><a id="l02319" name="l02319"></a><span class="lineno"> 2319</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::static_geometry_type&lt;Field&gt; || avnd::dynamic_geometry_type&lt;Field&gt;)</div>
-<div class="line"><a id="l02320" name="l02320"></a><span class="lineno"> 2320</span>    {</div>
-<div class="line"><a id="l02321" name="l02321"></a><span class="lineno"> 2321</span>      ossia_meshes.meshes.resize(1);</div>
-<div class="line"><a id="l02322" name="l02322"></a><span class="lineno"> 2322</span>      load_geometry(ctrl, ossia_meshes.meshes[0]);</div>
-<div class="line"><a id="l02323" name="l02323"></a><span class="lineno"> 2323</span>    }</div>
-<div class="line"><a id="l02324" name="l02324"></a><span class="lineno"> 2324</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(</div>
-<div class="line"><a id="l02325" name="l02325"></a><span class="lineno"> 2325</span>        avnd::static_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;</div>
-<div class="line"><a id="l02326" name="l02326"></a><span class="lineno"> 2326</span>        || avnd::dynamic_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;)</div>
-<div class="line"><a id="l02327" name="l02327"></a><span class="lineno"> 2327</span>    {</div>
-<div class="line"><a id="l02328" name="l02328"></a><span class="lineno"> 2328</span>      ossia_meshes.meshes.resize(1);</div>
-<div class="line"><a id="l02329" name="l02329"></a><span class="lineno"> 2329</span>      load_geometry(ctrl.mesh, ossia_meshes.meshes[0]);</div>
-<div class="line"><a id="l02330" name="l02330"></a><span class="lineno"> 2330</span>    }</div>
-<div class="line"><a id="l02331" name="l02331"></a><span class="lineno"> 2331</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l02332" name="l02332"></a><span class="lineno"> 2332</span>    {</div>
-<div class="line"><a id="l02333" name="l02333"></a><span class="lineno"> 2333</span>      load_geometry(ctrl, ossia_meshes);</div>
+<div class="line"><a id="l02314" name="l02314"></a><span class="lineno"> 2314</span>  <span class="comment">// Whether the mesh published for an outlet was brought up to date with the</span></div>
+<div class="line"><a id="l02315" name="l02315"></a><span class="lineno"> 2315</span>  <span class="comment">// object&#39;s since the object last ran. upload() runs once per outgoing</span></div>
+<div class="line"><a id="l02316" name="l02316"></a><span class="lineno"> 2316</span>  <span class="comment">// cable, and bringing the mesh up to date takes the object&#39;s dirty flags:</span></div>
+<div class="line"><a id="l02317" name="l02317"></a><span class="lineno"> 2317</span>  <span class="comment">// done for each cable, the second one found nothing dirty and cleared the</span></div>
+<div class="line"><a id="l02318" name="l02318"></a><span class="lineno"> 2318</span>  <span class="comment">// marks the first had just set on the published buffers, before any of the</span></div>
+<div class="line"><a id="l02319" name="l02319"></a><span class="lineno"> 2319</span>  <span class="comment">// consumers had read them.</span></div>
+<div class="line"><a id="l02320" name="l02320"></a><span class="lineno"> 2320</span>  <span class="keywordtype">bool</span> current[avnd::geometry_output_introspection&lt;T&gt;::size]{};</div>
+<div class="line"><a id="l02321" name="l02321"></a><span class="lineno"> 2321</span> </div>
+<div class="line"><a id="l02323" name="l02323"></a><span class="lineno"> 2323</span>  <span class="keywordtype">void</span> objectRan() noexcept { std::fill(std::begin(current), std::end(current), <span class="keyword">false</span>); }</div>
+<div class="line"><a id="l02324" name="l02324"></a><span class="lineno"> 2324</span> </div>
+<div class="line"><a id="l02325" name="l02325"></a><span class="lineno"> 2325</span>  <span class="keyword">template</span> &lt;avnd::geometry_port Field&gt;</div>
+<div class="line"><a id="l02326" name="l02326"></a><span class="lineno"> 2326</span>  <span class="keywordtype">void</span> reload_mesh(Field&amp; ctrl, ossia::geometry_spec&amp; spc)</div>
+<div class="line"><a id="l02327" name="l02327"></a><span class="lineno"> 2327</span>  {</div>
+<div class="line"><a id="l02328" name="l02328"></a><span class="lineno"> 2328</span>    spc.meshes = std::make_shared&lt;ossia::mesh_list&gt;();</div>
+<div class="line"><a id="l02329" name="l02329"></a><span class="lineno"> 2329</span>    <span class="keyword">auto</span>&amp; ossia_meshes = *spc.meshes;</div>
+<div class="line"><a id="l02330" name="l02330"></a><span class="lineno"> 2330</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::static_geometry_type&lt;Field&gt; || avnd::dynamic_geometry_type&lt;Field&gt;)</div>
+<div class="line"><a id="l02331" name="l02331"></a><span class="lineno"> 2331</span>    {</div>
+<div class="line"><a id="l02332" name="l02332"></a><span class="lineno"> 2332</span>      ossia_meshes.meshes.resize(1);</div>
+<div class="line"><a id="l02333" name="l02333"></a><span class="lineno"> 2333</span>      load_geometry(ctrl, ossia_meshes.meshes[0]);</div>
 <div class="line"><a id="l02334" name="l02334"></a><span class="lineno"> 2334</span>    }</div>
-<div class="line"><a id="l02335" name="l02335"></a><span class="lineno"> 2335</span>  }</div>
-<div class="line"><a id="l02336" name="l02336"></a><span class="lineno"> 2336</span> </div>
-<div class="line"><a id="l02337" name="l02337"></a><span class="lineno"> 2337</span>  <span class="keyword">template</span> &lt;avnd::geometry_port Field, std::<span class="keywordtype">size_t</span> N&gt;</div>
-<div class="line"><a id="l02338" name="l02338"></a><span class="lineno"> 2338</span>  <span class="keywordtype">void</span> upload(</div>
-<div class="line"><a id="l02339" name="l02339"></a><span class="lineno"> 2339</span>      <a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, Field&amp; ctrl, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge,</div>
-<div class="line"><a id="l02340" name="l02340"></a><span class="lineno"> 2340</span>      avnd::predicate_index&lt;N&gt;)</div>
-<div class="line"><a id="l02341" name="l02341"></a><span class="lineno"> 2341</span>  {</div>
-<div class="line"><a id="l02342" name="l02342"></a><span class="lineno"> 2342</span>    <span class="keyword">auto</span> edge_sink = edge.sink;</div>
-<div class="line"><a id="l02343" name="l02343"></a><span class="lineno"> 2343</span>    <span class="keywordflow">if</span>(<span class="keyword">auto</span> pnode = edge_sink-&gt;node)</div>
-<div class="line"><a id="l02344" name="l02344"></a><span class="lineno"> 2344</span>    {</div>
-<div class="line"><a id="l02345" name="l02345"></a><span class="lineno"> 2345</span>      ossia::geometry_spec&amp; spc = specs[N];</div>
-<div class="line"><a id="l02346" name="l02346"></a><span class="lineno"> 2346</span> </div>
-<div class="line"><a id="l02347" name="l02347"></a><span class="lineno"> 2347</span>      <span class="comment">// 1. Reload mesh</span></div>
-<div class="line"><a id="l02348" name="l02348"></a><span class="lineno"> 2348</span>      {</div>
-<div class="line"><a id="l02349" name="l02349"></a><span class="lineno"> 2349</span>        <span class="keywordflow">if</span>(ctrl.dirty_mesh)</div>
-<div class="line"><a id="l02350" name="l02350"></a><span class="lineno"> 2350</span>        {</div>
-<div class="line"><a id="l02351" name="l02351"></a><span class="lineno"> 2351</span>          reload_mesh(ctrl, spc);</div>
-<div class="line"><a id="l02352" name="l02352"></a><span class="lineno"> 2352</span>        }</div>
-<div class="line"><a id="l02353" name="l02353"></a><span class="lineno"> 2353</span>        <span class="keywordflow">else</span></div>
-<div class="line"><a id="l02354" name="l02354"></a><span class="lineno"> 2354</span>        {</div>
-<div class="line"><a id="l02355" name="l02355"></a><span class="lineno"> 2355</span>          <span class="keywordflow">if</span>(spc.meshes)</div>
-<div class="line"><a id="l02356" name="l02356"></a><span class="lineno"> 2356</span>          {</div>
-<div class="line"><a id="l02357" name="l02357"></a><span class="lineno"> 2357</span>            <span class="keyword">auto</span>&amp; ossia_meshes = *spc.meshes;</div>
-<div class="line"><a id="l02358" name="l02358"></a><span class="lineno"> 2358</span> </div>
-<div class="line"><a id="l02359" name="l02359"></a><span class="lineno"> 2359</span>            <span class="keywordtype">bool</span> any_need_reload = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02360" name="l02360"></a><span class="lineno"> 2360</span>            <span class="keywordtype">bool</span> any_need_upload = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02361" name="l02361"></a><span class="lineno"> 2361</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::static_geometry_type&lt;Field&gt; || avnd::dynamic_geometry_type&lt;Field&gt;)</div>
-<div class="line"><a id="l02362" name="l02362"></a><span class="lineno"> 2362</span>            {</div>
-<div class="line"><a id="l02363" name="l02363"></a><span class="lineno"> 2363</span>              SCORE_ASSERT(ossia_meshes.meshes.size() == 1);</div>
-<div class="line"><a id="l02364" name="l02364"></a><span class="lineno"> 2364</span>              <span class="keyword">auto</span> [need_reload, need_upload]</div>
-<div class="line"><a id="l02365" name="l02365"></a><span class="lineno"> 2365</span>                  = update_geometry(ctrl, ossia_meshes.meshes[0]);</div>
-<div class="line"><a id="l02366" name="l02366"></a><span class="lineno"> 2366</span>              any_need_reload = need_reload;</div>
-<div class="line"><a id="l02367" name="l02367"></a><span class="lineno"> 2367</span>              any_need_upload = need_upload;</div>
-<div class="line"><a id="l02368" name="l02368"></a><span class="lineno"> 2368</span>            }</div>
-<div class="line"><a id="l02369" name="l02369"></a><span class="lineno"> 2369</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(</div>
-<div class="line"><a id="l02370" name="l02370"></a><span class="lineno"> 2370</span>                avnd::static_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;</div>
-<div class="line"><a id="l02371" name="l02371"></a><span class="lineno"> 2371</span>                || avnd::dynamic_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;)</div>
-<div class="line"><a id="l02372" name="l02372"></a><span class="lineno"> 2372</span>            {</div>
-<div class="line"><a id="l02373" name="l02373"></a><span class="lineno"> 2373</span>              SCORE_ASSERT(ossia_meshes.meshes.size() == 1);</div>
-<div class="line"><a id="l02374" name="l02374"></a><span class="lineno"> 2374</span>              <span class="keyword">auto</span> [need_reload, need_upload]</div>
-<div class="line"><a id="l02375" name="l02375"></a><span class="lineno"> 2375</span>                  = update_geometry(ctrl.mesh, ossia_meshes.meshes[0]);</div>
-<div class="line"><a id="l02376" name="l02376"></a><span class="lineno"> 2376</span>              any_need_reload = need_reload;</div>
-<div class="line"><a id="l02377" name="l02377"></a><span class="lineno"> 2377</span>              any_need_upload = need_upload;</div>
-<div class="line"><a id="l02378" name="l02378"></a><span class="lineno"> 2378</span>            }</div>
-<div class="line"><a id="l02379" name="l02379"></a><span class="lineno"> 2379</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l02335" name="l02335"></a><span class="lineno"> 2335</span>    <span class="keywordflow">else</span> <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(</div>
+<div class="line"><a id="l02336" name="l02336"></a><span class="lineno"> 2336</span>        avnd::static_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;</div>
+<div class="line"><a id="l02337" name="l02337"></a><span class="lineno"> 2337</span>        || avnd::dynamic_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;)</div>
+<div class="line"><a id="l02338" name="l02338"></a><span class="lineno"> 2338</span>    {</div>
+<div class="line"><a id="l02339" name="l02339"></a><span class="lineno"> 2339</span>      ossia_meshes.meshes.resize(1);</div>
+<div class="line"><a id="l02340" name="l02340"></a><span class="lineno"> 2340</span>      load_geometry(ctrl.mesh, ossia_meshes.meshes[0]);</div>
+<div class="line"><a id="l02341" name="l02341"></a><span class="lineno"> 2341</span>    }</div>
+<div class="line"><a id="l02342" name="l02342"></a><span class="lineno"> 2342</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l02343" name="l02343"></a><span class="lineno"> 2343</span>    {</div>
+<div class="line"><a id="l02344" name="l02344"></a><span class="lineno"> 2344</span>      load_geometry(ctrl, ossia_meshes);</div>
+<div class="line"><a id="l02345" name="l02345"></a><span class="lineno"> 2345</span>    }</div>
+<div class="line"><a id="l02346" name="l02346"></a><span class="lineno"> 2346</span>  }</div>
+<div class="line"><a id="l02347" name="l02347"></a><span class="lineno"> 2347</span> </div>
+<div class="line"><a id="l02348" name="l02348"></a><span class="lineno"> 2348</span>  <span class="keyword">template</span> &lt;avnd::geometry_port Field, std::<span class="keywordtype">size_t</span> N&gt;</div>
+<div class="line"><a id="l02349" name="l02349"></a><span class="lineno"> 2349</span>  <span class="keywordtype">void</span> upload(</div>
+<div class="line"><a id="l02350" name="l02350"></a><span class="lineno"> 2350</span>      <a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, Field&amp; ctrl, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge,</div>
+<div class="line"><a id="l02351" name="l02351"></a><span class="lineno"> 2351</span>      avnd::predicate_index&lt;N&gt;)</div>
+<div class="line"><a id="l02352" name="l02352"></a><span class="lineno"> 2352</span>  {</div>
+<div class="line"><a id="l02353" name="l02353"></a><span class="lineno"> 2353</span>    <span class="keyword">auto</span> edge_sink = edge.sink;</div>
+<div class="line"><a id="l02354" name="l02354"></a><span class="lineno"> 2354</span>    <span class="keywordflow">if</span>(<span class="keyword">auto</span> pnode = edge_sink-&gt;node)</div>
+<div class="line"><a id="l02355" name="l02355"></a><span class="lineno"> 2355</span>    {</div>
+<div class="line"><a id="l02356" name="l02356"></a><span class="lineno"> 2356</span>      ossia::geometry_spec&amp; spc = specs[N];</div>
+<div class="line"><a id="l02357" name="l02357"></a><span class="lineno"> 2357</span> </div>
+<div class="line"><a id="l02358" name="l02358"></a><span class="lineno"> 2358</span>      <span class="comment">// 1. Reload mesh, once for all the cables of this outlet</span></div>
+<div class="line"><a id="l02359" name="l02359"></a><span class="lineno"> 2359</span>      <span class="keywordflow">if</span>(!std::exchange(current[N], <span class="keyword">true</span>))</div>
+<div class="line"><a id="l02360" name="l02360"></a><span class="lineno"> 2360</span>      {</div>
+<div class="line"><a id="l02361" name="l02361"></a><span class="lineno"> 2361</span>        <span class="keywordflow">if</span>(ctrl.dirty_mesh)</div>
+<div class="line"><a id="l02362" name="l02362"></a><span class="lineno"> 2362</span>        {</div>
+<div class="line"><a id="l02363" name="l02363"></a><span class="lineno"> 2363</span>          reload_mesh(ctrl, spc);</div>
+<div class="line"><a id="l02364" name="l02364"></a><span class="lineno"> 2364</span>        }</div>
+<div class="line"><a id="l02365" name="l02365"></a><span class="lineno"> 2365</span>        <span class="keywordflow">else</span></div>
+<div class="line"><a id="l02366" name="l02366"></a><span class="lineno"> 2366</span>        {</div>
+<div class="line"><a id="l02367" name="l02367"></a><span class="lineno"> 2367</span>          <span class="keywordflow">if</span>(spc.meshes)</div>
+<div class="line"><a id="l02368" name="l02368"></a><span class="lineno"> 2368</span>          {</div>
+<div class="line"><a id="l02369" name="l02369"></a><span class="lineno"> 2369</span>            <span class="keyword">auto</span>&amp; ossia_meshes = *spc.meshes;</div>
+<div class="line"><a id="l02370" name="l02370"></a><span class="lineno"> 2370</span> </div>
+<div class="line"><a id="l02371" name="l02371"></a><span class="lineno"> 2371</span>            <span class="keywordtype">bool</span> any_need_reload = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02372" name="l02372"></a><span class="lineno"> 2372</span>            <span class="keywordtype">bool</span> any_need_upload = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02373" name="l02373"></a><span class="lineno"> 2373</span>            <span class="comment">// A buffer of a single mesh rewritten where it is. The marks of</span></div>
+<div class="line"><a id="l02374" name="l02374"></a><span class="lineno"> 2374</span>            <span class="comment">// its buffers say so to the first rasterizer that uploads the</span></div>
+<div class="line"><a id="l02375" name="l02375"></a><span class="lineno"> 2375</span>            <span class="comment">// mesh, which clears them; the list&#39;s change counter says so to</span></div>
+<div class="line"><a id="l02376" name="l02376"></a><span class="lineno"> 2376</span>            <span class="comment">// every reader, as oscr::update_geometry does itself for an</span></div>
+<div class="line"><a id="l02377" name="l02377"></a><span class="lineno"> 2377</span>            <span class="comment">// object that publishes a list of meshes.</span></div>
+<div class="line"><a id="l02378" name="l02378"></a><span class="lineno"> 2378</span>            <span class="keywordtype">bool</span> rewritten = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02379" name="l02379"></a><span class="lineno"> 2379</span>            <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::static_geometry_type&lt;Field&gt; || avnd::dynamic_geometry_type&lt;Field&gt;)</div>
 <div class="line"><a id="l02380" name="l02380"></a><span class="lineno"> 2380</span>            {</div>
-<div class="line"><a id="l02381" name="l02381"></a><span class="lineno"> 2381</span>              <span class="keyword">auto</span> [need_reload, need_upload] = update_geometry(ctrl, ossia_meshes);</div>
-<div class="line"><a id="l02382" name="l02382"></a><span class="lineno"> 2382</span>              any_need_reload = need_reload;</div>
-<div class="line"><a id="l02383" name="l02383"></a><span class="lineno"> 2383</span>              any_need_upload = need_upload;</div>
-<div class="line"><a id="l02384" name="l02384"></a><span class="lineno"> 2384</span>            }</div>
-<div class="line"><a id="l02385" name="l02385"></a><span class="lineno"> 2385</span> </div>
-<div class="line"><a id="l02386" name="l02386"></a><span class="lineno"> 2386</span>            <span class="keywordflow">if</span>(any_need_reload)</div>
-<div class="line"><a id="l02387" name="l02387"></a><span class="lineno"> 2387</span>            {</div>
-<div class="line"><a id="l02388" name="l02388"></a><span class="lineno"> 2388</span>              reload_mesh(ctrl, spc);</div>
-<div class="line"><a id="l02389" name="l02389"></a><span class="lineno"> 2389</span>            }</div>
-<div class="line"><a id="l02390" name="l02390"></a><span class="lineno"> 2390</span>          }</div>
-<div class="line"><a id="l02391" name="l02391"></a><span class="lineno"> 2391</span>        }</div>
-<div class="line"><a id="l02392" name="l02392"></a><span class="lineno"> 2392</span>        ctrl.dirty_mesh = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02393" name="l02393"></a><span class="lineno"> 2393</span>      }</div>
-<div class="line"><a id="l02394" name="l02394"></a><span class="lineno"> 2394</span> </div>
-<div class="line"><a id="l02395" name="l02395"></a><span class="lineno"> 2395</span>      <span class="comment">// 2. Push to next node</span></div>
-<div class="line"><a id="l02396" name="l02396"></a><span class="lineno"> 2396</span>      <span class="comment">// FIXME this should be for the renderer of edge, not the node, since</span></div>
-<div class="line"><a id="l02397" name="l02397"></a><span class="lineno"> 2397</span>      <span class="comment">// geometries can have gpu buffers</span></div>
-<div class="line"><a id="l02398" name="l02398"></a><span class="lineno"> 2398</span>      <span class="keyword">auto</span> rendered_node = pnode-&gt;renderedNodes.find(&amp;renderer);</div>
-<div class="line"><a id="l02399" name="l02399"></a><span class="lineno"> 2399</span>      SCORE_ASSERT(rendered_node != pnode-&gt;renderedNodes.end());</div>
-<div class="line"><a id="l02400" name="l02400"></a><span class="lineno"> 2400</span> </div>
-<div class="line"><a id="l02401" name="l02401"></a><span class="lineno"> 2401</span>      <span class="keyword">auto</span> it = std::find(</div>
-<div class="line"><a id="l02402" name="l02402"></a><span class="lineno"> 2402</span>          edge_sink-&gt;node-&gt;input.begin(), edge_sink-&gt;node-&gt;input.end(), edge_sink);</div>
-<div class="line"><a id="l02403" name="l02403"></a><span class="lineno"> 2403</span>      SCORE_ASSERT(it != edge_sink-&gt;node-&gt;input.end());</div>
-<div class="line"><a id="l02404" name="l02404"></a><span class="lineno"> 2404</span>      <span class="keywordtype">int</span> n = it - edge_sink-&gt;node-&gt;input.begin();</div>
+<div class="line"><a id="l02381" name="l02381"></a><span class="lineno"> 2381</span>              SCORE_ASSERT(ossia_meshes.meshes.size() == 1);</div>
+<div class="line"><a id="l02382" name="l02382"></a><span class="lineno"> 2382</span>              <span class="keyword">auto</span> [need_reload, need_upload]</div>
+<div class="line"><a id="l02383" name="l02383"></a><span class="lineno"> 2383</span>                  = update_geometry(ctrl, ossia_meshes.meshes[0]);</div>
+<div class="line"><a id="l02384" name="l02384"></a><span class="lineno"> 2384</span>              any_need_reload = need_reload;</div>
+<div class="line"><a id="l02385" name="l02385"></a><span class="lineno"> 2385</span>              any_need_upload = need_upload;</div>
+<div class="line"><a id="l02386" name="l02386"></a><span class="lineno"> 2386</span>              rewritten = need_upload;</div>
+<div class="line"><a id="l02387" name="l02387"></a><span class="lineno"> 2387</span>            }</div>
+<div class="line"><a id="l02388" name="l02388"></a><span class="lineno"> 2388</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(</div>
+<div class="line"><a id="l02389" name="l02389"></a><span class="lineno"> 2389</span>                avnd::static_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;</div>
+<div class="line"><a id="l02390" name="l02390"></a><span class="lineno"> 2390</span>                || avnd::dynamic_geometry_type&lt;<span class="keyword">decltype</span>(Field::mesh)&gt;)</div>
+<div class="line"><a id="l02391" name="l02391"></a><span class="lineno"> 2391</span>            {</div>
+<div class="line"><a id="l02392" name="l02392"></a><span class="lineno"> 2392</span>              SCORE_ASSERT(ossia_meshes.meshes.size() == 1);</div>
+<div class="line"><a id="l02393" name="l02393"></a><span class="lineno"> 2393</span>              <span class="keyword">auto</span> [need_reload, need_upload]</div>
+<div class="line"><a id="l02394" name="l02394"></a><span class="lineno"> 2394</span>                  = update_geometry(ctrl.mesh, ossia_meshes.meshes[0]);</div>
+<div class="line"><a id="l02395" name="l02395"></a><span class="lineno"> 2395</span>              any_need_reload = need_reload;</div>
+<div class="line"><a id="l02396" name="l02396"></a><span class="lineno"> 2396</span>              any_need_upload = need_upload;</div>
+<div class="line"><a id="l02397" name="l02397"></a><span class="lineno"> 2397</span>              rewritten = need_upload;</div>
+<div class="line"><a id="l02398" name="l02398"></a><span class="lineno"> 2398</span>            }</div>
+<div class="line"><a id="l02399" name="l02399"></a><span class="lineno"> 2399</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l02400" name="l02400"></a><span class="lineno"> 2400</span>            {</div>
+<div class="line"><a id="l02401" name="l02401"></a><span class="lineno"> 2401</span>              <span class="keyword">auto</span> [need_reload, need_upload] = update_geometry(ctrl, ossia_meshes);</div>
+<div class="line"><a id="l02402" name="l02402"></a><span class="lineno"> 2402</span>              any_need_reload = need_reload;</div>
+<div class="line"><a id="l02403" name="l02403"></a><span class="lineno"> 2403</span>              any_need_upload = need_upload;</div>
+<div class="line"><a id="l02404" name="l02404"></a><span class="lineno"> 2404</span>            }</div>
 <div class="line"><a id="l02405" name="l02405"></a><span class="lineno"> 2405</span> </div>
-<div class="line"><a id="l02406" name="l02406"></a><span class="lineno"> 2406</span>      rendered_node-&gt;second-&gt;process(n, spc, edge.source);</div>
-<div class="line"><a id="l02407" name="l02407"></a><span class="lineno"> 2407</span> </div>
-<div class="line"><a id="l02408" name="l02408"></a><span class="lineno"> 2408</span>      <span class="comment">// 3. Same for transform3d</span></div>
-<div class="line"><a id="l02409" name="l02409"></a><span class="lineno"> 2409</span> </div>
-<div class="line"><a id="l02410" name="l02410"></a><span class="lineno"> 2410</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { ctrl.transform; })</div>
-<div class="line"><a id="l02411" name="l02411"></a><span class="lineno"> 2411</span>      {</div>
-<div class="line"><a id="l02412" name="l02412"></a><span class="lineno"> 2412</span>        <span class="keyword">auto</span>&amp; sent = transforms[N];</div>
-<div class="line"><a id="l02413" name="l02413"></a><span class="lineno"> 2413</span>        <span class="keywordflow">if</span>(ctrl.dirty_transform)</div>
-<div class="line"><a id="l02414" name="l02414"></a><span class="lineno"> 2414</span>        {</div>
-<div class="line"><a id="l02415" name="l02415"></a><span class="lineno"> 2415</span>          sent.value.emplace();</div>
-<div class="line"><a id="l02416" name="l02416"></a><span class="lineno"> 2416</span>          std::copy_n(ctrl.transform, std::ssize(ctrl.transform), sent.value-&gt;matrix);</div>
-<div class="line"><a id="l02417" name="l02417"></a><span class="lineno"> 2417</span>          sent.receivers.clear();</div>
-<div class="line"><a id="l02418" name="l02418"></a><span class="lineno"> 2418</span>          ctrl.dirty_transform = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l02419" name="l02419"></a><span class="lineno"> 2419</span>        }</div>
-<div class="line"><a id="l02420" name="l02420"></a><span class="lineno"> 2420</span> </div>
-<div class="line"><a id="l02421" name="l02421"></a><span class="lineno"> 2421</span>        <span class="keyword">const</span> std::pair&lt;const score::gfx::Edge*, const score::gfx::NodeRenderer*&gt;</div>
-<div class="line"><a id="l02422" name="l02422"></a><span class="lineno"> 2422</span>            receiver{&amp;edge, rendered_node-&gt;second};</div>
-<div class="line"><a id="l02423" name="l02423"></a><span class="lineno"> 2423</span>        <span class="keywordflow">if</span>(sent.value &amp;&amp; !ossia::contains(sent.receivers, receiver))</div>
-<div class="line"><a id="l02424" name="l02424"></a><span class="lineno"> 2424</span>        {</div>
-<div class="line"><a id="l02425" name="l02425"></a><span class="lineno"> 2425</span>          sent.receivers.push_back(receiver);</div>
-<div class="line"><a id="l02426" name="l02426"></a><span class="lineno"> 2426</span>          rendered_node-&gt;second-&gt;process(n, *sent.value);</div>
-<div class="line"><a id="l02427" name="l02427"></a><span class="lineno"> 2427</span>          <span class="keywordflow">if</span>(<span class="keyword">auto</span> pnode = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classscore_1_1gfx_1_1_process_node.html">score::gfx::ProcessNode</a>*<span class="keyword">&gt;</span>(edge_sink-&gt;node))</div>
-<div class="line"><a id="l02428" name="l02428"></a><span class="lineno"> 2428</span>            pnode-&gt;process(n, *sent.value);</div>
-<div class="line"><a id="l02429" name="l02429"></a><span class="lineno"> 2429</span>        }</div>
-<div class="line"><a id="l02430" name="l02430"></a><span class="lineno"> 2430</span>      }</div>
-<div class="line"><a id="l02431" name="l02431"></a><span class="lineno"> 2431</span>    }</div>
-<div class="line"><a id="l02432" name="l02432"></a><span class="lineno"> 2432</span>  }</div>
+<div class="line"><a id="l02406" name="l02406"></a><span class="lineno"> 2406</span>            <span class="keywordflow">if</span>(any_need_reload)</div>
+<div class="line"><a id="l02407" name="l02407"></a><span class="lineno"> 2407</span>            {</div>
+<div class="line"><a id="l02408" name="l02408"></a><span class="lineno"> 2408</span>              reload_mesh(ctrl, spc);</div>
+<div class="line"><a id="l02409" name="l02409"></a><span class="lineno"> 2409</span>            }</div>
+<div class="line"><a id="l02410" name="l02410"></a><span class="lineno"> 2410</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span>(rewritten)</div>
+<div class="line"><a id="l02411" name="l02411"></a><span class="lineno"> 2411</span>            {</div>
+<div class="line"><a id="l02412" name="l02412"></a><span class="lineno"> 2412</span>              ossia_meshes.dirty_index++;</div>
+<div class="line"><a id="l02413" name="l02413"></a><span class="lineno"> 2413</span>            }</div>
+<div class="line"><a id="l02414" name="l02414"></a><span class="lineno"> 2414</span>          }</div>
+<div class="line"><a id="l02415" name="l02415"></a><span class="lineno"> 2415</span>        }</div>
+<div class="line"><a id="l02416" name="l02416"></a><span class="lineno"> 2416</span>        ctrl.dirty_mesh = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02417" name="l02417"></a><span class="lineno"> 2417</span>      }</div>
+<div class="line"><a id="l02418" name="l02418"></a><span class="lineno"> 2418</span> </div>
+<div class="line"><a id="l02419" name="l02419"></a><span class="lineno"> 2419</span>      <span class="comment">// 2. Push to next node</span></div>
+<div class="line"><a id="l02420" name="l02420"></a><span class="lineno"> 2420</span>      <span class="comment">// FIXME this should be for the renderer of edge, not the node, since</span></div>
+<div class="line"><a id="l02421" name="l02421"></a><span class="lineno"> 2421</span>      <span class="comment">// geometries can have gpu buffers</span></div>
+<div class="line"><a id="l02422" name="l02422"></a><span class="lineno"> 2422</span>      <span class="keyword">auto</span> rendered_node = pnode-&gt;renderedNodes.find(&amp;renderer);</div>
+<div class="line"><a id="l02423" name="l02423"></a><span class="lineno"> 2423</span>      SCORE_ASSERT(rendered_node != pnode-&gt;renderedNodes.end());</div>
+<div class="line"><a id="l02424" name="l02424"></a><span class="lineno"> 2424</span> </div>
+<div class="line"><a id="l02425" name="l02425"></a><span class="lineno"> 2425</span>      <span class="keyword">auto</span> it = std::find(</div>
+<div class="line"><a id="l02426" name="l02426"></a><span class="lineno"> 2426</span>          edge_sink-&gt;node-&gt;input.begin(), edge_sink-&gt;node-&gt;input.end(), edge_sink);</div>
+<div class="line"><a id="l02427" name="l02427"></a><span class="lineno"> 2427</span>      SCORE_ASSERT(it != edge_sink-&gt;node-&gt;input.end());</div>
+<div class="line"><a id="l02428" name="l02428"></a><span class="lineno"> 2428</span>      <span class="keywordtype">int</span> n = it - edge_sink-&gt;node-&gt;input.begin();</div>
+<div class="line"><a id="l02429" name="l02429"></a><span class="lineno"> 2429</span> </div>
+<div class="line"><a id="l02430" name="l02430"></a><span class="lineno"> 2430</span>      rendered_node-&gt;second-&gt;process(n, spc, edge.source);</div>
+<div class="line"><a id="l02431" name="l02431"></a><span class="lineno"> 2431</span> </div>
+<div class="line"><a id="l02432" name="l02432"></a><span class="lineno"> 2432</span>      <span class="comment">// 3. Same for transform3d</span></div>
 <div class="line"><a id="l02433" name="l02433"></a><span class="lineno"> 2433</span> </div>
-<div class="line"><a id="l02434" name="l02434"></a><span class="lineno"> 2434</span>  <span class="keywordtype">void</span> upload(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, <span class="keyword">auto</span>&amp; state, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge)</div>
-<div class="line"><a id="l02435" name="l02435"></a><span class="lineno"> 2435</span>  {</div>
-<div class="line"><a id="l02436" name="l02436"></a><span class="lineno"> 2436</span>    <span class="comment">// FIXME we need something such as port_run_{pre,post}process for GPU nodes</span></div>
-<div class="line"><a id="l02437" name="l02437"></a><span class="lineno"> 2437</span>    avnd::geometry_output_introspection&lt;T&gt;::for_all_n(</div>
-<div class="line"><a id="l02438" name="l02438"></a><span class="lineno"> 2438</span>        avnd::get_outputs(state),</div>
-<div class="line"><a id="l02439" name="l02439"></a><span class="lineno"> 2439</span>        [&amp;](<span class="keyword">auto</span>&amp; field, <span class="keyword">auto</span> pred) { this-&gt;upload(renderer, field, edge, pred); });</div>
-<div class="line"><a id="l02440" name="l02440"></a><span class="lineno"> 2440</span>  }</div>
-<div class="line"><a id="l02441" name="l02441"></a><span class="lineno"> 2441</span> </div>
-<div class="line"><a id="l02442" name="l02442"></a><span class="lineno"> 2442</span>  <span class="comment">// Lifecycle parity with the other *_outs storages. The geometry_spec</span></div>
-<div class="line"><a id="l02443" name="l02443"></a><span class="lineno"> 2443</span>  <span class="comment">// wrapper carries non-owning pointers + transform values, so release has</span></div>
-<div class="line"><a id="l02444" name="l02444"></a><span class="lineno"> 2444</span>  <span class="comment">// nothing to do; it exists so RHI handles added later have a hook.</span></div>
-<div class="line"><a id="l02445" name="l02445"></a><span class="lineno"> 2445</span>  <span class="keywordtype">void</span> release(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp;) <span class="keyword">noexcept</span> { }</div>
-<div class="line"><a id="l02446" name="l02446"></a><span class="lineno"> 2446</span>};</div>
-<div class="line"><a id="l02447" name="l02447"></a><span class="lineno"> 2447</span> </div>
-<div class="line"><a id="l02448" name="l02448"></a><span class="lineno"> 2448</span> </div>
-<div class="line"><a id="l02449" name="l02449"></a><span class="lineno"> 2449</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02450" name="l02450"></a><span class="lineno"> 2450</span>  <span class="keyword">requires</span> (avnd::geometry_output_introspection&lt;T&gt;::size == 0)</div>
-<div class="line"><a id="l02451" name="l02451"></a><span class="lineno"> 2451</span><span class="keyword">struct</span> geometry_outputs_storage&lt;T&gt;</div>
-<div class="line"><a id="l02452" name="l02452"></a><span class="lineno"> 2452</span>{</div>
-<div class="line"><a id="l02453" name="l02453"></a><span class="lineno"> 2453</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> upload(<span class="keyword">auto</span>&amp;&amp;...)</div>
-<div class="line"><a id="l02454" name="l02454"></a><span class="lineno"> 2454</span>  {</div>
-<div class="line"><a id="l02455" name="l02455"></a><span class="lineno"> 2455</span> </div>
+<div class="line"><a id="l02434" name="l02434"></a><span class="lineno"> 2434</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { ctrl.transform; })</div>
+<div class="line"><a id="l02435" name="l02435"></a><span class="lineno"> 2435</span>      {</div>
+<div class="line"><a id="l02436" name="l02436"></a><span class="lineno"> 2436</span>        <span class="keyword">auto</span>&amp; sent = transforms[N];</div>
+<div class="line"><a id="l02437" name="l02437"></a><span class="lineno"> 2437</span>        <span class="keywordflow">if</span>(ctrl.dirty_transform)</div>
+<div class="line"><a id="l02438" name="l02438"></a><span class="lineno"> 2438</span>        {</div>
+<div class="line"><a id="l02439" name="l02439"></a><span class="lineno"> 2439</span>          sent.value.emplace();</div>
+<div class="line"><a id="l02440" name="l02440"></a><span class="lineno"> 2440</span>          std::copy_n(ctrl.transform, std::ssize(ctrl.transform), sent.value-&gt;matrix);</div>
+<div class="line"><a id="l02441" name="l02441"></a><span class="lineno"> 2441</span>          sent.receivers.clear();</div>
+<div class="line"><a id="l02442" name="l02442"></a><span class="lineno"> 2442</span>          ctrl.dirty_transform = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l02443" name="l02443"></a><span class="lineno"> 2443</span>        }</div>
+<div class="line"><a id="l02444" name="l02444"></a><span class="lineno"> 2444</span> </div>
+<div class="line"><a id="l02445" name="l02445"></a><span class="lineno"> 2445</span>        <span class="keyword">const</span> std::pair&lt;const score::gfx::Edge*, const score::gfx::NodeRenderer*&gt;</div>
+<div class="line"><a id="l02446" name="l02446"></a><span class="lineno"> 2446</span>            receiver{&amp;edge, rendered_node-&gt;second};</div>
+<div class="line"><a id="l02447" name="l02447"></a><span class="lineno"> 2447</span>        <span class="keywordflow">if</span>(sent.value &amp;&amp; !ossia::contains(sent.receivers, receiver))</div>
+<div class="line"><a id="l02448" name="l02448"></a><span class="lineno"> 2448</span>        {</div>
+<div class="line"><a id="l02449" name="l02449"></a><span class="lineno"> 2449</span>          sent.receivers.push_back(receiver);</div>
+<div class="line"><a id="l02450" name="l02450"></a><span class="lineno"> 2450</span>          rendered_node-&gt;second-&gt;process(n, *sent.value);</div>
+<div class="line"><a id="l02451" name="l02451"></a><span class="lineno"> 2451</span>          <span class="keywordflow">if</span>(<span class="keyword">auto</span> pnode = <span class="keyword">dynamic_cast&lt;</span><a class="code hl_class" href="classscore_1_1gfx_1_1_process_node.html">score::gfx::ProcessNode</a>*<span class="keyword">&gt;</span>(edge_sink-&gt;node))</div>
+<div class="line"><a id="l02452" name="l02452"></a><span class="lineno"> 2452</span>            pnode-&gt;process(n, *sent.value);</div>
+<div class="line"><a id="l02453" name="l02453"></a><span class="lineno"> 2453</span>        }</div>
+<div class="line"><a id="l02454" name="l02454"></a><span class="lineno"> 2454</span>      }</div>
+<div class="line"><a id="l02455" name="l02455"></a><span class="lineno"> 2455</span>    }</div>
 <div class="line"><a id="l02456" name="l02456"></a><span class="lineno"> 2456</span>  }</div>
-<div class="line"><a id="l02457" name="l02457"></a><span class="lineno"> 2457</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> release(<span class="keyword">auto</span>&amp;&amp;...) noexcept { }</div>
-<div class="line"><a id="l02458" name="l02458"></a><span class="lineno"> 2458</span>};</div>
-<div class="line"><a id="l02459" name="l02459"></a><span class="lineno"> 2459</span> </div>
-<div class="line"><a id="l02460" name="l02460"></a><span class="lineno"> 2460</span><span class="comment">// Scene output support (Crousti-side pending promotion to avendish).</span></div>
-<div class="line"><a id="l02461" name="l02461"></a><span class="lineno"> 2461</span><span class="comment">// The `scene_port` concept and `scene_dirt_flags` live in SceneConcepts.hpp</span></div>
-<div class="line"><a id="l02462" name="l02462"></a><span class="lineno"> 2462</span><span class="comment">// so the port-creation visitor in ProcessModelPortInit.hpp can reuse them.</span></div>
-<div class="line"><a id="l02463" name="l02463"></a><span class="lineno"> 2463</span> </div>
-<div class="line"><a id="l02464" name="l02464"></a><span class="lineno"> 2464</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field&gt;</div>
-<div class="line"><a id="l02465" name="l02465"></a><span class="lineno"> 2465</span><span class="keyword">using </span>is_scene_port_t = boost::mp11::mp_bool&lt;scene_port&lt;Field&gt;&gt;;</div>
-<div class="line"><a id="l02466" name="l02466"></a><span class="lineno"> 2466</span> </div>
-<div class="line"><a id="l02467" name="l02467"></a><span class="lineno"> 2467</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02468" name="l02468"></a><span class="lineno"> 2468</span><span class="keyword">using </span>scene_output_introspection =</div>
-<div class="line"><a id="l02469" name="l02469"></a><span class="lineno"> 2469</span>    avnd::predicate_introspection&lt;typename avnd::outputs_type&lt;T&gt;::type, is_scene_port_t&gt;;</div>
-<div class="line"><a id="l02470" name="l02470"></a><span class="lineno"> 2470</span> </div>
-<div class="line"><a id="l02471" name="l02471"></a><span class="lineno"> 2471</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02472" name="l02472"></a><span class="lineno"> 2472</span><span class="keyword">using </span>scene_input_introspection =</div>
-<div class="line"><a id="l02473" name="l02473"></a><span class="lineno"> 2473</span>    avnd::predicate_introspection&lt;typename avnd::inputs_type&lt;T&gt;::type, is_scene_port_t&gt;;</div>
-<div class="line"><a id="l02474" name="l02474"></a><span class="lineno"> 2474</span> </div>
-<div class="line"><a id="l02475" name="l02475"></a><span class="lineno"> 2475</span><span class="comment">// Scene input transport: NodeRenderer::process(port, scene_spec, source)</span></div>
-<div class="line"><a id="l02476" name="l02476"></a><span class="lineno"> 2476</span><span class="comment">// keeps one scene per (port, source) and merges them all into `this-&gt;scene`.</span></div>
-<div class="line"><a id="l02477" name="l02477"></a><span class="lineno"> 2477</span><span class="comment">// A node with a single scene input gets that merged scene. With several, each</span></div>
-<div class="line"><a id="l02478" name="l02478"></a><span class="lineno"> 2478</span><span class="comment">// field receives only the scenes that arrived on its own port, merged across</span></div>
-<div class="line"><a id="l02479" name="l02479"></a><span class="lineno"> 2479</span><span class="comment">// sources; the merge is memoized per port on the (state, version) set so an</span></div>
-<div class="line"><a id="l02480" name="l02480"></a><span class="lineno"> 2480</span><span class="comment">// unchanged input keeps its scene_state identity.</span></div>
-<div class="line"><a id="l02481" name="l02481"></a><span class="lineno"> 2481</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02482" name="l02482"></a><span class="lineno"> 2482</span><span class="keyword">struct </span>scene_inputs_storage;</div>
-<div class="line"><a id="l02483" name="l02483"></a><span class="lineno"> 2483</span> </div>
-<div class="line"><a id="l02484" name="l02484"></a><span class="lineno"> 2484</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02485" name="l02485"></a><span class="lineno"> 2485</span>  <span class="keyword">requires</span>(scene_input_introspection&lt;T&gt;::size &gt; 0)</div>
-<div class="line"><a id="l02486" name="l02486"></a><span class="lineno"> 2486</span><span class="keyword">struct</span> scene_inputs_storage&lt;T&gt;</div>
-<div class="line"><a id="l02487" name="l02487"></a><span class="lineno"> 2487</span>{</div>
-<div class="line"><a id="l02488" name="l02488"></a><span class="lineno"> 2488</span>  <span class="keyword">struct </span>port_cache</div>
-<div class="line"><a id="l02489" name="l02489"></a><span class="lineno"> 2489</span>  {</div>
-<div class="line"><a id="l02490" name="l02490"></a><span class="lineno"> 2490</span>    ossia::small_vector&lt;std::pair&lt;const ossia::scene_state*, int64_t&gt;, 4&gt; inputs;</div>
-<div class="line"><a id="l02491" name="l02491"></a><span class="lineno"> 2491</span>    ossia::scene_spec merged;</div>
-<div class="line"><a id="l02492" name="l02492"></a><span class="lineno"> 2492</span>  };</div>
-<div class="line"><a id="l02493" name="l02493"></a><span class="lineno"> 2493</span>  port_cache m_cache[scene_input_introspection&lt;T&gt;::size];</div>
-<div class="line"><a id="l02494" name="l02494"></a><span class="lineno"> 2494</span> </div>
-<div class="line"><a id="l02495" name="l02495"></a><span class="lineno"> 2495</span>  <span class="keyword">static</span> ossia::scene_spec</div>
-<div class="line"><a id="l02496" name="l02496"></a><span class="lineno"> 2496</span>  sceneOnPort(<span class="keyword">const</span> <a class="code hl_class" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a>&amp; renderer, <span class="keywordtype">int</span> port, port_cache&amp; cache)</div>
-<div class="line"><a id="l02497" name="l02497"></a><span class="lineno"> 2497</span>  {</div>
-<div class="line"><a id="l02498" name="l02498"></a><span class="lineno"> 2498</span>    ossia::small_vector&lt;std::pair&lt;const ossia::scene_state*, int64_t&gt;, 4&gt; sig;</div>
-<div class="line"><a id="l02499" name="l02499"></a><span class="lineno"> 2499</span>    ossia::small_vector&lt;ossia::scene_spec, 4&gt; scenes;</div>
-<div class="line"><a id="l02500" name="l02500"></a><span class="lineno"> 2500</span>    renderer.forEachSceneOnPort(port, [&amp;](<span class="keyword">const</span> ossia::scene_spec&amp; s) {</div>
-<div class="line"><a id="l02501" name="l02501"></a><span class="lineno"> 2501</span>      sig.push_back({s.state.get(), s.state-&gt;version});</div>
-<div class="line"><a id="l02502" name="l02502"></a><span class="lineno"> 2502</span>      scenes.push_back(s);</div>
-<div class="line"><a id="l02503" name="l02503"></a><span class="lineno"> 2503</span>    });</div>
-<div class="line"><a id="l02504" name="l02504"></a><span class="lineno"> 2504</span> </div>
-<div class="line"><a id="l02505" name="l02505"></a><span class="lineno"> 2505</span>    <span class="keywordflow">if</span>(scenes.empty())</div>
-<div class="line"><a id="l02506" name="l02506"></a><span class="lineno"> 2506</span>    {</div>
-<div class="line"><a id="l02507" name="l02507"></a><span class="lineno"> 2507</span>      cache = {};</div>
-<div class="line"><a id="l02508" name="l02508"></a><span class="lineno"> 2508</span>      <span class="keywordflow">return</span> {};</div>
-<div class="line"><a id="l02509" name="l02509"></a><span class="lineno"> 2509</span>    }</div>
-<div class="line"><a id="l02510" name="l02510"></a><span class="lineno"> 2510</span>    <span class="keywordflow">if</span>(scenes.size() == 1)</div>
-<div class="line"><a id="l02511" name="l02511"></a><span class="lineno"> 2511</span>    {</div>
-<div class="line"><a id="l02512" name="l02512"></a><span class="lineno"> 2512</span>      cache = {};</div>
-<div class="line"><a id="l02513" name="l02513"></a><span class="lineno"> 2513</span>      <span class="keywordflow">return</span> scenes[0];</div>
-<div class="line"><a id="l02514" name="l02514"></a><span class="lineno"> 2514</span>    }</div>
-<div class="line"><a id="l02515" name="l02515"></a><span class="lineno"> 2515</span>    <span class="keywordflow">if</span>(sig == cache.inputs &amp;&amp; cache.merged.state)</div>
-<div class="line"><a id="l02516" name="l02516"></a><span class="lineno"> 2516</span>      <span class="keywordflow">return</span> cache.merged;</div>
-<div class="line"><a id="l02517" name="l02517"></a><span class="lineno"> 2517</span> </div>
-<div class="line"><a id="l02518" name="l02518"></a><span class="lineno"> 2518</span>    cache.inputs.assign(sig.begin(), sig.end());</div>
-<div class="line"><a id="l02519" name="l02519"></a><span class="lineno"> 2519</span>    cache.merged = ossia::merge_scenes(</div>
-<div class="line"><a id="l02520" name="l02520"></a><span class="lineno"> 2520</span>        std::span&lt;const ossia::scene_spec&gt;{scenes.data(), scenes.size()});</div>
-<div class="line"><a id="l02521" name="l02521"></a><span class="lineno"> 2521</span>    <span class="keywordflow">return</span> cache.merged;</div>
-<div class="line"><a id="l02522" name="l02522"></a><span class="lineno"> 2522</span>  }</div>
-<div class="line"><a id="l02523" name="l02523"></a><span class="lineno"> 2523</span> </div>
-<div class="line"><a id="l02524" name="l02524"></a><span class="lineno"> 2524</span>  <span class="keywordtype">void</span> readInputScenes(<span class="keyword">const</span> <a class="code hl_class" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a>&amp; renderer, <span class="keyword">auto</span>&amp; state)</div>
-<div class="line"><a id="l02525" name="l02525"></a><span class="lineno"> 2525</span>  {</div>
-<div class="line"><a id="l02526" name="l02526"></a><span class="lineno"> 2526</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(scene_input_introspection&lt;T&gt;::size == 1)</div>
-<div class="line"><a id="l02527" name="l02527"></a><span class="lineno"> 2527</span>    {</div>
-<div class="line"><a id="l02528" name="l02528"></a><span class="lineno"> 2528</span>      scene_input_introspection&lt;T&gt;::for_all(</div>
-<div class="line"><a id="l02529" name="l02529"></a><span class="lineno"> 2529</span>          avnd::get_inputs&lt;T&gt;(state), [&amp;](<span class="keyword">auto</span>&amp; field) { field.scene = renderer.scene; });</div>
-<div class="line"><a id="l02530" name="l02530"></a><span class="lineno"> 2530</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l02531" name="l02531"></a><span class="lineno"> 2531</span>    }</div>
-<div class="line"><a id="l02532" name="l02532"></a><span class="lineno"> 2532</span>    scene_input_introspection&lt;T&gt;::for_all_n2(</div>
-<div class="line"><a id="l02533" name="l02533"></a><span class="lineno"> 2533</span>        avnd::get_inputs&lt;T&gt;(state),</div>
-<div class="line"><a id="l02534" name="l02534"></a><span class="lineno"> 2534</span>        [&amp;]&lt;<span class="keyword">typename</span> F, std::size_t K, std::size_t N&gt;(</div>
-<div class="line"><a id="l02535" name="l02535"></a><span class="lineno"> 2535</span>            F&amp; field, avnd::predicate_index&lt;K&gt;, avnd::field_index&lt;N&gt;) {</div>
-<div class="line"><a id="l02536" name="l02536"></a><span class="lineno"> 2536</span>      field.scene = sceneOnPort(renderer, <span class="keywordtype">int</span>(N), m_cache[K]);</div>
-<div class="line"><a id="l02537" name="l02537"></a><span class="lineno"> 2537</span>    });</div>
-<div class="line"><a id="l02538" name="l02538"></a><span class="lineno"> 2538</span>  }</div>
-<div class="line"><a id="l02539" name="l02539"></a><span class="lineno"> 2539</span> </div>
-<div class="line"><a id="l02540" name="l02540"></a><span class="lineno"> 2540</span>  <span class="keywordtype">void</span> release(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp;)</div>
-<div class="line"><a id="l02541" name="l02541"></a><span class="lineno"> 2541</span>  {</div>
-<div class="line"><a id="l02542" name="l02542"></a><span class="lineno"> 2542</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; c : m_cache)</div>
-<div class="line"><a id="l02543" name="l02543"></a><span class="lineno"> 2543</span>      c = {};</div>
-<div class="line"><a id="l02544" name="l02544"></a><span class="lineno"> 2544</span>  }</div>
-<div class="line"><a id="l02545" name="l02545"></a><span class="lineno"> 2545</span>};</div>
-<div class="line"><a id="l02546" name="l02546"></a><span class="lineno"> 2546</span> </div>
-<div class="line"><a id="l02547" name="l02547"></a><span class="lineno"> 2547</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02548" name="l02548"></a><span class="lineno"> 2548</span>  <span class="keyword">requires</span>(scene_input_introspection&lt;T&gt;::size == 0)</div>
-<div class="line"><a id="l02549" name="l02549"></a><span class="lineno"> 2549</span><span class="keyword">struct</span> scene_inputs_storage&lt;T&gt;</div>
-<div class="line"><a id="l02550" name="l02550"></a><span class="lineno"> 2550</span>{</div>
-<div class="line"><a id="l02551" name="l02551"></a><span class="lineno"> 2551</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> readInputScenes(<span class="keyword">auto</span>&amp;&amp;...) { }</div>
-<div class="line"><a id="l02552" name="l02552"></a><span class="lineno"> 2552</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> release(<span class="keyword">auto</span>&amp;&amp;...) { }</div>
-<div class="line"><a id="l02553" name="l02553"></a><span class="lineno"> 2553</span>};</div>
-<div class="line"><a id="l02554" name="l02554"></a><span class="lineno"> 2554</span> </div>
-<div class="line"><a id="l02555" name="l02555"></a><span class="lineno"> 2555</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02556" name="l02556"></a><span class="lineno"> 2556</span><span class="keyword">struct </span>scene_outputs_storage;</div>
-<div class="line"><a id="l02557" name="l02557"></a><span class="lineno"> 2557</span> </div>
-<div class="line"><a id="l02558" name="l02558"></a><span class="lineno"> 2558</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02559" name="l02559"></a><span class="lineno"> 2559</span>  <span class="keyword">requires</span>(scene_output_introspection&lt;T&gt;::size &gt; 0)</div>
-<div class="line"><a id="l02560" name="l02560"></a><span class="lineno"> 2560</span><span class="keyword">struct</span> scene_outputs_storage&lt;T&gt;</div>
-<div class="line"><a id="l02561" name="l02561"></a><span class="lineno"> 2561</span>{</div>
-<div class="line"><a id="l02562" name="l02562"></a><span class="lineno"> 2562</span>  <span class="keyword">template</span> &lt;scene_port Field, std::<span class="keywordtype">size_t</span> N&gt;</div>
-<div class="line"><a id="l02563" name="l02563"></a><span class="lineno"> 2563</span>  <span class="keywordtype">void</span> upload(</div>
-<div class="line"><a id="l02564" name="l02564"></a><span class="lineno"> 2564</span>      <a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, Field&amp; ctrl, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge,</div>
-<div class="line"><a id="l02565" name="l02565"></a><span class="lineno"> 2565</span>      avnd::predicate_index&lt;N&gt;)</div>
+<div class="line"><a id="l02457" name="l02457"></a><span class="lineno"> 2457</span> </div>
+<div class="line"><a id="l02458" name="l02458"></a><span class="lineno"> 2458</span>  <span class="keywordtype">void</span> upload(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, <span class="keyword">auto</span>&amp; state, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge)</div>
+<div class="line"><a id="l02459" name="l02459"></a><span class="lineno"> 2459</span>  {</div>
+<div class="line"><a id="l02460" name="l02460"></a><span class="lineno"> 2460</span>    <span class="comment">// FIXME we need something such as port_run_{pre,post}process for GPU nodes</span></div>
+<div class="line"><a id="l02461" name="l02461"></a><span class="lineno"> 2461</span>    avnd::geometry_output_introspection&lt;T&gt;::for_all_n(</div>
+<div class="line"><a id="l02462" name="l02462"></a><span class="lineno"> 2462</span>        avnd::get_outputs(state),</div>
+<div class="line"><a id="l02463" name="l02463"></a><span class="lineno"> 2463</span>        [&amp;](<span class="keyword">auto</span>&amp; field, <span class="keyword">auto</span> pred) { this-&gt;upload(renderer, field, edge, pred); });</div>
+<div class="line"><a id="l02464" name="l02464"></a><span class="lineno"> 2464</span>  }</div>
+<div class="line"><a id="l02465" name="l02465"></a><span class="lineno"> 2465</span> </div>
+<div class="line"><a id="l02466" name="l02466"></a><span class="lineno"> 2466</span>  <span class="comment">// Lifecycle parity with the other *_outs storages. The geometry_spec</span></div>
+<div class="line"><a id="l02467" name="l02467"></a><span class="lineno"> 2467</span>  <span class="comment">// wrapper carries non-owning pointers + transform values, so release has</span></div>
+<div class="line"><a id="l02468" name="l02468"></a><span class="lineno"> 2468</span>  <span class="comment">// nothing to do; it exists so RHI handles added later have a hook.</span></div>
+<div class="line"><a id="l02469" name="l02469"></a><span class="lineno"> 2469</span>  <span class="keywordtype">void</span> release(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp;) <span class="keyword">noexcept</span> { }</div>
+<div class="line"><a id="l02470" name="l02470"></a><span class="lineno"> 2470</span>};</div>
+<div class="line"><a id="l02471" name="l02471"></a><span class="lineno"> 2471</span> </div>
+<div class="line"><a id="l02472" name="l02472"></a><span class="lineno"> 2472</span> </div>
+<div class="line"><a id="l02473" name="l02473"></a><span class="lineno"> 2473</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02474" name="l02474"></a><span class="lineno"> 2474</span>  <span class="keyword">requires</span> (avnd::geometry_output_introspection&lt;T&gt;::size == 0)</div>
+<div class="line"><a id="l02475" name="l02475"></a><span class="lineno"> 2475</span><span class="keyword">struct</span> geometry_outputs_storage&lt;T&gt;</div>
+<div class="line"><a id="l02476" name="l02476"></a><span class="lineno"> 2476</span>{</div>
+<div class="line"><a id="l02477" name="l02477"></a><span class="lineno"> 2477</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> upload(<span class="keyword">auto</span>&amp;&amp;...)</div>
+<div class="line"><a id="l02478" name="l02478"></a><span class="lineno"> 2478</span>  {</div>
+<div class="line"><a id="l02479" name="l02479"></a><span class="lineno"> 2479</span> </div>
+<div class="line"><a id="l02480" name="l02480"></a><span class="lineno"> 2480</span>  }</div>
+<div class="line"><a id="l02481" name="l02481"></a><span class="lineno"> 2481</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> objectRan() noexcept { }</div>
+<div class="line"><a id="l02482" name="l02482"></a><span class="lineno"> 2482</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> release(<span class="keyword">auto</span>&amp;&amp;...) noexcept { }</div>
+<div class="line"><a id="l02483" name="l02483"></a><span class="lineno"> 2483</span>};</div>
+<div class="line"><a id="l02484" name="l02484"></a><span class="lineno"> 2484</span> </div>
+<div class="line"><a id="l02485" name="l02485"></a><span class="lineno"> 2485</span><span class="comment">// Scene output support (Crousti-side pending promotion to avendish).</span></div>
+<div class="line"><a id="l02486" name="l02486"></a><span class="lineno"> 2486</span><span class="comment">// The `scene_port` concept and `scene_dirt_flags` live in SceneConcepts.hpp</span></div>
+<div class="line"><a id="l02487" name="l02487"></a><span class="lineno"> 2487</span><span class="comment">// so the port-creation visitor in ProcessModelPortInit.hpp can reuse them.</span></div>
+<div class="line"><a id="l02488" name="l02488"></a><span class="lineno"> 2488</span> </div>
+<div class="line"><a id="l02489" name="l02489"></a><span class="lineno"> 2489</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field&gt;</div>
+<div class="line"><a id="l02490" name="l02490"></a><span class="lineno"> 2490</span><span class="keyword">using </span>is_scene_port_t = boost::mp11::mp_bool&lt;scene_port&lt;Field&gt;&gt;;</div>
+<div class="line"><a id="l02491" name="l02491"></a><span class="lineno"> 2491</span> </div>
+<div class="line"><a id="l02492" name="l02492"></a><span class="lineno"> 2492</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02493" name="l02493"></a><span class="lineno"> 2493</span><span class="keyword">using </span>scene_output_introspection =</div>
+<div class="line"><a id="l02494" name="l02494"></a><span class="lineno"> 2494</span>    avnd::predicate_introspection&lt;typename avnd::outputs_type&lt;T&gt;::type, is_scene_port_t&gt;;</div>
+<div class="line"><a id="l02495" name="l02495"></a><span class="lineno"> 2495</span> </div>
+<div class="line"><a id="l02496" name="l02496"></a><span class="lineno"> 2496</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02497" name="l02497"></a><span class="lineno"> 2497</span><span class="keyword">using </span>scene_input_introspection =</div>
+<div class="line"><a id="l02498" name="l02498"></a><span class="lineno"> 2498</span>    avnd::predicate_introspection&lt;typename avnd::inputs_type&lt;T&gt;::type, is_scene_port_t&gt;;</div>
+<div class="line"><a id="l02499" name="l02499"></a><span class="lineno"> 2499</span> </div>
+<div class="line"><a id="l02500" name="l02500"></a><span class="lineno"> 2500</span><span class="comment">// Scene input transport: NodeRenderer::process(port, scene_spec, source)</span></div>
+<div class="line"><a id="l02501" name="l02501"></a><span class="lineno"> 2501</span><span class="comment">// keeps one scene per (port, source) and merges them all into `this-&gt;scene`.</span></div>
+<div class="line"><a id="l02502" name="l02502"></a><span class="lineno"> 2502</span><span class="comment">// A node with a single scene input gets that merged scene. With several, each</span></div>
+<div class="line"><a id="l02503" name="l02503"></a><span class="lineno"> 2503</span><span class="comment">// field receives only the scenes that arrived on its own port, merged across</span></div>
+<div class="line"><a id="l02504" name="l02504"></a><span class="lineno"> 2504</span><span class="comment">// sources; the merge is memoized per port on the (state, version) set so an</span></div>
+<div class="line"><a id="l02505" name="l02505"></a><span class="lineno"> 2505</span><span class="comment">// unchanged input keeps its scene_state identity.</span></div>
+<div class="line"><a id="l02506" name="l02506"></a><span class="lineno"> 2506</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02507" name="l02507"></a><span class="lineno"> 2507</span><span class="keyword">struct </span>scene_inputs_storage;</div>
+<div class="line"><a id="l02508" name="l02508"></a><span class="lineno"> 2508</span> </div>
+<div class="line"><a id="l02509" name="l02509"></a><span class="lineno"> 2509</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02510" name="l02510"></a><span class="lineno"> 2510</span>  <span class="keyword">requires</span>(scene_input_introspection&lt;T&gt;::size &gt; 0)</div>
+<div class="line"><a id="l02511" name="l02511"></a><span class="lineno"> 2511</span><span class="keyword">struct</span> scene_inputs_storage&lt;T&gt;</div>
+<div class="line"><a id="l02512" name="l02512"></a><span class="lineno"> 2512</span>{</div>
+<div class="line"><a id="l02513" name="l02513"></a><span class="lineno"> 2513</span>  <span class="keyword">struct </span>port_cache</div>
+<div class="line"><a id="l02514" name="l02514"></a><span class="lineno"> 2514</span>  {</div>
+<div class="line"><a id="l02515" name="l02515"></a><span class="lineno"> 2515</span>    ossia::small_vector&lt;std::pair&lt;const ossia::scene_state*, int64_t&gt;, 4&gt; inputs;</div>
+<div class="line"><a id="l02516" name="l02516"></a><span class="lineno"> 2516</span>    ossia::scene_spec merged;</div>
+<div class="line"><a id="l02517" name="l02517"></a><span class="lineno"> 2517</span>  };</div>
+<div class="line"><a id="l02518" name="l02518"></a><span class="lineno"> 2518</span>  port_cache m_cache[scene_input_introspection&lt;T&gt;::size];</div>
+<div class="line"><a id="l02519" name="l02519"></a><span class="lineno"> 2519</span> </div>
+<div class="line"><a id="l02520" name="l02520"></a><span class="lineno"> 2520</span>  <span class="keyword">static</span> ossia::scene_spec</div>
+<div class="line"><a id="l02521" name="l02521"></a><span class="lineno"> 2521</span>  sceneOnPort(<span class="keyword">const</span> <a class="code hl_class" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a>&amp; renderer, <span class="keywordtype">int</span> port, port_cache&amp; cache)</div>
+<div class="line"><a id="l02522" name="l02522"></a><span class="lineno"> 2522</span>  {</div>
+<div class="line"><a id="l02523" name="l02523"></a><span class="lineno"> 2523</span>    ossia::small_vector&lt;std::pair&lt;const ossia::scene_state*, int64_t&gt;, 4&gt; sig;</div>
+<div class="line"><a id="l02524" name="l02524"></a><span class="lineno"> 2524</span>    ossia::small_vector&lt;ossia::scene_spec, 4&gt; scenes;</div>
+<div class="line"><a id="l02525" name="l02525"></a><span class="lineno"> 2525</span>    renderer.forEachSceneOnPort(port, [&amp;](<span class="keyword">const</span> ossia::scene_spec&amp; s) {</div>
+<div class="line"><a id="l02526" name="l02526"></a><span class="lineno"> 2526</span>      sig.push_back({s.state.get(), s.state-&gt;version});</div>
+<div class="line"><a id="l02527" name="l02527"></a><span class="lineno"> 2527</span>      scenes.push_back(s);</div>
+<div class="line"><a id="l02528" name="l02528"></a><span class="lineno"> 2528</span>    });</div>
+<div class="line"><a id="l02529" name="l02529"></a><span class="lineno"> 2529</span> </div>
+<div class="line"><a id="l02530" name="l02530"></a><span class="lineno"> 2530</span>    <span class="keywordflow">if</span>(scenes.empty())</div>
+<div class="line"><a id="l02531" name="l02531"></a><span class="lineno"> 2531</span>    {</div>
+<div class="line"><a id="l02532" name="l02532"></a><span class="lineno"> 2532</span>      cache = {};</div>
+<div class="line"><a id="l02533" name="l02533"></a><span class="lineno"> 2533</span>      <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l02534" name="l02534"></a><span class="lineno"> 2534</span>    }</div>
+<div class="line"><a id="l02535" name="l02535"></a><span class="lineno"> 2535</span>    <span class="keywordflow">if</span>(scenes.size() == 1)</div>
+<div class="line"><a id="l02536" name="l02536"></a><span class="lineno"> 2536</span>    {</div>
+<div class="line"><a id="l02537" name="l02537"></a><span class="lineno"> 2537</span>      cache = {};</div>
+<div class="line"><a id="l02538" name="l02538"></a><span class="lineno"> 2538</span>      <span class="keywordflow">return</span> scenes[0];</div>
+<div class="line"><a id="l02539" name="l02539"></a><span class="lineno"> 2539</span>    }</div>
+<div class="line"><a id="l02540" name="l02540"></a><span class="lineno"> 2540</span>    <span class="keywordflow">if</span>(sig == cache.inputs &amp;&amp; cache.merged.state)</div>
+<div class="line"><a id="l02541" name="l02541"></a><span class="lineno"> 2541</span>      <span class="keywordflow">return</span> cache.merged;</div>
+<div class="line"><a id="l02542" name="l02542"></a><span class="lineno"> 2542</span> </div>
+<div class="line"><a id="l02543" name="l02543"></a><span class="lineno"> 2543</span>    cache.inputs.assign(sig.begin(), sig.end());</div>
+<div class="line"><a id="l02544" name="l02544"></a><span class="lineno"> 2544</span>    cache.merged = ossia::merge_scenes(</div>
+<div class="line"><a id="l02545" name="l02545"></a><span class="lineno"> 2545</span>        std::span&lt;const ossia::scene_spec&gt;{scenes.data(), scenes.size()});</div>
+<div class="line"><a id="l02546" name="l02546"></a><span class="lineno"> 2546</span>    <span class="keywordflow">return</span> cache.merged;</div>
+<div class="line"><a id="l02547" name="l02547"></a><span class="lineno"> 2547</span>  }</div>
+<div class="line"><a id="l02548" name="l02548"></a><span class="lineno"> 2548</span> </div>
+<div class="line"><a id="l02549" name="l02549"></a><span class="lineno"> 2549</span>  <span class="keywordtype">void</span> readInputScenes(<span class="keyword">const</span> <a class="code hl_class" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a>&amp; renderer, <span class="keyword">auto</span>&amp; state)</div>
+<div class="line"><a id="l02550" name="l02550"></a><span class="lineno"> 2550</span>  {</div>
+<div class="line"><a id="l02551" name="l02551"></a><span class="lineno"> 2551</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(scene_input_introspection&lt;T&gt;::size == 1)</div>
+<div class="line"><a id="l02552" name="l02552"></a><span class="lineno"> 2552</span>    {</div>
+<div class="line"><a id="l02553" name="l02553"></a><span class="lineno"> 2553</span>      scene_input_introspection&lt;T&gt;::for_all(</div>
+<div class="line"><a id="l02554" name="l02554"></a><span class="lineno"> 2554</span>          avnd::get_inputs&lt;T&gt;(state), [&amp;](<span class="keyword">auto</span>&amp; field) { field.scene = renderer.scene; });</div>
+<div class="line"><a id="l02555" name="l02555"></a><span class="lineno"> 2555</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l02556" name="l02556"></a><span class="lineno"> 2556</span>    }</div>
+<div class="line"><a id="l02557" name="l02557"></a><span class="lineno"> 2557</span>    scene_input_introspection&lt;T&gt;::for_all_n2(</div>
+<div class="line"><a id="l02558" name="l02558"></a><span class="lineno"> 2558</span>        avnd::get_inputs&lt;T&gt;(state),</div>
+<div class="line"><a id="l02559" name="l02559"></a><span class="lineno"> 2559</span>        [&amp;]&lt;<span class="keyword">typename</span> F, std::size_t K, std::size_t N&gt;(</div>
+<div class="line"><a id="l02560" name="l02560"></a><span class="lineno"> 2560</span>            F&amp; field, avnd::predicate_index&lt;K&gt;, avnd::field_index&lt;N&gt;) {</div>
+<div class="line"><a id="l02561" name="l02561"></a><span class="lineno"> 2561</span>      field.scene = sceneOnPort(renderer, <span class="keywordtype">int</span>(N), m_cache[K]);</div>
+<div class="line"><a id="l02562" name="l02562"></a><span class="lineno"> 2562</span>    });</div>
+<div class="line"><a id="l02563" name="l02563"></a><span class="lineno"> 2563</span>  }</div>
+<div class="line"><a id="l02564" name="l02564"></a><span class="lineno"> 2564</span> </div>
+<div class="line"><a id="l02565" name="l02565"></a><span class="lineno"> 2565</span>  <span class="keywordtype">void</span> release(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp;)</div>
 <div class="line"><a id="l02566" name="l02566"></a><span class="lineno"> 2566</span>  {</div>
-<div class="line"><a id="l02567" name="l02567"></a><span class="lineno"> 2567</span>    <span class="comment">// Publish the scene every frame rather than only when `ctrl.dirty` is</span></div>
-<div class="line"><a id="l02568" name="l02568"></a><span class="lineno"> 2568</span>    <span class="comment">// set: a once-only push gets overwritten by any other producer on the</span></div>
-<div class="line"><a id="l02569" name="l02569"></a><span class="lineno"> 2569</span>    <span class="comment">// same downstream inlet. Consumers short-circuit on shared_ptr</span></div>
-<div class="line"><a id="l02570" name="l02570"></a><span class="lineno"> 2570</span>    <span class="comment">// identity + version, so publishing every frame costs only refcount</span></div>
-<div class="line"><a id="l02571" name="l02571"></a><span class="lineno"> 2571</span>    <span class="comment">// bumps.</span></div>
-<div class="line"><a id="l02572" name="l02572"></a><span class="lineno"> 2572</span>    <span class="keywordflow">if</span>(!ctrl.scene.state)</div>
-<div class="line"><a id="l02573" name="l02573"></a><span class="lineno"> 2573</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l02574" name="l02574"></a><span class="lineno"> 2574</span> </div>
-<div class="line"><a id="l02575" name="l02575"></a><span class="lineno"> 2575</span>    <span class="keyword">auto</span>* edge_sink = edge.sink;</div>
-<div class="line"><a id="l02576" name="l02576"></a><span class="lineno"> 2576</span>    <span class="keywordflow">if</span>(!edge_sink || !edge_sink-&gt;node)</div>
-<div class="line"><a id="l02577" name="l02577"></a><span class="lineno"> 2577</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l02578" name="l02578"></a><span class="lineno"> 2578</span> </div>
-<div class="line"><a id="l02579" name="l02579"></a><span class="lineno"> 2579</span>    <span class="keyword">auto</span> rendered_node = edge_sink-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a6be11bbdf8a6631a446c943d42562818">node</a>-&gt;<a class="code hl_variable" href="classscore_1_1gfx_1_1_node.html#abbac77035201ad0586b55fb7f9075ea8">renderedNodes</a>.find(&amp;renderer);</div>
-<div class="line"><a id="l02580" name="l02580"></a><span class="lineno"> 2580</span>    <span class="keywordflow">if</span>(rendered_node == edge_sink-&gt;node-&gt;renderedNodes.end())</div>
-<div class="line"><a id="l02581" name="l02581"></a><span class="lineno"> 2581</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l02567" name="l02567"></a><span class="lineno"> 2567</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; c : m_cache)</div>
+<div class="line"><a id="l02568" name="l02568"></a><span class="lineno"> 2568</span>      c = {};</div>
+<div class="line"><a id="l02569" name="l02569"></a><span class="lineno"> 2569</span>  }</div>
+<div class="line"><a id="l02570" name="l02570"></a><span class="lineno"> 2570</span>};</div>
+<div class="line"><a id="l02571" name="l02571"></a><span class="lineno"> 2571</span> </div>
+<div class="line"><a id="l02572" name="l02572"></a><span class="lineno"> 2572</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02573" name="l02573"></a><span class="lineno"> 2573</span>  <span class="keyword">requires</span>(scene_input_introspection&lt;T&gt;::size == 0)</div>
+<div class="line"><a id="l02574" name="l02574"></a><span class="lineno"> 2574</span><span class="keyword">struct</span> scene_inputs_storage&lt;T&gt;</div>
+<div class="line"><a id="l02575" name="l02575"></a><span class="lineno"> 2575</span>{</div>
+<div class="line"><a id="l02576" name="l02576"></a><span class="lineno"> 2576</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> readInputScenes(<span class="keyword">auto</span>&amp;&amp;...) { }</div>
+<div class="line"><a id="l02577" name="l02577"></a><span class="lineno"> 2577</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> release(<span class="keyword">auto</span>&amp;&amp;...) { }</div>
+<div class="line"><a id="l02578" name="l02578"></a><span class="lineno"> 2578</span>};</div>
+<div class="line"><a id="l02579" name="l02579"></a><span class="lineno"> 2579</span> </div>
+<div class="line"><a id="l02580" name="l02580"></a><span class="lineno"> 2580</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02581" name="l02581"></a><span class="lineno"> 2581</span><span class="keyword">struct </span>scene_outputs_storage;</div>
 <div class="line"><a id="l02582" name="l02582"></a><span class="lineno"> 2582</span> </div>
-<div class="line"><a id="l02583" name="l02583"></a><span class="lineno"> 2583</span>    <span class="keyword">auto</span> it = std::find(</div>
-<div class="line"><a id="l02584" name="l02584"></a><span class="lineno"> 2584</span>        edge_sink-&gt;node-&gt;input.begin(), edge_sink-&gt;node-&gt;input.end(), edge_sink);</div>
-<div class="line"><a id="l02585" name="l02585"></a><span class="lineno"> 2585</span>    <span class="keywordflow">if</span>(it == edge_sink-&gt;node-&gt;input.end())</div>
-<div class="line"><a id="l02586" name="l02586"></a><span class="lineno"> 2586</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l02587" name="l02587"></a><span class="lineno"> 2587</span>    <span class="keywordtype">int</span> n = it - edge_sink-&gt;node-&gt;input.begin();</div>
-<div class="line"><a id="l02588" name="l02588"></a><span class="lineno"> 2588</span> </div>
-<div class="line"><a id="l02589" name="l02589"></a><span class="lineno"> 2589</span>    <span class="comment">// NodeRenderer::process(port, scene_spec, source_key) handles additive</span></div>
-<div class="line"><a id="l02590" name="l02590"></a><span class="lineno"> 2590</span>    <span class="comment">// merging across multiple producers converging on the same sink port</span></div>
-<div class="line"><a id="l02591" name="l02591"></a><span class="lineno"> 2591</span>    <span class="comment">// (keyed on the source edge&#39;s producer Port pointer), extracts a legacy</span></div>
-<div class="line"><a id="l02592" name="l02592"></a><span class="lineno"> 2592</span>    <span class="comment">// geometry_spec for downstream consumers that only understand geometry,</span></div>
-<div class="line"><a id="l02593" name="l02593"></a><span class="lineno"> 2593</span>    <span class="comment">// and sets sceneChanged=true.</span></div>
-<div class="line"><a id="l02594" name="l02594"></a><span class="lineno"> 2594</span>    rendered_node-&gt;second-&gt;process(n, ctrl.scene, edge.source);</div>
-<div class="line"><a id="l02595" name="l02595"></a><span class="lineno"> 2595</span> </div>
-<div class="line"><a id="l02596" name="l02596"></a><span class="lineno"> 2596</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { ctrl.dirty; })</div>
-<div class="line"><a id="l02597" name="l02597"></a><span class="lineno"> 2597</span>      ctrl.dirty = 0;</div>
-<div class="line"><a id="l02598" name="l02598"></a><span class="lineno"> 2598</span>  }</div>
+<div class="line"><a id="l02583" name="l02583"></a><span class="lineno"> 2583</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02584" name="l02584"></a><span class="lineno"> 2584</span>  <span class="keyword">requires</span>(scene_output_introspection&lt;T&gt;::size &gt; 0)</div>
+<div class="line"><a id="l02585" name="l02585"></a><span class="lineno"> 2585</span><span class="keyword">struct</span> scene_outputs_storage&lt;T&gt;</div>
+<div class="line"><a id="l02586" name="l02586"></a><span class="lineno"> 2586</span>{</div>
+<div class="line"><a id="l02587" name="l02587"></a><span class="lineno"> 2587</span>  <span class="keyword">template</span> &lt;scene_port Field, std::<span class="keywordtype">size_t</span> N&gt;</div>
+<div class="line"><a id="l02588" name="l02588"></a><span class="lineno"> 2588</span>  <span class="keywordtype">void</span> upload(</div>
+<div class="line"><a id="l02589" name="l02589"></a><span class="lineno"> 2589</span>      <a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, Field&amp; ctrl, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge,</div>
+<div class="line"><a id="l02590" name="l02590"></a><span class="lineno"> 2590</span>      avnd::predicate_index&lt;N&gt;)</div>
+<div class="line"><a id="l02591" name="l02591"></a><span class="lineno"> 2591</span>  {</div>
+<div class="line"><a id="l02592" name="l02592"></a><span class="lineno"> 2592</span>    <span class="comment">// Publish the scene every frame rather than only when `ctrl.dirty` is</span></div>
+<div class="line"><a id="l02593" name="l02593"></a><span class="lineno"> 2593</span>    <span class="comment">// set: a once-only push gets overwritten by any other producer on the</span></div>
+<div class="line"><a id="l02594" name="l02594"></a><span class="lineno"> 2594</span>    <span class="comment">// same downstream inlet. Consumers short-circuit on shared_ptr</span></div>
+<div class="line"><a id="l02595" name="l02595"></a><span class="lineno"> 2595</span>    <span class="comment">// identity + version, so publishing every frame costs only refcount</span></div>
+<div class="line"><a id="l02596" name="l02596"></a><span class="lineno"> 2596</span>    <span class="comment">// bumps.</span></div>
+<div class="line"><a id="l02597" name="l02597"></a><span class="lineno"> 2597</span>    <span class="keywordflow">if</span>(!ctrl.scene.state)</div>
+<div class="line"><a id="l02598" name="l02598"></a><span class="lineno"> 2598</span>      <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l02599" name="l02599"></a><span class="lineno"> 2599</span> </div>
-<div class="line"><a id="l02600" name="l02600"></a><span class="lineno"> 2600</span>  <span class="keywordtype">void</span> upload(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, <span class="keyword">auto</span>&amp; state, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge)</div>
-<div class="line"><a id="l02601" name="l02601"></a><span class="lineno"> 2601</span>  {</div>
-<div class="line"><a id="l02602" name="l02602"></a><span class="lineno"> 2602</span>    scene_output_introspection&lt;T&gt;::for_all_n(</div>
-<div class="line"><a id="l02603" name="l02603"></a><span class="lineno"> 2603</span>        avnd::get_outputs(state),</div>
-<div class="line"><a id="l02604" name="l02604"></a><span class="lineno"> 2604</span>        [&amp;](<span class="keyword">auto</span>&amp; field, <span class="keyword">auto</span> pred) { this-&gt;upload(renderer, field, edge, pred); });</div>
-<div class="line"><a id="l02605" name="l02605"></a><span class="lineno"> 2605</span>  }</div>
-<div class="line"><a id="l02606" name="l02606"></a><span class="lineno"> 2606</span> </div>
-<div class="line"><a id="l02607" name="l02607"></a><span class="lineno"> 2607</span>  <span class="comment">// Lifecycle parity with texture_outputs_storage / buffer_outputs_storage:</span></div>
-<div class="line"><a id="l02608" name="l02608"></a><span class="lineno"> 2608</span>  <span class="comment">// the storage owns no QRhi resources (the scene_spec is a value-semantics</span></div>
-<div class="line"><a id="l02609" name="l02609"></a><span class="lineno"> 2609</span>  <span class="comment">// struct plus a shared_ptr to scene_state, both managed by their own</span></div>
-<div class="line"><a id="l02610" name="l02610"></a><span class="lineno"> 2610</span>  <span class="comment">// destructors), so release has nothing to do. It keeps CpuFilterNode /</span></div>
-<div class="line"><a id="l02611" name="l02611"></a><span class="lineno"> 2611</span>  <span class="comment">// CpuAnalysisNode releaseState symmetric across all storages, and gives</span></div>
-<div class="line"><a id="l02612" name="l02612"></a><span class="lineno"> 2612</span>  <span class="comment">// RHI handles added later a hook.</span></div>
-<div class="line"><a id="l02613" name="l02613"></a><span class="lineno"> 2613</span>  <span class="keywordtype">void</span> release(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp;) <span class="keyword">noexcept</span> { }</div>
-<div class="line"><a id="l02614" name="l02614"></a><span class="lineno"> 2614</span>};</div>
-<div class="line"><a id="l02615" name="l02615"></a><span class="lineno"> 2615</span> </div>
-<div class="line"><a id="l02616" name="l02616"></a><span class="lineno"> 2616</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l02617" name="l02617"></a><span class="lineno"> 2617</span>  <span class="keyword">requires</span>(scene_output_introspection&lt;T&gt;::size == 0)</div>
-<div class="line"><a id="l02618" name="l02618"></a><span class="lineno"> 2618</span><span class="keyword">struct</span> scene_outputs_storage&lt;T&gt;</div>
-<div class="line"><a id="l02619" name="l02619"></a><span class="lineno"> 2619</span>{</div>
-<div class="line"><a id="l02620" name="l02620"></a><span class="lineno"> 2620</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> upload(<span class="keyword">auto</span>&amp;&amp;...) { }</div>
-<div class="line"><a id="l02621" name="l02621"></a><span class="lineno"> 2621</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> release(<span class="keyword">auto</span>&amp;&amp;...) noexcept { }</div>
-<div class="line"><a id="l02622" name="l02622"></a><span class="lineno"> 2622</span>};</div>
-<div class="line"><a id="l02623" name="l02623"></a><span class="lineno"> 2623</span> </div>
-<div class="line"><a id="l02624" name="l02624"></a><span class="lineno"> 2624</span>}</div>
-<div class="line"><a id="l02625" name="l02625"></a><span class="lineno"> 2625</span> </div>
-<div class="line"><a id="l02626" name="l02626"></a><span class="lineno"> 2626</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l02600" name="l02600"></a><span class="lineno"> 2600</span>    <span class="keyword">auto</span>* edge_sink = edge.sink;</div>
+<div class="line"><a id="l02601" name="l02601"></a><span class="lineno"> 2601</span>    <span class="keywordflow">if</span>(!edge_sink || !edge_sink-&gt;node)</div>
+<div class="line"><a id="l02602" name="l02602"></a><span class="lineno"> 2602</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l02603" name="l02603"></a><span class="lineno"> 2603</span> </div>
+<div class="line"><a id="l02604" name="l02604"></a><span class="lineno"> 2604</span>    <span class="keyword">auto</span> rendered_node = edge_sink-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a6be11bbdf8a6631a446c943d42562818">node</a>-&gt;<a class="code hl_variable" href="classscore_1_1gfx_1_1_node.html#abbac77035201ad0586b55fb7f9075ea8">renderedNodes</a>.find(&amp;renderer);</div>
+<div class="line"><a id="l02605" name="l02605"></a><span class="lineno"> 2605</span>    <span class="keywordflow">if</span>(rendered_node == edge_sink-&gt;node-&gt;renderedNodes.end())</div>
+<div class="line"><a id="l02606" name="l02606"></a><span class="lineno"> 2606</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l02607" name="l02607"></a><span class="lineno"> 2607</span> </div>
+<div class="line"><a id="l02608" name="l02608"></a><span class="lineno"> 2608</span>    <span class="keyword">auto</span> it = std::find(</div>
+<div class="line"><a id="l02609" name="l02609"></a><span class="lineno"> 2609</span>        edge_sink-&gt;node-&gt;input.begin(), edge_sink-&gt;node-&gt;input.end(), edge_sink);</div>
+<div class="line"><a id="l02610" name="l02610"></a><span class="lineno"> 2610</span>    <span class="keywordflow">if</span>(it == edge_sink-&gt;node-&gt;input.end())</div>
+<div class="line"><a id="l02611" name="l02611"></a><span class="lineno"> 2611</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l02612" name="l02612"></a><span class="lineno"> 2612</span>    <span class="keywordtype">int</span> n = it - edge_sink-&gt;node-&gt;input.begin();</div>
+<div class="line"><a id="l02613" name="l02613"></a><span class="lineno"> 2613</span> </div>
+<div class="line"><a id="l02614" name="l02614"></a><span class="lineno"> 2614</span>    <span class="comment">// NodeRenderer::process(port, scene_spec, source_key) handles additive</span></div>
+<div class="line"><a id="l02615" name="l02615"></a><span class="lineno"> 2615</span>    <span class="comment">// merging across multiple producers converging on the same sink port</span></div>
+<div class="line"><a id="l02616" name="l02616"></a><span class="lineno"> 2616</span>    <span class="comment">// (keyed on the source edge&#39;s producer Port pointer), extracts a legacy</span></div>
+<div class="line"><a id="l02617" name="l02617"></a><span class="lineno"> 2617</span>    <span class="comment">// geometry_spec for downstream consumers that only understand geometry,</span></div>
+<div class="line"><a id="l02618" name="l02618"></a><span class="lineno"> 2618</span>    <span class="comment">// and sets sceneChanged=true.</span></div>
+<div class="line"><a id="l02619" name="l02619"></a><span class="lineno"> 2619</span>    rendered_node-&gt;second-&gt;process(n, ctrl.scene, edge.source);</div>
+<div class="line"><a id="l02620" name="l02620"></a><span class="lineno"> 2620</span> </div>
+<div class="line"><a id="l02621" name="l02621"></a><span class="lineno"> 2621</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { ctrl.dirty; })</div>
+<div class="line"><a id="l02622" name="l02622"></a><span class="lineno"> 2622</span>      ctrl.dirty = 0;</div>
+<div class="line"><a id="l02623" name="l02623"></a><span class="lineno"> 2623</span>  }</div>
+<div class="line"><a id="l02624" name="l02624"></a><span class="lineno"> 2624</span> </div>
+<div class="line"><a id="l02625" name="l02625"></a><span class="lineno"> 2625</span>  <span class="keywordtype">void</span> upload(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp; renderer, <span class="keyword">auto</span>&amp; state, <a class="code hl_struct" href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a>&amp; edge)</div>
+<div class="line"><a id="l02626" name="l02626"></a><span class="lineno"> 2626</span>  {</div>
+<div class="line"><a id="l02627" name="l02627"></a><span class="lineno"> 2627</span>    scene_output_introspection&lt;T&gt;::for_all_n(</div>
+<div class="line"><a id="l02628" name="l02628"></a><span class="lineno"> 2628</span>        avnd::get_outputs(state),</div>
+<div class="line"><a id="l02629" name="l02629"></a><span class="lineno"> 2629</span>        [&amp;](<span class="keyword">auto</span>&amp; field, <span class="keyword">auto</span> pred) { this-&gt;upload(renderer, field, edge, pred); });</div>
+<div class="line"><a id="l02630" name="l02630"></a><span class="lineno"> 2630</span>  }</div>
+<div class="line"><a id="l02631" name="l02631"></a><span class="lineno"> 2631</span> </div>
+<div class="line"><a id="l02632" name="l02632"></a><span class="lineno"> 2632</span>  <span class="comment">// Lifecycle parity with texture_outputs_storage / buffer_outputs_storage:</span></div>
+<div class="line"><a id="l02633" name="l02633"></a><span class="lineno"> 2633</span>  <span class="comment">// the storage owns no QRhi resources (the scene_spec is a value-semantics</span></div>
+<div class="line"><a id="l02634" name="l02634"></a><span class="lineno"> 2634</span>  <span class="comment">// struct plus a shared_ptr to scene_state, both managed by their own</span></div>
+<div class="line"><a id="l02635" name="l02635"></a><span class="lineno"> 2635</span>  <span class="comment">// destructors), so release has nothing to do. It keeps CpuFilterNode /</span></div>
+<div class="line"><a id="l02636" name="l02636"></a><span class="lineno"> 2636</span>  <span class="comment">// CpuAnalysisNode releaseState symmetric across all storages, and gives</span></div>
+<div class="line"><a id="l02637" name="l02637"></a><span class="lineno"> 2637</span>  <span class="comment">// RHI handles added later a hook.</span></div>
+<div class="line"><a id="l02638" name="l02638"></a><span class="lineno"> 2638</span>  <span class="keywordtype">void</span> release(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a>&amp;) <span class="keyword">noexcept</span> { }</div>
+<div class="line"><a id="l02639" name="l02639"></a><span class="lineno"> 2639</span>};</div>
+<div class="line"><a id="l02640" name="l02640"></a><span class="lineno"> 2640</span> </div>
+<div class="line"><a id="l02641" name="l02641"></a><span class="lineno"> 2641</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l02642" name="l02642"></a><span class="lineno"> 2642</span>  <span class="keyword">requires</span>(scene_output_introspection&lt;T&gt;::size == 0)</div>
+<div class="line"><a id="l02643" name="l02643"></a><span class="lineno"> 2643</span><span class="keyword">struct</span> scene_outputs_storage&lt;T&gt;</div>
+<div class="line"><a id="l02644" name="l02644"></a><span class="lineno"> 2644</span>{</div>
+<div class="line"><a id="l02645" name="l02645"></a><span class="lineno"> 2645</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> upload(<span class="keyword">auto</span>&amp;&amp;...) { }</div>
+<div class="line"><a id="l02646" name="l02646"></a><span class="lineno"> 2646</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> release(<span class="keyword">auto</span>&amp;&amp;...) noexcept { }</div>
+<div class="line"><a id="l02647" name="l02647"></a><span class="lineno"> 2647</span>};</div>
+<div class="line"><a id="l02648" name="l02648"></a><span class="lineno"> 2648</span> </div>
+<div class="line"><a id="l02649" name="l02649"></a><span class="lineno"> 2649</span>}</div>
+<div class="line"><a id="l02650" name="l02650"></a><span class="lineno"> 2650</span> </div>
+<div class="line"><a id="l02651" name="l02651"></a><span class="lineno"> 2651</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_node_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_node.html">score::gfx::Node</a></div><div class="ttdoc">Root data model for visual nodes.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:115</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_node_html_a32f530890af66e0ecee6c66cdf430146"><div class="ttname"><a href="classscore_1_1gfx_1_1_node.html#a32f530890af66e0ecee6c66cdf430146">score::gfx::Node::input</a></div><div class="ttdeci">std::vector&lt; Port * &gt; input</div><div class="ttdoc">Input ports of that node.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:144</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_node_html_abbac77035201ad0586b55fb7f9075ea8"><div class="ttname"><a href="classscore_1_1gfx_1_1_node.html#abbac77035201ad0586b55fb7f9075ea8">score::gfx::Node::renderedNodes</a></div><div class="ttdeci">ossia::flat_map&lt; RenderList *, score::gfx::NodeRenderer * &gt; renderedNodes</div><div class="ttdoc">Map associating each RenderList to a Renderer for this model.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:155</div></div>
@@ -2705,7 +2729,7 @@ $(document).ready(function(){initNavTree('_gpu_utils_8hpp_source.html',''); init
 <div class="ttc" id="aclassscore_1_1gfx_1_1_output_node_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a></div><div class="ttdoc">Base class for sink nodes (QWindow, spout, syphon, NDI output, ...)</div><div class="ttdef"><b>Definition</b> OutputNode.hpp:56</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_process_node_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_process_node.html">score::gfx::ProcessNode</a></div><div class="ttdoc">Common base class for nodes that map to score processes.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:266</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:36</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html_a30439c8846dbebc483f3cc54849a5d08"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html#a30439c8846dbebc483f3cc54849a5d08">score::gfx::RenderList::noteBufferLive</a></div><div class="ttdeci">static void noteBufferLive(const QRhiBuffer *buf) noexcept</div><div class="ttdef"><b>Definition</b> RenderList.cpp:1178</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html_a30439c8846dbebc483f3cc54849a5d08"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html#a30439c8846dbebc483f3cc54849a5d08">score::gfx::RenderList::noteBufferLive</a></div><div class="ttdeci">static void noteBufferLive(const QRhiBuffer *buf) noexcept</div><div class="ttdef"><b>Definition</b> RenderList.cpp:1189</div></div>
 <div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html_aba4c2c67428caf9f0a0bc409e948cf61"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html#aba4c2c67428caf9f0a0bc409e948cf61">score::gfx::RenderList::emptyTexture</a></div><div class="ttdeci">QRhiTexture &amp; emptyTexture() const noexcept</div><div class="ttdoc">Texture to use when a texture is missing (2D)</div><div class="ttdef"><b>Definition</b> RenderList.hpp:329</div></div>
 <div class="ttc" id="anamespace_device_html_a5f5b5ed941f74703051e858d8733d0fc"><div class="ttname"><a href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a></div><div class="ttdeci">TreeNode&lt; DeviceExplorerNode &gt; Node</div><div class="ttdef"><b>Definition</b> DeviceNode.hpp:74</div></div>
 <div class="ttc" id="anamespace_local_tree_html_a50585bb00143cd4c18c5098ebd5ac8e1"><div class="ttname"><a href="namespace_local_tree.html#a50585bb00143cd4c18c5098ebd5ac8e1">LocalTree::settle</a></div><div class="ttdeci">void settle(::State::Address &amp;a, const score::DocumentContext &amp;ctx)</div><div class="ttdef"><b>Definition</b> ScriptableReference.cpp:121</div></div>

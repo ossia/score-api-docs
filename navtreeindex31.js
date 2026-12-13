@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"classvst3_1_1_remove_control.html":[12,0,67,16],
+"classvst3_1_1_set_control.html":[12,0,67,17],
 "classvst3_1_1_settings_widget.html":[12,0,67,18],
 "classvst3_1_1_v_s_t_control_port_factory.html":[12,0,67,22],
 "classvst3_1_1_v_s_t_graphics_slider.html":[12,0,67,25],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "dir_72d2cf69910bbd6c54c277766780965a.html":[13,0,0,2,13,0,4],
 "dir_732692d7f2ff6fb699416889ed5b398c.html":[13,0,0,2,15],
 "dir_7335258607ad7536f439170a596f92b0.html":[13,0,0,2,3,4,0],
-"dir_73e2091b37753395acae7571ce13ba72.html":[13,0,0,2,3,4,5],
-"dir_7536f9beaa8f88ac667bb410c98c1adf.html":[13,0,0,2,13,0,3,0],
-"dir_76368fd573c4e19c24e6a681ae7cab3b.html":[13,0,0,2,6,0]
+"dir_73e2091b37753395acae7571ce13ba72.html":[13,0,0,2,3,4,5]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"struct_protocols_1_1_m_i_d_i_devices_1_1_generic_channel.html#aa146fbb7985c2a2f9025f98746783ee3":[12,0,49,2,7,0],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_label.html":[12,0,49,2,8],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_layer.html":[12,0,49,2,9],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_layer.html#ab282d50f0a305819747af2663feb9f3c":[12,0,49,2,9,1],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_layer.html#ac9d7910e0eb525bdb7dcd2766969aa1b":[12,0,49,2,9,0],
@@ -220,14 +222,14 @@ var NAVTREEINDEX45 =
 "struct_remote_control_1_1_w_s_1_1_remote_messages.html":[12,0,52,3,11],
 "struct_remote_control_1_1_w_s_1_1_w_s_client.html":[12,0,52,3,15],
 "struct_rollback_strategy_1_1_simple.html":[12,0,53,0],
-"struct_scenario_1_1_address_accessor_curve_creator.html":[12,0,54,2],
 "struct_scenario_1_1_address_accessor_curve_creator.html":[11,0,11,0],
+"struct_scenario_1_1_address_accessor_curve_creator.html":[12,0,54,2],
 "struct_scenario_1_1_base_scenario_container_1_1no__init.html":[11,0,11,6,0],
 "struct_scenario_1_1_base_scenario_container_1_1no__init.html":[12,0,54,8,0],
-"struct_scenario_1_1_categorised_scenario.html":[12,0,54,13],
 "struct_scenario_1_1_categorised_scenario.html":[11,0,11,11],
-"struct_scenario_1_1_categorized_address.html":[11,0,11,12],
+"struct_scenario_1_1_categorised_scenario.html":[12,0,54,13],
 "struct_scenario_1_1_categorized_address.html":[12,0,54,14],
+"struct_scenario_1_1_categorized_address.html":[11,0,11,12],
 "struct_scenario_1_1_categorized_addresses.html":[11,0,11,13],
 "struct_scenario_1_1_categorized_addresses.html":[12,0,54,15],
 "struct_scenario_1_1_click_on_slot_handle___event.html":[11,0,11,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "struct_scenario_1_1_displayed_elements_container.html":[12,0,54,47],
 "struct_scenario_1_1_displayed_elements_container.html":[11,0,11,45],
 "struct_scenario_1_1_displayed_elements_presenter_container.html":[12,0,54,50],
-"struct_scenario_1_1_displayed_elements_presenter_container.html":[11,0,11,48],
-"struct_scenario_1_1_element_traits.html":[12,0,54,79],
-"struct_scenario_1_1_element_traits.html":[11,0,11,77]
+"struct_scenario_1_1_displayed_elements_presenter_container.html":[11,0,11,48]
 };
