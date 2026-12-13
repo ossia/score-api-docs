@@ -132,7 +132,7 @@ var searchData=
   ['memory_5frow_5fid_129',['memory_row_id',['../struct_nodes_1_1_chord_1_1_node.html#a3e7ff99a9897e609552922aed075cd7f',1,'Nodes::Chord::Node']]],
   ['merged_130',['merged',['../struct_patternist_1_1_midi_match.html#a0aa994991561fe4d9031d7c0b20a7f6f',1,'Patternist::MidiMatch']]],
   ['merged_5finto_131',['merged_into',['../struct_nodes_1_1_looper_1_1audio__layers.html#a37583848579bc1ab3da0f2a20967ddf4',1,'Nodes::Looper::audio_layers']]],
-  ['messages_132',['messages',['../struct_scenario_1_1_selected_nodes.html#a46bece1f2d2df2fb12699d6ae00d7e33',1,'Scenario::SelectedNodes::messages'],['../struct_explorer_1_1_selected_nodes.html#ae290430e3602a169ce75d658819a3a87',1,'Explorer::SelectedNodes::messages']]],
+  ['messages_132',['messages',['../struct_explorer_1_1_selected_nodes.html#ae290430e3602a169ce75d658819a3a87',1,'Explorer::SelectedNodes::messages'],['../struct_scenario_1_1_selected_nodes.html#a46bece1f2d2df2fb12699d6ae00d7e33',1,'Scenario::SelectedNodes::messages']]],
   ['metalsupported_133',['metalSupported',['../structscore_1_1gfx_1_1interop_1_1_gpu_capabilities.html#ab9288de586b2bcd764d58be45dc5b8b6',1,'score::gfx::interop::GpuCapabilities']]],
   ['meterchanged_134',['meterChanged',['../struct_recording_1_1_take_state.html#a3ffc7309cb91a00b5b41c1e190cbb5d2',1,'Recording::TakeState']]],
   ['meternumerator_135',['meterNumerator',['../struct_recording_1_1_take_state.html#a46fea52d838effbea1272c661a82ded4',1,'Recording::TakeState']]],
@@ -141,7 +141,7 @@ var searchData=
   ['midi_5f2to1_138',['midi_2to1',['../struct_l_v2_1_1voice.html#abe649d5daf74510bbc02f0c0e19369b6',1,'LV2::voice']]],
   ['midi_5fout_139',['midi_out',['../classvst_1_1vst__node__base.html#a832b5ac3ecb541cb3fa113d83e78eb9d',1,'vst::vst_node_base::midi_out'],['../structmtk_1_1_m_i_d_i_sync_out.html#a71db950f7c888c70732a4efe860dfbb2',1,'mtk::MIDISyncOut::midi_out']]],
   ['midiquantize_140',['midiQuantize',['../struct_recording_1_1_record_options.html#a65b758356f032b6753d3e1658172fa4a',1,'Recording::RecordOptions']]],
-  ['min_141',['min',['../classscore_1_1_q_graphics_grid_chooser.html#a7680259d837356f6a4c45369ce106099',1,'score::QGraphicsGridChooser::min'],['../struct_protocols_1_1_m_i_d_i_devices_1_1_value.html#a04ae6f786f04b056ba341d85c1c5ca72',1,'Protocols::MIDIDevices::Value::min'],['../struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html#a226c450107c04ff185a8ddba63e71b09',1,'Protocols::MIDIDevices::Scale::min']]],
+  ['min_141',['min',['../struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html#a226c450107c04ff185a8ddba63e71b09',1,'Protocols::MIDIDevices::Scale::min'],['../classscore_1_1_q_graphics_grid_chooser.html#a7680259d837356f6a4c45369ce106099',1,'score::QGraphicsGridChooser::min'],['../struct_protocols_1_1_m_i_d_i_devices_1_1_value.html#a04ae6f786f04b056ba341d85c1c5ca72',1,'Protocols::MIDIDevices::Value::min']]],
   ['min_5fsize_142',['min_size',['../struct_ui_1_1_video_scope_1_1_node.html#abe663f6df47bf88a8d3b50dbd7db0a4a',1,'Ui::VideoScope::Node::min_size'],['../structscore_1_1gfx_1_1_graphics_u_b_o.html#a0ee05fc7572768a8f90d7008d2140136',1,'score::gfx::GraphicsUBO::min_size']]],
   ['min_5fstacked_5fheight_143',['min_stacked_height',['../structscore_1_1_stepper.html#a90abeac62576407ef7ba360bbab2d727',1,'score::Stepper']]],
   ['min_5fview_5fheight_144',['min_view_height',['../struct_process_1_1_mode_switch.html#ad70ba118e6d40274fb717048e106b86c',1,'Process::ModeSwitch']]],
@@ -164,5 +164,6 @@ var searchData=
   ['mtc_5fcycle_161',['mtc_cycle',['../structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html#a86713174a386a0fca2f47d96de21b5ab',1,'mtk::MIDISyncOut::MainThreadState']]],
   ['muststop_162',['mustStop',['../struct_l_v2_1_1lv2__node.html#ac44a9ec5cf65037c774098152c0adeb5',1,'LV2::lv2_node']]],
   ['muted_163',['muted',['../struct_nodes_1_1_looper_1_1audio__layer.html#af5d83e71df67e75ce86b2ac177aa6135',1,'Nodes::Looper::audio_layer::muted'],['../struct_nodes_1_1_looper_1_1view__message.html#a83d104317d2612a72e096f510bd066ce',1,'Nodes::Looper::view_message::muted'],['../struct_nodes_1_1_looper_1_1tagged__pass.html#a381cf8fe88734bc5900200350b52d7ed',1,'Nodes::Looper::tagged_pass::muted'],['../struct_nodes_1_1_looper_1_1pass__stack_1_1action.html#a3c34b1ecf2c61e7ea7d3d07e0e759161',1,'Nodes::Looper::pass_stack::action::muted']]],
-  ['mutesource_164',['muteSource',['../struct_recording_1_1_record_options.html#ab9a732bff2925f4ec397866d67cf5f21',1,'Recording::RecordOptions']]]
+  ['mutesource_164',['muteSource',['../struct_recording_1_1_record_options.html#ab9a732bff2925f4ec397866d67cf5f21',1,'Recording::RecordOptions']]],
+  ['mutex_165',['mutex',['../struct_video_1_1_camera_input_1_1_pending_start.html#a13060e50ea543cbe7ce850c19914db2f',1,'Video::CameraInput::PendingStart']]]
 ];

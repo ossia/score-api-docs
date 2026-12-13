@@ -1,5 +1,8 @@
 var NAVTREEINDEX49 =
 {
+"struct_video_1_1_video_pixel_format_info.html#ae728f38528a18667798cf3f9077992c4":[12,0,65,21,2],
+"struct_visitor_variant.html":[12,0,436],
+"struct_web_socket_handler.html":[12,0,437],
 "struct_widget_factory_1_1_button.html":[12,0,68,0],
 "struct_widget_factory_1_1_chooser_toggle.html":[12,0,68,1],
 "struct_widget_factory_1_1_combo_box.html":[12,0,68,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX49 =
 "structgpp_1_1qrhi_1_1generate__shaders_1_1write__bindings.html":[12,0,23,0,1,1],
 "structgpp_1_1qrhi_1_1generate__shaders_1_1write__input.html":[12,0,23,0,1,2],
 "structgpp_1_1qrhi_1_1generate__shaders_1_1write__output.html":[12,0,23,0,1,3],
-"structgpp_1_1qrhi_1_1handle__dispatch.html":[12,0,23,0,2],
-"structgpp_1_1qrhi_1_1handle__release.html":[12,0,23,0,3],
-"structgpp_1_1qrhi_1_1handle__update.html":[12,0,23,0,4],
-"structgraphics__item__ptr.html":[12,0,143]
+"structgpp_1_1qrhi_1_1handle__dispatch.html":[12,0,23,0,2]
 };

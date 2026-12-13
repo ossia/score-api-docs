@@ -3683,7 +3683,7 @@ var annotated_dup =
     ] ],
     [ "Video", null, [
       [ "AudioRingBuffer", "struct_video_1_1_audio_ring_buffer.html", null ],
-      [ "CameraInput", "class_video_1_1_camera_input.html", null ],
+      [ "CameraInput", "class_video_1_1_camera_input.html", "class_video_1_1_camera_input" ],
       [ "DecoderConfiguration", "struct_video_1_1_decoder_configuration.html", "struct_video_1_1_decoder_configuration" ],
       [ "DecoderThreading", "struct_video_1_1_decoder_threading.html", "struct_video_1_1_decoder_threading" ],
       [ "ExternalInput", "class_video_1_1_external_input.html", null ],

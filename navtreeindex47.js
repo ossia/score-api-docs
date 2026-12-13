@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"struct_t_serializer_3_01_data_stream_00_01score_1_1_entity_3_01_t_01_4_01_4.html":[12,0,345],
 "struct_t_serializer_3_01_data_stream_00_01score_1_1_entity_list_3_01_t_01_4_01_4.html":[12,0,346],
 "struct_t_serializer_3_01_data_stream_00_01score_1_1_entity_map_3_01_t_00_01_o_01_4_01_4.html":[12,0,347],
 "struct_t_serializer_3_01_data_stream_00_01score_1_1any__map_01_4.html":[12,0,344],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "struct_threedim_1_1packed__attribute__info.html":[12,0,62,59],
 "struct_threedim_1_1packed__attribute__spec.html":[12,0,62,60],
 "struct_threedim_1_1string__list__control.html":[12,0,62,83],
-"struct_threedim_1_1string__list__values.html":[12,0,62,84],
-"struct_threedim_1_1tracker__bundle__6.html":[12,0,62,94]
+"struct_threedim_1_1string__list__values.html":[12,0,62,84]
 };

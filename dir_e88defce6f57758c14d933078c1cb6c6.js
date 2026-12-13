@@ -2,6 +2,7 @@ var dir_e88defce6f57758c14d933078c1cb6c6 =
 [
     [ "CameraInput.hpp", "_camera_input_8hpp_source.html", null ],
     [ "CameraOpenOptions.hpp", "_camera_open_options_8hpp_source.html", null ],
+    [ "CameraPermission.hpp", "_camera_permission_8hpp_source.html", null ],
     [ "DecoderThreading.hpp", "_decoder_threading_8hpp.html", "_decoder_threading_8hpp" ],
     [ "ExternalInput.hpp", "_external_input_8hpp_source.html", null ],
     [ "FrameAccess.hpp", "_frame_access_8hpp.html", "_frame_access_8hpp" ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906aedc9f0a5a5d57797bf68e37364743831":[13,0,0,2,17,1,4,2,30,3,0],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4":[13,0,0,2,17,1,4,2,30,2],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,2,6],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a88183b946cc5f0e8c96b2e66e1c74a7e":[13,0,0,2,17,1,4,2,30,2,0],
@@ -10,7 +11,7 @@ var NAVTREEINDEX3 =
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4aff97a9fdede09eaf6e1c8ec9f6a61dd5":[13,0,0,2,17,1,4,2,30,2,5],
 "_gpu_capabilities_8hpp_source.html":[13,0,0,2,17,1,4,2,30],
 "_gpu_compute_node_8hpp_source.html":[13,0,0,2,8,3,13],
-"_gpu_formats_8hpp_source.html":[13,0,0,2,24,2,6],
+"_gpu_formats_8hpp_source.html":[13,0,0,2,24,2,7],
 "_gpu_resource_registry_8hpp_source.html":[13,0,0,2,17,1,4,18],
 "_gpu_selection_8hpp_source.html":[13,0,0,2,17,1,4,19],
 "_gpu_timing_8hpp_source.html":[13,0,0,2,17,1,4,21],
@@ -211,13 +212,13 @@ var NAVTREEINDEX3 =
 "_libav_device_8hpp_source.html":[13,0,0,2,17,1,7,1],
 "_libav_encoder_8hpp_source.html":[13,0,0,2,17,1,7,2],
 "_libav_encoder_node_8hpp_source.html":[13,0,0,2,17,1,7,3],
-"_libav_interrupt_8hpp_source.html":[13,0,0,2,24,2,8],
+"_libav_interrupt_8hpp_source.html":[13,0,0,2,24,2,9],
 "_libav_introspection_8hpp_source.html":[13,0,0,2,24,0,13],
 "_libav_media_info_8hpp_source.html":[13,0,0,2,24,0,14],
 "_libav_output_settings_8hpp_source.html":[13,0,0,2,17,1,7,4],
 "_libav_output_stream_8hpp_source.html":[13,0,0,2,17,1,7,5],
 "_libav_settings_widget_8hpp_source.html":[13,0,0,2,17,1,7,6],
-"_libav_stream_input_8hpp_source.html":[13,0,0,2,24,2,9],
+"_libav_stream_input_8hpp_source.html":[13,0,0,2,24,2,10],
 "_libmapper_client_device_8hpp_source.html":[13,0,0,2,29,0,9,0],
 "_library_device_enumerator_8hpp_source.html":[13,0,0,2,29,0,27],
 "_library_handler_8hpp_source.html":[13,0,0,2,20,0,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "_local_specific_settings_8hpp_source.html":[13,0,0,2,14,2,0,3],
 "_local_tree_2_interval_component_8hpp_source.html":[13,0,0,2,32,3,1],
 "_local_tree_2_process_component_8hpp_source.html":[13,0,0,2,3,2,0],
-"_local_tree_2_scenario_component_8hpp_source.html":[13,0,0,2,32,3,2],
-"_local_tree_component_8hpp_source.html":[13,0,0,2,2,0,3]
+"_local_tree_2_scenario_component_8hpp_source.html":[13,0,0,2,32,3,2]
 };

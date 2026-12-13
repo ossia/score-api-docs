@@ -1653,8 +1653,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Model >", "classid__base__t.html", null ],
+    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -1704,8 +1704,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
+    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -3222,6 +3222,7 @@ var hierarchy =
     [ "Nodes::Looper::looper_view::pending_action", "struct_nodes_1_1_looper_1_1looper__view_1_1pending__action.html", null ],
     [ "score::gfx::RenderedScenePreprocessorNode::PendingGpuCopy", "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_pending_gpu_copy.html", null ],
     [ "score::gfx::RenderedScenePreprocessorNode::PendingLayer", "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_pending_layer.html", null ],
+    [ "Video::CameraInput::PendingStart", "struct_video_1_1_camera_input_1_1_pending_start.html", null ],
     [ "score::gfx::PersistSampler", "structscore_1_1gfx_1_1_persist_sampler.html", null ],
     [ "score::gfx::MultiWindowRenderer::PerWindowData", "structscore_1_1gfx_1_1_multi_window_renderer_1_1_per_window_data.html", null ],
     [ "Protocols::PhidgetSpecificSettings", "struct_protocols_1_1_phidget_specific_settings.html", null ],

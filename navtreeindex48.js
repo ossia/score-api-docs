@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"struct_threedim_1_1tracker__bundle__6.html":[12,0,62,94],
 "struct_threedim_1_1tracker__pose.html":[12,0,62,95],
 "struct_time_val.html":[12,0,301],
 "struct_ui_1_1_audio_scope_1_1_layer.html":[12,0,64,0,0],
@@ -199,6 +200,8 @@ var NAVTREEINDEX48 =
 "struct_variant_j_s_o_n_deserializer.html":[12,0,426],
 "struct_variant_j_s_o_n_serializer.html":[12,0,427],
 "struct_video_1_1_audio_ring_buffer.html":[12,0,65,0],
+"struct_video_1_1_camera_input_1_1_pending_start.html":[12,0,65,1,0],
+"struct_video_1_1_camera_input_1_1_pending_start.html#a13060e50ea543cbe7ce850c19914db2f":[12,0,65,1,0,0],
 "struct_video_1_1_decoder_configuration.html":[12,0,65,2],
 "struct_video_1_1_decoder_configuration.html#a9fea70bd0cebc2d62b54d165ef9f9b11":[12,0,65,2,0],
 "struct_video_1_1_decoder_threading.html":[12,0,65,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX48 =
 "struct_video_1_1_video_pixel_format_info.html#ac6c9b5378315416c5d0a1ec16d64d9e9":[12,0,65,21,5],
 "struct_video_1_1_video_pixel_format_info.html#acb591ec052e92c2b12a5e0829ddedbfe":[12,0,65,21,0],
 "struct_video_1_1_video_pixel_format_info.html#adc4bfe0c931d56bbcfcbae72bcf3a305":[12,0,65,21,4],
-"struct_video_1_1_video_pixel_format_info.html#ae01e3185cb28812f08e2025d46b04fb0":[12,0,65,21,1],
-"struct_video_1_1_video_pixel_format_info.html#ae728f38528a18667798cf3f9077992c4":[12,0,65,21,2],
-"struct_visitor_variant.html":[12,0,436],
-"struct_web_socket_handler.html":[12,0,437]
+"struct_video_1_1_video_pixel_format_info.html#ae01e3185cb28812f08e2025d46b04fb0":[12,0,65,21,1]
 };

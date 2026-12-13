@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"struct_nodes_1_1_arpeggiator_1_1_arpeggios.html":[12,0,42,0,1],
 "struct_nodes_1_1_arpeggiator_1_1_arpeggios_1_1range.html":[12,0,42,0,1,0],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html":[12,0,42,0,2],
 "struct_nodes_1_1_arpeggiator_1_1_engine.html#a1e8356e3e09c6065b0449b72ed18eea8":[12,0,42,0,2,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "struct_nodes_1_1_looper_1_1looper__node.html#af9c55f5e4370100d39a8ff5266408354":[12,0,42,15,23,32],
 "struct_nodes_1_1_looper_1_1looper__node.html#afd1cdc9e230b7bda68528a986951f81c":[12,0,42,15,23,15],
 "struct_nodes_1_1_looper_1_1looper__view.html":[12,0,42,15,24],
-"struct_nodes_1_1_looper_1_1looper__view.html#a09f937fc89ea6cd679ed67ed5f6eb711":[12,0,42,15,24,37],
-"struct_nodes_1_1_looper_1_1looper__view.html#a14c576b1b9d19d2ec62c181ac192af7e":[12,0,42,15,24,2]
+"struct_nodes_1_1_looper_1_1looper__view.html#a09f937fc89ea6cd679ed67ed5f6eb711":[12,0,42,15,24,37]
 };

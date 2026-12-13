@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"score-plugin-gfx_2_gfx_2_v_s_a_2_executor_8hpp_source.html":[13,0,0,2,17,1,17,0],
 "score-plugin-gfx_2_gfx_2_v_s_a_2_layer_8hpp_source.html":[13,0,0,2,17,1,17,1],
 "score-plugin-gfx_2_gfx_2_v_s_a_2_library_8hpp_source.html":[13,0,0,2,17,1,17,2],
 "score-plugin-gfx_2_gfx_2_v_s_a_2_process_8hpp_source.html":[13,0,0,2,17,1,17,4],
@@ -192,16 +193,16 @@ var NAVTREEINDEX37 =
 "struct_automation_1_1_recreate_on_play_1_1range__position.html":[12,0,3,0,2],
 "struct_automation_1_1_value_take.html":[12,0,3,15],
 "struct_automation_1_1_value_take.html":[11,0,0,14],
-"struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[11,0,0,14,1],
 "struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[12,0,3,15,1],
+"struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[11,0,0,14,1],
 "struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[12,0,3,15,3],
 "struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[11,0,0,14,3],
-"struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[11,0,0,14,4],
 "struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[12,0,3,15,4],
-"struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[11,0,0,14,2],
+"struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[11,0,0,14,4],
 "struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[12,0,3,15,2],
-"struct_automation_1_1_value_take_1_1step.html":[12,0,3,15,0],
+"struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[11,0,0,14,2],
 "struct_automation_1_1_value_take_1_1step.html":[11,0,0,14,0],
+"struct_automation_1_1_value_take_1_1step.html":[12,0,3,15,0],
 "struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[11,0,0,14,0,0],
 "struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[12,0,3,15,0,0],
 "struct_avnd_jit_1_1inlet__vis.html":[12,0,5,2],
@@ -241,13 +242,12 @@ var NAVTREEINDEX37 =
 "struct_curve_1_1_curve_domain.html":[12,0,11,10],
 "struct_curve_1_1_curve_event.html":[12,0,11,12],
 "struct_curve_1_1_curve_event.html":[11,0,1,10],
-"struct_curve_1_1_curve_event.html#a4296e45b91be4140f96477a9067b0a7c":[12,0,11,12,0],
 "struct_curve_1_1_curve_event.html#a4296e45b91be4140f96477a9067b0a7c":[11,0,1,10,0],
+"struct_curve_1_1_curve_event.html#a4296e45b91be4140f96477a9067b0a7c":[12,0,11,12,0],
 "struct_curve_1_1_easing_data.html":[11,0,1,15],
 "struct_curve_1_1_easing_data.html":[12,0,11,17],
 "struct_curve_1_1_element_1_1_nothing__tag.html":[12,0,11,0,0],
 "struct_curve_1_1_element_1_1_point__tag.html":[12,0,11,0,1],
 "struct_curve_1_1_element_1_1_segment__tag.html":[12,0,11,0,2],
-"struct_curve_1_1_pixel_columns.html":[12,0,11,30],
-"struct_curve_1_1_pixel_columns.html":[11,0,1,28]
+"struct_curve_1_1_pixel_columns.html":[12,0,11,30]
 };
