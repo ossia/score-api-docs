@@ -1,5 +1,11 @@
 var NAVTREEINDEX45 =
 {
+"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html":[12,0,49,2,6],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a16e898c9a79f7375e1ed2a3a2d10b5cb":[12,0,49,2,6,0],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a3337621ae4c1efadb85cfa56f579c4d0":[12,0,49,2,6,3],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a42890b0ac6b71aacc994d25338e4dc4e":[12,0,49,2,6,2],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a7d1a15cdb754eb740d2e11ec1a5103c6":[12,0,49,2,6,1],
+"struct_protocols_1_1_m_i_d_i_devices_1_1_generic_channel.html":[12,0,49,2,7],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_generic_channel.html#a5a3862892bf3eda310879512ad33e629":[12,0,49,2,7,1],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_generic_channel.html#aa146fbb7985c2a2f9025f98746783ee3":[12,0,49,2,7,0],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_label.html":[12,0,49,2,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX45 =
 "struct_scenario_1_1_copied_cables.html":[12,0,54,32],
 "struct_scenario_1_1_copied_paths.html":[11,0,11,31],
 "struct_scenario_1_1_copied_paths.html":[12,0,54,33],
-"struct_scenario_1_1_curve_creator.html":[11,0,11,42],
-"struct_scenario_1_1_curve_creator.html":[12,0,54,44],
-"struct_scenario_1_1_cycle_detector.html":[11,0,11,43],
-"struct_scenario_1_1_cycle_detector.html":[12,0,54,45],
-"struct_scenario_1_1_displayed_elements_container.html":[11,0,11,45],
-"struct_scenario_1_1_displayed_elements_container.html":[12,0,54,47],
-"struct_scenario_1_1_displayed_elements_presenter_container.html":[11,0,11,48]
+"struct_scenario_1_1_curve_creator.html":[11,0,11,42]
 };

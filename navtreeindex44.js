@@ -1,5 +1,11 @@
 var NAVTREEINDEX44 =
 {
+"struct_process_1_1_control_page.html#aca8f6ea8aa9d8f04fed39ed651d16644":[12,0,48,24,3],
+"struct_process_1_1_control_presentation.html":[11,0,10,26],
+"struct_process_1_1_control_presentation.html":[12,0,48,25],
+"struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622":[11,0,10,26,0],
+"struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622":[12,0,48,25,0],
+"struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622a6adf97f83acf6453d4a6a4b1070f3754":[12,0,48,25,0,3],
 "struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622a6adf97f83acf6453d4a6a4b1070f3754":[11,0,10,26,0,3],
 "struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622a7a1920d61156abc05a60135aefe8bc67":[11,0,10,26,0,0],
 "struct_process_1_1_control_presentation.html#a07bff95bfd15d14d11154a62255a9622a7a1920d61156abc05a60135aefe8bc67":[12,0,48,25,0,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX44 =
 "struct_protocols_1_1_m_i_d_i_devices_1_1_device_entry.html#a83936699d73460eea5257b6f9c63619e":[12,0,49,2,4,0],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_device_entry.html#ab836b9905ce7b920740084505cf9ad2c":[12,0,49,2,4,3],
 "struct_protocols_1_1_m_i_d_i_devices_1_1_device_entry.html#adf2c5f996a2a147ee7f8dd1cee20c18d":[12,0,49,2,4,1],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_device_header.html":[12,0,49,2,5],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html":[12,0,49,2,6],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a16e898c9a79f7375e1ed2a3a2d10b5cb":[12,0,49,2,6,0],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a3337621ae4c1efadb85cfa56f579c4d0":[12,0,49,2,6,3],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a42890b0ac6b71aacc994d25338e4dc4e":[12,0,49,2,6,2],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_device_map.html#a7d1a15cdb754eb740d2e11ec1a5103c6":[12,0,49,2,6,1],
-"struct_protocols_1_1_m_i_d_i_devices_1_1_generic_channel.html":[12,0,49,2,7]
+"struct_protocols_1_1_m_i_d_i_devices_1_1_device_header.html":[12,0,49,2,5]
 };

@@ -877,6 +877,11 @@ Enumerations</h2></td></tr>
 , <b>Cube</b>
  }</td></tr>
 <tr class="separator:a96e9e5079b1732c80c9948002a5d301d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b7c74e415b724e64d9dc8e6b7648106" id="r_a3b7c74e415b724e64d9dc8e6b7648106"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106">TextureValues</a> : uint8_t { <b>Color</b>
+, <a class="el" href="namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106acaf3a042a037c064b7513ed640c22f77">Grey</a>
+, <a class="el" href="namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106ac2f329a17c18a701dbe1e96e03858728">Ranged</a>
+ }</td></tr>
+<tr class="separator:a3b7c74e415b724e64d9dc8e6b7648106"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf806d7fe948a0a67bdb564693a9fcc0" id="r_aaf806d7fe948a0a67bdb564693a9fcc0"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#aaf806d7fe948a0a67bdb564693a9fcc0">TextureLayout</a> : uint8_t { <b>Single</b>
 , <b>Overview</b>
  }</td></tr>
@@ -1408,6 +1413,9 @@ QByteArray&#160;</td><td class="memItemRight" valign="bottom"><b>renameGlslReser
 <tr class="memitem:aed9717c232f12c63d03ae21821c54bcc" id="r_aed9717c232f12c63d03ae21821c54bcc"><td class="memItemLeft" align="right" valign="top">QByteArray&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#aed9717c232f12c63d03ae21821c54bcc">renameReservedIdentifiers</a> (const QByteArray &amp;src, <a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a> api)</td></tr>
 <tr class="memdesc:aed9717c232f12c63d03ae21821c54bcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rename the identifiers of a GLSL source that the target language of a bake reserves, and that SPIRV-Cross leaves alone.  <br /></td></tr>
 <tr class="separator:aed9717c232f12c63d03ae21821c54bcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af289f8f0763944106e663f2f9962829c" id="r_af289f8f0763944106e663f2f9962829c"><td class="memItemLeft" align="right" valign="top"><a id="af289f8f0763944106e663f2f9962829c" name="af289f8f0763944106e663f2f9962829c"></a>
+<a class="el" href="namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106">TextureValues</a>&#160;</td><td class="memItemRight" valign="bottom"><b>textureValues</b> (const QRhiTexture &amp;tex) noexcept</td></tr>
+<tr class="separator:af289f8f0763944106e663f2f9962829c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a28584df5302b8c09c699bfc4468d3510" id="r_a28584df5302b8c09c699bfc4468d3510"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html#a28584df5302b8c09c699bfc4468d3510">shownTextureGlsl</a> (<a class="el" href="namespacescore_1_1gfx.html#a96e9e5079b1732c80c9948002a5d301d">TextureKind</a> kind, int binding, const char *name)</td></tr>
 <tr class="separator:a28584df5302b8c09c699bfc4468d3510"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2598b2fed05479f156d7fbb426033bfb" id="r_a2598b2fed05479f156d7fbb426033bfb"><td class="memItemLeft" align="right" valign="top"><a id="a2598b2fed05479f156d7fbb426033bfb" name="a2598b2fed05479f156d7fbb426033bfb"></a>
@@ -1855,6 +1863,36 @@ const char&#160;</td><td class="memItemRight" valign="bottom"><b>model_display_b
 </table>
 </div><div class="memdoc">
 <p>How the views show a texture that holds several images: one of them, or as many as fit side by side. </p>
+
+</div>
+</div>
+<a id="a3b7c74e415b724e64d9dc8e6b7648106" name="a3b7c74e415b724e64d9dc8e6b7648106"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b7c74e415b724e64d9dc8e6b7648106">&#9670;&#160;</a></span>TextureValues</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106">score::gfx::TextureValues</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What the values of a texture are, for the views that show it.</p>
+<p>Colour is shown as it is. One channel would read as red: a normalized one (a mask) is shown as grey. A floating-point one (a depth map computed by a model, in metres or in any unit) or a depth buffer (all close to 1) is often far outside [0, 1] or within a sliver of it: it is shown as a grey spanning the values it holds. Integer formats are not sampled as floats, so are not among them. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a3b7c74e415b724e64d9dc8e6b7648106acaf3a042a037c064b7513ed640c22f77" name="a3b7c74e415b724e64d9dc8e6b7648106acaf3a042a037c064b7513ed640c22f77"></a>Grey&#160;</td><td class="fielddoc"><p>One channel in [0, 1]. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a3b7c74e415b724e64d9dc8e6b7648106ac2f329a17c18a701dbe1e96e03858728" name="a3b7c74e415b724e64d9dc8e6b7648106ac2f329a17c18a701dbe1e96e03858728"></a>Ranged&#160;</td><td class="fielddoc"><p>One float channel, or depth: shown over its range. </p>
+</td></tr>
+</table>
 
 </div>
 </div>

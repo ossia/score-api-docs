@@ -1,5 +1,11 @@
 var NAVTREEINDEX46 =
 {
+"struct_scenario_1_1_curve_creator.html":[12,0,54,44],
+"struct_scenario_1_1_cycle_detector.html":[11,0,11,43],
+"struct_scenario_1_1_cycle_detector.html":[12,0,54,45],
+"struct_scenario_1_1_displayed_elements_container.html":[11,0,11,45],
+"struct_scenario_1_1_displayed_elements_container.html":[12,0,54,47],
+"struct_scenario_1_1_displayed_elements_presenter_container.html":[11,0,11,48],
 "struct_scenario_1_1_displayed_elements_presenter_container.html":[12,0,54,50],
 "struct_scenario_1_1_element_traits.html":[11,0,11,77],
 "struct_scenario_1_1_element_traits.html":[12,0,54,79],
@@ -243,11 +249,5 @@ var NAVTREEINDEX46 =
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1small__vector_3_01_t_00_01_n_01_4_01_4.html":[12,0,331],
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1static__vector_3_01_t_00_01_n_01_4_01_4.html":[12,0,332],
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1unit__t_01_4.html":[12,0,333],
-"struct_t_serializer_3_01_data_stream_00_01ossia_1_1value__map__type_01_4.html":[12,0,334],
-"struct_t_serializer_3_01_data_stream_00_01ossia_1_1value__variant__type_01_4.html":[12,0,335],
-"struct_t_serializer_3_01_data_stream_00_01ossia_1_1variant_3_01_args_8_8_8_01_4_01_4.html":[12,0,336],
-"struct_t_serializer_3_01_data_stream_00_01ossia_1_1vecf__domain_3_01_n_01_4_01_4.html":[12,0,337],
-"struct_t_serializer_3_01_data_stream_00_01ossia_1_1vector__domain_01_4.html":[12,0,338],
-"struct_t_serializer_3_01_data_stream_00_01rapidjson_1_1_document_01_4.html":[12,0,341],
-"struct_t_serializer_3_01_data_stream_00_01rapidjson_1_1_value_01_4.html":[12,0,342]
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1value__map__type_01_4.html":[12,0,334]
 };

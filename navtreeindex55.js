@@ -1,5 +1,11 @@
 var NAVTREEINDEX55 =
 {
+"structscore_1_1gfx_1_1_kms_output_settings.html#a4d965cd6dbf9b6d9c4e4119dac324787":[12,0,55,2,86,5],
+"structscore_1_1gfx_1_1_kms_output_settings.html#a4d965cd6dbf9b6d9c4e4119dac324787":[11,0,12,0,83,5],
+"structscore_1_1gfx_1_1_kms_output_settings.html#a7cee682a4f09179c0b30ca10243f4873":[12,0,55,2,86,0],
+"structscore_1_1gfx_1_1_kms_output_settings.html#a7cee682a4f09179c0b30ca10243f4873":[11,0,12,0,83,0],
+"structscore_1_1gfx_1_1_kms_output_settings.html#aaf1572146f93ca551817c085bde1eefa":[11,0,12,0,83,3],
+"structscore_1_1gfx_1_1_kms_output_settings.html#aaf1572146f93ca551817c085bde1eefa":[12,0,55,2,86,3],
 "structscore_1_1gfx_1_1_kms_output_settings.html#abcdd19cc32f8eabc849f935682fda356":[12,0,55,2,86,1],
 "structscore_1_1gfx_1_1_kms_output_settings.html#abcdd19cc32f8eabc849f935682fda356":[11,0,12,0,83,1],
 "structscore_1_1gfx_1_1_kms_output_settings.html#af034abe67a2ea1a2860928fc827052aa":[12,0,55,2,86,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX55 =
 "structscore_1_1gfx_1_1_packed_r_g_b_encoder.html":[11,0,12,0,126],
 "structscore_1_1gfx_1_1_packed_r_g_b_encoder.html":[12,0,55,2,129],
 "structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a15cfed0a5c09813aa1d5535df5da10ec":[11,0,12,0,126,0],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a15cfed0a5c09813aa1d5535df5da10ec":[12,0,55,2,129,0],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a42ed88b114e1868463f8bf98a886b9cb":[12,0,55,2,129,1],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a42ed88b114e1868463f8bf98a886b9cb":[11,0,12,0,126,1],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a716e6bf28ea18dd539ed4c1bb1738f71":[12,0,55,2,129,2],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a716e6bf28ea18dd539ed4c1bb1738f71":[11,0,12,0,126,2],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a7ee9a1a893e64d513ef55340e46c8369":[11,0,12,0,126,6],
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a7ee9a1a893e64d513ef55340e46c8369":[12,0,55,2,129,6]
+"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a15cfed0a5c09813aa1d5535df5da10ec":[12,0,55,2,129,0]
 };

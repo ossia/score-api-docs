@@ -1,5 +1,11 @@
 var NAVTREEINDEX42 =
 {
+"struct_nodes_1_1_looper_1_1looper__node.html#aefc844aeaf17ceb5b14eeec279f26464":[12,0,42,15,23,1],
+"struct_nodes_1_1_looper_1_1looper__node.html#af8a5a75ab34e9f52eb7439f865c9eea1":[12,0,42,15,23,8],
+"struct_nodes_1_1_looper_1_1looper__node.html#af9c55f5e4370100d39a8ff5266408354":[12,0,42,15,23,32],
+"struct_nodes_1_1_looper_1_1looper__node.html#afd1cdc9e230b7bda68528a986951f81c":[12,0,42,15,23,15],
+"struct_nodes_1_1_looper_1_1looper__view.html":[12,0,42,15,24],
+"struct_nodes_1_1_looper_1_1looper__view.html#a09f937fc89ea6cd679ed67ed5f6eb711":[12,0,42,15,24,37],
 "struct_nodes_1_1_looper_1_1looper__view.html#a14c576b1b9d19d2ec62c181ac192af7e":[12,0,42,15,24,2],
 "struct_nodes_1_1_looper_1_1looper__view.html#a16c31d143bd1195cd10787ce24da8fa7":[12,0,42,15,24,39],
 "struct_nodes_1_1_looper_1_1looper__view.html#a1999a1d4957c07fc5801af6757cd3831":[12,0,42,15,24,31],
@@ -243,11 +249,5 @@ var NAVTREEINDEX42 =
 "struct_nodes_1_1_looper_1_1value__loop_1_1touch.html":[12,0,42,15,69,0],
 "struct_nodes_1_1_looper_1_1value__stop__take.html":[12,0,42,15,71],
 "struct_nodes_1_1_looper_1_1value__stretch.html":[12,0,42,15,72],
-"struct_nodes_1_1_looper_1_1value__take__job.html":[12,0,42,15,73],
-"struct_nodes_1_1_looper_1_1value__take__job.html#a176e4c9adac226e6421dae20d905012e":[12,0,42,15,73,2],
-"struct_nodes_1_1_looper_1_1value__take__job.html#a1fc282435d8931b7264991241a7da864":[12,0,42,15,73,1],
-"struct_nodes_1_1_looper_1_1value__take__job.html#a27edcfeaaa52b20a6e8eeef352d6295c":[12,0,42,15,73,3],
-"struct_nodes_1_1_looper_1_1value__take__job.html#af2a92346a8b954fd363ec67de0524510":[12,0,42,15,73,0],
-"struct_nodes_1_1_looper_1_1view__message.html":[12,0,42,15,74],
-"struct_nodes_1_1_looper_1_1view__message.html#a079d592586e8b8d34eb0323c0cadb78e":[12,0,42,15,74,9]
+"struct_nodes_1_1_looper_1_1value__take__job.html":[12,0,42,15,73]
 };

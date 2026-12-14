@@ -253,6 +253,8 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>gather_local
 <tr class="separator:aef0fb24ce87a066b3c634ab60c4762a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a892a317ad2a06f256e27b4fa48c92092" id="r_a892a317ad2a06f256e27b4fa48c92092"><td class="memItemLeft" align="right" valign="top">constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_monitor_1_1_buffer.html#a892a317ad2a06f256e27b4fa48c92092">gather_bind_alignment</a> = 256</td></tr>
 <tr class="separator:a892a317ad2a06f256e27b4fa48c92092"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aded967343e8d01a198aeb1e2bd71386a" id="r_aded967343e8d01a198aeb1e2bd71386a"><td class="memItemLeft" align="right" valign="top">constexpr const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_ui_1_1_monitor_1_1_buffer.html#aded967343e8d01a198aeb1e2bd71386a">ordered_float_glsl</a></td></tr>
+<tr class="separator:aded967343e8d01a198aeb1e2bd71386a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="a737144f0204fb5c7c298a911350b8119" name="a737144f0204fb5c7c298a911350b8119"></a>
@@ -666,6 +668,46 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>gather_local
 <div class="ttc" id="anamespace_ui_1_1_monitor_1_1_buffer_html_aa519325347456c330d806417c54b3ce2"><div class="ttname"><a href="namespace_ui_1_1_monitor_1_1_buffer.html#aa519325347456c330d806417c54b3ce2">Ui::Monitor::Buffer::gather_max_groups</a></div><div class="ttdeci">constexpr int64_t gather_max_groups</div><div class="ttdef"><b>Definition</b> BufferGather.hpp:75</div></div>
 </div><!-- fragment -->
 <p>Elements one pass can measure: an invocation's index never wraps. </p>
+
+</div>
+</div>
+<a id="aded967343e8d01a198aeb1e2bd71386a" name="aded967343e8d01a198aeb1e2bd71386a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aded967343e8d01a198aeb1e2bd71386a">&#9670;&#160;</a></span>ordered_float_glsl</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr const char* Ui::Monitor::Buffer::ordered_float_glsl</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">= R<span class="stringliteral">&quot;_(</span></div>
+<div class="line"><span class="stringliteral">uint ordered(float f)</span></div>
+<div class="line"><span class="stringliteral">{</span></div>
+<div class="line"><span class="stringliteral">  const uint u = floatBitsToUint(f);</span></div>
+<div class="line"><span class="stringliteral">  return (u &amp; 0x80000000u) != 0u ? ~u : (u | 0x80000000u);</span></div>
+<div class="line"><span class="stringliteral">}</span></div>
+<div class="line"><span class="stringliteral"></span> </div>
+<div class="line"><span class="stringliteral">float unordered(uint u)</span></div>
+<div class="line"><span class="stringliteral">{</span></div>
+<div class="line"><span class="stringliteral">  return uintBitsToFloat((u &amp; 0x80000000u) != 0u ? (u &amp; 0x7fffffffu) : ~u);</span></div>
+<div class="line"><span class="stringliteral">}</span></div>
+<div class="line"><span class="stringliteral"></span> </div>
+<div class="line"><span class="stringliteral">bool nonFinite(float f)</span></div>
+<div class="line"><span class="stringliteral">{</span></div>
+<div class="line"><span class="stringliteral">  return (floatBitsToUint(f) &amp; 0x7f800000u) == 0x7f800000u;</span></div>
+<div class="line"><span class="stringliteral">}</span></div>
+<div class="line"><span class="stringliteral">)_&quot;</span></div>
+</div><!-- fragment --><p>orderedFloat and unorderedFloat for the shaders, as ordered() and unordered(), with nonFinite(): NaN or infinite, told on the bits, as fast math (with which Metal compiles) may fold isnan and isinf away. </p>
 
 </div>
 </div>

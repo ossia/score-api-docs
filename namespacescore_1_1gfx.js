@@ -296,6 +296,11 @@ var namespacescore_1_1gfx =
       [ "Single", "namespacescore_1_1gfx.html#aaf806d7fe948a0a67bdb564693a9fcc0a66ba162102bbf6ae31b522aec561735e", null ],
       [ "Overview", "namespacescore_1_1gfx.html#aaf806d7fe948a0a67bdb564693a9fcc0a3b878279a04dc47d60932cb294d96259", null ]
     ] ],
+    [ "TextureValues", "namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106", [
+      [ "Color", "namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106acb5feb1b7314637725a2e73bdc9f7295", null ],
+      [ "Grey", "namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106acaf3a042a037c064b7513ed640c22f77", null ],
+      [ "Ranged", "namespacescore_1_1gfx.html#a3b7c74e415b724e64d9dc8e6b7648106ac2f329a17c18a701dbe1e96e03858728", null ]
+    ] ],
     [ "adaptImageFormat", "namespacescore_1_1gfx.html#a584e58d0fb4a7139d3bbdadb7221ccc6", null ],
     [ "adjustCaptureReference", "namespacescore_1_1gfx.html#a890a0b33e509badc0750b4dd6001db7f", null ],
     [ "advanceFrameIndex", "namespacescore_1_1gfx.html#a55f071c6e98c752b85fdd09fcde70e1a", null ],

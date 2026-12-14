@@ -1253,8 +1253,10 @@ template&lt;typename CopiedObjects , typename ParentObject &gt; </td></tr>
 <tr class="separator:ad0604c9670869158cd1d1310a78709b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad57bc1f37534a2412f5d5fef47af50c2" id="r_ad57bc1f37534a2412f5d5fef47af50c2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#ad57bc1f37534a2412f5d5fef47af50c2">pickProcess</a> (const <a class="el" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a> &amp;ctx, <a class="el" href="namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1">Process::ProcessFlags</a> acceptable, std::function&lt; void(const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;)&gt; picked, <a class="el" href="struct_library_1_1_picker_options.html">Library::PickerOptions</a> options)</td></tr>
 <tr class="separator:ad57bc1f37534a2412f5d5fef47af50c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa9ea13348f66f613ea386840b38c53c2" id="r_aa9ea13348f66f613ea386840b38c53c2"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#aa9ea13348f66f613ea386840b38c53c2">addPickedProcessInNewBox</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> &amp;scenario, const <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> &amp;pt, const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;p)</td></tr>
-<tr class="separator:aa9ea13348f66f613ea386840b38c53c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae784c4abcf847ccfbff7c213b0010402" id="r_ae784c4abcf847ccfbff7c213b0010402"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#ae784c4abcf847ccfbff7c213b0010402">addPickedProcessInNewBox</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> &amp;scenario, const <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> &amp;pt, const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;p)</td></tr>
+<tr class="separator:ae784c4abcf847ccfbff7c213b0010402"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad691c531370cfbb51a15097446c34240" id="r_ad691c531370cfbb51a15097446c34240"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#ad691c531370cfbb51a15097446c34240">addPickedProcessAndSelect</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="classscore_1_1_aggregate_command.html">score::AggregateCommand</a> *macro, const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;p, std::optional&lt; QPointF &gt; pos)</td></tr>
+<tr class="separator:ad691c531370cfbb51a15097446c34240"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3ecda0031f1010555223f554c30e0703" id="r_a3ecda0031f1010555223f554c30e0703"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_library_1_1_port_filter.html">Library::PortFilter</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a3ecda0031f1010555223f554c30e0703">portFilter</a> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port)</td></tr>
 <tr class="separator:a3ecda0031f1010555223f554c30e0703"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6a25d5ac8eeb98f3671b92754a67660e" id="r_a6a25d5ac8eeb98f3671b92754a67660e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a6a25d5ac8eeb98f3671b92754a67660e">addPickedProcess</a> (<a class="el" href="class_scenario_1_1_command_1_1_macro.html">Command::Macro</a> &amp;m, const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;p, std::optional&lt; QPointF &gt; pos)</td></tr>
@@ -1868,14 +1870,61 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
 
 </div>
 </div>
-<a id="aa9ea13348f66f613ea386840b38c53c2" name="aa9ea13348f66f613ea386840b38c53c2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa9ea13348f66f613ea386840b38c53c2">&#9670;&#160;</a></span>addPickedProcessInNewBox()</h2>
+<a id="ad691c531370cfbb51a15097446c34240" name="ad691c531370cfbb51a15097446c34240"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad691c531370cfbb51a15097446c34240">&#9670;&#160;</a></span>addPickedProcessAndSelect()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> * Scenario::addPickedProcessInNewBox </td>
+          <td class="memname"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * Scenario::addPickedProcessAndSelect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_aggregate_command.html">score::AggregateCommand</a> *&#160;</td>
+          <td class="paramname"><em>macro</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; QPointF &gt;&#160;</td>
+          <td class="paramname"><em>pos</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Adds the picked process to <code>interval</code> as addPickedProcess does, in one <code>macro</code> (taken over) that is committed, then selects the new process. </p>
+
+</div>
+</div>
+<a id="ae784c4abcf847ccfbff7c213b0010402" name="ae784c4abcf847ccfbff7c213b0010402"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae784c4abcf847ccfbff7c213b0010402">&#9670;&#160;</a></span>addPickedProcessInNewBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * Scenario::addPickedProcessInNewBox </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
           <td class="paramname"><em>ctx</em>, </td>
@@ -1905,7 +1954,7 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Makes a box starting at <code>pt</code> in <code>scenario</code>, with the picked process in it. It starts when the score plays, as a state made by double-clicking does. </p>
+<p>Makes a box starting at <code>pt</code> in <code>scenario</code>, with the picked process in it, and returns that process. It starts when the score plays, as a state made by double-clicking does. </p>
 
 </div>
 </div>

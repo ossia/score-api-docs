@@ -1,5 +1,11 @@
 var NAVTREEINDEX59 =
 {
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aab08ece3e63a886789ea82983ff7448f":[12,0,55,2,2,1,3],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#ab123a1ca2916d311c1430afa59713113":[12,0,55,2,2,1,9],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#adbe88657574016496fd29acd9c6eeede":[12,0,55,2,2,1,4],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#af5fd86263875201460e6c509ed85aca5":[12,0,55,2,2,1,2],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#afa41b79d1d7ed3f899f7fadde8f3c0cb":[12,0,55,2,2,1,1],
+"structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer.html":[12,0,55,2,2,3],
 "structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer.html#aa76088d7540e17297d963b0a21cc12d3":[12,0,55,2,2,3,1],
 "structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer_1_1_plane.html":[12,0,55,2,2,3,0],
 "structscore_1_1gfx_1_1interop_1_1_borrowed_host_import_capture.html":[12,0,55,2,2,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX59 =
 "structstd_1_1hash_3_01_gfx_1_1_program_cache_key_01_4.html":[12,0,61,0],
 "structstd_1_1hash_3_01_gfx_1_1_program_cache_key_01_4.html":[11,0,14,0],
 "structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html":[11,0,14,1],
-"structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html":[12,0,61,1],
-"structstd_1_1hash_3_01_path_3_01tag_01_4_01_4.html":[11,0,14,3],
-"structstd_1_1hash_3_01_path_3_01tag_01_4_01_4.html":[12,0,61,3],
-"structstd_1_1hash_3_01_state_1_1_address_01_4.html":[12,0,61,6],
-"structstd_1_1hash_3_01_state_1_1_address_01_4.html":[11,0,14,6],
-"structstd_1_1hash_3_01_state_1_1_address_accessor_01_4.html":[11,0,14,7],
-"structstd_1_1hash_3_01_state_1_1_address_accessor_01_4.html":[12,0,61,7]
+"structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html":[12,0,61,1]
 };

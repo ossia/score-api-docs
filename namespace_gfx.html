@@ -554,6 +554,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>registerTexturePortCo
 <tr class="memitem:a880e21da21ed2af2257cc4d577cb504f" id="r_a880e21da21ed2af2257cc4d577cb504f"><td class="memItemLeft" align="right" valign="top"><a id="a880e21da21ed2af2257cc4d577cb504f" name="a880e21da21ed2af2257cc4d577cb504f"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>MODEL_METADATA_IMPL_CPP</b> (TextureOutlet)</td></tr>
 <tr class="separator:a880e21da21ed2af2257cc4d577cb504f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9546addafd9b85018d7afd783e8ed100" id="r_a9546addafd9b85018d7afd783e8ed100"><td class="memItemLeft" align="right" valign="top">QImage&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_gfx.html#a9546addafd9b85018d7afd783e8ed100">previewImage</a> (const QRhiReadbackResult &amp;rb)</td></tr>
+<tr class="separator:a9546addafd9b85018d7afd783e8ed100"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa090fc1f846dd1c99981a87ee6004b7a" id="r_aa090fc1f846dd1c99981a87ee6004b7a"><td class="memItemLeft" align="right" valign="top"><a id="aa090fc1f846dd1c99981a87ee6004b7a" name="aa090fc1f846dd1c99981a87ee6004b7a"></a>
 QImage&#160;</td><td class="memItemRight" valign="bottom"><b>renderTestCard</b> (int w, int h)</td></tr>
 <tr class="separator:aa090fc1f846dd1c99981a87ee6004b7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -852,6 +854,25 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>g_shaderPreviewSchedu
       </table>
 </div><div class="memdoc">
 <p>Headless factory for the Syphon publishing node, so a test harness can drive the real output without the <a class="el" href="namespace_device.html" title="Manipulation of Devices from Qt.">Device</a> / Document machinery &ndash; the same hook Gfx::PipeWire::makePipewireOutput provides. </p>
+
+</div>
+</div>
+<a id="a9546addafd9b85018d7afd783e8ed100" name="a9546addafd9b85018d7afd783e8ed100"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9546addafd9b85018d7afd783e8ed100">&#9670;&#160;</a></span>previewImage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QImage Gfx::previewImage </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiReadbackResult &amp;&#160;</td>
+          <td class="paramname"><em>rb</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The image a preview readback shows: colour as it is, one float channel (what the taps read back of a depth or float texture) as a grey spanning the values it holds. A colour image refers to the readback's memory; empty if the readback is of no format it knows. </p>
 
 </div>
 </div>

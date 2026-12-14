@@ -1,5 +1,11 @@
 var NAVTREEINDEX58 =
 {
+"structscore_1_1gfx_1_1_vertex_fallback_spec.html":[12,0,55,2,214],
+"structscore_1_1gfx_1_1_vertex_fallback_spec.html":[11,0,12,0,211],
+"structscore_1_1gfx_1_1_video_frame_reader.html":[12,0,55,2,215],
+"structscore_1_1gfx_1_1_video_frame_reader.html":[11,0,12,0,212],
+"structscore_1_1gfx_1_1_video_frame_share.html":[12,0,55,2,216],
+"structscore_1_1gfx_1_1_video_frame_share.html":[11,0,12,0,213],
 "structscore_1_1gfx_1_1_video_material_u_b_o.html":[12,0,55,2,217],
 "structscore_1_1gfx_1_1_video_material_u_b_o.html":[11,0,12,0,214],
 "structscore_1_1gfx_1_1_video_material_u_b_o.html#ac4107415efe937259cf6198f8b230c77":[11,0,12,0,214,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX58 =
 "structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a297a2054a0c1e5b5783d97b0e7cb163e":[12,0,55,2,2,1,0],
 "structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a6ae2d02e51483000ba9989925ca0adc2":[12,0,55,2,2,1,6],
 "structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a6be827127c361e79600abeee2d85062e":[12,0,55,2,2,1,5],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aa34c65a31cbea41590b4665ef4f353cb":[12,0,55,2,2,1,8],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aab08ece3e63a886789ea82983ff7448f":[12,0,55,2,2,1,3],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#ab123a1ca2916d311c1430afa59713113":[12,0,55,2,2,1,9],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#adbe88657574016496fd29acd9c6eeede":[12,0,55,2,2,1,4],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#af5fd86263875201460e6c509ed85aca5":[12,0,55,2,2,1,2],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#afa41b79d1d7ed3f899f7fadde8f3c0cb":[12,0,55,2,2,1,1],
-"structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer.html":[12,0,55,2,2,3]
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aa34c65a31cbea41590b4665ef4f353cb":[12,0,55,2,2,1,8]
 };
