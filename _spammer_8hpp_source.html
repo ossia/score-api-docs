@@ -267,13 +267,16 @@ $(document).ready(function(){initNavTree('_spammer_8hpp_source.html',''); initRe
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  <span class="keyword">static_assert</span>(std::atomic&lt;std::chrono::nanoseconds&gt;::is_always_lock_free);</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  std::atomic&lt;std::chrono::nanoseconds&gt; m_delay{std::chrono::nanoseconds{100000}};</div>
 <div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  std::atomic&lt;float&gt; m_smooth{};</div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  std::jthread m_thread;</div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  ossia::triple_buffer&lt;ossia::value&gt; m_buffer{ossia::value{}};</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
-<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>  ossia::value m_prev;</div>
-<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>};</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  ossia::triple_buffer&lt;ossia::value&gt; m_buffer{ossia::value{}};</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span> </div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>  ossia::value m_prev;</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span> </div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>  <span class="comment">// Last, so that it is destroyed first: ~jthread stops and joins the thread,</span></div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>  <span class="comment">// which reads m_buffer, m_delay, m_smooth and this object&#39;s roots until then.</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>  std::jthread m_thread;</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>};</div>
 </div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>}</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>}</div>
 <div class="ttc" id="astructavnd__tools_1_1_pattern_object_html"><div class="ttname"><a href="structavnd__tools_1_1_pattern_object.html">avnd_tools::PatternObject</a></div><div class="ttdef"><b>Definition</b> AddressTools.hpp:24</div></div>
 <div class="ttc" id="astructavnd__tools_1_1_pattern_selector_html"><div class="ttname"><a href="structavnd__tools_1_1_pattern_selector.html">avnd_tools::PatternSelector</a></div><div class="ttdef"><b>Definition</b> AddressTools.hpp:47</div></div>
 <div class="ttc" id="astructavnd__tools_1_1_spammer_1_1do__smooth_html"><div class="ttname"><a href="structavnd__tools_1_1_spammer_1_1do__smooth.html">avnd_tools::Spammer::do_smooth</a></div><div class="ttdef"><b>Definition</b> Spammer.hpp:81</div></div>
