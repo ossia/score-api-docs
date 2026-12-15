@@ -155,7 +155,7 @@ var searchData=
   ['nvdvpcontext_5ft_152',['NvDvpContext_t',['../struct_nv_dvp_context__t.html',1,'']]],
   ['nvidiaconsumer_153',['NvidiaConsumer',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4ae5c8478f4997e99aafc7c1b2851ee9c1',1,'score::gfx::interop']]],
   ['nvidiaglxlibraryversion_154',['nvidiaGlxLibraryVersion',['../namespacescore.html#a87b75d461c3aa93ed454203205b6389b',1,'score']]],
-  ['nvidiaglxvendorstate_155',['nvidiaglxvendorstate',['../namespacescore.html#a462d170c9a5df05d2e41fe25c1b61853',1,'score::NvidiaGlxVendorState'],['../namespacescore.html#ae1a928d1f6cb2b6e53691dacc09d35f3',1,'score::nvidiaGlxVendorState(const QString &amp;kernelVersion, const QString &amp;libraryVersion) noexcept'],['../namespacescore.html#aa8377ab63902f2e44d4a7611977802d7',1,'score::nvidiaGlxVendorState() noexcept']]],
+  ['nvidiaglxvendorstate_155',['nvidiaglxvendorstate',['../namespacescore.html#ae1a928d1f6cb2b6e53691dacc09d35f3',1,'score::nvidiaGlxVendorState(const QString &amp;kernelVersion, const QString &amp;libraryVersion) noexcept'],['../namespacescore.html#aa8377ab63902f2e44d4a7611977802d7',1,'score::nvidiaGlxVendorState() noexcept'],['../namespacescore.html#a462d170c9a5df05d2e41fe25c1b61853',1,'score::NvidiaGlxVendorState']]],
   ['nvidiakerneldriverversion_156',['nvidiaKernelDriverVersion',['../namespacescore.html#a6d0b2758c8733d55a80aaed00b1cb4e6',1,'score']]],
   ['nvidiapeermem_157',['nvidiaPeermem',['../structscore_1_1gfx_1_1interop_1_1_gpu_capabilities.html#a2752a81cec95fb52f3d6266169c20f64',1,'score::gfx::interop::GpuCapabilities']]],
   ['nvidiaproquadro_158',['NvidiaProQuadro',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4ae518021b9b497a1727f631ee0f24ba19',1,'score::gfx::interop']]]
