@@ -120,6 +120,8 @@ Public Types</h2></td></tr>
 , <b>number</b>
 , <br />
 &#160;&#160;<b>string</b>
+, <b>list</b>
+, <b>map</b>
 <br />
  }</td></tr>
 <tr class="separator:a2c0847f3713c1aee3f132f074f36b8ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -129,6 +131,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a158155758ea9fc4f0f04cc798b4ffcec" id="r_a158155758ea9fc4f0f04cc798b4ffcec"><td class="memItemLeft" align="right" valign="top"><a id="a158155758ea9fc4f0f04cc798b4ffcec" name="a158155758ea9fc4f0f04cc798b4ffcec"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>matches</b> (const ossia::value &amp;value) const</td></tr>
 <tr class="separator:a158155758ea9fc4f0f04cc798b4ffcec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28974c3028c11fd45a1f565e305f4e2f" id="r_a28974c3028c11fd45a1f565e305f4e2f"><td class="memTemplParams" colspan="2"><a id="a28974c3028c11fd45a1f565e305f4e2f" name="a28974c3028c11fd45a1f565e305f4e2f"></a>
+template&lt;std::size_t N&gt; </td></tr>
+<tr class="memitem:a28974c3028c11fd45a1f565e305f4e2f"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>same_floats</b> (const std::array&lt; float, N &gt; &amp;v) const noexcept</td></tr>
+<tr class="separator:a28974c3028c11fd45a1f565e305f4e2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64caa011ad4c3b344a97838592546f72" id="r_a64caa011ad4c3b344a97838592546f72"><td class="memItemLeft" align="right" valign="top"><a id="a64caa011ad4c3b344a97838592546f72" name="a64caa011ad4c3b344a97838592546f72"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>same_number</b> (double x) const noexcept</td></tr>
+<tr class="separator:a64caa011ad4c3b344a97838592546f72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -138,12 +147,21 @@ enum ao::Switch::Literal::Kind&#160;</td><td class="memItemRight" valign="bottom
 <tr class="memitem:a64026bbf98ab6230cdee354bdc3cd81e" id="r_a64026bbf98ab6230cdee354bdc3cd81e"><td class="memItemLeft" align="right" valign="top"><a id="a64026bbf98ab6230cdee354bdc3cd81e" name="a64026bbf98ab6230cdee354bdc3cd81e"></a>
 double&#160;</td><td class="memItemRight" valign="bottom"><b>numeric</b> {}</td></tr>
 <tr class="separator:a64026bbf98ab6230cdee354bdc3cd81e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf935898a739d81eb23d8912c52ab60b" id="r_adf935898a739d81eb23d8912c52ab60b"><td class="memItemLeft" align="right" valign="top"><a id="adf935898a739d81eb23d8912c52ab60b" name="adf935898a739d81eb23d8912c52ab60b"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>decimals</b> {}</td></tr>
+<tr class="separator:adf935898a739d81eb23d8912c52ab60b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a53d2b20c0a3368bb23ff757fa2850862" id="r_a53d2b20c0a3368bb23ff757fa2850862"><td class="memItemLeft" align="right" valign="top"><a id="a53d2b20c0a3368bb23ff757fa2850862" name="a53d2b20c0a3368bb23ff757fa2850862"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>flag</b> {}</td></tr>
 <tr class="separator:a53d2b20c0a3368bb23ff757fa2850862"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5adf8bb807bf2ce43e1c5f37325e6f9b" id="r_a5adf8bb807bf2ce43e1c5f37325e6f9b"><td class="memItemLeft" align="right" valign="top"><a id="a5adf8bb807bf2ce43e1c5f37325e6f9b" name="a5adf8bb807bf2ce43e1c5f37325e6f9b"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>text</b></td></tr>
 <tr class="separator:a5adf8bb807bf2ce43e1c5f37325e6f9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c0faf76fcbf700634ee03a0feff448e" id="r_a5c0faf76fcbf700634ee03a0feff448e"><td class="memItemLeft" align="right" valign="top"><a id="a5c0faf76fcbf700634ee03a0feff448e" name="a5c0faf76fcbf700634ee03a0feff448e"></a>
+std::vector&lt; <a class="el" href="structao_1_1_switch_1_1_literal.html">Literal</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>elements</b></td></tr>
+<tr class="separator:a5c0faf76fcbf700634ee03a0feff448e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48faaf3e7d4ca461e708dfb04a442c3e" id="r_a48faaf3e7d4ca461e708dfb04a442c3e"><td class="memItemLeft" align="right" valign="top"><a id="a48faaf3e7d4ca461e708dfb04a442c3e" name="a48faaf3e7d4ca461e708dfb04a442c3e"></a>
+std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>keys</b></td></tr>
+<tr class="separator:a48faaf3e7d4ca461e708dfb04a442c3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5c777a293a92c11b4ff1af192a43b617" id="r_a5c777a293a92c11b4ff1af192a43b617"><td class="memItemLeft" align="right" valign="top"><a id="a5c777a293a92c11b4ff1af192a43b617" name="a5c777a293a92c11b4ff1af192a43b617"></a>
 std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>value</b></td></tr>
 <tr class="separator:a5c777a293a92c11b4ff1af192a43b617"><td class="memSeparator" colspan="2">&#160;</td></tr>

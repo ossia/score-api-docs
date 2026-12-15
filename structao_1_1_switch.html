@@ -108,6 +108,7 @@ $(document).ready(function(){initNavTree('structao_1_1_switch.html',''); initRes
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="structao_1_1_switch-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">ao::Switch Struct Reference</div></div>
 </div><!--header-->
@@ -118,6 +119,8 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structao_1_1_switch_1_1case__port.html">case_port</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structao_1_1_switch_1_1_literal.html">Literal</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structao_1_1_switch_1_1_numbers.html">Numbers</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -142,9 +145,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af2c33a45a60cf7a874d393c86f854b44" id="r_af2c33a45a60cf7a874d393c86f854b44"><td class="memItemLeft" align="right" valign="top"><a id="af2c33a45a60cf7a874d393c86f854b44" name="af2c33a45a60cf7a874d393c86f854b44"></a>
 avnd_switch&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (category, &quot;Control/Mappings&quot;) halp_meta(author</td></tr>
 <tr class="separator:af2c33a45a60cf7a874d393c86f854b44"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6006bf514848a5ff5b0497d812c64d70" id="r_a6006bf514848a5ff5b0497d812c64d70"><td class="memItemLeft" align="right" valign="top"><a id="a6006bf514848a5ff5b0497d812c64d70" name="a6006bf514848a5ff5b0497d812c64d70"></a>
-avnd_switch ossia score&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (description, &quot;Route each event to the first matching case: a number, true, false, null &quot; &quot;(<a class="el" href="structmatches.html">matches</a> impulse), or a string, quoted or not. Strings and booleans match &quot; &quot;without coercion; numbers compare exactly after promotion to double. &quot; &quot;Invalid literals never match. By index, a number selects the case at that &quot; &quot;position instead. Matched sends the selected case's value, Index its &quot; &quot;position. The case outlets send the input as received, or the selected &quot; &quot;case's value. Row identities keep cables through reordering.&quot;) halp_meta(uuid</td></tr>
-<tr class="separator:a6006bf514848a5ff5b0497d812c64d70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cd983caee26cf9cf95ab92ae2d189fc" id="r_a5cd983caee26cf9cf95ab92ae2d189fc"><td class="memItemLeft" align="right" valign="top"><a id="a5cd983caee26cf9cf95ab92ae2d189fc" name="a5cd983caee26cf9cf95ab92ae2d189fc"></a>
+avnd_switch ossia score&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (description, &quot;Route each event to the first matching case: a number, true, false, null &quot; &quot;(<a class="el" href="structmatches.html">matches</a> impulse), or a string, quoted or not. Strings and booleans match &quot; &quot;without coercion. A number written with a point or an exponent <a class="el" href="structmatches.html">matches</a> &quot; &quot;at the precision it is written with: 0.15 <a class="el" href="structmatches.html">matches</a> what rounds to 0.15, &quot; &quot;0.150 what rounds to 0.150, 10. or 1e3 what rounds to 10 or 1000. An &quot; &quot;integer <a class="el" href="structmatches.html">matches</a> integers, and floats equal to it to six decimals. A list such as [1, 0.5, 0] <a class="el" href="structmatches.html">matches</a> a vec2, vec3 or vec4 &quot; &quot;or a list of the same size, element by element; an object such as &quot; &quot;{\&quot;x\&quot;: 1, \&quot;y\&quot;: 0.5} a map with the same keys, in any order. &quot; &quot;Invalid literals never match. By index, a number selects the case at that &quot; &quot;position instead. Matched sends the selected case's value, Index its &quot; &quot;position. The case outlets send the input as received, or the selected &quot; &quot;case's value. Row identities keep cables through reordering.&quot;) halp_meta(uuid</td></tr>
+<tr class="separator:a5cd983caee26cf9cf95ab92ae2d189fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae8f0b327bb98ba87e83db6ba38191221" id="r_ae8f0b327bb98ba87e83db6ba38191221"><td class="memItemLeft" align="right" valign="top"><a id="ae8f0b327bb98ba87e83db6ba38191221" name="ae8f0b327bb98ba87e83db6ba38191221"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>compile</b> ()</td></tr>
 <tr class="separator:ae8f0b327bb98ba87e83db6ba38191221"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -157,6 +160,15 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>operator()</b> (const
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ae7c5fd6a88a93b813ecf69494fea0fd2" id="r_ae7c5fd6a88a93b813ecf69494fea0fd2"><td class="memItemLeft" align="right" valign="top"><a id="ae7c5fd6a88a93b813ecf69494fea0fd2" name="ae7c5fd6a88a93b813ecf69494fea0fd2"></a>
+static int&#160;</td><td class="memItemRight" valign="bottom"><b>written_decimals</b> (std::string_view number) noexcept</td></tr>
+<tr class="separator:ae7c5fd6a88a93b813ecf69494fea0fd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed504c618e9097254d4a5fd7116b4aa2" id="r_aed504c618e9097254d4a5fd7116b4aa2"><td class="memItemLeft" align="right" valign="top"><a id="aed504c618e9097254d4a5fd7116b4aa2" name="aed504c618e9097254d4a5fd7116b4aa2"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>build</b> (<a class="el" href="structao_1_1_switch_1_1_literal.html">Literal</a> &amp;literal, const rapidjson::Value &amp;json, const std::vector&lt; int &gt; &amp;decimals, std::size_t &amp;next_number)</td></tr>
+<tr class="separator:aed504c618e9097254d4a5fd7116b4aa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5823b305961beae4c9902078c85ba64d" id="r_a5823b305961beae4c9902078c85ba64d"><td class="memItemLeft" align="right" valign="top"><a id="a5823b305961beae4c9902078c85ba64d" name="a5823b305961beae4c9902078c85ba64d"></a>
+static <a class="el" href="structao_1_1_switch_1_1_numbers.html">Numbers</a>&#160;</td><td class="memItemRight" valign="bottom"><b>c_numbers</b> (std::string_view text)</td></tr>
+<tr class="separator:a5823b305961beae4c9902078c85ba64d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a934d9febc8a88d6cb7299d3a8c29a6a1" id="r_a934d9febc8a88d6cb7299d3a8c29a6a1"><td class="memItemLeft" align="right" valign="top"><a id="a934d9febc8a88d6cb7299d3a8c29a6a1" name="a934d9febc8a88d6cb7299d3a8c29a6a1"></a>
 static std::optional&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>to_value</b> (const rapidjson::Value &amp;json)</td></tr>
 <tr class="separator:a934d9febc8a88d6cb7299d3a8c29a6a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -217,6 +229,12 @@ std::vector&lt; <a class="el" href="structao_1_1_switch_1_1_literal.html">Litera
 <tr class="memitem:accba26aab90c142e5ee70823991d2985" id="r_accba26aab90c142e5ee70823991d2985"><td class="memItemLeft" align="right" valign="top"><a id="accba26aab90c142e5ee70823991d2985" name="accba26aab90c142e5ee70823991d2985"></a>
 ossia::exec_state_facade&#160;</td><td class="memItemRight" valign="bottom"><b>ossia_state</b></td></tr>
 <tr class="separator:accba26aab90c142e5ee70823991d2985"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:aa51c04ad3a7e30a694f980c16b0f33e2" id="r_aa51c04ad3a7e30a694f980c16b0f33e2"><td class="memItemLeft" align="right" valign="top"><a id="aa51c04ad3a7e30a694f980c16b0f33e2" name="aa51c04ad3a7e30a694f980c16b0f33e2"></a>
+static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>integer_decimals</b> = 6</td></tr>
+<tr class="separator:aa51c04ad3a7e30a694f980c16b0f33e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_switch_8hpp_source.html">Switch.hpp</a></li>

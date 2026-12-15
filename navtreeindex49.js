@@ -71,6 +71,7 @@ var NAVTREEINDEX49 =
 "structao_1_1_regex_1_1worker.html":[12,0,1,1,3],
 "structao_1_1_switch.html":[12,0,1,2],
 "structao_1_1_switch_1_1_literal.html":[12,0,1,2,1],
+"structao_1_1_switch_1_1_numbers.html":[12,0,1,2,2],
 "structao_1_1_switch_1_1case__port.html":[12,0,1,2,0],
 "structaudio__channels__attr.html":[12,0,85],
 "structaudio__kind__attr.html":[12,0,86],
@@ -248,6 +249,5 @@ var NAVTREEINDEX49 =
 "structgpp_1_1qrhi_1_1_default_pipeline_1_1layout.html":[12,0,23,0,0,0],
 "structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1bindings.html":[12,0,23,0,0,0,0],
 "structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1fragment__input.html":[12,0,23,0,0,0,1],
-"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1vertex__input.html":[12,0,23,0,0,0,2],
-"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1vertex__output.html":[12,0,23,0,0,0,3]
+"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1vertex__input.html":[12,0,23,0,0,0,2]
 };

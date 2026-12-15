@@ -165,17 +165,17 @@ var NAVTREEINDEX =
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1value__variant__type_01_4.html",
 "struct_threedim_1_1keypoint__stream.html",
 "struct_video_1_1_video_pixel_format_info.html#a0d4070f7971901817634f6805a38c073",
-"structgpp_1_1qrhi_1_1generate__shaders.html",
-"structoscr_1_1node__with__worker.html#a649783340d8fe7775d3051d6951f615a",
-"structscore_1_1_file_placement_1_1_placement.html",
-"structscore_1_1gfx_1_1_b_g_r_a_encoder.html#a189ef271771d67589dd1f6822af21760",
-"structscore_1_1gfx_1_1_g_p_u_buffer_scatter_1_1_params.html",
-"structscore_1_1gfx_1_1_kms_output_settings.html#a4d965cd6dbf9b6d9c4e4119dac324787",
-"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a42ed88b114e1868463f8bf98a886b9cb",
-"structscore_1_1gfx_1_1_rendered_scene_preprocessor_node.html",
-"structscore_1_1gfx_1_1_vertex_fallback_spec.html",
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aab08ece3e63a886789ea82983ff7448f",
-"structstd_1_1hash_3_01_path_3_01tag_01_4_01_4.html"
+"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1vertex__output.html",
+"structoscr_1_1node__with__worker.html",
+"structscore_1_1_file_path.html",
+"structscore_1_1gfx_1_1_b_g_r_a_encoder.html",
+"structscore_1_1gfx_1_1_g_p_u_buffer_scatter_1_1_dispatch_dims.html",
+"structscore_1_1gfx_1_1_kms_output_settings.html",
+"structscore_1_1gfx_1_1_packed_r_g_b_encoder.html#a15cfed0a5c09813aa1d5535df5da10ec",
+"structscore_1_1gfx_1_1_rendered_scene_filter_node.html#a7281f0a857766583c25926f00672636a",
+"structscore_1_1gfx_1_1_vertex_fallback_pool_1_1_entry.html",
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aa34c65a31cbea41590b4665ef4f353cb",
+"structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
