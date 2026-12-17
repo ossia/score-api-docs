@@ -115,7 +115,7 @@ $(document).ready(function(){initNavTree('_cpu_staged_capture_8hpp.html',''); in
 <div class="textblock"><p>Generic CPU-staging (host-staged) video capture strategy. </p>
 <p>The portable capture fallback shared by every vendor: the card DMAs each arrived frame into one of a small fixed ring of page-locked host buffers; the render thread uploads the freshest slot into the decoder's input texture. Works on every QRhi backend.</p>
 <p>A <code>Policy</code> supplies the small per-vendor deltas:</p><ul>
-<li><code>has_dma_lock</code> : page-lock each slot for the card's DMA engine (AJA <code>DMABufferLock(inRDMA=false)</code>); the CPU-only vendors leave it false.</li>
+<li><code>has_dma_lock</code> : page-lock each slot for the card's DMA engine (AJA <code>DMABufferLock(inRDMA=false)</code>); the CPU-only vendors leave it false. Such a policy provides <code>dmaLock(ptr, bytes)</code> and <code>dmaUnlock(ptr, bytes)</code>; release() unpins every slot before freeing it.</li>
 <li><code>has_gl_fast_path</code> : on the GL backend, upload via a single raw <code>glTexSubImage2D</code> (one driver copy) instead of the portable <code>QRhiResourceUpdateBatch::uploadTexture</code> (which stages an extra full-frame memcpy). Only AJA uses it today.</li>
 </ul>
 <p>The upload row stride is <code>frameByteSize / height</code> universally: for the CPU-only vendors this is the card raster's true (possibly v210-padded) pitch; for AJA the slot is tightly packed so it equals width*4. </p>
