@@ -47,7 +47,10 @@ var searchData=
   ['buildpipelinewithstate_44',['buildPipelineWithState',['../namespacescore_1_1gfx.html#ab869b2cef448e3fccbab5ffeda81ced5',1,'score::gfx']]],
   ['builtinpresets_45',['builtinPresets',['../class_j_s_1_1_edit_js_context.html#a1deefbd0f961f03d9329fbabba4c7cba',1,'JS::EditJsContext']]],
   ['builtvideoformat_46',['builtVideoFormat',['../namespacescore_1_1gfx.html#a9cd3f63666e0408464a3cc40f3e6edcf',1,'score::gfx']]],
-  ['bytesinpublishedroworder_47',['bytesInPublishedRowOrder',['../namespacescore_1_1gfx.html#ac689ba2dd6af2b2fc4e90406de6d3733',1,'score::gfx']]],
-  ['bytessaved_48',['bytesSaved',['../struct_process_1_1_file_report.html#aeecd70c8ba4e9e24eef97e12df8ca92e',1,'Process::FileReport']]],
-  ['bytestocopy_49',['bytesToCopy',['../struct_process_1_1_file_report.html#a7ae9d993e9eb4d511a392fdce7763302',1,'Process::FileReport']]]
+  ['bundleenvironment_47',['bundleEnvironment',['../namespace_gfx_1_1_g_streamer.html#a60db66dc75e1c75b148d2cee91a20212',1,'Gfx::GStreamer']]],
+  ['bundlelayout_48',['bundleLayout',['../namespace_gfx_1_1_g_streamer.html#a02c82c0c4d9d387f703926bd995a1abf',1,'Gfx::GStreamer']]],
+  ['bundlelibraryfile_49',['bundleLibraryFile',['../namespace_gfx_1_1_g_streamer.html#a0b549d88653dd1b90b45b7dab50ea8ce',1,'Gfx::GStreamer']]],
+  ['bytesinpublishedroworder_50',['bytesInPublishedRowOrder',['../namespacescore_1_1gfx.html#ac689ba2dd6af2b2fc4e90406de6d3733',1,'score::gfx']]],
+  ['bytessaved_51',['bytesSaved',['../struct_process_1_1_file_report.html#aeecd70c8ba4e9e24eef97e12df8ca92e',1,'Process::FileReport']]],
+  ['bytestocopy_52',['bytesToCopy',['../struct_process_1_1_file_report.html#a7ae9d993e9eb4d511a392fdce7763302',1,'Process::FileReport']]]
 ];

@@ -119,5 +119,6 @@ var searchData=
   ['switch_5frate_116',['switch_rate',['../class_patternist_1_1pattern__node.html#a6111f67e3f087370f34974b5c9a7cb77',1,'Patternist::pattern_node']]],
   ['symbol_5f_117',['symbol_',['../class_factor_1_1_single_transition.html#af18ae1c99e955eb56d43b84222a9adff',1,'Factor::SingleTransition::symbol_'],['../class_factor_oracle2_m_i_d_i_1_1_single_transition.html#a38a6c8337cf38096480fd5e0fa002bc1',1,'FactorOracle2MIDI::SingleTransition::symbol_']]],
   ['sync_5forigin_118',['sync_origin',['../struct_nodes_1_1_l_f_o_1_1v3_1_1_node.html#a682cc830578c60f40f8a7d989d280eab',1,'Nodes::LFO::v3::Node']]],
-  ['sysex_119',['sysex',['../struct_protocols_1_1_m_i_d_i_devices_1_1_preset.html#a2ba382d2a627a774b496bdcdf06c2db5',1,'Protocols::MIDIDevices::Preset']]]
+  ['sysex_119',['sysex',['../struct_protocols_1_1_m_i_d_i_devices_1_1_preset.html#a2ba382d2a627a774b496bdcdf06c2db5',1,'Protocols::MIDIDevices::Preset']]],
+  ['systemglib_120',['systemGLib',['../struct_gfx_1_1_g_streamer_1_1_bundle.html#af849d12e290fe73a5781ee1b519e928e',1,'Gfx::GStreamer::Bundle']]]
 ];

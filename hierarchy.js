@@ -253,6 +253,7 @@ var hierarchy =
     [ "Threedim::BuffersToGeometry", "class_threedim_1_1_buffers_to_geometry.html", null ],
     [ "Threedim::BuffersToGeometry2", "class_threedim_1_1_buffers_to_geometry2.html", null ],
     [ "score::gfx::BufferView", "structscore_1_1gfx_1_1_buffer_view.html", null ],
+    [ "Gfx::GStreamer::Bundle", "struct_gfx_1_1_g_streamer_1_1_bundle.html", null ],
     [ "Nodes::AudioLooper::Node::ui::bus", "struct_nodes_1_1_audio_looper_1_1_node_1_1ui_1_1bus.html", null ],
     [ "Nodes::MidiLooper::Node::ui::bus", "struct_nodes_1_1_midi_looper_1_1_node_1_1ui_1_1bus.html", null ],
     [ "Nodes::ValueLooper::Node::ui::bus", "struct_nodes_1_1_value_looper_1_1_node_1_1ui_1_1bus.html", null ],
@@ -1090,6 +1091,7 @@ var hierarchy =
     ] ],
     [ "Analysis::EnvelopeFollower", "struct_analysis_1_1_envelope_follower.html", null ],
     [ "Threedim::LiveLink::environment_record", "struct_threedim_1_1_live_link_1_1environment__record.html", null ],
+    [ "Gfx::GStreamer::EnvironmentChange", "struct_gfx_1_1_g_streamer_1_1_environment_change.html", null ],
     [ "Threedim::EnvironmentLoader", "class_threedim_1_1_environment_loader.html", null ],
     [ "score::gfx::EnvParamsUBO", "structscore_1_1gfx_1_1_env_params_u_b_o.html", null ],
     [ "Nodes::Looper::erase_request", "struct_nodes_1_1_looper_1_1erase__request.html", null ],
@@ -1704,8 +1706,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
+    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [

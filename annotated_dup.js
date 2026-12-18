@@ -591,9 +591,11 @@ var annotated_dup =
         [ "InputDevice", "class_gfx_1_1_g_photo2_1_1_input_device.html", null ],
         [ "ProtocolFactory", "class_gfx_1_1_g_photo2_1_1_protocol_factory.html", null ]
       ] ],
-      [ "GStreamer", null, [
+      [ "GStreamer", "namespace_gfx_1_1_g_streamer.html", [
         [ "AppsinkInfo", "struct_gfx_1_1_g_streamer_1_1_appsink_info.html", null ],
         [ "AudioBuffer", "struct_gfx_1_1_g_streamer_1_1_audio_buffer.html", null ],
+        [ "Bundle", "struct_gfx_1_1_g_streamer_1_1_bundle.html", "struct_gfx_1_1_g_streamer_1_1_bundle" ],
+        [ "EnvironmentChange", "struct_gfx_1_1_g_streamer_1_1_environment_change.html", "struct_gfx_1_1_g_streamer_1_1_environment_change" ],
         [ "gstreamer_audio_parameter", "class_gfx_1_1_g_streamer_1_1gstreamer__audio__parameter.html", null ],
         [ "gstreamer_device", "class_gfx_1_1_g_streamer_1_1gstreamer__device.html", null ],
         [ "gstreamer_output_audio_parameter", "class_gfx_1_1_g_streamer_1_1gstreamer__output__audio__parameter.html", null ],

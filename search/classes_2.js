@@ -52,7 +52,7 @@ var searchData=
   ['bitfocusprotocolfactory_49',['BitfocusProtocolFactory',['../class_protocols_1_1_bitfocus_protocol_factory.html',1,'Protocols']]],
   ['bitfocusprotocolsettingswidget_50',['BitfocusProtocolSettingsWidget',['../class_protocols_1_1_bitfocus_protocol_settings_widget.html',1,'Protocols']]],
   ['bitfocusspecificsettings_51',['BitfocusSpecificSettings',['../struct_protocols_1_1_bitfocus_specific_settings.html',1,'Protocols']]],
-  ['block_52',['block',['../struct_recording_1_1_audio_take_1_1_block.html',1,'Recording::AudioTake::Block'],['../struct_nodes_1_1_pulse_to_note_1_1detail_1_1_block.html',1,'Nodes::PulseToNote::detail::Block']]],
+  ['block_52',['block',['../struct_nodes_1_1_pulse_to_note_1_1detail_1_1_block.html',1,'Nodes::PulseToNote::detail::Block'],['../struct_recording_1_1_audio_take_1_1_block.html',1,'Recording::AudioTake::Block']]],
   ['boolvaluewidget_53',['BoolValueWidget',['../class_state_1_1_bool_value_widget.html',1,'State']]],
   ['borrowedhostbuffer_54',['BorrowedHostBuffer',['../structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer.html',1,'score::gfx::interop']]],
   ['borrowedhostimportcapture_55',['BorrowedHostImportCapture',['../structscore_1_1gfx_1_1interop_1_1_borrowed_host_import_capture.html',1,'score::gfx::interop']]],
@@ -74,9 +74,10 @@ var searchData=
   ['bufferstogeometry_71',['BuffersToGeometry',['../class_threedim_1_1_buffers_to_geometry.html',1,'Threedim']]],
   ['bufferstogeometry2_72',['BuffersToGeometry2',['../class_threedim_1_1_buffers_to_geometry2.html',1,'Threedim']]],
   ['bufferview_73',['BufferView',['../structscore_1_1gfx_1_1_buffer_view.html',1,'score::gfx']]],
-  ['bus_74',['bus',['../struct_nodes_1_1_audio_looper_1_1_node_1_1ui_1_1bus.html',1,'Nodes::AudioLooper::Node::ui::bus'],['../struct_nodes_1_1_midi_looper_1_1_node_1_1ui_1_1bus.html',1,'Nodes::MidiLooper::Node::ui::bus'],['../struct_nodes_1_1_value_looper_1_1_node_1_1ui_1_1bus.html',1,'Nodes::ValueLooper::Node::ui::bus']]],
-  ['button_75',['button',['../class_j_s_1_1_button.html',1,'JS::Button'],['../struct_widget_factory_1_1_button.html',1,'WidgetFactory::Button']]],
-  ['bytebeatexecutor_76',['BytebeatExecutor',['../class_jit_1_1_bytebeat_executor.html',1,'Jit']]],
-  ['bytebeatlanguagespec_77',['BytebeatLanguageSpec',['../struct_jit_1_1_bytebeat_language_spec.html',1,'Jit']]],
-  ['bytestostring_78',['BytesToString',['../structavnd__tools_1_1_bytes_to_string.html',1,'avnd_tools']]]
+  ['bundle_74',['Bundle',['../struct_gfx_1_1_g_streamer_1_1_bundle.html',1,'Gfx::GStreamer']]],
+  ['bus_75',['bus',['../struct_nodes_1_1_audio_looper_1_1_node_1_1ui_1_1bus.html',1,'Nodes::AudioLooper::Node::ui::bus'],['../struct_nodes_1_1_midi_looper_1_1_node_1_1ui_1_1bus.html',1,'Nodes::MidiLooper::Node::ui::bus'],['../struct_nodes_1_1_value_looper_1_1_node_1_1ui_1_1bus.html',1,'Nodes::ValueLooper::Node::ui::bus']]],
+  ['button_76',['button',['../class_j_s_1_1_button.html',1,'JS::Button'],['../struct_widget_factory_1_1_button.html',1,'WidgetFactory::Button']]],
+  ['bytebeatexecutor_77',['BytebeatExecutor',['../class_jit_1_1_bytebeat_executor.html',1,'Jit']]],
+  ['bytebeatlanguagespec_78',['BytebeatLanguageSpec',['../struct_jit_1_1_bytebeat_language_spec.html',1,'Jit']]],
+  ['bytestostring_79',['BytesToString',['../structavnd__tools_1_1_bytes_to_string.html',1,'avnd_tools']]]
 ];

@@ -1,5 +1,6 @@
 var namespace_gfx =
 [
+    [ "GStreamer", "namespace_gfx_1_1_g_streamer.html", "namespace_gfx_1_1_g_streamer" ],
     [ "ACodecInfo", "struct_gfx_1_1_a_codec_info.html", null ],
     [ "ApplicationPlugin", "class_gfx_1_1_application_plugin.html", "class_gfx_1_1_application_plugin" ],
     [ "AssetTable", "class_gfx_1_1_asset_table.html", "class_gfx_1_1_asset_table" ],

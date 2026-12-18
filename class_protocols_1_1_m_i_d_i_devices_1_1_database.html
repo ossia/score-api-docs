@@ -110,7 +110,8 @@ $(document).ready(function(){initNavTree('class_protocols_1_1_m_i_d_i_devices_1_
 </div><!--header-->
 <div class="contents">
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Process-wide and read-only: one scan, wanted by every settings widget. Exported so the tests can reach it. </p>
+<div class="textblock"><p>Process-wide and read-only: one scan, wanted by every settings widget. Exported so the tests can reach it.</p>
+<p>The package manager installs into the very folder this scans, from inside a running score, so the scan cannot be a one-off: </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="class_protocols_1_1_m_i_d_i_devices_1_1_database.html#a263696a2061e9e8d37b31f4a25c0895a">refreshIfStale</a>. </dd></dl>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -122,6 +123,8 @@ const std::vector&lt; <a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1
 void&#160;</td><td class="memItemRight" valign="bottom"><b>rescan</b> ()</td></tr>
 <tr class="memdesc:a6b478d4d96a0173efecb508d808914bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Already done by the constructor; call it to pick up a later install. <br /></td></tr>
 <tr class="separator:a6b478d4d96a0173efecb508d808914bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a263696a2061e9e8d37b31f4a25c0895a" id="r_a263696a2061e9e8d37b31f4a25c0895a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_protocols_1_1_m_i_d_i_devices_1_1_database.html#a263696a2061e9e8d37b31f4a25c0895a">refreshIfStale</a> ()</td></tr>
+<tr class="separator:a263696a2061e9e8d37b31f4a25c0895a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88530889d7b29a71fe3ff9d3b759359a" id="r_a88530889d7b29a71fe3ff9d3b759359a"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1_1_device_entry.html">DeviceEntry</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_protocols_1_1_m_i_d_i_devices_1_1_database.html#a88530889d7b29a71fe3ff9d3b759359a">find</a> (const QString &amp;identity) const noexcept</td></tr>
 <tr class="memdesc:a88530889d7b29a71fe3ff9d3b759359a"><td class="mdescLeft">&#160;</td><td class="mdescRight">nullptr when the library has no such map.  <br /></td></tr>
 <tr class="separator:a88530889d7b29a71fe3ff9d3b759359a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -163,6 +166,25 @@ static std::optional&lt; <a class="el" href="struct_protocols_1_1_m_i_d_i_device
 
 <p>nullptr when the library has no such map. </p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1_1_device_entry.html#a682054edac4221de03643f4c144b7a34">DeviceEntry::identity</a> </dd></dl>
+
+</div>
+</div>
+<a id="a263696a2061e9e8d37b31f4a25c0895a" name="a263696a2061e9e8d37b31f4a25c0895a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a263696a2061e9e8d37b31f4a25c0895a">&#9670;&#160;</a></span>refreshIfStale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Protocols::MIDIDevices::Database::refreshIfStale </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Rescan only if the packages folder has changed since the last scan.</p>
+<p>Cheap enough to call before every read: it stats the roots and their source directories rather than opening any description. Installing the package creates directories under the packages folder, which moves the mtime of what contains them. </p>
 
 </div>
 </div>

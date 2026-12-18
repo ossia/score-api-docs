@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"_slot_header_8hpp_source.html":[13,0,0,2,32,4,3,5,17],
 "_slot_library_handler_8hpp_source.html":[13,0,0,2,32,4,7,0],
 "_slot_presenter_8hpp_source.html":[13,0,0,2,32,4,3,5,18],
 "_slot_transitions_8hpp_source.html":[13,0,0,2,32,4,8,1,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "_value_write_back_8hpp_source.html":[13,0,0,2,20,0,2,18],
 "_variant_based_node_8hpp_source.html":[13,0,0,1,1,7,1,6],
 "_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,14],
-"_variant_to_js_8hpp_source.html":[13,0,0,2,20,0,2,19],
-"_vcg_importers_8hpp_source.html":[13,0,0,2,35,0,80]
+"_variant_to_js_8hpp_source.html":[13,0,0,2,20,0,2,19]
 };

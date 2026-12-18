@@ -192,12 +192,13 @@ var NAVTREEINDEX2 =
 "_g_photo2_device_8hpp_source.html":[13,0,0,2,17,1,3,0],
 "_g_streamer_audio_buffer_8hpp.html":[13,0,0,2,17,1,5,0],
 "_g_streamer_audio_buffer_8hpp_source.html":[13,0,0,2,17,1,5,0],
+"_g_streamer_bundle_8hpp_source.html":[13,0,0,2,17,1,5,1],
 "_g_streamer_compatibility_8hpp_source.html":[13,0,0,2,24,2,8],
-"_g_streamer_device_8hpp_source.html":[13,0,0,2,17,1,5,1],
-"_g_streamer_loader_8hpp_source.html":[13,0,0,2,17,1,5,2],
-"_g_streamer_pipeline_parse_8hpp.html":[13,0,0,2,17,1,5,3],
-"_g_streamer_pipeline_parse_8hpp.html#ac2d4cf0e1a3d2d8784d4ceedade2d741":[13,0,0,2,17,1,5,3,1],
-"_g_streamer_pipeline_parse_8hpp_source.html":[13,0,0,2,17,1,5,3],
+"_g_streamer_device_8hpp_source.html":[13,0,0,2,17,1,5,2],
+"_g_streamer_loader_8hpp_source.html":[13,0,0,2,17,1,5,3],
+"_g_streamer_pipeline_parse_8hpp.html":[13,0,0,2,17,1,5,4],
+"_g_streamer_pipeline_parse_8hpp.html#ac2d4cf0e1a3d2d8784d4ceedade2d741":[13,0,0,2,17,1,5,4,1],
+"_g_streamer_pipeline_parse_8hpp_source.html":[13,0,0,2,17,1,5,4],
 "_g_streamer_pixel_format_8hpp.html":[13,0,0,2,17,1,4,2,31],
 "_g_streamer_pixel_format_8hpp_source.html":[13,0,0,2,17,1,4,2,31],
 "_g_u_i_application_context_8hpp_source.html":[13,0,0,1,1,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5afac777d230cd7175697748a8c5260df6":[13,0,0,2,17,1,4,2,30,4,4],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906":[13,0,0,2,17,1,4,2,30,3],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a0a5b7edb55b772c60bfa8af868b679cf":[13,0,0,2,17,1,4,2,30,3,2],
-"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,3,3],
-"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906aaea23489ce3aa9b6406ebb28e0cda430":[13,0,0,2,17,1,4,2,30,3,1]
+"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,3,3]
 };

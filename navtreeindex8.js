@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"_vcg_importers_8hpp_source.html":[13,0,0,2,35,0,80],
 "_vec_widgets_8hpp_source.html":[13,0,0,2,4,0,0,0,6],
 "_vel_to_note_8hpp_source.html":[13,0,0,2,16,0,41],
 "_vel_to_note_core_8hpp_source.html":[13,0,0,2,16,0,42],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "class_audio_1_1_application_plugin.html":[12,0,2,1],
 "class_audio_1_1_application_plugin.html#a9b3e4699fab1f6f97d5443a371dbf276":[12,0,2,1,0],
 "class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8":[12,0,2,1,1],
-"class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb":[12,0,2,1,2],
-"class_audio_1_1_application_plugin.html#adfa17aa5c24f81772d551042e50f74a2":[12,0,2,1,3]
+"class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb":[12,0,2,1,2]
 };
