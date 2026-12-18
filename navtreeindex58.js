@@ -1,5 +1,11 @@
 var NAVTREEINDEX58 =
 {
+"structscore_1_1gfx_1_1_v_u_y_a_decoder.html#a26fb2fe3d09cae8952f0f0cf94390455":[12,0,55,2,222,1],
+"structscore_1_1gfx_1_1_v_u_y_a_decoder.html#a3abc657deaa44863534f51321d273c32":[11,0,12,0,219,0],
+"structscore_1_1gfx_1_1_v_u_y_a_decoder.html#a3abc657deaa44863534f51321d273c32":[12,0,55,2,222,0],
+"structscore_1_1gfx_1_1_v_u_y_a_decoder.html#a6238fd2b5e34127b0282e041dce53810":[11,0,12,0,219,2],
+"structscore_1_1gfx_1_1_v_u_y_a_decoder.html#a6238fd2b5e34127b0282e041dce53810":[12,0,55,2,222,2],
+"structscore_1_1gfx_1_1_vertex_fallback_pool_1_1_entry.html":[12,0,55,2,213,0],
 "structscore_1_1gfx_1_1_vertex_fallback_pool_1_1_entry.html":[11,0,12,0,210,0],
 "structscore_1_1gfx_1_1_vertex_fallback_spec.html":[11,0,12,0,211],
 "structscore_1_1gfx_1_1_vertex_fallback_spec.html":[12,0,55,2,214],
@@ -243,11 +249,5 @@ var NAVTREEINDEX58 =
 "structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a30bf0c827d4c05b576427298222495b8":[12,0,55,2,2,0,3],
 "structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a8165bd326220c89f7df2fe234dcde5fb":[12,0,55,2,2,0,2],
 "structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#aa7efb83bceb60ab57685ccc0c69004f8":[12,0,55,2,2,0,4],
-"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#adf470bc0eb651c5e67be30ad2af8781f":[12,0,55,2,2,0,0],
-"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#aff2934743bef38f5ec46ca39396082f2":[12,0,55,2,2,0,1],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html":[12,0,55,2,2,1],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a113a674d91ff56eead7ec652a7da33dd":[12,0,55,2,2,1,7],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a297a2054a0c1e5b5783d97b0e7cb163e":[12,0,55,2,2,1,0],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a6ae2d02e51483000ba9989925ca0adc2":[12,0,55,2,2,1,6],
-"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a6be827127c361e79600abeee2d85062e":[12,0,55,2,2,1,5]
+"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#adf470bc0eb651c5e67be30ad2af8781f":[12,0,55,2,2,0,0]
 };

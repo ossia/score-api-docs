@@ -114,7 +114,8 @@ Inheritance diagram for Gfx::WindowCapture::WindowCaptureBackend:</div>
  <div class="center">
   <img src="struct_gfx_1_1_window_capture_1_1_window_capture_backend.png" usemap="#Gfx::WindowCapture::WindowCaptureBackend_map" alt=""/>
   <map id="Gfx::WindowCapture::WindowCaptureBackend_map" name="Gfx::WindowCapture::WindowCaptureBackend_map">
-<area href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html" alt="Gfx::WindowCapture::X11WindowCaptureBackend" shape="rect" coords="0,56,293,80"/>
+<area href="class_gfx_1_1_window_capture_1_1_first_supporting_backend.html" title="Each capture mode to the first of two backends that supports it." alt="Gfx::WindowCapture::FirstSupportingBackend" shape="rect" coords="0,56,293,80"/>
+<area href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html" alt="Gfx::WindowCapture::X11WindowCaptureBackend" shape="rect" coords="303,56,596,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -143,8 +144,39 @@ virtual <a class="el" href="struct_gfx_1_1_window_capture_1_1_captured_frame.htm
 <tr class="separator:a8040592923009f0c7d3ef80d5ba6c62c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acd5ff7e346b422a9a6943370adcf3aab" id="r_acd5ff7e346b422a9a6943370adcf3aab"><td class="memItemLeft" align="right" valign="top">virtual std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_window_capture_1_1_window_capture_backend.html#acd5ff7e346b422a9a6943370adcf3aab">problem</a> () const</td></tr>
 <tr class="separator:acd5ff7e346b422a9a6943370adcf3aab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97afa6a5937ccd75b107f691d38a1a92" id="r_a97afa6a5937ccd75b107f691d38a1a92"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_window_capture_1_1_window_capture_backend.html#a97afa6a5937ccd75b107f691d38a1a92">asksUser</a> (CaptureMode) const</td></tr>
+<tr class="separator:a97afa6a5937ccd75b107f691d38a1a92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a97afa6a5937ccd75b107f691d38a1a92" name="a97afa6a5937ccd75b107f691d38a1a92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97afa6a5937ccd75b107f691d38a1a92">&#9670;&#160;</a></span>asksUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Gfx::WindowCapture::WindowCaptureBackend::asksUser </td>
+          <td>(</td>
+          <td class="paramtype">CaptureMode&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether start(), in this mode, has the desktop ask the user what to capture, and waits for the answer: the target is not chosen in score then, and nothing should start a capture only to show a preview. </p>
+
+<p>Reimplemented in <a class="el" href="class_gfx_1_1_window_capture_1_1_first_supporting_backend.html#a2bafba4204a87d12852b335b56525506">Gfx::WindowCapture::FirstSupportingBackend</a>.</p>
+
+</div>
+</div>
 <a id="acd5ff7e346b422a9a6943370adcf3aab" name="acd5ff7e346b422a9a6943370adcf3aab"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acd5ff7e346b422a9a6943370adcf3aab">&#9670;&#160;</a></span>problem()</h2>
 
@@ -169,7 +201,7 @@ virtual <a class="el" href="struct_gfx_1_1_window_capture_1_1_captured_frame.htm
 </div><div class="memdoc">
 <p>Why the last start() or grab() gave nothing, in words for the user; empty when there is nothing to say. </p>
 
-<p>Reimplemented in <a class="el" href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html#a7d368537383775687093f7362886dc38">Gfx::WindowCapture::X11WindowCaptureBackend</a>.</p>
+<p>Reimplemented in <a class="el" href="class_gfx_1_1_window_capture_1_1_first_supporting_backend.html#afdc7066551a08b3c747de804b7272c82">Gfx::WindowCapture::FirstSupportingBackend</a>, and <a class="el" href="class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html#a7d368537383775687093f7362886dc38">Gfx::WindowCapture::X11WindowCaptureBackend</a>.</p>
 
 </div>
 </div>

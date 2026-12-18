@@ -1,5 +1,11 @@
 var NAVTREEINDEX48 =
 {
+"struct_threedim_1_1attribute__lookup.html":[12,0,62,6],
+"struct_threedim_1_1extra__attribute.html":[12,0,62,26],
+"struct_threedim_1_1gpu__buffer__view.html":[12,0,62,40],
+"struct_threedim_1_1humanoid__bone.html":[12,0,62,41],
+"struct_threedim_1_1humanoid__pose.html":[12,0,62,42],
+"struct_threedim_1_1keypoint__3d.html":[12,0,62,52],
 "struct_threedim_1_1keypoint__stream.html":[12,0,62,53],
 "struct_threedim_1_1mesh.html":[12,0,62,56],
 "struct_threedim_1_1packed__attribute__info.html":[12,0,62,59],
@@ -243,11 +249,5 @@ var NAVTREEINDEX48 =
 "struct_video_1_1_video_decoder_1_1_seek_hold.html":[12,0,65,18,0],
 "struct_video_1_1_video_interface.html":[12,0,65,19],
 "struct_video_1_1_video_interface.html#ab5cb152cfdf24c88465b8b1f01e5c933":[12,0,65,19,0],
-"struct_video_1_1_video_interface.html#ad22fa83792f30d06ae86f93f276d0819":[12,0,65,19,1],
-"struct_video_1_1_video_interface.html#ad8bc000a54c0d7929f14273b44a43272":[12,0,65,19,2],
-"struct_video_1_1_video_metadata.html":[12,0,65,20],
-"struct_video_1_1_video_metadata.html#a5661683b81dc908b754583d12c8fb02d":[12,0,65,20,2],
-"struct_video_1_1_video_metadata.html#a981a01622e1880957c64d9aad7cec840":[12,0,65,20,1],
-"struct_video_1_1_video_metadata.html#ae8b57edcf6d1348109f4197aae800a3b":[12,0,65,20,0],
-"struct_video_1_1_video_pixel_format_info.html":[12,0,65,21]
+"struct_video_1_1_video_interface.html#ad22fa83792f30d06ae86f93f276d0819":[12,0,65,19,1]
 };

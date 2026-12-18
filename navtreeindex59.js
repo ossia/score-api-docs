@@ -1,5 +1,11 @@
 var NAVTREEINDEX59 =
 {
+"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#aff2934743bef38f5ec46ca39396082f2":[12,0,55,2,2,0,1],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html":[12,0,55,2,2,1],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a113a674d91ff56eead7ec652a7da33dd":[12,0,55,2,2,1,7],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a297a2054a0c1e5b5783d97b0e7cb163e":[12,0,55,2,2,1,0],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a6ae2d02e51483000ba9989925ca0adc2":[12,0,55,2,2,1,6],
+"structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#a6be827127c361e79600abeee2d85062e":[12,0,55,2,2,1,5],
 "structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aa34c65a31cbea41590b4665ef4f353cb":[12,0,55,2,2,1,8],
 "structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#aab08ece3e63a886789ea82983ff7448f":[12,0,55,2,2,1,3],
 "structscore_1_1gfx_1_1interop_1_1_amd_pinned_buffers.html#ab123a1ca2916d311c1430afa59713113":[12,0,55,2,2,1,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX59 =
 "structscore_1_1random__id__generator.html":[12,0,55,284],
 "structscore_1_1testing_1_1_mock_application.html":[12,0,55,7,0],
 "structscore_1_1uuids_1_1string__generator.html":[12,0,55,8,0],
-"structscore_1_1uuids_1_1uuid.html":[12,0,55,8,1],
-"structserial_1_1port__info.html":[12,0,57,0],
-"structserialization__tag.html":[12,0,288],
-"structserialization__tag_3_01_t_01_4.html":[12,0,289],
-"structstd_1_1hash_3_01_gfx_1_1_program_cache_key_01_4.html":[12,0,61,0],
-"structstd_1_1hash_3_01_gfx_1_1_program_cache_key_01_4.html":[11,0,14,0],
-"structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html":[12,0,61,1]
+"structscore_1_1uuids_1_1uuid.html":[12,0,55,8,1]
 };

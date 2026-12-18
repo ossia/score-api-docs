@@ -1,5 +1,11 @@
 var NAVTREEINDEX53 =
 {
+"structscore_1_1gfx_1_1_audio_texture.html":[11,0,12,0,2],
+"structscore_1_1gfx_1_1_audio_texture_upload.html":[12,0,55,2,6],
+"structscore_1_1gfx_1_1_audio_texture_upload.html":[11,0,12,0,3],
+"structscore_1_1gfx_1_1_b_g_r_a_compute_encoder.html":[12,0,55,2,11],
+"structscore_1_1gfx_1_1_b_g_r_a_compute_encoder.html":[11,0,12,0,8],
+"structscore_1_1gfx_1_1_b_g_r_a_encoder.html":[12,0,55,2,12],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html":[11,0,12,0,9],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#a189ef271771d67589dd1f6822af21760":[12,0,55,2,12,4],
 "structscore_1_1gfx_1_1_b_g_r_a_encoder.html#a189ef271771d67589dd1f6822af21760":[11,0,12,0,9,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX53 =
 "structscore_1_1gfx_1_1_flat_scene_1_1_primitive_cloud_draw.html":[12,0,55,2,42,3],
 "structscore_1_1gfx_1_1_flatten_visitor.html":[12,0,55,2,44],
 "structscore_1_1gfx_1_1_flatten_visitor.html":[11,0,12,0,41],
-"structscore_1_1gfx_1_1_frame_color.html":[12,0,55,2,45],
-"structscore_1_1gfx_1_1_frame_color.html":[11,0,12,0,42],
-"structscore_1_1gfx_1_1_full_screen_image_node.html":[12,0,55,2,46],
-"structscore_1_1gfx_1_1_full_screen_image_node.html":[11,0,12,0,43],
-"structscore_1_1gfx_1_1_full_screen_image_node.html#a27e4621131c903fc28a566e1aa3d6faf":[12,0,55,2,46,0],
-"structscore_1_1gfx_1_1_full_screen_image_node.html#a27e4621131c903fc28a566e1aa3d6faf":[11,0,12,0,43,0],
-"structscore_1_1gfx_1_1_g_p_u_buffer_scatter_1_1_dispatch_dims.html":[11,0,12,0,51,0]
+"structscore_1_1gfx_1_1_frame_color.html":[12,0,55,2,45]
 };

@@ -1704,8 +1704,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
+    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -2522,6 +2522,7 @@ var hierarchy =
     ] ],
     [ "WidgetFactory::LineEdit", "struct_widget_factory_1_1_line_edit.html", null ],
     [ "Midi::BarGrid::Lines", "struct_midi_1_1_bar_grid_1_1_lines.html", null ],
+    [ "Gfx::WindowCapture::LinuxBackendOrder", "struct_gfx_1_1_window_capture_1_1_linux_backend_order.html", null ],
     [ "servus::Listener", null, [
       [ "Protocols::DNSSDWorker", "class_protocols_1_1_d_n_s_s_d_worker.html", null ]
     ] ],
@@ -5922,6 +5923,7 @@ var hierarchy =
     [ "Protocols::WiimoteSpecificSettings", "struct_protocols_1_1_wiimote_specific_settings.html", null ],
     [ "bitfocus::win32_handles", "structbitfocus_1_1win32__handles.html", null ],
     [ "Gfx::WindowCapture::WindowCaptureBackend", "struct_gfx_1_1_window_capture_1_1_window_capture_backend.html", [
+      [ "Gfx::WindowCapture::FirstSupportingBackend", "class_gfx_1_1_window_capture_1_1_first_supporting_backend.html", null ],
       [ "Gfx::WindowCapture::X11WindowCaptureBackend", "class_gfx_1_1_window_capture_1_1_x11_window_capture_backend.html", null ]
     ] ],
     [ "Gfx::WindowCapture::WindowCaptureSettings", "struct_gfx_1_1_window_capture_1_1_window_capture_settings.html", null ],

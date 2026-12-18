@@ -1,5 +1,11 @@
 var NAVTREEINDEX60 =
 {
+"structserial_1_1port__info.html":[12,0,57,0],
+"structserialization__tag.html":[12,0,288],
+"structserialization__tag_3_01_t_01_4.html":[12,0,289],
+"structstd_1_1hash_3_01_gfx_1_1_program_cache_key_01_4.html":[12,0,61,0],
+"structstd_1_1hash_3_01_gfx_1_1_program_cache_key_01_4.html":[11,0,14,0],
+"structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html":[12,0,61,1],
 "structstd_1_1hash_3_01_gfx_1_1_shader_source_01_4.html":[11,0,14,1],
 "structstd_1_1hash_3_01_path_3_01tag_01_4_01_4.html":[12,0,61,3],
 "structstd_1_1hash_3_01_path_3_01tag_01_4_01_4.html":[11,0,14,3],

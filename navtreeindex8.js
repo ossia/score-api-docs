@@ -195,9 +195,10 @@ var NAVTREEINDEX8 =
 "_wiimote_specific_settings_8hpp_source.html":[13,0,0,2,29,0,23,3],
 "_win_main_to_main_8hpp_source.html":[13,0,0,1,1,12,42],
 "_window_2_window_device_8hpp_source.html":[13,0,0,2,17,1,19,9],
-"_window_capture_backend_8hpp_source.html":[13,0,0,2,17,1,20,0],
-"_window_capture_device_8hpp_source.html":[13,0,0,2,17,1,20,1],
-"_window_capture_node_8hpp_source.html":[13,0,0,2,17,1,20,2],
+"_window_capture__linux_8hpp_source.html":[13,0,0,2,17,1,20,0],
+"_window_capture_backend_8hpp_source.html":[13,0,0,2,17,1,20,1],
+"_window_capture_device_8hpp_source.html":[13,0,0,2,17,1,20,2],
+"_window_capture_node_8hpp_source.html":[13,0,0,2,17,1,20,3],
 "_window_container_8hpp_source.html":[13,0,0,2,39,0,0,3],
 "_window_device_8hpp_source.html":[13,0,0,2,17,1,49],
 "_window_settings_8hpp_source.html":[13,0,0,2,17,1,19,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "class_audio_1_1_application_plugin.html#a9b3e4699fab1f6f97d5443a371dbf276":[12,0,2,1,0],
 "class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8":[12,0,2,1,1],
 "class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb":[12,0,2,1,2],
-"class_audio_1_1_application_plugin.html#adfa17aa5c24f81772d551042e50f74a2":[12,0,2,1,3],
-"class_audio_1_1_audio_factory.html":[12,0,2,2]
+"class_audio_1_1_application_plugin.html#adfa17aa5c24f81772d551042e50f74a2":[12,0,2,1,3]
 };

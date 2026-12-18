@@ -100,7 +100,7 @@ var searchData=
   ['centralnodaldisplay_97',['CentralNodalDisplay',['../class_scenario_1_1_central_nodal_display.html',1,'Scenario']]],
   ['centralviews_98',['centralViews',['../classscore_1_1_document_view.html#a7f646e31713378882fcb10035156b482',1,'score::DocumentView']]],
   ['centralviewstack_99',['CentralViewStack',['../classscore_1_1_central_view_stack.html',1,'score']]],
-  ['centre_100',['centre',['../structscore_1_1gfx_1_1_yuv420_packed_encoder.html#a968052ceec306e5c3bfbffbbacb49c71a1b83331ee5b0015c375e6542628088a8',1,'score::gfx::Yuv420PackedEncoder::Centre'],['../struct_gfx_1_1_geometry_viewer_1_1_scene_monitor_1_1_view.html#a43aa5f23f2da8ad0fcc3e216cfc46a4a',1,'Gfx::GeometryViewer::SceneMonitor::View::centre']]],
+  ['centre_100',['centre',['../struct_gfx_1_1_geometry_viewer_1_1_scene_monitor_1_1_view.html#a43aa5f23f2da8ad0fcc3e216cfc46a4a',1,'Gfx::GeometryViewer::SceneMonitor::View::centre'],['../structscore_1_1gfx_1_1_yuv420_packed_encoder.html#a968052ceec306e5c3bfbffbbacb49c71a1b83331ee5b0015c375e6542628088a8',1,'score::gfx::Yuv420PackedEncoder::Centre']]],
   ['centred_101',['Centred',['../namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca398124682999fe955755feb5cfccf031',1,'score']]],
   ['centrewide_102',['CentreWide',['../structscore_1_1gfx_1_1_yuv420_packed_encoder.html#a968052ceec306e5c3bfbffbbacb49c71ad01f82b5570df1fcd8c89685b9b56792',1,'score::gfx::Yuv420PackedEncoder']]],
   ['centroid_103',['Centroid',['../struct_analysis_1_1_centroid.html',1,'Analysis']]],

@@ -1,5 +1,11 @@
 var NAVTREEINDEX49 =
 {
+"struct_video_1_1_video_interface.html#ad8bc000a54c0d7929f14273b44a43272":[12,0,65,19,2],
+"struct_video_1_1_video_metadata.html":[12,0,65,20],
+"struct_video_1_1_video_metadata.html#a5661683b81dc908b754583d12c8fb02d":[12,0,65,20,2],
+"struct_video_1_1_video_metadata.html#a981a01622e1880957c64d9aad7cec840":[12,0,65,20,1],
+"struct_video_1_1_video_metadata.html#ae8b57edcf6d1348109f4197aae800a3b":[12,0,65,20,0],
+"struct_video_1_1_video_pixel_format_info.html":[12,0,65,21],
 "struct_video_1_1_video_pixel_format_info.html#a0d4070f7971901817634f6805a38c073":[12,0,65,21,3],
 "struct_video_1_1_video_pixel_format_info.html#a1c745fe211e0c5fe00c9ae486a4840a7":[12,0,65,21,6],
 "struct_video_1_1_video_pixel_format_info.html#ac6c9b5378315416c5d0a1ec16d64d9e9":[12,0,65,21,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX49 =
 "structbug__named__vecf_1_1named__point3.html":[12,0,8,1],
 "structbug__named__vecf_1_1named__rect4.html":[12,0,8,2],
 "structcheck__enum__size.html":[12,0,95],
-"structdoj_1_1alphanum__compare.html":[12,0,14,0],
-"structgenerator.html":[12,0,133],
-"structgpp_1_1qrhi_1_1_default_pipeline.html":[12,0,23,0,0],
-"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout.html":[12,0,23,0,0,0],
-"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1bindings.html":[12,0,23,0,0,0,0],
-"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1fragment__input.html":[12,0,23,0,0,0,1],
-"structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1vertex__input.html":[12,0,23,0,0,0,2]
+"structdoj_1_1alphanum__compare.html":[12,0,14,0]
 };

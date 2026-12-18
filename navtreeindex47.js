@@ -1,5 +1,11 @@
 var NAVTREEINDEX47 =
 {
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1monostate_01_4.html":[12,0,329],
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1nullable__variant_3_01_args_8_8_8_01_4_01_4.html":[12,0,330],
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1small__vector_3_01_t_00_01_n_01_4_01_4.html":[12,0,331],
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1static__vector_3_01_t_00_01_n_01_4_01_4.html":[12,0,332],
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1unit__t_01_4.html":[12,0,333],
+"struct_t_serializer_3_01_data_stream_00_01ossia_1_1value__map__type_01_4.html":[12,0,334],
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1value__variant__type_01_4.html":[12,0,335],
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1variant_3_01_args_8_8_8_01_4_01_4.html":[12,0,336],
 "struct_t_serializer_3_01_data_stream_00_01ossia_1_1vecf__domain_3_01_n_01_4_01_4.html":[12,0,337],
@@ -243,11 +249,5 @@ var NAVTREEINDEX47 =
 "struct_threedim_1_1_update.html":[12,0,62,100],
 "struct_threedim_1_1_vox_parse_error.html":[12,0,62,102],
 "struct_threedim_1_1_voxel_loader_1_1ins.html":[12,0,62,101,0],
-"struct_threedim_1_1_voxel_loader_1_1ins_1_1vox__t.html":[12,0,62,101,0,0],
-"struct_threedim_1_1attribute__lookup.html":[12,0,62,6],
-"struct_threedim_1_1extra__attribute.html":[12,0,62,26],
-"struct_threedim_1_1gpu__buffer__view.html":[12,0,62,40],
-"struct_threedim_1_1humanoid__bone.html":[12,0,62,41],
-"struct_threedim_1_1humanoid__pose.html":[12,0,62,42],
-"struct_threedim_1_1keypoint__3d.html":[12,0,62,52]
+"struct_threedim_1_1_voxel_loader_1_1ins_1_1vox__t.html":[12,0,62,101,0,0]
 };
