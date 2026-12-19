@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"struct_media_1_1_sound_1_1_q_image_pool_1_1_images.html":[12,0,37,3,10,0],
+"struct_media_1_1_sound_1_1_waveform_computer.html":[12,0,37,3,11],
 "struct_media_1_1_sound_1_1_waveform_computer.html#a1f905bd59176ba234eff580016d438d7":[12,0,37,3,11,1],
 "struct_media_1_1_sound_1_1_waveform_computer.html#ae1bc05b7398d8d0f3d157bd15d6cb243":[12,0,37,3,11,0],
 "struct_media_1_1_sound_1_1_waveform_computer_impl.html":[12,0,37,3,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "struct_nodes_1_1_looper_1_1loop__input.html#a25e6d02192a75426c47d042739b99ef6":[12,0,42,15,21,1],
 "struct_nodes_1_1_looper_1_1loop__input.html#a754d517a65ecccf0af27f82b9f27ffde":[12,0,42,15,21,0],
 "struct_nodes_1_1_looper_1_1loop__input.html#a8c3bee2895a7652392325bda11666737":[12,0,42,15,21,3],
-"struct_nodes_1_1_looper_1_1loop__input.html#ae22e71bd52175d36f3bbb9a4957a5dff":[12,0,42,15,21,2],
-"struct_nodes_1_1_looper_1_1loop__period.html":[12,0,42,15,22],
-"struct_nodes_1_1_looper_1_1loop__period.html#a2aadfba6b24460470fc91870e4641e88":[12,0,42,15,22,0]
+"struct_nodes_1_1_looper_1_1loop__input.html#ae22e71bd52175d36f3bbb9a4957a5dff":[12,0,42,15,21,2]
 };

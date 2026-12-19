@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('struct_gfx_1_1_spout_node.html',''); i
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="struct_gfx_1_1_spout_node-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Gfx::SpoutNode Struct Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
@@ -159,8 +160,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>renderD3D12</b> (QRhi
 <tr class="separator:a97d8ec1c97fdeee8d4916e4488087fe8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a579c13198a58174055b1cd9f6581a094" id="r_a579c13198a58174055b1cd9f6581a094"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_spout_node.html#a579c13198a58174055b1cd9f6581a094">renderer</a> () const override</td></tr>
 <tr class="separator:a579c13198a58174055b1cd9f6581a094"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e69397f0f0f806df76bb79b93b83b16" id="r_a3e69397f0f0f806df76bb79b93b83b16"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_spout_node.html#a3e69397f0f0f806df76bb79b93b83b16">updateGraphicsAPI</a> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">score::gfx::GraphicsApi</a> api) override</td></tr>
+<tr class="separator:a3e69397f0f0f806df76bb79b93b83b16"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3bdc64c528567eacbff5849f735b912a" id="r_a3bdc64c528567eacbff5849f735b912a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_spout_node.html#a3bdc64c528567eacbff5849f735b912a">createOutput</a> (<a class="el" href="structscore_1_1gfx_1_1_output_configuration.html">score::gfx::OutputConfiguration</a> conf) override</td></tr>
 <tr class="separator:a3bdc64c528567eacbff5849f735b912a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d59bd8c48e80ac37161cf17a7b0bccd" id="r_a7d59bd8c48e80ac37161cf17a7b0bccd"><td class="memItemLeft" align="right" valign="top"><a id="a7d59bd8c48e80ac37161cf17a7b0bccd" name="a7d59bd8c48e80ac37161cf17a7b0bccd"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasRequestedBackend</b> () const noexcept</td></tr>
+<tr class="memdesc:a7d59bd8c48e80ac37161cf17a7b0bccd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The QRhi is the one asked for, not the Null fallback of createRenderState. <br /></td></tr>
+<tr class="separator:a7d59bd8c48e80ac37161cf17a7b0bccd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa616ef7eed98c99303ff1caa48561e8a" id="r_aa616ef7eed98c99303ff1caa48561e8a"><td class="memItemLeft" align="right" valign="top"><a id="aa616ef7eed98c99303ff1caa48561e8a" name="aa616ef7eed98c99303ff1caa48561e8a"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>createOutputOpenGL</b> ()</td></tr>
 <tr class="separator:aa616ef7eed98c99303ff1caa48561e8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -183,9 +190,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>createOutputD3D12</b>
 <tr class="memitem:ae5b2ad56c1db4ac9c82dabe2a58d61b2 inherit pub_methods_classscore_1_1gfx_1_1_output_node" id="r_ae5b2ad56c1db4ac9c82dabe2a58d61b2"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_output_node.html#ae5b2ad56c1db4ac9c82dabe2a58d61b2">setVSyncCallback</a> (std::function&lt; void()&gt;)</td></tr>
 <tr class="memdesc:ae5b2ad56c1db4ac9c82dabe2a58d61b2 inherit pub_methods_classscore_1_1gfx_1_1_output_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set a callback to drive rendering when there is a single output.  <br /></td></tr>
 <tr class="separator:ae5b2ad56c1db4ac9c82dabe2a58d61b2 inherit pub_methods_classscore_1_1gfx_1_1_output_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aced0563f2ef5b827e0af7ab971e69062 inherit pub_methods_classscore_1_1gfx_1_1_output_node" id="r_aced0563f2ef5b827e0af7ab971e69062"><td class="memItemLeft" align="right" valign="top">
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>updateGraphicsAPI</b> (<a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">GraphicsApi</a>)</td></tr>
-<tr class="separator:aced0563f2ef5b827e0af7ab971e69062 inherit pub_methods_classscore_1_1gfx_1_1_output_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a58ec922c2b9226a9ee609a9d43bc63cc inherit pub_methods_classscore_1_1gfx_1_1_output_node" id="r_a58ec922c2b9226a9ee609a9d43bc63cc"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structscore_1_1gfx_1_1_texture_render_target.html">TextureRenderTarget</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_output_node.html#a58ec922c2b9226a9ee609a9d43bc63cc">currentRenderTarget</a> () const noexcept</td></tr>
 <tr class="memdesc:a58ec922c2b9226a9ee609a9d43bc63cc inherit pub_methods_classscore_1_1gfx_1_1_output_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">The output's <em>current</em> backing render target + render-pass descriptor, as the upstream nodes should render into it NOW.  <br /></td></tr>
 <tr class="separator:a58ec922c2b9226a9ee609a9d43bc63cc inherit pub_methods_classscore_1_1gfx_1_1_output_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -267,6 +271,12 @@ QSize&#160;</td><td class="memItemRight" valign="bottom"><b>resolveRenderTargetS
 <tr class="memitem:ac462c1c3ecc4e67b5ee1b3213135ccea inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_ac462c1c3ecc4e67b5ee1b3213135ccea"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>process</b> (int32_t port, const ossia::render_target_spec &amp;v)</td></tr>
 <tr class="separator:ac462c1c3ecc4e67b5ee1b3213135ccea inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a583c1f2d4280fdd8151a561079e88b0c" id="r_a583c1f2d4280fdd8151a561079e88b0c"><td class="memItemLeft" align="right" valign="top"><a id="a583c1f2d4280fdd8151a561079e88b0c" name="a583c1f2d4280fdd8151a561079e88b0c"></a>
+static const char *&#160;</td><td class="memItemRight" valign="bottom"><b>backendName</b> (QRhi::Implementation b) noexcept</td></tr>
+<tr class="separator:a583c1f2d4280fdd8151a561079e88b0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -661,6 +671,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_deviceLost</b> {}</
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a>.</p>
+
+</div>
+</div>
+<a id="a3e69397f0f0f806df76bb79b93b83b16" name="a3e69397f0f0f806df76bb79b93b83b16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e69397f0f0f806df76bb79b93b83b16">&#9670;&#160;</a></span>updateGraphicsAPI()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::SpoutNode::updateGraphicsAPI </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacescore_1_1gfx.html#a5b6a96306e1a02ccc56d8bb785bc6734">score::gfx::GraphicsApi</a>&#160;</td>
+          <td class="paramname"><em>api</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented from <a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a>.</p>
 
 </div>
 </div>

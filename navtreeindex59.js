@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"structscore_1_1gfx_1_1detail_1_1rhi__feature__dispatch__indirect.html":[12,0,55,2,0,0],
+"structscore_1_1gfx_1_1detail_1_1rhi__feature__dispatch__indirect_3_01_r_00_01std_1_1void__t_3_010972bf9976e7c277e131dca522fdfecc.html":[12,0,55,2,0,1],
 "structscore_1_1gfx_1_1detail_1_1rhi__feature__indirect__count.html":[12,0,55,2,0,2],
 "structscore_1_1gfx_1_1detail_1_1rhi__feature__indirect__count_3_01_r_00_01std_1_1void__t_3_01decba2c0926bcc2575f6c480cdc9e2f32ed.html":[12,0,55,2,0,3],
 "structscore_1_1gfx_1_1detail_1_1rhi__has__dispatch__indirect.html":[12,0,55,2,0,4],
@@ -31,10 +33,10 @@ var NAVTREEINDEX59 =
 "structscore_1_1gfx_1_1drm_1_1_plane_info.html#a0effdda8a55b27bef1a302d71051110f":[12,0,55,2,1,9,0],
 "structscore_1_1gfx_1_1geometry.html":[11,0,12,0,47],
 "structscore_1_1gfx_1_1geometry.html":[12,0,55,2,50],
-"structscore_1_1gfx_1_1geometry__input__port__vis.html":[12,0,55,2,51],
 "structscore_1_1gfx_1_1geometry__input__port__vis.html":[11,0,12,0,48],
-"structscore_1_1gfx_1_1image.html":[12,0,55,2,74],
+"structscore_1_1gfx_1_1geometry__input__port__vis.html":[12,0,55,2,51],
 "structscore_1_1gfx_1_1image.html":[11,0,12,0,71],
+"structscore_1_1gfx_1_1image.html":[12,0,55,2,74],
 "structscore_1_1gfx_1_1interop_1_1_a_v_frame_d3_d11.html":[12,0,55,2,2,2],
 "structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html":[12,0,55,2,2,0],
 "structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a30bf0c827d4c05b576427298222495b8":[12,0,55,2,2,0,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "structscore_1_1gfx_1_1interop_1_1_video_output_strategy_config.html#ab012643539ea3d470f39d5f01a9935e3":[12,0,55,2,2,52,0],
 "structscore_1_1gfx_1_1interop_1_1_video_output_strategy_config.html#ac74d8772d6cb2dff087f32718501b5ed":[12,0,55,2,2,52,2],
 "structscore_1_1gfx_1_1interop_1_1_vk_host_import_upload_1_1_impl.html":[12,0,55,2,2,54,0],
-"structscore_1_1gfx_1_1interop_1_1_vk_host_imported_buffer.html":[12,0,55,2,2,53],
-"structscore_1_1gfx_1_1is__output.html":[12,0,55,2,80],
-"structscore_1_1gfx_1_1is__output.html":[11,0,12,0,77]
+"structscore_1_1gfx_1_1interop_1_1_vk_host_imported_buffer.html":[12,0,55,2,2,53]
 };
