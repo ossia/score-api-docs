@@ -551,6 +551,7 @@ var namespacescore =
     [ "uiFontHinting", "namespacescore.html#a618d6eed4dc56dafa8a5ea3bed2cd5bd", null ],
     [ "uiFontSize", "namespacescore.html#a105b47a5fe17baab1eebf106e3e563bf", null ],
     [ "uiFontStyleStrategy", "namespacescore.html#aec10fb86394f656254e28ac880444119", null ],
+    [ "utf8_to_path", "namespacescore.html#af76a8c443579c1d667f83b757da48907", null ],
     [ "watchSceneInputMethod", "namespacescore.html#aef4d345fb028b5062609d81fb438e2ce", null ],
     [ "windowsHitTestCursor", "namespacescore.html#a1d05677a7fd7a13e881907faaf83b42a", null ],
     [ "writeZipArchive", "namespacescore.html#ad32ad6cfb1279d37a4f0eeff73d4c3ef", null ],

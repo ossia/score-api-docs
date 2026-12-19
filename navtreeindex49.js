@@ -1,5 +1,8 @@
 var NAVTREEINDEX49 =
 {
+"struct_ui_1_1_video_scope_1_1_node.html":[12,0,64,11,1],
+"struct_ui_1_1_video_scope_1_1_scope_monitor.html":[12,0,64,11,2],
+"struct_value_variant_datastream_serializer.html":[12,0,423],
 "struct_variant_data_stream_deserializer.html":[12,0,424],
 "struct_variant_data_stream_serializer.html":[12,0,425],
 "struct_variant_j_s_o_n_deserializer.html":[12,0,426],
@@ -246,8 +249,5 @@ var NAVTREEINDEX49 =
 "structavnd__tools_1_1value__serialization_1_1cbor__writer.html":[12,0,4,2,4],
 "structavnd__tools_1_1value__serialization_1_1codec__error.html":[12,0,4,2,5],
 "structavnd__tools_1_1value__serialization_1_1free__binary__writer.html":[12,0,4,2,6],
-"structavnd__tools_1_1value__serialization_1_1json__output.html":[12,0,4,2,7],
-"structavnd__tools_1_1value__serialization_1_1json__reader.html":[12,0,4,2,8],
-"structavnd__tools_1_1value__serialization_1_1json__reader_1_1frame.html":[12,0,4,2,8,0],
-"structavnd__tools_1_1value__serialization_1_1layout__cache.html":[12,0,4,2,9]
+"structavnd__tools_1_1value__serialization_1_1json__output.html":[12,0,4,2,7]
 };

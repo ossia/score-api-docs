@@ -1,5 +1,8 @@
 var NAVTREEINDEX45 =
 {
+"struct_protocols_1_1_artnet_specific_settings.html#a1c3fd190c69db873fb85ac48722e8308":[12,0,49,10,1],
+"struct_protocols_1_1_bitfocus_specific_settings.html":[12,0,49,16],
+"struct_protocols_1_1_bitfocus_specific_settings.html#a1b21038034606719e741757a7486d31c":[12,0,49,16,4],
 "struct_protocols_1_1_bitfocus_specific_settings.html#a21907963a50dd0bb253da78ee6e47879":[12,0,49,16,2],
 "struct_protocols_1_1_bitfocus_specific_settings.html#a69e6e2c0c13397a30b028f95dfc31158":[12,0,49,16,3],
 "struct_protocols_1_1_bitfocus_specific_settings.html#a6cc2fda0406c122c6599f1d76bb314ec":[12,0,49,16,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX45 =
 "struct_recording_1_1_take_state.html#a04864c150af9ee123f2665a0642b2675ac4fa3839214a1d2b609944cb7f423ed8":[12,0,50,35,0,0],
 "struct_recording_1_1_take_state.html#a04864c150af9ee123f2665a0642b2675af1d4db82330ee7189a3fd716ae0169b4":[12,0,50,35,0,2],
 "struct_recording_1_1_take_state.html#a0d71213618e8827c22c455f5077b023d":[12,0,50,35,3],
-"struct_recording_1_1_take_state.html#a3ffc7309cb91a00b5b41c1e190cbb5d2":[12,0,50,35,6],
-"struct_recording_1_1_take_state.html#a46fea52d838effbea1272c661a82ded4":[12,0,50,35,7],
-"struct_recording_1_1_take_state.html#a4bd17ef7851b84ab9c0c56a5c5ccadb7":[12,0,50,35,8],
-"struct_recording_1_1_take_state.html#a52d442248c9911cdfb7c6e3a7f708482":[12,0,50,35,2]
+"struct_recording_1_1_take_state.html#a3ffc7309cb91a00b5b41c1e190cbb5d2":[12,0,50,35,6]
 };

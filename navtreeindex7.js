@@ -210,6 +210,7 @@ var NAVTREEINDEX7 =
 "_update_address_settings_8hpp_source.html":[13,0,0,2,13,0,0,2,0],
 "_update_curve_8hpp_source.html":[13,0,0,2,11,0,0,3],
 "_update_device_settings_8hpp_source.html":[13,0,0,2,13,0,0,2,1],
+"_utf8_path_8hpp_source.html":[13,0,0,1,1,12,41],
 "_uuid_key_8hpp_source.html":[13,0,0,1,1,8,17],
 "_uuid_key_serialization_8hpp_source.html":[13,0,0,1,1,8,18],
 "_v210_compute_8hpp_source.html":[13,0,0,2,17,1,4,1,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "_value_widget_8hpp_source.html":[13,0,0,2,4,0,0,0,5],
 "_value_write_back_8hpp_source.html":[13,0,0,2,20,0,2,18],
 "_variant_based_node_8hpp_source.html":[13,0,0,1,1,7,1,6],
-"_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,14],
-"_variant_to_js_8hpp_source.html":[13,0,0,2,20,0,2,19]
+"_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,14]
 };

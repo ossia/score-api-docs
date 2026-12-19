@@ -1,5 +1,8 @@
 var NAVTREEINDEX36 =
 {
+"namespacescore_1_1gfx.html#a55f071c6e98c752b85fdd09fcde70e1a":[11,0,12,0,257],
+"namespacescore_1_1gfx.html#a55f93ba49f6bd0ae7bcf66e732bdb47b":[11,0,12,0,384],
+"namespacescore_1_1gfx.html#a5691789a21be9f5d8b380b7a16d18cba":[11,0,12,0,350],
 "namespacescore_1_1gfx.html#a584e58d0fb4a7139d3bbdadb7221ccc6":[11,0,12,0,255],
 "namespacescore_1_1gfx.html#a58beeaecc2ea67c13d7e7fceee9bc7fa":[11,0,12,0,334],
 "namespacescore_1_1gfx.html#a58fb22fbb687ad51aa450d0ba515711d":[11,0,12,0,386],
@@ -246,8 +249,5 @@ var NAVTREEINDEX36 =
 "score-plugin-controlsurface_2_control_surface_2_process_8hpp_source.html":[13,0,0,2,10,0,7],
 "score-plugin-controlsurface_2_control_surface_2_view_8hpp_source.html":[13,0,0,2,10,0,8],
 "score-plugin-curve_2_curve_2_application_plugin_8hpp_source.html":[13,0,0,2,11,0,6],
-"score-plugin-curve_2_curve_2_envelope_8hpp_source.html":[13,0,0,2,11,0,13],
-"score-plugin-curve_2_curve_2_palette_2_tools_2_smart_tool_8hpp_source.html":[13,0,0,2,11,0,1,2,2],
-"score-plugin-dataflow_2_dataflow_2_port_item_8hpp_source.html":[13,0,0,2,12,0,11],
-"score-plugin-deviceexplorer_2_explorer_2_application_plugin_8hpp_source.html":[13,0,0,2,13,0,8]
+"score-plugin-curve_2_curve_2_envelope_8hpp_source.html":[13,0,0,2,11,0,13]
 };

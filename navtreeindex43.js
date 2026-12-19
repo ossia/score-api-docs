@@ -1,5 +1,8 @@
 var NAVTREEINDEX43 =
 {
+"struct_nodes_1_1_looper_1_1transport.html#a106240345b30811a24bc435cdc7710c4":[12,0,42,15,64,18],
+"struct_nodes_1_1_looper_1_1transport.html#a2acd2fe83422119d68b9d933e65cc9f3":[12,0,42,15,64,2],
+"struct_nodes_1_1_looper_1_1transport.html#a3117f671d0ea0a73ba97372b5554c7d0":[12,0,42,15,64,17],
 "struct_nodes_1_1_looper_1_1transport.html#a47c0777d2ae0357fff88c895aa23de5d":[12,0,42,15,64,12],
 "struct_nodes_1_1_looper_1_1transport.html#a51d8ef0d4a82f42dd30866b4c870f4e1":[12,0,42,15,64,1],
 "struct_nodes_1_1_looper_1_1transport.html#a56525828c18d3b8539ca3ff31af2d785":[12,0,42,15,64,10],
@@ -246,8 +249,5 @@ var NAVTREEINDEX43 =
 "struct_patternist_1_1_view_1_1_paste_target.html":[12,0,45,27,1],
 "struct_patternist_1_1pattern__node_1_1display__state.html":[12,0,45,15,0],
 "struct_patternist_1_1pattern__node_1_1event.html":[12,0,45,15,1],
-"struct_patternist_1_1pattern__node_1_1event.html#a92abc960c3c72658c42fe00a0b619cc1":[12,0,45,15,1,0],
-"struct_patternist_1_1pattern__node_1_1grid__point.html":[12,0,45,15,2],
-"struct_patternist_1_1pattern__node_1_1grid__point.html#a4b9716a3b1378dfc3311cd212dc9edf2":[12,0,45,15,2,0],
-"struct_patternist_1_1pattern__node_1_1hit.html":[12,0,45,15,3]
+"struct_patternist_1_1pattern__node_1_1event.html#a92abc960c3c72658c42fe00a0b619cc1":[12,0,45,15,1,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX31 =
 {
+"classscore__plugin__spline3d.html":[12,0,278],
+"classscore__plugin__threedim.html":[12,0,279],
 "classscore__plugin__threedim.html#a3fc7dd3144b170b6422d2879a943dda6":[12,0,279,0],
 "classscore__plugin__transport.html":[12,0,280],
 "classscore__plugin__ui.html":[12,0,281],
@@ -247,7 +249,5 @@ var NAVTREEINDEX31 =
 "dir_65c2f837700e65e3848949aaaf504bac.html":[13,0,0,1,1,8,1,0],
 "dir_66654f7fbdf17365843e9891780f9a0e.html":[13,0,0,2,16,0,0],
 "dir_6711358995b4be6471d1932bd9cddd83.html":[13,0,0,2,32,4,1,0],
-"dir_67bc4e93a73b9c41e2cead14aa8a4cce.html":[13,0,0,2,3,4,11],
-"dir_6815addd381f7d690de5e0c5d5a2cc39.html":[13,0,0,2,39],
-"dir_68267d1309a1af8e8297ef4c3efbcdba.html":[13,0,0]
+"dir_67bc4e93a73b9c41e2cead14aa8a4cce.html":[13,0,0,2,3,4,11]
 };

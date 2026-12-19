@@ -1690,6 +1690,8 @@ template&lt;typename T &gt; </td></tr>
 <tr class="separator:a76f8542469b25e8c3ca3e4347b92003f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a953599abdd1691f67aae251a5317e69d" id="r_a953599abdd1691f67aae251a5317e69d"><td class="memItemLeft" align="right" valign="top">constexpr uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a953599abdd1691f67aae251a5317e69d">nextTimerDeadline</a> (uint64_t deadline, uint64_t now, uint64_t interval) noexcept</td></tr>
 <tr class="separator:a953599abdd1691f67aae251a5317e69d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af76a8c443579c1d667f83b757da48907" id="r_af76a8c443579c1d667f83b757da48907"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#af76a8c443579c1d667f83b757da48907">utf8_to_path</a> (std::string_view s)</td></tr>
+<tr class="separator:af76a8c443579c1d667f83b757da48907"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a881449e519b0c9c9172f19a8af0af808" id="r_a881449e519b0c9c9172f19a8af0af808"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a881449e519b0c9c9172f19a8af0af808">setupX11CursorScale</a> (double zoom)</td></tr>
 <tr class="separator:a881449e519b0c9c9172f19a8af0af808"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10a1a2ec63bd54c211284db881d08a4d" id="r_a10a1a2ec63bd54c211284db881d08a4d"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a10a1a2ec63bd54c211284db881d08a4d">x11DesktopCursorScale</a> () noexcept</td></tr>
@@ -4309,6 +4311,33 @@ template&lt;typename T &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>NoSubpixelAntialias on macOS: QCocoaScreen rewrites Subpixel_None to Subpixel_RGB, so the style strategy is the only way to get grayscale AA. </p>
+
+</div>
+</div>
+<a id="af76a8c443579c1d667f83b757da48907" name="af76a8c443579c1d667f83b757da48907"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af76a8c443579c1d667f83b757da48907">&#9670;&#160;</a></span>utf8_to_path()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::filesystem::path score::utf8_to_path </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A std::filesystem::path from a UTF-8 string, whatever the platform: path(std::string) uses the ANSI code page on Windows </p>
 
 </div>
 </div>

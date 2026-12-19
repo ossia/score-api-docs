@@ -1,12 +1,13 @@
 var NAVTREEINDEX8 =
 {
+"_variant_to_js_8hpp_source.html":[13,0,0,2,20,0,2,19],
 "_vcg_importers_8hpp_source.html":[13,0,0,2,35,0,80],
 "_vec_widgets_8hpp_source.html":[13,0,0,2,4,0,0,0,6],
 "_vel_to_note_8hpp_source.html":[13,0,0,2,16,0,41],
 "_vel_to_note_core_8hpp_source.html":[13,0,0,2,16,0,42],
 "_vendor_dma_registrar_8hpp.html":[13,0,0,2,17,1,4,2,46],
 "_vendor_dma_registrar_8hpp_source.html":[13,0,0,2,17,1,4,2,46],
-"_version_8hpp_source.html":[13,0,0,1,1,12,41],
+"_version_8hpp_source.html":[13,0,0,1,1,12,42],
 "_vertex_fallback_defaults_8hpp_source.html":[13,0,0,2,17,1,4,75],
 "_vertex_fallback_plan_8hpp_source.html":[13,0,0,2,17,1,4,76],
 "_vertex_fallback_pool_8hpp_source.html":[13,0,0,2,17,1,4,77],
@@ -194,7 +195,7 @@ var NAVTREEINDEX8 =
 "_wiimote_protocol_factory_8hpp_source.html":[13,0,0,2,29,0,23,1],
 "_wiimote_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,23,2],
 "_wiimote_specific_settings_8hpp_source.html":[13,0,0,2,29,0,23,3],
-"_win_main_to_main_8hpp_source.html":[13,0,0,1,1,12,42],
+"_win_main_to_main_8hpp_source.html":[13,0,0,1,1,12,43],
 "_window_2_window_device_8hpp_source.html":[13,0,0,2,17,1,19,9],
 "_window_capture__linux_8hpp_source.html":[13,0,0,2,17,1,20,0],
 "_window_capture_backend_8hpp_source.html":[13,0,0,2,17,1,20,1],
@@ -212,7 +213,7 @@ var NAVTREEINDEX8 =
 "_wire_encoder_factory_8hpp.html#a88bbc0ddff2a0ede77eaa961c9b3aa64":[13,0,0,2,17,1,4,1,15,0],
 "_wire_encoder_factory_8hpp_source.html":[13,0,0,2,17,1,4,1,15],
 "_worker_binding_8hpp_source.html":[13,0,0,2,8,3,31],
-"_x11_cursor_scale_8hpp_source.html":[13,0,0,1,1,12,43],
+"_x11_cursor_scale_8hpp_source.html":[13,0,0,1,1,12,44],
 "_x_y_z12_8hpp_source.html":[13,0,0,2,17,1,4,0,38],
 "_y210_8hpp_source.html":[13,0,0,2,17,1,4,0,39],
 "_y_pos_8hpp_source.html":[13,0,0,1,1,5,23],
@@ -233,7 +234,7 @@ var NAVTREEINDEX8 =
 "_y_u_y_v422_8hpp_source.html":[13,0,0,2,17,1,4,0,52],
 "_zero_crossing_8hpp_source.html":[13,0,0,2,5,0,15],
 "_zeroconf_browser_8hpp_source.html":[13,0,0,2,13,0,7,0,0],
-"_zip_8hpp_source.html":[13,0,0,1,1,12,44],
+"_zip_8hpp_source.html":[13,0,0,1,1,12,45],
 "_zoom_helper_8hpp_source.html":[13,0,0,2,3,4,66],
 "_zoom_item_8hpp_source.html":[13,0,0,1,1,5,24],
 "_zoom_policy_8hpp_source.html":[13,0,0,2,32,4,3,7,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "class_application.html#a31900659c3741cc3e899ed6561246e1d":[12,0,81,0],
 "class_audio_1_1_application_plugin.html":[12,0,2,1],
 "class_audio_1_1_application_plugin.html#a9b3e4699fab1f6f97d5443a371dbf276":[12,0,2,1,0],
-"class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8":[12,0,2,1,1],
-"class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb":[12,0,2,1,2]
+"class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8":[12,0,2,1,1]
 };

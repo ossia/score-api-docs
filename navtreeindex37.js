@@ -1,5 +1,8 @@
 var NAVTREEINDEX37 =
 {
+"score-plugin-curve_2_curve_2_palette_2_tools_2_smart_tool_8hpp_source.html":[13,0,0,2,11,0,1,2,2],
+"score-plugin-dataflow_2_dataflow_2_port_item_8hpp_source.html":[13,0,0,2,12,0,11],
+"score-plugin-deviceexplorer_2_explorer_2_application_plugin_8hpp_source.html":[13,0,0,2,13,0,8],
 "score-plugin-engine_2_engine_2_application_plugin_8hpp_source.html":[13,0,0,2,14,0,2],
 "score-plugin-faust_2_faust_2_effect_model_8hpp_source.html":[13,0,0,2,15,0,3],
 "score-plugin-faust_2_faust_2_library_8hpp_source.html":[13,0,0,2,15,0,4],
@@ -223,20 +226,20 @@ var NAVTREEINDEX37 =
 "struct_audio_1_1_port_audio_scope.html":[12,0,2,9],
 "struct_automation_1_1_recreate_on_play_1_1modvalue.html":[12,0,3,0,1],
 "struct_automation_1_1_recreate_on_play_1_1range__position.html":[12,0,3,0,2],
-"struct_automation_1_1_value_take.html":[12,0,3,15],
 "struct_automation_1_1_value_take.html":[11,0,0,14],
-"struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[11,0,0,14,1],
+"struct_automation_1_1_value_take.html":[12,0,3,15],
 "struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[12,0,3,15,1],
-"struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[12,0,3,15,3],
+"struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[11,0,0,14,1],
 "struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[11,0,0,14,3],
+"struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[12,0,3,15,3],
 "struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[12,0,3,15,4],
 "struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[11,0,0,14,4],
 "struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[11,0,0,14,2],
 "struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[12,0,3,15,2],
 "struct_automation_1_1_value_take_1_1step.html":[12,0,3,15,0],
 "struct_automation_1_1_value_take_1_1step.html":[11,0,0,14,0],
-"struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[12,0,3,15,0,0],
 "struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[11,0,0,14,0,0],
+"struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[12,0,3,15,0,0],
 "struct_avnd_jit_1_1inlet__vis.html":[12,0,5,2],
 "struct_avnd_jit_1_1outlet__vis.html":[12,0,5,3],
 "struct_c_u_d_a___a_r_r_a_y3_d___d_e_s_c_r_i_p_t_o_r__st.html":[12,0,104],
@@ -246,8 +249,5 @@ var NAVTREEINDEX37 =
 "struct_c_u_d_a___e_x_t_e_r_n_a_l___s_e_m_a_p_h_o_r_e___h_a_n_d_l_e___d_e_s_c__st.html":[12,0,108],
 "struct_c_u_d_a___e_x_t_e_r_n_a_l___s_e_m_a_p_h_o_r_e___w_a_i_t___p_a_r_a_m_s__st.html":[12,0,109],
 "struct_c_u_d_a___m_e_m_c_p_y2_d__st.html":[12,0,110],
-"struct_c_umem_access_desc__st.html":[12,0,115],
-"struct_c_umem_allocation_prop__st.html":[12,0,116],
-"struct_c_umem_location__st.html":[12,0,117],
-"struct_camera_abilities.html":[12,0,93]
+"struct_c_umem_access_desc__st.html":[12,0,115]
 };

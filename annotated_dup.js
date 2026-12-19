@@ -3874,7 +3874,7 @@ var annotated_dup =
     [ "DataStreamReader", "class_data_stream_reader.html", "class_data_stream_reader" ],
     [ "DataStreamWriter", "class_data_stream_writer.html", "class_data_stream_writer" ],
     [ "Description_k", "class_description__k.html", null ],
-    [ "DLL", "class_d_l_l.html", null ],
+    [ "DLL", "class_d_l_l.html", "class_d_l_l" ],
     [ "EditableTable", "class_editable_table.html", null ],
     [ "EntityMapSerializer", "struct_entity_map_serializer.html", null ],
     [ "ExpressionValidator", "class_expression_validator.html", null ],
