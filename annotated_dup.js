@@ -116,7 +116,7 @@ var annotated_dup =
       [ "entity_descriptors", "structavnd__tools_1_1entity__descriptors.html", null ],
       [ "EntityToMidi", "structavnd__tools_1_1_entity_to_midi.html", "structavnd__tools_1_1_entity_to_midi" ],
       [ "fmt_csv_writer", "structavnd__tools_1_1fmt__csv__writer.html", null ],
-      [ "Interpolator", "structavnd__tools_1_1_interpolator.html", null ],
+      [ "Interpolator", "structavnd__tools_1_1_interpolator.html", "structavnd__tools_1_1_interpolator" ],
       [ "MessageRate", "structavnd__tools_1_1_message_rate.html", "structavnd__tools_1_1_message_rate" ],
       [ "PatternCombiner", "structavnd__tools_1_1_pattern_combiner.html", "structavnd__tools_1_1_pattern_combiner" ],
       [ "PatternDeviceObserver", "structavnd__tools_1_1_pattern_device_observer.html", null ],

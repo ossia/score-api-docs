@@ -165,17 +165,17 @@ var NAVTREEINDEX =
 "struct_state_1_1_unit.html",
 "struct_threedim_1_1_plane.html",
 "struct_variant_data_stream_deserializer.html",
-"structavnd__tools_1_1value__serialization_1_1pretty__output__iterator.html",
-"structoscr_1_1_value_list_config.html",
-"structscore_1_1_cursor_theme_1_1_set.html#a7500b0f71bbad38e0cdf9adeeff76f97",
-"structscore_1_1_tree_view_expand_state.html",
-"structscore_1_1gfx_1_1_direct_video_output_backend.html#ad4c64d8e75196c1d73e696643952edb9",
-"structscore_1_1gfx_1_1_h_a_p_default_decoder.html#a1f2b1b8520f6e40ca0414e89442b9ce4",
-"structscore_1_1gfx_1_1_p216_packed_encoder.html#aae423e54b5fc7ee41682cfbe50aacf28",
-"structscore_1_1gfx_1_1_rendered_i_s_f_node.html#aba842f4e73f830a5836bfd0459337e06",
-"structscore_1_1gfx_1_1_u_y_v_y_encoder.html",
-"structscore_1_1gfx_1_1detail_1_1rhi__feature__dispatch__indirect.html",
-"structscore_1_1gfx_1_1is__output.html"
+"structavnd__tools_1_1value__serialization_1_1limits.html",
+"structoscr_1_1_ui_edits_1_1_reacting.html",
+"structscore_1_1_cursor_theme_1_1_set.html",
+"structscore_1_1_toggle_button.html",
+"structscore_1_1gfx_1_1_direct_video_output_backend.html#ac2675b2408e815e47f722a9126068860",
+"structscore_1_1gfx_1_1_h_a_p_default_decoder.html",
+"structscore_1_1gfx_1_1_p216_packed_encoder.html#a72104f9088561023738679882c170ad6",
+"structscore_1_1gfx_1_1_rendered_i_s_f_node.html#aa3eee0a931b5aa11f15735c2453f4a07",
+"structscore_1_1gfx_1_1_u_y_v_y_compute_encoder.html",
+"structscore_1_1gfx_1_1_yuv420_packed_encoder.html#af35913e7df42b99ca9ca693821e9094c",
+"structscore_1_1gfx_1_1interop_1_1_vk_host_imported_buffer.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

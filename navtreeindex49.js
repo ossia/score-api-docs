@@ -182,6 +182,7 @@ var NAVTREEINDEX49 =
 "structavnd__tools_1_1_entity_to_midi_1_1voice.html":[12,0,4,9,8],
 "structavnd__tools_1_1_entity_to_midi_1_1voice.html#a456a13bf6a63211de934993e2cd81654":[12,0,4,9,8,0],
 "structavnd__tools_1_1_interpolator.html":[12,0,4,11],
+"structavnd__tools_1_1_interpolator.html#a73e5093522ed36196d055f15a195c43f":[12,0,4,11,0],
 "structavnd__tools_1_1_message_rate.html":[12,0,4,12],
 "structavnd__tools_1_1_message_rate_1_1input__port.html":[12,0,4,12,0],
 "structavnd__tools_1_1_pattern_combiner.html":[12,0,4,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX49 =
 "structavnd__tools_1_1value__serialization_1_1json__output.html":[12,0,4,2,7],
 "structavnd__tools_1_1value__serialization_1_1json__reader.html":[12,0,4,2,8],
 "structavnd__tools_1_1value__serialization_1_1json__reader_1_1frame.html":[12,0,4,2,8,0],
-"structavnd__tools_1_1value__serialization_1_1layout__cache.html":[12,0,4,2,9],
-"structavnd__tools_1_1value__serialization_1_1limits.html":[12,0,4,2,10]
+"structavnd__tools_1_1value__serialization_1_1layout__cache.html":[12,0,4,2,9]
 };

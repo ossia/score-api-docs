@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('structavnd__tools_1_1_interpolator.htm
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="structavnd__tools_1_1_interpolator-members.html">List of all members</a>  </div>
@@ -121,20 +122,9 @@ avnd_interpolator&#160;</td><td class="memItemRight" valign="bottom"><b>halp_met
 <tr class="memitem:aca0fabecef29f3696f136177a43c0be3" id="r_aca0fabecef29f3696f136177a43c0be3"><td class="memItemLeft" align="right" valign="top"><a id="aca0fabecef29f3696f136177a43c0be3" name="aca0fabecef29f3696f136177a43c0be3"></a>
 avnd_interpolator Control Data Processing&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (description, &quot;Linear interpolation of multiple values using weight coefficients&quot;) halp_meta(uuid</td></tr>
 <tr class="separator:aca0fabecef29f3696f136177a43c0be3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acc57abb5b3d2b3a282fa7574b9176a1a" id="r_acc57abb5b3d2b3a282fa7574b9176a1a"><td class="memTemplParams" colspan="2"><a id="acc57abb5b3d2b3a282fa7574b9176a1a" name="acc57abb5b3d2b3a282fa7574b9176a1a"></a>
-template&lt;typename T &gt; </td></tr>
-<tr class="memitem:acc57abb5b3d2b3a282fa7574b9176a1a"><td class="memTemplItemLeft" align="right" valign="top">T&#160;</td><td class="memTemplItemRight" valign="bottom"><b>interpolate_scalar</b> (const std::vector&lt; T &gt; &amp;values, const std::vector&lt; float &gt; &amp;weights) const</td></tr>
-<tr class="separator:acc57abb5b3d2b3a282fa7574b9176a1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9d19fa17c243d32263056160156d5d29" id="r_a9d19fa17c243d32263056160156d5d29"><td class="memTemplParams" colspan="2"><a id="a9d19fa17c243d32263056160156d5d29" name="a9d19fa17c243d32263056160156d5d29"></a>
-template&lt;typename VecType &gt; </td></tr>
-<tr class="memitem:a9d19fa17c243d32263056160156d5d29"><td class="memTemplItemLeft" align="right" valign="top">VecType&#160;</td><td class="memTemplItemRight" valign="bottom"><b>interpolate_vector</b> (const std::vector&lt; VecType &gt; &amp;values, const std::vector&lt; float &gt; &amp;weights) const</td></tr>
-<tr class="separator:a9d19fa17c243d32263056160156d5d29"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3608b56d33c1c95460d06b45e6bb4283" id="r_a3608b56d33c1c95460d06b45e6bb4283"><td class="memItemLeft" align="right" valign="top"><a id="a3608b56d33c1c95460d06b45e6bb4283" name="a3608b56d33c1c95460d06b45e6bb4283"></a>
-std::vector&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>interpolate_value_vector</b> (const std::vector&lt; std::vector&lt; ossia::value &gt; &gt; &amp;value_vectors, const std::vector&lt; float &gt; &amp;weights) const</td></tr>
-<tr class="separator:a3608b56d33c1c95460d06b45e6bb4283"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5380fe4b66c7948c78f6325a11c41e77" id="r_a5380fe4b66c7948c78f6325a11c41e77"><td class="memItemLeft" align="right" valign="top"><a id="a5380fe4b66c7948c78f6325a11c41e77" name="a5380fe4b66c7948c78f6325a11c41e77"></a>
-ossia::value&#160;</td><td class="memItemRight" valign="bottom"><b>interpolate_values</b> (const std::vector&lt; ossia::value &gt; &amp;values, const std::vector&lt; float &gt; &amp;weights) const</td></tr>
-<tr class="separator:a5380fe4b66c7948c78f6325a11c41e77"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73e5093522ed36196d055f15a195c43f" id="r_a73e5093522ed36196d055f15a195c43f"><td class="memTemplParams" colspan="2">template&lt;typename ValueAt , typename WeightAt &gt; </td></tr>
+<tr class="memitem:a73e5093522ed36196d055f15a195c43f"><td class="memTemplItemLeft" align="right" valign="top">ossia::value&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_interpolator.html#a73e5093522ed36196d055f15a195c43f">interpolate</a> (std::size_t n, const ValueAt &amp;value_at, const WeightAt &amp;weight_at) const</td></tr>
+<tr class="separator:a73e5093522ed36196d055f15a195c43f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a252ed787430fa1364e59191ab4794a81" id="r_a252ed787430fa1364e59191ab4794a81"><td class="memItemLeft" align="right" valign="top"><a id="a252ed787430fa1364e59191ab4794a81" name="a252ed787430fa1364e59191ab4794a81"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>operator()</b> ()</td></tr>
 <tr class="separator:a252ed787430fa1364e59191ab4794a81"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -164,6 +154,52 @@ struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="memitem:a801e7af6a77dfb2359cc9d37bd8068c4" id="r_a801e7af6a77dfb2359cc9d37bd8068c4"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>outputs</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:a801e7af6a77dfb2359cc9d37bd8068c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a73e5093522ed36196d055f15a195c43f" name="a73e5093522ed36196d055f15a195c43f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73e5093522ed36196d055f15a195c43f">&#9670;&#160;</a></span>interpolate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename ValueAt , typename WeightAt &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ossia::value avnd_tools::Interpolator::interpolate </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ValueAt &amp;&#160;</td>
+          <td class="paramname"><em>value_at</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const WeightAt &amp;&#160;</td>
+          <td class="paramname"><em>weight_at</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The weighted mean of value_at(0..n), all of the same type, weighted by weight_at(0..n). Values of different types: the first. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_interpolator_8hpp_source.html">Interpolator.hpp</a></li>
 </ul>
