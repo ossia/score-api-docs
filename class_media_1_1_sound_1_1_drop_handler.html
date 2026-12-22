@@ -130,6 +130,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ab173512fc0d85cd063083c0a6f144c14"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7a07996ffa5d30124db8563a342a0872" id="r_a7a07996ffa5d30124db8563a342a0872"><td class="memItemLeft" align="right" valign="top">QSet&lt; QString &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_sound_1_1_drop_handler.html#a7a07996ffa5d30124db8563a342a0872">fileExtensions</a> () const noexcept override</td></tr>
 <tr class="separator:a7a07996ffa5d30124db8563a342a0872"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1a2f2bd2393cba60f61851ce52a4154" id="r_ad1a2f2bd2393cba60f61851ce52a4154"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_sound_1_1_drop_handler.html#ad1a2f2bd2393cba60f61851ce52a4154">processKey</a> () const noexcept override</td></tr>
+<tr class="separator:ad1a2f2bd2393cba60f61851ce52a4154"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_class_process_1_1_process_drop_handler"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_class_process_1_1_process_drop_handler')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="class_process_1_1_process_drop_handler.html">Process::ProcessDropHandler</a></td></tr>
 <tr class="memitem:a5536dd7623593f26b84f0026fe5fd9fd inherit pub_methods_class_process_1_1_process_drop_handler" id="r_a5536dd7623593f26b84f0026fe5fd9fd"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>getCustomDrops</b> (std::vector&lt; <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">ProcessDrop</a> &gt; &amp;drops, const QMimeData &amp;mime, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const noexcept</td></tr>
@@ -140,6 +142,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>getMimeDrops</b> (std
 <tr class="memitem:a113b0786ed08f00eee2633225c7b2ecb inherit pub_methods_class_process_1_1_process_drop_handler" id="r_a113b0786ed08f00eee2633225c7b2ecb"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>getFileDrops</b> (std::vector&lt; <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">ProcessDrop</a> &gt; &amp;drops, const QMimeData &amp;mime, const <a class="el" href="structscore_1_1_file_path.html">score::FilePath</a> &amp;path, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const noexcept</td></tr>
 <tr class="separator:a113b0786ed08f00eee2633225c7b2ecb inherit pub_methods_class_process_1_1_process_drop_handler"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9eff6c876c71eeca09d93b56c1b7b065 inherit pub_methods_class_process_1_1_process_drop_handler" id="r_a9eff6c876c71eeca09d93b56c1b7b065"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler.html#a9eff6c876c71eeca09d93b56c1b7b065">accepts</a> (const <a class="el" href="structscore_1_1_file_path.html">score::FilePath</a> &amp;path) const noexcept</td></tr>
+<tr class="separator:a9eff6c876c71eeca09d93b56c1b7b065 inherit pub_methods_class_process_1_1_process_drop_handler"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3781f105e9b2c3dfadb2295141275a8a inherit pub_methods_class_process_1_1_process_drop_handler" id="r_a3781f105e9b2c3dfadb2295141275a8a"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; ConcreteKey &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler.html#a3781f105e9b2c3dfadb2295141275a8a">supersedes</a> () const noexcept</td></tr>
+<tr class="separator:a3781f105e9b2c3dfadb2295141275a8a inherit pub_methods_class_process_1_1_process_drop_handler"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_base"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_base')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_base.html">score::InterfaceBase</a></td></tr>
 <tr class="memitem:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base" id="r_a993744914ec2a9cdf05f07f6f1643d55"><td class="memItemLeft" align="right" valign="top">
 virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td class="memItemRight" valign="bottom"><b>interfaceKey</b> () const noexcept=0</td></tr>
@@ -208,6 +214,34 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>dropData</b> 
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="class_process_1_1_process_drop_handler.html">Process::ProcessDropHandler</a>.</p>
+
+</div>
+</div>
+<a id="ad1a2f2bd2393cba60f61851ce52a4154" name="ad1a2f2bd2393cba60f61851ce52a4154"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1a2f2bd2393cba60f61851ce52a4154">&#9670;&#160;</a></span>processKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; Media::Sound::DropHandler::processKey </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The kind of process made from a file: its name and icon are what the user chooses from when several handlers accept the file. </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_process_drop_handler.html#a63b657a55de16f6714692be806d97375">Process::ProcessDropHandler</a>.</p>
 
 </div>
 </div>

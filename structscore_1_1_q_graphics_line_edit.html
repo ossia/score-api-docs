@@ -129,6 +129,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>focusInEvent</b> (QFo
 <tr class="memitem:afaa4ec3445179eacf866109f85f94fa5" id="r_afaa4ec3445179eacf866109f85f94fa5"><td class="memItemLeft" align="right" valign="top"><a id="afaa4ec3445179eacf866109f85f94fa5" name="afaa4ec3445179eacf866109f85f94fa5"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>focusOutEvent</b> (QFocusEvent *e) override</td></tr>
 <tr class="separator:afaa4ec3445179eacf866109f85f94fa5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93660bc0cb835c0bdff63c9cc55696b4" id="r_a93660bc0cb835c0bdff63c9cc55696b4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_q_graphics_line_edit.html#a93660bc0cb835c0bdff63c9cc55696b4">sceneEvent</a> (QEvent *e) override</td></tr>
+<tr class="separator:a93660bc0cb835c0bdff63c9cc55696b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3a9daf1c24ff0ae544fd3fe812f9244e" id="r_a3a9daf1c24ff0ae544fd3fe812f9244e"><td class="memItemLeft" align="right" valign="top"><a id="a3a9daf1c24ff0ae544fd3fe812f9244e" name="a3a9daf1c24ff0ae544fd3fe812f9244e"></a>
 QVariant&#160;</td><td class="memItemRight" valign="bottom"><b>itemChange</b> (GraphicsItemChange change, const QVariant &amp;value) override</td></tr>
 <tr class="separator:a3a9daf1c24ff0ae544fd3fe812f9244e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -185,6 +187,33 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>editingFinished</b> (
 </table>
 </div><div class="memdoc">
 <p>The field is drawn under the text, so that an empty one can still be seen and clicked. </p>
+
+</div>
+</div>
+<a id="a93660bc0cb835c0bdff63c9cc55696b4" name="a93660bc0cb835c0bdff63c9cc55696b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93660bc0cb835c0bdff63c9cc55696b4">&#9670;&#160;</a></span>sceneEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::QGraphicsLineEdit::sceneEvent </td>
+          <td>(</td>
+          <td class="paramtype">QEvent *&#160;</td>
+          <td class="paramname"><em>e</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A single line: Return, Enter and Escape end the edit, as in a QLineEdit, rather than putting a line break in the value or reaching a shortcut </p>
 
 </div>
 </div>

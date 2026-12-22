@@ -30,11 +30,13 @@ var dir_e0f0a2e5702e7fb434434342fa318f9f =
     [ "Separator.hpp", "_separator_8hpp_source.html", null ],
     [ "SetIcons.hpp", "_set_icons_8hpp_source.html", null ],
     [ "SignalUtils.hpp", "_signal_utils_8hpp_source.html", null ],
+    [ "SingleLineEditorKeys.hpp", "_single_line_editor_keys_8hpp_source.html", null ],
     [ "SpinBoxes.hpp", "_spin_boxes_8hpp_source.html", null ],
     [ "StyleSheets.hpp", "_style_sheets_8hpp_source.html", null ],
     [ "TextLabel.hpp", "_text_label_8hpp_source.html", null ],
     [ "TimeMode.hpp", "_time_mode_8hpp_source.html", null ],
     [ "TimeSpinBox.hpp", "_time_spin_box_8hpp_source.html", null ],
     [ "ValidationPalette.hpp", "_validation_palette_8hpp_source.html", null ],
+    [ "WheelNeedsFocus.hpp", "_wheel_needs_focus_8hpp_source.html", null ],
     [ "WidgetWrapper.hpp", "_widget_wrapper_8hpp_source.html", null ]
 ];

@@ -230,6 +230,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_document_background_preview.html">DocumentBackgroundPreview</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paints what the document currently shows behind itself.  <a href="class_process_1_1_document_background_preview.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_drop_question.html">DropQuestion</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Files of one extension that several handlers accept, after supersession.  <a href="struct_process_1_1_drop_question.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_editor_overlay_host.html">EditorOverlayHost</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A code editor drawn over a live preview of what it edits.  <a href="class_process_1_1_editor_overlay_host.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -522,6 +525,8 @@ template&lt;typename Model_T , typename ScriptView_T &gt; </td></tr>
 <tr class="memitem:a3efd145c8890b6d3bbe725a12b3ba946" id="r_a3efd145c8890b6d3bbe725a12b3ba946"><td class="memItemLeft" align="right" valign="top"><a id="a3efd145c8890b6d3bbe725a12b3ba946" name="a3efd145c8890b6d3bbe725a12b3ba946"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>MagnetismHandler</b> = std::function&lt; <a class="el" href="struct_process_1_1_magnetic_info.html">MagneticInfo</a>(const QObject *, <a class="el" href="struct_time_val.html">TimeVal</a>)&gt;</td></tr>
 <tr class="separator:a3efd145c8890b6d3bbe725a12b3ba946"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61a3bbfe21538f17ad95342ab87c11bf" id="r_a61a3bbfe21538f17ad95342ab87c11bf"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a61a3bbfe21538f17ad95342ab87c11bf">DropChooser</a> = std::function&lt; const <a class="el" href="class_process_1_1_process_drop_handler.html">ProcessDropHandler</a> *(const <a class="el" href="struct_process_1_1_drop_question.html">DropQuestion</a> &amp;)&gt;</td></tr>
+<tr class="separator:a61a3bbfe21538f17ad95342ab87c11bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4eebee215db9548e25e5381fdb3af0a3" id="r_a4eebee215db9548e25e5381fdb3af0a3"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a4eebee215db9548e25e5381fdb3af0a3">CompanionFiles</a> = std::function&lt; std::vector&lt; QString &gt;(const QString &amp;storedPath)&gt;</td></tr>
 <tr class="separator:a4eebee215db9548e25e5381fdb3af0a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5ed55c6b5a2af0afff7b71b60933976" id="r_af5ed55c6b5a2af0afff7b71b60933976"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#af5ed55c6b5a2af0afff7b71b60933976">ExternalFileMapper</a> = std::function&lt; QString(const <a class="el" href="struct_process_1_1_external_file_ref.html">ExternalFileRef</a> &amp;)&gt;</td></tr>
@@ -951,6 +956,10 @@ std::vector&lt; <a class="el" href="struct_process_1_1clip__file__metadata.html"
 <tr class="separator:a33c7face05364e49f3021c8d21bc02b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aacdbd14af1d98f2c169e3ca2f3e283b1" id="r_aacdbd14af1d98f2c169e3ca2f3e283b1"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_process_1_1clip__file__metadata.html">clip_file_metadata</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#aacdbd14af1d98f2c169e3ca2f3e283b1">find_clip_metadata</a> (const std::vector&lt; <a class="el" href="struct_process_1_1clip__file__metadata.html">clip_file_metadata</a> &gt; &amp;meta, std::string_view path)</td></tr>
 <tr class="separator:aacdbd14af1d98f2c169e3ca2f3e283b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa49560195763345f46d36e132d6308c9" id="r_aa49560195763345f46d36e132d6308c9"><td class="memItemLeft" align="right" valign="top">QMenu *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#aa49560195763345f46d36e132d6308c9">makeDropChooserMenu</a> (const <a class="el" href="struct_process_1_1_drop_question.html">DropQuestion</a> &amp;q, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
+<tr class="separator:aa49560195763345f46d36e132d6308c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e1854f9881baa067862e371fb9ffd33" id="r_a8e1854f9881baa067862e371fb9ffd33"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_process.html#a61a3bbfe21538f17ad95342ab87c11bf">DropChooser</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a8e1854f9881baa067862e371fb9ffd33">dropChooserMenu</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
+<tr class="separator:a8e1854f9881baa067862e371fb9ffd33"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a45a56926d42cb106408087e9e9c7fb7e" id="r_a45a56926d42cb106408087e9e9c7fb7e"><td class="memItemLeft" align="right" valign="top"><a id="a45a56926d42cb106408087e9e9c7fb7e" name="a45a56926d42cb106408087e9e9c7fb7e"></a>
 std::vector&lt; <a class="el" href="struct_process_1_1clip__file__metadata.html">clip_file_metadata</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>clip_metadata_of</b> (const QMimeData &amp;mime)</td></tr>
 <tr class="memdesc:a45a56926d42cb106408087e9e9c7fb7e"><td class="mdescLeft">&#160;</td><td class="mdescRight">The clip metadata a drop carries next to its files; empty without any. <br /></td></tr>
@@ -1209,6 +1218,21 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
       </table>
 </div><div class="memdoc">
 <p>Lists the companions of the file a stored path names (see <a class="el" href="struct_process_1_1_external_file_ref.html#aa58e85f99e00c0d7d966650f30b3f69c">ExternalFileRef::companions</a>). </p>
+
+</div>
+</div>
+<a id="a61a3bbfe21538f17ad95342ab87c11bf" name="a61a3bbfe21538f17ad95342ab87c11bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61a3bbfe21538f17ad95342ab87c11bf">&#9670;&#160;</a></span>DropChooser</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="namespace_process.html#a61a3bbfe21538f17ad95342ab87c11bf">Process::DropChooser</a> = typedef std::function&lt;const <a class="el" href="class_process_1_1_process_drop_handler.html">ProcessDropHandler</a>*(const <a class="el" href="struct_process_1_1_drop_question.html">DropQuestion</a>&amp;)&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Which candidate makes the files of the question, or nullptr: the user cancelled, and the whole drop does nothing. </p>
 
 </div>
 </div>
@@ -1776,6 +1800,25 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
 
 </div>
 </div>
+<a id="a8e1854f9881baa067862e371fb9ffd33" name="a8e1854f9881baa067862e371fb9ffd33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e1854f9881baa067862e371fb9ffd33">&#9670;&#160;</a></span>dropChooserMenu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_process.html#a61a3bbfe21538f17ad95342ab87c11bf">DropChooser</a> Process::dropChooserMenu </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A menu at the mouse cursor listing the processes the files can become, by their name and icon. Escape or a click away cancels. </p>
+
+</div>
+</div>
 <a id="aacdbd14af1d98f2c169e3ca2f3e283b1" name="aacdbd14af1d98f2c169e3ca2f3e283b1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aacdbd14af1d98f2c169e3ca2f3e283b1">&#9670;&#160;</a></span>find_clip_metadata()</h2>
 
@@ -2067,6 +2110,35 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
 </table>
 </div><div class="memdoc">
 <p>Sets the clip of a loop to play it round, <code>length</code> at a time, from the start of its box: in the step that made the clip, so that one undo takes it all back. Its content lies over its first <code>length</code>. </p>
+
+</div>
+</div>
+<a id="aa49560195763345f46d36e132d6308c9" name="aa49560195763345f46d36e132d6308c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa49560195763345f46d36e132d6308c9">&#9670;&#160;</a></span>makeDropChooserMenu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMenu * Process::makeDropChooserMenu </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_process_1_1_drop_question.html">DropQuestion</a> &amp;&#160;</td>
+          <td class="paramname"><em>q</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The menu dropChooserMenu shows, not yet shown; the data of each action is the index of its candidate in the question. </p>
 
 </div>
 </div>

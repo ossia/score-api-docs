@@ -527,6 +527,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_high_resolution_timer_private.html">HighResolutionTimerPrivate</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_hours_minutes_seconds.html">HoursMinutesSeconds</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_h_separator.html">HSeparator</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_icon_provider.html">IconProvider</a></td></tr>
@@ -1440,6 +1442,10 @@ template&lt;typename T , typename Model &gt; </td></tr>
 score::hash_map&lt; std::string, std::unique_ptr&lt; <a class="el" href="structscore_1_1any__serializer.html">any_serializer</a> &gt; &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>anySerializers</b> ()</td></tr>
 <tr class="memdesc:a0b6720796cb590c0cd175f0f5b83d981"><td class="mdescLeft">&#160;</td><td class="mdescRight">The serializers for types that go in ossia::any should fit in here. <br /></td></tr>
 <tr class="separator:a0b6720796cb590c0cd175f0f5b83d981"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad1168d5b7917f5df32b2fd5ae79fb729" id="r_ad1168d5b7917f5df32b2fd5ae79fb729"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#ad1168d5b7917f5df32b2fd5ae79fb729">writeDoubles</a> (QDataStream &amp;stream, const void *doubles, std::size_t count)</td></tr>
+<tr class="separator:ad1168d5b7917f5df32b2fd5ae79fb729"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad8126331b0e55c4a1ea04488a021dd9a" id="r_ad8126331b0e55c4a1ea04488a021dd9a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#ad8126331b0e55c4a1ea04488a021dd9a">readDoubles</a> (QDataStream &amp;stream, void *doubles, std::size_t count)</td></tr>
+<tr class="separator:ad8126331b0e55c4a1ea04488a021dd9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5b703cc8728ecd74cdeebfc9148b8cc" id="r_af5b703cc8728ecd74cdeebfc9148b8cc"><td class="memTemplParams" colspan="2">template&lt;typename Obj , std::size_t N&gt; </td></tr>
 <tr class="memitem:af5b703cc8728ecd74cdeebfc9148b8cc"><td class="memTemplItemLeft" align="right" valign="top">bool&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacescore.html#af5b703cc8728ecd74cdeebfc9148b8cc">parseJsonField</a> (const Obj &amp;obj, const char(&amp;key)[N], QString &amp;out)</td></tr>
 <tr class="memdesc:af5b703cc8728ecd74cdeebfc9148b8cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Read one field of a JSON object, or leave <code>out</code> alone.  <br /></td></tr>
@@ -1776,12 +1782,26 @@ QPixmap&#160;</td><td class="memItemRight" valign="bottom"><b>get_pixmap</b> (QS
 <tr class="memitem:a5ddaa18bc8754db6d886ba11227361d3" id="r_a5ddaa18bc8754db6d886ba11227361d3"><td class="memItemLeft" align="right" valign="top"><a id="a5ddaa18bc8754db6d886ba11227361d3" name="a5ddaa18bc8754db6d886ba11227361d3"></a>
 QCursor&#160;</td><td class="memItemRight" valign="bottom"><b>get_cursor</b> (QString str, double hotspot_x, double hostpot_y)</td></tr>
 <tr class="separator:a5ddaa18bc8754db6d886ba11227361d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6429f1b4dfb8456d9ee4fad520269f4" id="r_ad6429f1b4dfb8456d9ee4fad520269f4"><td class="memItemLeft" align="right" valign="top"><a id="ad6429f1b4dfb8456d9ee4fad520269f4" name="ad6429f1b4dfb8456d9ee4fad520269f4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>isSingleLineEditorKey</b> (const QKeyEvent &amp;e) noexcept</td></tr>
+<tr class="memdesc:ad6429f1b4dfb8456d9ee4fad520269f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return, Enter or Escape, without modifiers: what a single-line editor claims. <br /></td></tr>
+<tr class="separator:ad6429f1b4dfb8456d9ee4fad520269f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60c8288decb087b793021168bf83414a" id="r_a60c8288decb087b793021168bf83414a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a60c8288decb087b793021168bf83414a">claimSingleLineEditorKeys</a> (QObject &amp;owner)</td></tr>
+<tr class="memdesc:a60c8288decb087b793021168bf83414a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return, Enter and Escape go to the single-line editor that has the focus, never to a shortcut.  <br /></td></tr>
+<tr class="separator:a60c8288decb087b793021168bf83414a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5220a830e93bdcf6aba57b0c090501fc" id="r_a5220a830e93bdcf6aba57b0c090501fc"><td class="memItemLeft" align="right" valign="top"><a id="a5220a830e93bdcf6aba57b0c090501fc" name="a5220a830e93bdcf6aba57b0c090501fc"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setGlobalTimeMode</b> (TimeMode mode)</td></tr>
 <tr class="separator:a5220a830e93bdcf6aba57b0c090501fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2fa5d4efcf31c883b9271f58f5947875" id="r_a2fa5d4efcf31c883b9271f58f5947875"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a2fa5d4efcf31c883b9271f58f5947875">setInputValidity</a> (QWidget &amp;w, <a class="el" href="namespacescore.html#a41d584dc2ada3da7ca1d79230b104bcf">InputValidity</a> v)</td></tr>
 <tr class="memdesc:a2fa5d4efcf31c883b9271f58f5947875"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tint a widget to flag what it holds, and keep the tint skin-aware.  <br /></td></tr>
 <tr class="separator:a2fa5d4efcf31c883b9271f58f5947875"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7eb96809f1623d157c10d1c4fa75d492" id="r_a7eb96809f1623d157c10d1c4fa75d492"><td class="memItemLeft" align="right" valign="top"><a id="a7eb96809f1623d157c10d1c4fa75d492" name="a7eb96809f1623d157c10d1c4fa75d492"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>wheelNeedsFocus</b> (const QWidget &amp;widget) noexcept</td></tr>
+<tr class="memdesc:a7eb96809f1623d157c10d1c4fa75d492"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether <code>widget</code> is in a part of the interface given to setWheelNeedsFocus. <br /></td></tr>
+<tr class="separator:a7eb96809f1623d157c10d1c4fa75d492"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeefd62eebc9b641b99a65f9a325b1bad" id="r_aeefd62eebc9b641b99a65f9a325b1bad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#aeefd62eebc9b641b99a65f9a325b1bad">setWheelNeedsFocus</a> (QWidget &amp;root)</td></tr>
+<tr class="memdesc:aeefd62eebc9b641b99a65f9a325b1bad"><td class="mdescLeft">&#160;</td><td class="mdescRight">The mouse wheel edits the values under <code>root</code> only once they have the focus.  <br /></td></tr>
+<tr class="separator:aeefd62eebc9b641b99a65f9a325b1bad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -2213,6 +2233,28 @@ TimeMode&#160;</td><td class="memItemRight" valign="bottom"><b>globalTimeMode</b
 </table>
 </div><div class="memdoc">
 <p>False below Qt 6.6, or without QT_CONFIG(highdpiscaling): QHighDpiScaling exists from 5.6 but only updates the screens from 6.5 and only emits the QScreen signals from 6.6. </p>
+
+</div>
+</div>
+<a id="a60c8288decb087b793021168bf83414a" name="a60c8288decb087b793021168bf83414a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60c8288decb087b793021168bf83414a">&#9670;&#160;</a></span>claimSingleLineEditorKeys()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::claimSingleLineEditorKeys </td>
+          <td>(</td>
+          <td class="paramtype">QObject &amp;&#160;</td>
+          <td class="paramname"><em>owner</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Return, Enter and Escape go to the single-line editor that has the focus, never to a shortcut. </p>
+<p>A line edit, a spin box or an editable combo box that has the focus claims these keys (QEvent::ShortcutOverride) for the whole application: Return in a name field finishes the edit instead of stopping the transport. What the editor does not use goes on to its parents as a key press, as a dialog's default button and Escape expect.</p>
+<p>One event filter on the application, for as long as <code>owner</code> lives. </p>
 
 </div>
 </div>
@@ -3449,6 +3491,41 @@ template&lt;typename T &gt; </div>
 
 </div>
 </div>
+<a id="ad8126331b0e55c4a1ea04488a021dd9a" name="ad8126331b0e55c4a1ea04488a021dd9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8126331b0e55c4a1ea04488a021dd9a">&#9670;&#160;</a></span>readDoubles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::readDoubles </td>
+          <td>(</td>
+          <td class="paramtype">QDataStream &amp;&#160;</td>
+          <td class="paramname"><em>stream</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>doubles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reads <code>count</code> doubles to <code>doubles</code> as as many <code>stream &gt;&gt; double</code> would: what the stream does not hold reads as 0, and sets its status. </p>
+
+</div>
+</div>
 <a id="a6ea4b133d6f599b023dbeb5f40560be6" name="a6ea4b133d6f599b023dbeb5f40560be6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6ea4b133d6f599b023dbeb5f40560be6">&#9670;&#160;</a></span>readZipMember()</h2>
 
@@ -4108,6 +4185,28 @@ template&lt;typename T &gt; </div>
 
 </div>
 </div>
+<a id="aeefd62eebc9b641b99a65f9a325b1bad" name="aeefd62eebc9b641b99a65f9a325b1bad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeefd62eebc9b641b99a65f9a325b1bad">&#9670;&#160;</a></span>setWheelNeedsFocus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::setWheelNeedsFocus </td>
+          <td>(</td>
+          <td class="paramtype">QWidget &amp;&#160;</td>
+          <td class="paramname"><em>root</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The mouse wheel edits the values under <code>root</code> only once they have the focus. </p>
+<p>Combo boxes, spin boxes and sliders inside <code>root</code> (at any depth, also those added later) take the wheel only while they have the keyboard focus, and the wheel no longer gives it to them. Over an unfocused one, the wheel goes to what contains it: scrolling a panel over its fields edits none of them.</p>
+<p>One event filter for the whole application, installed on the first call. </p>
+
+</div>
+</div>
 <a id="aa035328c34d69d642498dd0c41fb2e99" name="aa035328c34d69d642498dd0c41fb2e99"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa035328c34d69d642498dd0c41fb2e99">&#9670;&#160;</a></span>showTypeInBox()</h2>
 
@@ -4413,6 +4512,41 @@ template&lt;typename T &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>The cursor score shows for a WM_SETCURSOR no Qt event reaches: the frame and title bar of its windows, and the whole of a window blocked by a modal one, which Windows disables. Count where Qt or the system decide: the client area of a window that is not blocked, and what is not score's. </p>
+
+</div>
+</div>
+<a id="ad1168d5b7917f5df32b2fd5ae79fb729" name="ad1168d5b7917f5df32b2fd5ae79fb729"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1168d5b7917f5df32b2fd5ae79fb729">&#9670;&#160;</a></span>writeDoubles()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::writeDoubles </td>
+          <td>(</td>
+          <td class="paramtype">QDataStream &amp;&#160;</td>
+          <td class="paramname"><em>stream</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>doubles</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>count</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Writes the <code>count</code> doubles at <code>doubles</code> as as many <code>stream &lt;&lt; double</code> would, in the byte order and precision of the stream, but a block at a time: one device write per double made a curve of a million samples take seconds to serialize. </p>
 
 </div>
 </div>

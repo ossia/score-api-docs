@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"_value_write_back_8hpp_source.html":[13,0,0,2,20,0,2,18],
+"_variant_based_node_8hpp_source.html":[13,0,0,1,1,7,1,6],
 "_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,14],
 "_variant_to_js_8hpp_source.html":[13,0,0,2,20,0,2,19],
 "_vcg_importers_8hpp_source.html":[13,0,0,2,35,0,80],
@@ -186,12 +188,13 @@ var NAVTREEINDEX8 =
 "_web_socket_view_8hpp_source.html":[13,0,0,2,32,4,3,7,14],
 "_websocket_client_widget_8hpp_source.html":[13,0,0,2,29,0,16,7],
 "_websocket_server_widget_8hpp_source.html":[13,0,0,2,29,0,16,8],
+"_wheel_needs_focus_8hpp_source.html":[13,0,0,1,1,13,37],
 "_widget_8hpp_source.html":[13,0,0,2,34,0,5],
 "_widget_arg_types_8hpp_source.html":[13,0,0,1,0,9,3],
 "_widget_inlet_factory_8hpp_source.html":[13,0,0,2,12,0,15],
 "_widget_inlets_8hpp_source.html":[13,0,0,2,3,4,3,30],
 "_widget_presentation_8hpp_source.html":[13,0,0,1,1,5,22],
-"_widget_wrapper_8hpp_source.html":[13,0,0,1,1,13,36],
+"_widget_wrapper_8hpp_source.html":[13,0,0,1,1,13,38],
 "_wiimote_device_8hpp_source.html":[13,0,0,2,29,0,23,0],
 "_wiimote_protocol_factory_8hpp_source.html":[13,0,0,2,29,0,23,1],
 "_wiimote_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,23,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX8 =
 "class_add_process_to_interval_test.html":[12,0,78],
 "class_add_rack_to_interval_test.html":[12,0,79],
 "class_add_slot_to_rack_test.html":[12,0,80],
-"class_application.html":[12,0,81],
-"class_application.html#a31900659c3741cc3e899ed6561246e1d":[12,0,81,0],
-"class_audio_1_1_application_plugin.html":[12,0,2,1],
-"class_audio_1_1_application_plugin.html#a5094b7d91437e18fc367086477d23cc0":[12,0,2,1,0]
+"class_application.html":[12,0,81]
 };

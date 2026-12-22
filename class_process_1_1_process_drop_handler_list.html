@@ -123,9 +123,11 @@ Inheritance diagram for Process::ProcessDropHandlerList:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a8560fee3d8a346f0453446eb1ce4c912" id="r_a8560fee3d8a346f0453446eb1ce4c912"><td class="memItemLeft" align="right" valign="top"><a id="a8560fee3d8a346f0453446eb1ce4c912" name="a8560fee3d8a346f0453446eb1ce4c912"></a>
-std::vector&lt; <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">ProcessDropHandler::ProcessDrop</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>getDrop</b> (const QMimeData &amp;mime, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const noexcept</td></tr>
-<tr class="separator:a8560fee3d8a346f0453446eb1ce4c912"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a64efc269aadb752d8af61269571f7e6f" id="r_a64efc269aadb752d8af61269571f7e6f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">ProcessDropHandler::ProcessDrop</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler_list.html#a64efc269aadb752d8af61269571f7e6f">getDrop</a> (const QMimeData &amp;mime, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="namespace_process.html#a61a3bbfe21538f17ad95342ab87c11bf">DropChooser</a> &amp;choose={}, bool *cancelled=nullptr) const noexcept</td></tr>
+<tr class="memdesc:a64efc269aadb752d8af61269571f7e6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The processes a drop makes.  <br /></td></tr>
+<tr class="separator:a64efc269aadb752d8af61269571f7e6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a88cd60fc62dee7348210db48704caafb" id="r_a88cd60fc62dee7348210db48704caafb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; const <a class="el" href="class_process_1_1_process_drop_handler.html">ProcessDropHandler</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler_list.html#a88cd60fc62dee7348210db48704caafb">candidates</a> (const <a class="el" href="structscore_1_1_file_path.html">score::FilePath</a> &amp;path) const noexcept</td></tr>
+<tr class="separator:a88cd60fc62dee7348210db48704caafb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_list"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_list')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_list.html">score::InterfaceList&lt; ProcessDropHandler &gt;</a></td></tr>
 <tr class="memitem:ac10b605e2d602971e59d74aec793302b inherit pub_methods_classscore_1_1_interface_list" id="r_ac10b605e2d602971e59d74aec793302b"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="class_uuid_key.html">score::InterfaceKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_interface_list.html#ac10b605e2d602971e59d74aec793302b">interfaceKey</a> () const noexcept final override</td></tr>
 <tr class="memdesc:ac10b605e2d602971e59d74aec793302b inherit pub_methods_classscore_1_1_interface_list"><td class="mdescLeft">&#160;</td><td class="mdescRight">A key that uniquely identifies this family of factories.  <br /></td></tr>
@@ -219,6 +221,87 @@ ossia::hash_map&lt; <a class="el" href="structscore_1_1uuids_1_1uuid.html">score
 static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>factory_list_tag</b> = true</td></tr>
 <tr class="separator:a98ff9b0bfa3d486f1c5e45475a547752 inherit pub_static_attribs_classscore_1_1_interface_list_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a88cd60fc62dee7348210db48704caafb" name="a88cd60fc62dee7348210db48704caafb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88cd60fc62dee7348210db48704caafb">&#9670;&#160;</a></span>candidates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; const <a class="el" href="class_process_1_1_process_drop_handler.html">ProcessDropHandler</a> * &gt; Process::ProcessDropHandlerList::candidates </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_file_path.html">score::FilePath</a> &amp;&#160;</td>
+          <td class="paramname"><em>path</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The handlers that would be asked for <code>path</code>, after supersession, ordered by handler key. No I/O beyond the handlers' accepts(). </p>
+
+</div>
+</div>
+<a id="a64efc269aadb752d8af61269571f7e6f" name="a64efc269aadb752d8af61269571f7e6f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64efc269aadb752d8af61269571f7e6f">&#9670;&#160;</a></span>getDrop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">ProcessDropHandler::ProcessDrop</a> &gt; Process::ProcessDropHandlerList::getDrop </td>
+          <td>(</td>
+          <td class="paramtype">const QMimeData &amp;&#160;</td>
+          <td class="paramname"><em>mime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="namespace_process.html#a61a3bbfe21538f17ad95342ab87c11bf">DropChooser</a> &amp;&#160;</td>
+          <td class="paramname"><em>choose</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool *&#160;</td>
+          <td class="paramname"><em>cancelled</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The processes a drop makes. </p>
+<p>Drops of a MIME type go to its handler. A file goes to the handlers of its extension that accept it, less the ones another of them supersedes. When several remain for the files of an extension, <code>choose</code> is asked once for that extension, whatever the number of files; it cancelling cancels the whole drop. Without <code>choose</code> (recordings, scripts, no GUI), every one of them makes its processes, as before there was a choice.</p>
+<p>Each handler runs once, on its own files: a handler that reads the drop as a whole sees only the URLs given to it. The processes come in the order of the files.</p>
+<p><code>cancelled</code>, when given, says whether an empty result is the user's cancellation, which ends the drop, rather than files nobody takes. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_process_drop_handler_8hpp_source.html">ProcessDropHandler.hpp</a></li>
 <li><b>ProcessDropHandler.cpp</b></li>

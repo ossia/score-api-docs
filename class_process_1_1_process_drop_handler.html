@@ -160,6 +160,12 @@ virtual QSet&lt; QString &gt;&#160;</td><td class="memItemRight" valign="bottom"
 <tr class="memitem:ab3dce3db4ef0c3b943eebc6eecf6d041" id="r_ab3dce3db4ef0c3b943eebc6eecf6d041"><td class="memItemLeft" align="right" valign="top"><a id="ab3dce3db4ef0c3b943eebc6eecf6d041" name="ab3dce3db4ef0c3b943eebc6eecf6d041"></a>
 virtual QSet&lt; QString &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>fileExtensions</b> () const noexcept</td></tr>
 <tr class="separator:ab3dce3db4ef0c3b943eebc6eecf6d041"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9eff6c876c71eeca09d93b56c1b7b065" id="r_a9eff6c876c71eeca09d93b56c1b7b065"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler.html#a9eff6c876c71eeca09d93b56c1b7b065">accepts</a> (const <a class="el" href="structscore_1_1_file_path.html">score::FilePath</a> &amp;path) const noexcept</td></tr>
+<tr class="separator:a9eff6c876c71eeca09d93b56c1b7b065"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3781f105e9b2c3dfadb2295141275a8a" id="r_a3781f105e9b2c3dfadb2295141275a8a"><td class="memItemLeft" align="right" valign="top">virtual std::vector&lt; ConcreteKey &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler.html#a3781f105e9b2c3dfadb2295141275a8a">supersedes</a> () const noexcept</td></tr>
+<tr class="separator:a3781f105e9b2c3dfadb2295141275a8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63b657a55de16f6714692be806d97375" id="r_a63b657a55de16f6714692be806d97375"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_drop_handler.html#a63b657a55de16f6714692be806d97375">processKey</a> () const noexcept</td></tr>
+<tr class="separator:a63b657a55de16f6714692be806d97375"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_base"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_base')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_base.html">score::InterfaceBase</a></td></tr>
 <tr class="memitem:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base" id="r_a993744914ec2a9cdf05f07f6f1643d55"><td class="memItemLeft" align="right" valign="top">
 virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td class="memItemRight" valign="bottom"><b>interfaceKey</b> () const noexcept=0</td></tr>
@@ -178,6 +184,90 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>dropPath</b> 
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>dropData</b> (std::vector&lt; <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">ProcessDrop</a> &gt; &amp;drops, const <a class="el" href="struct_process_1_1_process_drop_handler_1_1_dropped_file.html">DroppedFile</a> &amp;data, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const noexcept</td></tr>
 <tr class="separator:a653889f0d4205530b4f581af853489e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a9eff6c876c71eeca09d93b56c1b7b065" name="a9eff6c876c71eeca09d93b56c1b7b065"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9eff6c876c71eeca09d93b56c1b7b065">&#9670;&#160;</a></span>accepts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Process::ProcessDropHandler::accepts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_file_path.html">score::FilePath</a> &amp;&#160;</td>
+          <td class="paramname"><em>path</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether this handler makes something of <code>path</code>, one of its extensions. Asked of every handler of the extension before anyone chooses between them, so: no UI, no more I/O than the head of the file. By default, any file of the extension. A handler that tells its files apart by their content (shader families, pattern files) says no to the others. </p>
+
+</div>
+</div>
+<a id="a63b657a55de16f6714692be806d97375" name="a63b657a55de16f6714692be806d97375"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63b657a55de16f6714692be806d97375">&#9670;&#160;</a></span>processKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; Process::ProcessDropHandler::processKey </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The kind of process made from a file: its name and icon are what the user chooses from when several handlers accept the file. </p>
+
+<p>Reimplemented in <a class="el" href="class_gfx_1_1_video_1_1_drop_handler.html#a4caddd0d9daacee643b2517e2b928172">Gfx::Video::DropHandler</a>, and <a class="el" href="class_media_1_1_sound_1_1_drop_handler.html#ad1a2f2bd2393cba60f61851ce52a4154">Media::Sound::DropHandler</a>.</p>
+
+</div>
+</div>
+<a id="a3781f105e9b2c3dfadb2295141275a8a" name="a3781f105e9b2c3dfadb2295141275a8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3781f105e9b2c3dfadb2295141275a8a">&#9670;&#160;</a></span>supersedes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; ProcessDropHandler::ConcreteKey &gt; Process::ProcessDropHandler::supersedes </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The handlers this one takes the place of for a file that both accept: a video handler supersedes the sound handler for a video container, which brings its sound along. Not transitive through a handler that does not accept the file. </p>
+
+<p>Reimplemented in <a class="el" href="class_gfx_1_1_video_1_1_drop_handler.html#a0bb84be175565b246345410623f839ff">Gfx::Video::DropHandler</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_process_drop_handler_8hpp_source.html">ProcessDropHandler.hpp</a></li>
 <li><b>ProcessDropHandler.cpp</b></li>

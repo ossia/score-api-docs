@@ -234,48 +234,53 @@ $(document).ready(function(){initNavTree('score-plugin-gfx_2_gfx_2_video_2_proce
 <div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span><span class="keyword">public</span>:</div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  QSet&lt;QString&gt; mimeTypes() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  QSet&lt;QString&gt; fileExtensions() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keywordtype">void</span> dropPath(</div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>      std::vector&lt;ProcessDrop&gt;&amp; vec, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_file_path.html">score::FilePath</a>&amp; filename,</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>};</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  std::vector&lt;ConcreteKey&gt; <a class="code hl_function" href="class_gfx_1_1_video_1_1_drop_handler.html#a0bb84be175565b246345410623f839ff">supersedes</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  <a class="code hl_class" href="class_uuid_key.html">UuidKey&lt;Process::ProcessModel&gt;</a> <a class="code hl_function" href="class_gfx_1_1_video_1_1_drop_handler.html#a4caddd0d9daacee643b2517e2b928172">processKey</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  <span class="keywordtype">void</span> dropPath(</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      std::vector&lt;ProcessDrop&gt;&amp; vec, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_file_path.html">score::FilePath</a>&amp; filename,</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>};</div>
 </div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span><span class="keywordtype">bool</span> acceptsDrop(<span class="keyword">const</span> QMimeData&amp; mime) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>}</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="keywordtype">bool</span> acceptsDrop(<span class="keyword">const</span> QMimeData&amp; mime) <span class="keyword">noexcept</span>;</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>PROPERTY_COMMAND_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeVideo, Video::Model::p_path, <span class="stringliteral">&quot;Change video&quot;</span>)</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeVideo)</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>PROPERTY_COMMAND_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeTempo, Video::Model::p_nativeTempo, &quot;Change video tempo&quot;)</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeTempo)</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>PROPERTY_COMMAND_T(</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeIgnoreTempo, Video::Model::p_ignoreTempo, &quot;Ignore video tempo&quot;)</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeIgnoreTempo)</div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>PROPERTY_COMMAND_T(</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeVideoScaleMode, Video::Model::p_scaleMode, &quot;Video scale mode&quot;)</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeVideoScaleMode)</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>PROPERTY_COMMAND_T(</div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangePlaybackMode, Video::Model::p_playbackMode, &quot;Video playback mode&quot;)</div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangePlaybackMode)</div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>PROPERTY_COMMAND_T(</div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeOutputFormat, Video::Model::p_outputFormat, &quot;Video output format&quot;)</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeOutputFormat)</div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>PROPERTY_COMMAND_T(</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeTonemap, Video::Model::p_tonemap, &quot;Video tonemap&quot;)</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeTonemap)</div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span> </div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>W_REGISTER_ARGTYPE(<a class="code hl_namespace" href="namespacescore.html">score</a>::gfx::ScaleMode)</div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>W_REGISTER_ARGTYPE(<a class="code hl_namespace" href="namespacescore.html">score</a>::gfx::PlaybackMode)</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>W_REGISTER_ARGTYPE(::Video::OutputFormat)</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>W_REGISTER_ARGTYPE(::Video::Tonemap)</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>}</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>PROPERTY_COMMAND_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeVideo, Video::Model::p_path, <span class="stringliteral">&quot;Change video&quot;</span>)</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeVideo)</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>PROPERTY_COMMAND_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeTempo, Video::Model::p_nativeTempo, &quot;Change video tempo&quot;)</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeTempo)</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>PROPERTY_COMMAND_T(</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeIgnoreTempo, Video::Model::p_ignoreTempo, &quot;Ignore video tempo&quot;)</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeIgnoreTempo)</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>PROPERTY_COMMAND_T(</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeVideoScaleMode, Video::Model::p_scaleMode, &quot;Video scale mode&quot;)</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeVideoScaleMode)</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>PROPERTY_COMMAND_T(</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangePlaybackMode, Video::Model::p_playbackMode, &quot;Video playback mode&quot;)</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangePlaybackMode)</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>PROPERTY_COMMAND_T(</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeOutputFormat, Video::Model::p_outputFormat, &quot;Video output format&quot;)</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeOutputFormat)</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>PROPERTY_COMMAND_T(</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>, ChangeTonemap, Video::Model::p_tonemap, &quot;Video tonemap&quot;)</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>SCORE_COMMAND_DECL_T(<a class="code hl_namespace" href="namespace_gfx.html">Gfx</a>::ChangeTonemap)</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>W_REGISTER_ARGTYPE(<a class="code hl_namespace" href="namespacescore.html">score</a>::gfx::ScaleMode)</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>W_REGISTER_ARGTYPE(<a class="code hl_namespace" href="namespacescore.html">score</a>::gfx::PlaybackMode)</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>W_REGISTER_ARGTYPE(::Video::OutputFormat)</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>W_REGISTER_ARGTYPE(::Video::Tonemap)</div>
 <div class="ttc" id="aclass_gfx_1_1_video_1_1_drop_handler_html"><div class="ttname"><a href="class_gfx_1_1_video_1_1_drop_handler.html">Gfx::Video::DropHandler</a></div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Video/Process.hpp:114</div></div>
+<div class="ttc" id="aclass_gfx_1_1_video_1_1_drop_handler_html_a0bb84be175565b246345410623f839ff"><div class="ttname"><a href="class_gfx_1_1_video_1_1_drop_handler.html#a0bb84be175565b246345410623f839ff">Gfx::Video::DropHandler::supersedes</a></div><div class="ttdeci">std::vector&lt; ConcreteKey &gt; supersedes() const noexcept override</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Video/Process.cpp:300</div></div>
+<div class="ttc" id="aclass_gfx_1_1_video_1_1_drop_handler_html_a4caddd0d9daacee643b2517e2b928172"><div class="ttname"><a href="class_gfx_1_1_video_1_1_drop_handler.html#a4caddd0d9daacee643b2517e2b928172">Gfx::Video::DropHandler::processKey</a></div><div class="ttdeci">UuidKey&lt; Process::ProcessModel &gt; processKey() const noexcept override</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Video/Process.cpp:305</div></div>
 <div class="ttc" id="aclass_gfx_1_1_video_1_1_library_handler_html"><div class="ttname"><a href="class_gfx_1_1_video_1_1_library_handler.html">Gfx::Video::LibraryHandler</a></div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Video/Process.hpp:107</div></div>
 <div class="ttc" id="aclass_gfx_1_1_video_1_1_model_html"><div class="ttname"><a href="class_gfx_1_1_video_1_1_model.html">Gfx::Video::Model</a></div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Video/Process.hpp:20</div></div>
 <div class="ttc" id="aclass_library_1_1_library_interface_html"><div class="ttname"><a href="class_library_1_1_library_interface.html">Library::LibraryInterface</a></div><div class="ttdef"><b>Definition</b> LibraryInterface.hpp:26</div></div>
 <div class="ttc" id="aclass_process_1_1_external_file_map_html"><div class="ttname"><a href="class_process_1_1_external_file_map.html">Process::ExternalFileMap</a></div><div class="ttdoc">Collects — and in the same pass rewrites — the files a document references.</div><div class="ttdef"><b>Definition</b> ExternalFiles.hpp:93</div></div>
-<div class="ttc" id="aclass_process_1_1_process_drop_handler_html"><div class="ttname"><a href="class_process_1_1_process_drop_handler.html">Process::ProcessDropHandler</a></div><div class="ttdef"><b>Definition</b> ProcessDropHandler.hpp:26</div></div>
+<div class="ttc" id="aclass_process_1_1_process_drop_handler_html"><div class="ttname"><a href="class_process_1_1_process_drop_handler.html">Process::ProcessDropHandler</a></div><div class="ttdef"><b>Definition</b> ProcessDropHandler.hpp:28</div></div>
 <div class="ttc" id="aclass_process_1_1_process_factory___t_html"><div class="ttname"><a href="class_process_1_1_process_factory___t.html">Process::ProcessFactory_T</a></div><div class="ttdef"><b>Definition</b> GenericProcessFactory.hpp:15</div></div>
 <div class="ttc" id="aclass_process_1_1_process_model_html"><div class="ttname"><a href="class_process_1_1_process_model.html">Process::ProcessModel</a></div><div class="ttdoc">The Process class.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Process.hpp:82</div></div>
+<div class="ttc" id="aclass_uuid_key_html"><div class="ttname"><a href="class_uuid_key.html">UuidKey</a></div><div class="ttdef"><b>Definition</b> UuidKey.hpp:348</div></div>
 <div class="ttc" id="aclass_video_1_1_video_decoder_html"><div class="ttname"><a href="class_video_1_1_video_decoder.html">Video::VideoDecoder</a></div><div class="ttdef"><b>Definition</b> VideoDecoder.hpp:28</div></div>
 <div class="ttc" id="aclassid__base__t_html"><div class="ttname"><a href="classid__base__t.html">id_base_t</a></div><div class="ttdoc">The id_base_t class.</div><div class="ttdef"><b>Definition</b> Identifier.hpp:59</div></div>
 <div class="ttc" id="anamespace_gfx_html"><div class="ttname"><a href="namespace_gfx.html">Gfx</a></div><div class="ttdoc">Binds the rendering pipeline to ossia processes.</div><div class="ttdef"><b>Definition</b> AssetTable.cpp:7</div></div>

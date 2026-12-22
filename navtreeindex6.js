@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dca67edd3b99247c9eb5884a02802a20fa7":[13,0,0,2,17,1,4,2,38,1,0],
 "_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dcad5ca088299d5908ca359f17692071761":[13,0,0,2,17,1,4,2,38,1,1],
 "_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dcadfead1190472442ff0cb2402ac3d4e49":[13,0,0,2,17,1,4,2,38,1,4],
 "_rdma_playout_probe_8hpp_source.html":[13,0,0,2,17,1,4,2,38],
@@ -246,8 +247,7 @@ var NAVTREEINDEX6 =
 "_simple_i_o_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,22,2],
 "_simple_i_o_specific_settings_8hpp_source.html":[13,0,0,2,29,0,22,3],
 "_simple_rendered_i_s_f_node_8hpp_source.html":[13,0,0,2,17,1,4,65],
+"_single_line_editor_keys_8hpp_source.html":[13,0,0,1,1,13,30],
 "_single_ongoing_command_dispatcher_8hpp_source.html":[13,0,0,1,1,2,0,8],
-"_sink_node_8hpp_source.html":[13,0,0,2,17,1,4,66],
-"_skin_8hpp_source.html":[13,0,0,1,1,7,24],
-"_skin_editor_widget_8hpp_source.html":[13,0,0,2,32,4,10,4]
+"_sink_node_8hpp_source.html":[13,0,0,2,17,1,4,66]
 };
