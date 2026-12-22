@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,14],
 "_variant_to_js_8hpp_source.html":[13,0,0,2,20,0,2,19],
 "_vcg_importers_8hpp_source.html":[13,0,0,2,35,0,80],
 "_vec_widgets_8hpp_source.html":[13,0,0,2,4,0,0,0,6],
@@ -175,7 +176,7 @@ var NAVTREEINDEX8 =
 "_w_s_specific_settings_8hpp_source.html":[13,0,0,2,29,0,24,3],
 "_wasm_logging_8hpp_source.html":[13,0,0,1,0,0,8],
 "_wav_stream_writer_8hpp_source.html":[13,0,0,2,30,0,6,7],
-"_waveform_8hpp_source.html":[13,0,0,2,8,3,30],
+"_waveform_8hpp_source.html":[13,0,0,2,8,3,31],
 "_waveform_computer_8hpp_source.html":[13,0,0,2,24,0,5,9],
 "_waveform_inlet_8hpp_source.html":[13,0,0,2,12,0,14],
 "_waveform_renderer_8hpp_source.html":[13,0,0,2,24,0,5,10],
@@ -212,7 +213,7 @@ var NAVTREEINDEX8 =
 "_wire_encoder_factory_8hpp.html#a843aa4372e6afa53def5b752bfd8b08b":[13,0,0,2,17,1,4,1,15,2],
 "_wire_encoder_factory_8hpp.html#a88bbc0ddff2a0ede77eaa961c9b3aa64":[13,0,0,2,17,1,4,1,15,0],
 "_wire_encoder_factory_8hpp_source.html":[13,0,0,2,17,1,4,1,15],
-"_worker_binding_8hpp_source.html":[13,0,0,2,8,3,31],
+"_worker_binding_8hpp_source.html":[13,0,0,2,8,3,32],
 "_x11_cursor_scale_8hpp_source.html":[13,0,0,1,1,12,44],
 "_x_y_z12_8hpp_source.html":[13,0,0,2,17,1,4,0,38],
 "_y210_8hpp_source.html":[13,0,0,2,17,1,4,0,39],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "class_application.html":[12,0,81],
 "class_application.html#a31900659c3741cc3e899ed6561246e1d":[12,0,81,0],
 "class_audio_1_1_application_plugin.html":[12,0,2,1],
-"class_audio_1_1_application_plugin.html#a9b3e4699fab1f6f97d5443a371dbf276":[12,0,2,1,0],
-"class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8":[12,0,2,1,1]
+"class_audio_1_1_application_plugin.html#a5094b7d91437e18fc367086477d23cc0":[12,0,2,1,0]
 };

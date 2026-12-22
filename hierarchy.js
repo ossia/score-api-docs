@@ -812,6 +812,7 @@ var hierarchy =
     [ "Protocols::convert_osc_transport_to_server", "struct_protocols_1_1convert__osc__transport__to__server.html", null ],
     [ "Scenario::CopiedCables", "struct_scenario_1_1_copied_cables.html", null ],
     [ "Scenario::CopiedPaths", "struct_scenario_1_1_copied_paths.html", null ],
+    [ "score::StartScreen::LocalDocuments::Copy", "structscore_1_1_start_screen_1_1_local_documents_1_1_copy.html", null ],
     [ "score::gfx::RenderedScenePreprocessorNode::CopyLayout", "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_copy_layout.html", null ],
     [ "Gfx::CornerWarp", "struct_gfx_1_1_corner_warp.html", null ],
     [ "Recording::CountInHold::Count", "struct_recording_1_1_count_in_hold_1_1_count.html", null ],
@@ -1237,7 +1238,8 @@ var hierarchy =
       [ "oscr::CustomItem< Item, Control >", "classoscr_1_1_custom_item.html", [
         [ "oscr::CustomControl< Item >", "classoscr_1_1_custom_control.html", null ],
         [ "oscr::CustomMultiControl< Item >", "classoscr_1_1_custom_multi_control.html", null ]
-      ] ]
+      ] ],
+      [ "oscr::LineEditRow", "classoscr_1_1_line_edit_row.html", null ]
     ] ],
     [ "avnd_tools::btrk::spectral_flux_odf::filter_band", "structavnd__tools_1_1btrk_1_1spectral__flux__odf_1_1filter__band.html", null ],
     [ "Patternist::FitLayout", "struct_patternist_1_1_fit_layout.html", null ],
@@ -1655,8 +1657,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< Model >", "classid__base__t.html", null ],
     [ "id_base_t< model >", "classid__base__t.html", null ],
+    [ "id_base_t< Model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -3166,8 +3168,8 @@ var hierarchy =
     [ "Path< Media::Sound::ProcessModel >", "class_path.html", null ],
     [ "Path< Media::Step::Model >", "class_path.html", null ],
     [ "Path< Midi::ProcessModel >", "class_path.html", null ],
-    [ "Path< model >", "class_path.html", null ],
     [ "Path< Model >", "class_path.html", null ],
+    [ "Path< model >", "class_path.html", null ],
     [ "Path< model_t >", "class_path.html", null ],
     [ "Path< Nodal::Model >", "class_path.html", null ],
     [ "Path< Note >", "class_path.html", null ],
@@ -3934,7 +3936,8 @@ var hierarchy =
           [ "Media::Step::Item", "class_media_1_1_step_1_1_item.html", null ],
           [ "Process::DefaultEffectItem", "class_process_1_1_default_effect_item.html", null ],
           [ "Scenario::NodalContainer", "struct_scenario_1_1_nodal_container.html", null ],
-          [ "Scenario::NodalIntervalView", "class_scenario_1_1_nodal_interval_view.html", null ]
+          [ "Scenario::NodalIntervalView", "class_scenario_1_1_nodal_interval_view.html", null ],
+          [ "oscr::LineEditRow", "classoscr_1_1_line_edit_row.html", null ]
         ] ],
         [ "score::RectItem", "classscore_1_1_rect_item.html", null ]
       ] ],

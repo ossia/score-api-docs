@@ -38,6 +38,7 @@ var namespaceoscr =
     [ "latest_value", "structoscr_1_1latest__value.html", "structoscr_1_1latest__value" ],
     [ "LayerFactory", "classoscr_1_1_layer_factory.html", null ],
     [ "LayoutBuilder", "structoscr_1_1_layout_builder.html", "structoscr_1_1_layout_builder" ],
+    [ "LineEditRow", "classoscr_1_1_line_edit_row.html", "classoscr_1_1_line_edit_row" ],
     [ "Logger", "structoscr_1_1_logger.html", null ],
     [ "MatchingWidget", "structoscr_1_1_matching_widget.html", null ],
     [ "MatchingWidget< Field >", "structoscr_1_1_matching_widget_3_01_field_01_4.html", null ],

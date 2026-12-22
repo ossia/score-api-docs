@@ -138,6 +138,8 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>initialize</b
 <tr class="memitem:a024c89188fde0dc4d4d6c7a750c16b1b" id="r_a024c89188fde0dc4d4d6c7a750c16b1b"><td class="memItemLeft" align="right" valign="top"><a id="a024c89188fde0dc4d4d6c7a750c16b1b" name="a024c89188fde0dc4d4d6c7a750c16b1b"></a>
 virtual std::shared_ptr&lt; ossia::audio_engine &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>make_engine</b> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;settings, const <a class="el" href="structscore_1_1_application_context.html">score::ApplicationContext</a> &amp;ctx)=0</td></tr>
 <tr class="separator:a024c89188fde0dc4d4d6c7a750c16b1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a7d4b00a5fc5f844981a045ddfdf76c" id="r_a3a7d4b00a5fc5f844981a045ddfdf76c"><td class="memItemLeft" align="right" valign="top">virtual std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_audio_factory.html#a3a7d4b00a5fc5f844981a045ddfdf76c">engineChannels</a> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;settings)</td></tr>
+<tr class="separator:a3a7d4b00a5fc5f844981a045ddfdf76c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a22d4baf140b3c50a381b83c15311270c" id="r_a22d4baf140b3c50a381b83c15311270c"><td class="memItemLeft" align="right" valign="top"><a id="a22d4baf140b3c50a381b83c15311270c" name="a22d4baf140b3c50a381b83c15311270c"></a>
 virtual QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>make_settings</b> (<a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;m, <a class="el" href="class_audio_1_1_settings_1_1_view.html">Audio::Settings::View</a> &amp;v, <a class="el" href="classscore_1_1_settings_command_dispatcher.html">score::SettingsCommandDispatcher</a> &amp;, QWidget *parent)=0</td></tr>
 <tr class="separator:a22d4baf140b3c50a381b83c15311270c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -156,6 +158,36 @@ static QComboBox *&#160;</td><td class="memItemRight" valign="bottom"><b>addBuff
 static QComboBox *&#160;</td><td class="memItemRight" valign="bottom"><b>addSampleRateWidget</b> (QWidget &amp;widg, <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;m, <a class="el" href="class_audio_1_1_settings_1_1_view.html">Audio::Settings::View</a> &amp;v)</td></tr>
 <tr class="separator:ab6a3222e3a91dd36bc318bc9cb35d2e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a3a7d4b00a5fc5f844981a045ddfdf76c" name="a3a7d4b00a5fc5f844981a045ddfdf76c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a7d4b00a5fc5f844981a045ddfdf76c">&#9670;&#160;</a></span>engineChannels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; int, int &gt; Audio::AudioFactory::engineChannels </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;&#160;</td>
+          <td class="paramname"><em>settings</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The inputs and outputs of the engine make_engine would open with these settings: by default the counts saved in them. An estimate where the device decides (ALSA, ASIO and PortAudio open at most what it has). </p>
+
+<p>Reimplemented in <a class="el" href="class_audio_1_1_s_d_l_factory.html#a0d056679180d0c24972bc6d4eec747e3">Audio::SDLFactory</a>, and <a class="el" href="class_audio_1_1_dummy_factory.html#a32dcd8f542ab0b29aded6ccf3ecce222">Audio::DummyFactory</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_audio_interface_8hpp_source.html">AudioInterface.hpp</a></li>
 <li><b>AudioInterface.cpp</b></li>

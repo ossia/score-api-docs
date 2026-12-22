@@ -230,6 +230,7 @@ var NAVTREEINDEX3 =
 "_library_widget_8hpp_source.html":[13,0,0,2,21,0,5],
 "_licenses_8hpp_source.html":[13,0,0,1,0,6,5],
 "_light_8hpp_source.html":[13,0,0,2,35,0,49],
+"_line_edit_row_8hpp_source.html":[13,0,0,2,8,3,18],
 "_linear_segment_8hpp_source.html":[13,0,0,2,11,0,4,0,0],
 "_linux_2_plug_frame_8hpp_source.html":[13,0,0,2,39,0,0,0,0],
 "_list_network_addresses_8hpp_source.html":[13,0,0,1,1,12,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "_local_protocol_factory_8hpp_source.html":[13,0,0,2,14,2,0,1],
 "_local_protocol_settings_widget_8hpp_source.html":[13,0,0,2,14,2,0,2],
 "_local_specific_settings_8hpp_source.html":[13,0,0,2,14,2,0,3],
-"_local_tree_2_interval_component_8hpp_source.html":[13,0,0,2,32,3,1],
-"_local_tree_2_process_component_8hpp_source.html":[13,0,0,2,3,2,0]
+"_local_tree_2_interval_component_8hpp_source.html":[13,0,0,2,32,3,1]
 };

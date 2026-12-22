@@ -1261,6 +1261,10 @@ template&lt;typename CopiedObjects , typename ParentObject &gt; </td></tr>
 <tr class="separator:a3ecda0031f1010555223f554c30e0703"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6a25d5ac8eeb98f3671b92754a67660e" id="r_a6a25d5ac8eeb98f3671b92754a67660e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a6a25d5ac8eeb98f3671b92754a67660e">addPickedProcess</a> (<a class="el" href="class_scenario_1_1_command_1_1_macro.html">Command::Macro</a> &amp;m, const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, const <a class="el" href="struct_library_1_1_picked_process.html">Library::PickedProcess</a> &amp;p, std::optional&lt; QPointF &gt; pos)</td></tr>
 <tr class="separator:a6a25d5ac8eeb98f3671b92754a67660e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6121cfddf86ae2c6d3ce70c9a564700d" id="r_a6121cfddf86ae2c6d3ce70c9a564700d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a6121cfddf86ae2c6d3ce70c9a564700d">pickProcessForPort</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;from, std::optional&lt; QPointF &gt; nodePos, std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt; setup)</td></tr>
+<tr class="separator:a6121cfddf86ae2c6d3ce70c9a564700d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abfaa1ac30af714fa6ba15ee4b3915a30" id="r_abfaa1ac30af714fa6ba15ee4b3915a30"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#abfaa1ac30af714fa6ba15ee4b3915a30">pickProcessForPortInNewBox</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> &amp;scenario, const <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> &amp;pt, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;from, std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt; setup)</td></tr>
+<tr class="separator:abfaa1ac30af714fa6ba15ee4b3915a30"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a77915306f151d8cb1192ab3eb38f5a27" id="r_a77915306f151d8cb1192ab3eb38f5a27"><td class="memItemLeft" align="right" valign="top"><a id="a77915306f151d8cb1192ab3eb38f5a27" name="a77915306f151d8cb1192ab3eb38f5a27"></a>
 const QVector&lt; <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>intervalsBeforeTimeSync</b> (const <a class="el" href="class_scenario_1_1_base_scenario.html">BaseScenario</a> &amp;scen, const <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_scenario_1_1_time_sync_model.html">TimeSyncModel</a> &gt; &amp;timeSyncId)</td></tr>
 <tr class="separator:a77915306f151d8cb1192ab3eb38f5a27"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1309,15 +1313,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>isBus</b> (const <a c
 <tr class="separator:ae5fa1f016f920bf0791a9bb04f2610c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7eafac8eb7b323e368b8dbc9e71ff4e5" id="r_a7eafac8eb7b323e368b8dbc9e71ff4e5"><td class="memItemLeft" align="right" valign="top">QPointF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a7eafac8eb7b323e368b8dbc9e71ff4e5">freeProcessPositionBelow</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;model, QPointF desired, QSizeF size, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *ignore) noexcept</td></tr>
 <tr class="separator:a7eafac8eb7b323e368b8dbc9e71ff4e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b21d790021f2f8a67946e8dc0eb3ed0" id="r_a5b21d790021f2f8a67946e8dc0eb3ed0"><td class="memItemLeft" align="right" valign="top">QPointF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a5b21d790021f2f8a67946e8dc0eb3ed0">freeProcessPositionNear</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;model, QPointF desired, QSizeF size, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *ignore) noexcept</td></tr>
+<tr class="separator:a5b21d790021f2f8a67946e8dc0eb3ed0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a855eadfd3de9d72f0ad6dafeaf01b0a6" id="r_a855eadfd3de9d72f0ad6dafeaf01b0a6"><td class="memItemLeft" align="right" valign="top"><a id="a855eadfd3de9d72f0ad6dafeaf01b0a6" name="a855eadfd3de9d72f0ad6dafeaf01b0a6"></a>
 QPointF&#160;</td><td class="memItemRight" valign="bottom"><b>newProcessPosition</b> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;cst) noexcept</td></tr>
 <tr class="separator:a855eadfd3de9d72f0ad6dafeaf01b0a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acecc8359e0b5a8bd5cbc028c8a472ef9" id="r_acecc8359e0b5a8bd5cbc028c8a472ef9"><td class="memItemLeft" align="right" valign="top">QPointF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#acecc8359e0b5a8bd5cbc028c8a472ef9">newProcessPositionAround</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;model, QPointF center) noexcept</td></tr>
 <tr class="separator:acecc8359e0b5a8bd5cbc028c8a472ef9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3a2143946d1434c1332112fd93798592" id="r_a3a2143946d1434c1332112fd93798592"><td class="memItemLeft" align="right" valign="top"><a id="a3a2143946d1434c1332112fd93798592" name="a3a2143946d1434c1332112fd93798592"></a>
-QPointF&#160;</td><td class="memItemRight" valign="bottom"><b>newProcessPositionAfter</b> (const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;model, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;previous) noexcept</td></tr>
-<tr class="memdesc:a3a2143946d1434c1332112fd93798592"><td class="mdescLeft">&#160;</td><td class="mdescRight">Position for a node created right after <code>previous</code> in the signal chain. <br /></td></tr>
-<tr class="separator:a3a2143946d1434c1332112fd93798592"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d606664840a67b42de3d6668a71c662" id="r_a4d606664840a67b42de3d6668a71c662"><td class="memItemLeft" align="right" valign="top">QPointF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a4d606664840a67b42de3d6668a71c662">newProcessPositionAfter</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;model, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;previous, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *created) noexcept</td></tr>
+<tr class="separator:a4d606664840a67b42de3d6668a71c662"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acb8c083cc8a66482ce6482bf7207df3a" id="r_acb8c083cc8a66482ce6482bf7207df3a"><td class="memItemLeft" align="right" valign="top">QPointF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#acb8c083cc8a66482ce6482bf7207df3a">newProcessPositionBefore</a> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;model, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;next, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *created) noexcept</td></tr>
 <tr class="separator:acb8c083cc8a66482ce6482bf7207df3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade9073620a89eb52c5ac4fcf1dc5918f" id="r_ade9073620a89eb52c5ac4fcf1dc5918f"><td class="memItemLeft" align="right" valign="top"><a id="ade9073620a89eb52c5ac4fcf1dc5918f" name="ade9073620a89eb52c5ac4fcf1dc5918f"></a>
@@ -1392,6 +1396,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>loadPresetBeforePort<
 <tr class="memitem:aa7464a1af25b403f94f1c552c7644b98" id="r_aa7464a1af25b403f94f1c552c7644b98"><td class="memItemLeft" align="right" valign="top"><a id="aa7464a1af25b403f94f1c552c7644b98" name="aa7464a1af25b403f94f1c552c7644b98"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>loadPresetAfterPort</b> (<a class="el" href="class_scenario_1_1_scenario_document_presenter.html">Scenario::ScenarioDocumentPresenter</a> &amp;parent, const <a class="el" href="struct_process_1_1_preset.html">Process::Preset</a> &amp;dat, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;parentProcess, const <a class="el" href="class_process_1_1_outlet.html">Process::Outlet</a> &amp;p, bool tryOtherOutlets)</td></tr>
 <tr class="separator:aa7464a1af25b403f94f1c552c7644b98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2a7f9b0c60ecb79836c2016b7057a12c" id="r_a2a7f9b0c60ecb79836c2016b7057a12c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a2a7f9b0c60ecb79836c2016b7057a12c">cableNewProcessToPort</a> (<a class="el" href="class_scenario_1_1_command_1_1_macro.html">Command::Macro</a> &amp;m, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;interval, <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;proc, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;from, std::optional&lt; QPointF &gt; nodePos, const std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt; &amp;setup)</td></tr>
+<tr class="separator:a2a7f9b0c60ecb79836c2016b7057a12c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae146d8df1cbfbd3e2831447da4bbdf42" id="r_ae146d8df1cbfbd3e2831447da4bbdf42"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#ae146d8df1cbfbd3e2831447da4bbdf42">addProcessCabledToPort</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;interval, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;from, std::optional&lt; QPointF &gt; nodePos, const std::function&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *(<a class="el" href="class_scenario_1_1_command_1_1_macro.html">Command::Macro</a> &amp;)&gt; &amp;create, const std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt; &amp;setup)</td></tr>
+<tr class="separator:ae146d8df1cbfbd3e2831447da4bbdf42"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e625b255abe4a0e220e0cf18ce32630" id="r_a2e625b255abe4a0e220e0cf18ce32630"><td class="memItemLeft" align="right" valign="top"><a id="a2e625b255abe4a0e220e0cf18ce32630" name="a2e625b255abe4a0e220e0cf18ce32630"></a>
 QByteArray&#160;</td><td class="memItemRight" valign="bottom"><b>renderSceneToSvg</b> (QGraphicsScene &amp;scene, const QString &amp;path, QRectF rect)</td></tr>
 <tr class="separator:a2e625b255abe4a0e220e0cf18ce32630"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1958,6 +1966,59 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
 
 </div>
 </div>
+<a id="ae146d8df1cbfbd3e2831447da4bbdf42" name="ae146d8df1cbfbd3e2831447da4bbdf42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae146d8df1cbfbd3e2831447da4bbdf42">&#9670;&#160;</a></span>addProcessCabledToPort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * Scenario::addProcessCabledToPort </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#160;</td>
+          <td class="paramname"><em>from</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; QPointF &gt;&#160;</td>
+          <td class="paramname"><em>nodePos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *(<a class="el" href="class_scenario_1_1_command_1_1_macro.html">Command::Macro</a> &amp;)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>create</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>setup</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Adds the process that <code>create</code> makes to <code>interval</code>, cabled to <code>from</code> as Tab on the port chains it: after an outlet, before an inlet. Its node goes at <code>nodePos</code>, beside the cursor on the port's side, or below the nodes there; without one, beside the port's node. <code>setup</code> runs once it exists, before the cable is made. Nothing is made, and null returned, when the process has no port to cable to <code>from</code> or <code>setup</code> returns false. </p>
+
+</div>
+</div>
 <a id="aafdcb33552fbe9acfc3d4662da41b584" name="aafdcb33552fbe9acfc3d4662da41b584"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aafdcb33552fbe9acfc3d4662da41b584">&#9670;&#160;</a></span>autoLayoutNodes()</h2>
 
@@ -1996,6 +2057,65 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
       </table>
 </div><div class="memdoc">
 <p>layoutNodes, applied as one undoable command; nothing when no node moves. Whether anything moved. </p>
+
+</div>
+</div>
+<a id="a2a7f9b0c60ecb79836c2016b7057a12c" name="a2a7f9b0c60ecb79836c2016b7057a12c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2a7f9b0c60ecb79836c2016b7057a12c">&#9670;&#160;</a></span>cableNewProcessToPort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Scenario::cableNewProcessToPort </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_scenario_1_1_command_1_1_macro.html">Command::Macro</a> &amp;&#160;</td>
+          <td class="paramname"><em>m</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#160;</td>
+          <td class="paramname"><em>from</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; QPointF &gt;&#160;</td>
+          <td class="paramname"><em>nodePos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>setup</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Places <code>proc</code>, just made in <code>interval</code> by <code>m</code>, and cables it to <code>from</code> as addProcessCabledToPort does, in the same macro. False when <code>proc</code> has no port to cable to <code>from</code>, or <code>setup</code> failed: nothing of the macro is to be kept then. </p>
 
 </div>
 </div>
@@ -2297,6 +2417,55 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
 </table>
 </div><div class="memdoc">
 <p>Slides <code>desired</code> downwards until a node of that size does not overlap any process of <code>model</code>. The X is left where the caller put it, so a node chained after another one stays next to it however much is drawn further to the right. </p>
+
+</div>
+</div>
+<a id="a5b21d790021f2f8a67946e8dc0eb3ed0" name="a5b21d790021f2f8a67946e8dc0eb3ed0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b21d790021f2f8a67946e8dc0eb3ed0">&#9670;&#160;</a></span>freeProcessPositionNear()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">SCORE_PLUGIN_SCENARIO_EXPORT QPointF Scenario::freeProcessPositionNear </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>model</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QPointF&#160;</td>
+          <td class="paramname"><em>desired</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QSizeF&#160;</td>
+          <td class="paramname"><em>size</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td>
+          <td class="paramname"><em>ignore</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The position closest to <code>desired</code> where a node of that size does not overlap any process of <code>model</code>, whichever side of them it is on: what a drop at <code>desired</code> gets when something is already there. </p>
 
 </div>
 </div>
@@ -2722,6 +2891,49 @@ template&lt;typename Signatures &gt; </div>
 
 </div>
 </div>
+<a id="a4d606664840a67b42de3d6668a71c662" name="a4d606664840a67b42de3d6668a71c662"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d606664840a67b42de3d6668a71c662">&#9670;&#160;</a></span>newProcessPositionAfter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">SCORE_PLUGIN_SCENARIO_EXPORT QPointF Scenario::newProcessPositionAfter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>model</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td>
+          <td class="paramname"><em>created</em> = <code>nullptr</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Position for a node created right after <code>previous</code> in the signal chain. <code>created</code>, when it already lives in the interval, gives its size and is excluded from the overlap test. </p>
+
+</div>
+</div>
 <a id="acecc8359e0b5a8bd5cbc028c8a472ef9" name="acecc8359e0b5a8bd5cbc028c8a472ef9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acecc8359e0b5a8bd5cbc028c8a472ef9">&#9670;&#160;</a></span>newProcessPositionAround()</h2>
 
@@ -2962,6 +3174,100 @@ template&lt;typename Signatures &gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Opens the process picker at the mouse, for the processes with one of the <code>acceptable</code> flags: <code>picked</code> gets the choice, if one is made. </p>
+
+</div>
+</div>
+<a id="a6121cfddf86ae2c6d3ce70c9a564700d" name="a6121cfddf86ae2c6d3ce70c9a564700d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6121cfddf86ae2c6d3ce70c9a564700d">&#9670;&#160;</a></span>pickProcessForPort()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::pickProcessForPort </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#160;</td>
+          <td class="paramname"><em>from</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; QPointF &gt;&#160;</td>
+          <td class="paramname"><em>nodePos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt;&#160;</td>
+          <td class="paramname"><em>setup</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A cable from <code>from</code> let go of over <code>interval</code>, away from any port: opens the picker with what can be cabled to it, as Tab on the port does, and adds the choice to <code>interval</code>, cabled to the port (addProcessCabledToPort). <code>setup</code> gets the new process before it is cabled; when it returns false, nothing is made. </p>
+
+</div>
+</div>
+<a id="abfaa1ac30af714fa6ba15ee4b3915a30" name="abfaa1ac30af714fa6ba15ee4b3915a30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfaa1ac30af714fa6ba15ee4b3915a30">&#9670;&#160;</a></span>pickProcessForPortInNewBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::pickProcessForPortInNewBox </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>scenario</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_scenario_1_1_point.html">Scenario::Point</a> &amp;&#160;</td>
+          <td class="paramname"><em>pt</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#160;</td>
+          <td class="paramname"><em>from</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; bool(<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;, const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;, <a class="el" href="structscore_1_1_dispatcher.html">score::Dispatcher</a> &amp;)&gt;&#160;</td>
+          <td class="paramname"><em>setup</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A cable from <code>from</code> let go of over the emptiness of <code>scenario</code>: opens the picker with what can be cabled to it, and puts the choice in a new box at <code>pt</code>, cabled to the port, started on play as a double-click's box. </p>
 
 </div>
 </div>

@@ -142,7 +142,7 @@ Public Attributes</h2></td></tr>
 <b>Initial value:</b><div class="fragment"><div class="line">{[](QPointF scenePos) {</div>
 <div class="line">    <span class="keywordflow">if</span>(portDragLine)</div>
 <div class="line">    {</div>
-<div class="line">      updateDragLineCoords(*portDragLine-&gt;scene(), scenePos);</div>
+<div class="line">      updateDragLineCoords(*portDragLine-&gt;scene(), scenePos, portDragRadius);</div>
 <div class="line">      portDragLine-&gt;setLine(portDragLineCoords);</div>
 <div class="line">    }</div>
 <div class="line">  }}</div>

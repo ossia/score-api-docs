@@ -251,6 +251,9 @@ template&lt;typename Item , typename Field &gt; </td></tr>
 <tr class="memitem:a2b76be764ce0b3d6898abaa597a30efe"><td class="memTemplItemLeft" align="right" valign="top">static consteval bool&#160;</td><td class="memTemplItemRight" valign="bottom"><b>shownAsCombo</b> ()</td></tr>
 <tr class="memdesc:a2b76be764ce0b3d6898abaa597a30efe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the native widget of Field, as Item presents it, is a QGraphicsCombo. <br /></td></tr>
 <tr class="separator:a2b76be764ce0b3d6898abaa597a30efe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac80b0cd9522a4102e7fc2b590401cfc6" id="r_ac80b0cd9522a4102e7fc2b590401cfc6"><td class="memTemplParams" colspan="2">template&lt;typename Item &gt; </td></tr>
+<tr class="memitem:ac80b0cd9522a4102e7fc2b590401cfc6"><td class="memTemplItemLeft" align="right" valign="top">static QGraphicsItem &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="structoscr_1_1_layout_builder.html#ac80b0cd9522a4102e7fc2b590401cfc6">rowOf</a> (const <a class="el" href="struct_process_1_1_control_layout.html">Process::ControlLayout</a> &amp;lay)</td></tr>
+<tr class="separator:ac80b0cd9522a4102e7fc2b590401cfc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0290b03017a46868efc75c066c5a6394" id="r_a0290b03017a46868efc75c066c5a6394"><td class="memItemLeft" align="right" valign="top"><a id="a0290b03017a46868efc75c066c5a6394" name="a0290b03017a46868efc75c066c5a6394"></a>
 static QString&#160;</td><td class="memItemRight" valign="bottom"><b>displayText</b> (const <a class="el" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a> &amp;port, const ossia::value &amp;v, const QFontMetricsF &amp;metrics, qreal max_width=72.)</td></tr>
 <tr class="memdesc:a0290b03017a46868efc75c066c5a6394"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a display shows for a value: an entry's name, or a number. <br /></td></tr>
@@ -328,6 +331,37 @@ std::vector&lt; <a class="el" href="classscore_1_1_graphics_layout.html">score::
 <tr class="separator:a8c0e66eac6cd85591ee25a62b0efa6f2 inherit pub_attribs_struct_process_1_1_layout_builder_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ac80b0cd9522a4102e7fc2b590401cfc6" name="ac80b0cd9522a4102e7fc2b590401cfc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac80b0cd9522a4102e7fc2b590401cfc6">&#9670;&#160;</a></span>rowOf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Info &gt; </div>
+<div class="memtemplate">
+template&lt;typename Item &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static QGraphicsItem &amp; <a class="el" href="structoscr_1_1_layout_builder.html">oscr::LayoutBuilder</a>&lt; Info &gt;::rowOf </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_process_1_1_control_layout.html">Process::ControlLayout</a> &amp;&#160;</td>
+          <td class="paramname"><em>lay</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What goes in the layout for a control: its row, or for a line edit that wraps its text, a row that gives it the width of its column. </p>
+
+</div>
+</div>
 <a id="ae8be935f300570dd8e733a2c671c5bd0" name="ae8be935f300570dd8e733a2c671c5bd0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae8be935f300570dd8e733a2c671c5bd0">&#9670;&#160;</a></span>setupCondition()</h2>
 

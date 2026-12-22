@@ -129,6 +129,9 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ae8f1114b847662e733380ca33140c5e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab534ff6a2b488ad0f542aa9033fbfcc3" id="r_ab534ff6a2b488ad0f542aa9033fbfcc3"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; ossia::audio_engine &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_s_d_l_factory.html#ab534ff6a2b488ad0f542aa9033fbfcc3">make_engine</a> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;set, const <a class="el" href="structscore_1_1_application_context.html">score::ApplicationContext</a> &amp;ctx) override</td></tr>
 <tr class="separator:ab534ff6a2b488ad0f542aa9033fbfcc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d056679180d0c24972bc6d4eec747e3" id="r_a0d056679180d0c24972bc6d4eec747e3"><td class="memItemLeft" align="right" valign="top">std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_s_d_l_factory.html#a0d056679180d0c24972bc6d4eec747e3">engineChannels</a> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;) override</td></tr>
+<tr class="memdesc:a0d056679180d0c24972bc6d4eec747e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">A stereo output, and no input.  <br /></td></tr>
+<tr class="separator:a0d056679180d0c24972bc6d4eec747e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1940d21e38a83f1e0c191867f107bcee" id="r_a1940d21e38a83f1e0c191867f107bcee"><td class="memItemLeft" align="right" valign="top">QWidget *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_s_d_l_factory.html#a1940d21e38a83f1e0c191867f107bcee">make_settings</a> (<a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;m, <a class="el" href="class_audio_1_1_settings_1_1_view.html">Audio::Settings::View</a> &amp;v, <a class="el" href="classscore_1_1_settings_command_dispatcher.html">score::SettingsCommandDispatcher</a> &amp;m_disp, QWidget *parent) override</td></tr>
 <tr class="separator:a1940d21e38a83f1e0c191867f107bcee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_base"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_base')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_base.html">score::InterfaceBase</a></td></tr>
@@ -172,6 +175,36 @@ static QComboBox *&#160;</td><td class="memItemRight" valign="bottom"><b>addSamp
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="class_audio_1_1_audio_factory.html">Audio::AudioFactory</a>.</p>
+
+</div>
+</div>
+<a id="a0d056679180d0c24972bc6d4eec747e3" name="a0d056679180d0c24972bc6d4eec747e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d056679180d0c24972bc6d4eec747e3">&#9670;&#160;</a></span>engineChannels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; int, int &gt; Audio::SDLFactory::engineChannels </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>A stereo output, and no input. </p>
+
+<p>Reimplemented from <a class="el" href="class_audio_1_1_audio_factory.html#a3a7d4b00a5fc5f844981a045ddfdf76c">Audio::AudioFactory</a>.</p>
 
 </div>
 </div>

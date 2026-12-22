@@ -1,5 +1,6 @@
 var structscore_1_1_online_example =
 [
+    [ "isTemplate", "structscore_1_1_online_example.html#a71f75498c0747d091e1640cc1d84d172", null ],
     [ "file", "structscore_1_1_online_example.html#a7636b3e6e5d674ff76720c8f2bedf04f", null ],
     [ "fingerprint", "structscore_1_1_online_example.html#ab950781357bad1596b54543ce8c1509a", null ],
     [ "format", "structscore_1_1_online_example.html#ac5c556f934862f2a86bab06ba0a1d530", null ],

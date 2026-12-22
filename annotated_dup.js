@@ -39,16 +39,16 @@ var annotated_dup =
         [ "View", "class_audio_1_1_settings_1_1_view.html", null ]
       ] ],
       [ "ApplicationPlugin", "class_audio_1_1_application_plugin.html", "class_audio_1_1_application_plugin" ],
-      [ "AudioFactory", "class_audio_1_1_audio_factory.html", null ],
+      [ "AudioFactory", "class_audio_1_1_audio_factory.html", "class_audio_1_1_audio_factory" ],
       [ "AudioFactoryList", "class_audio_1_1_audio_factory_list.html", null ],
       [ "AudioPreviewExecutor", "class_audio_1_1_audio_preview_executor.html", "class_audio_1_1_audio_preview_executor" ],
-      [ "DummyFactory", "class_audio_1_1_dummy_factory.html", null ],
+      [ "DummyFactory", "class_audio_1_1_dummy_factory.html", "class_audio_1_1_dummy_factory" ],
       [ "JackFactory", "class_audio_1_1_jack_factory.html", null ],
       [ "PortAudioCard", "struct_audio_1_1_port_audio_card.html", null ],
       [ "PortAudioFactory", "class_audio_1_1_port_audio_factory.html", null ],
       [ "PortAudioScope", "struct_audio_1_1_port_audio_scope.html", null ],
       [ "PulseAudioFactory", "class_audio_1_1_pulse_audio_factory.html", null ],
-      [ "SDLFactory", "class_audio_1_1_s_d_l_factory.html", null ]
+      [ "SDLFactory", "class_audio_1_1_s_d_l_factory.html", "class_audio_1_1_s_d_l_factory" ]
     ] ],
     [ "Automation", "namespace_automation.html", [
       [ "RecreateOnPlay", null, [
@@ -264,7 +264,7 @@ var annotated_dup =
     ] ],
     [ "Dataflow", null, [
       [ "AddressPropagationItem", "struct_dataflow_1_1_address_propagation_item.html", null ],
-      [ "AudioAddressDialog", "class_dataflow_1_1_audio_address_dialog.html", null ],
+      [ "AudioAddressDialog", "class_dataflow_1_1_audio_address_dialog.html", "class_dataflow_1_1_audio_address_dialog" ],
       [ "AudioDevice", "class_dataflow_1_1_audio_device.html", null ],
       [ "AudioInletFactory", "struct_dataflow_1_1_audio_inlet_factory.html", null ],
       [ "AudioOutletFactory", "struct_dataflow_1_1_audio_outlet_factory.html", null ],
@@ -1086,7 +1086,7 @@ var annotated_dup =
       [ "LibraryInterfaceList", "class_library_1_1_library_interface_list.html", null ],
       [ "PickedProcess", "struct_library_1_1_picked_process.html", "struct_library_1_1_picked_process" ],
       [ "PickerOptions", "struct_library_1_1_picker_options.html", "struct_library_1_1_picker_options" ],
-      [ "PortFilter", "struct_library_1_1_port_filter.html", null ],
+      [ "PortFilter", "struct_library_1_1_port_filter.html", "struct_library_1_1_port_filter" ],
       [ "PresetAudition", "class_library_1_1_preset_audition.html", "class_library_1_1_preset_audition" ],
       [ "PresetItemModel", "class_library_1_1_preset_item_model.html", "class_library_1_1_preset_item_model" ],
       [ "PresetLibraryHandler", "class_library_1_1_preset_library_handler.html", null ],
@@ -1611,6 +1611,7 @@ var annotated_dup =
       [ "latest_value", "structoscr_1_1latest__value.html", "structoscr_1_1latest__value" ],
       [ "LayerFactory", "classoscr_1_1_layer_factory.html", null ],
       [ "LayoutBuilder", "structoscr_1_1_layout_builder.html", "structoscr_1_1_layout_builder" ],
+      [ "LineEditRow", "classoscr_1_1_line_edit_row.html", "classoscr_1_1_line_edit_row" ],
       [ "Logger", "structoscr_1_1_logger.html", null ],
       [ "MatchingWidget", "structoscr_1_1_matching_widget.html", null ],
       [ "MatchingWidget< Field >", "structoscr_1_1_matching_widget_3_01_field_01_4.html", null ],
@@ -2625,7 +2626,7 @@ var annotated_dup =
       [ "Transition_T< Scenario_T, ReleaseOnNothing >", "class_scenario_1_1_transition___t_3_01_scenario___t_00_01_release_on_nothing_01_4.html", null ],
       [ "Transition_T< Scenario_T, ReleaseOnState >", "class_scenario_1_1_transition___t_3_01_scenario___t_00_01_release_on_state_01_4.html", null ],
       [ "Transition_T< Scenario_T, ReleaseOnTimeSync >", "class_scenario_1_1_transition___t_3_01_scenario___t_00_01_release_on_time_sync_01_4.html", null ],
-      [ "TransportActions", "class_scenario_1_1_transport_actions.html", null ],
+      [ "TransportActions", "class_scenario_1_1_transport_actions.html", "class_scenario_1_1_transport_actions" ],
       [ "TransportDisplay", "class_scenario_1_1_transport_display.html", "class_scenario_1_1_transport_display" ],
       [ "TriggerInspectorWidget", "class_scenario_1_1_trigger_inspector_widget.html", null ],
       [ "TriggerView", "class_scenario_1_1_trigger_view.html", null ],

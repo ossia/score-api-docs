@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"_slot_8hpp_source.html":[13,0,0,2,32,4,3,5,16],
 "_slot_header_8hpp_source.html":[13,0,0,2,32,4,3,5,17],
 "_slot_library_handler_8hpp_source.html":[13,0,0,2,32,4,7,0],
 "_slot_presenter_8hpp_source.html":[13,0,0,2,32,4,3,5,18],
@@ -20,7 +21,7 @@ var NAVTREEINDEX7 =
 "_sound_metadata_8hpp_source.html":[13,0,0,2,24,0,5,5],
 "_sound_model_8hpp_source.html":[13,0,0,2,24,0,5,6],
 "_sound_presenter_8hpp_source.html":[13,0,0,2,24,0,5,7],
-"_sound_set_8hpp_source.html":[13,0,0,2,8,3,26],
+"_sound_set_8hpp_source.html":[13,0,0,2,8,3,27],
 "_sound_view_8hpp_source.html":[13,0,0,2,24,0,5,8],
 "_spammer_8hpp_source.html":[13,0,0,2,8,2,16],
 "_spectral_difference_8hpp_source.html":[13,0,0,2,5,0,13],
@@ -120,8 +121,8 @@ var NAVTREEINDEX7 =
 "_text_node_8hpp_source.html":[13,0,0,2,17,1,4,69],
 "_text_to_mesh_8hpp_source.html":[13,0,0,2,35,0,73],
 "_text_to_texture_8hpp_source.html":[13,0,0,2,35,0,74],
-"_texture_conversion_8hpp_source.html":[13,0,0,2,8,3,27],
-"_texture_format_8hpp_source.html":[13,0,0,2,8,3,28],
+"_texture_conversion_8hpp_source.html":[13,0,0,2,8,3,28],
+"_texture_format_8hpp_source.html":[13,0,0,2,8,3,29],
 "_texture_info_8hpp_source.html":[13,0,0,2,35,0,75],
 "_texture_kind_8hpp_source.html":[13,0,0,2,17,1,4,70],
 "_texture_layers_8hpp_source.html":[13,0,0,2,37,0,0,11],
@@ -193,7 +194,7 @@ var NAVTREEINDEX7 =
 "_u_y_v_y_8hpp_source.html":[13,0,0,2,17,1,4,1,11],
 "_u_y_v_y_compute_8hpp_source.html":[13,0,0,2,17,1,4,1,12],
 "_ui_channel_8hpp_source.html":[13,0,0,2,22,0,8],
-"_ui_edits_8hpp_source.html":[13,0,0,2,8,3,29],
+"_ui_edits_8hpp_source.html":[13,0,0,2,8,3,30],
 "_undo_application_plugin_8hpp_source.html":[13,0,0,1,0,8,1],
 "_undo_list_widget_8hpp_source.html":[13,0,0,1,0,8,0,0,0],
 "_undo_panel_delegate_8hpp_source.html":[13,0,0,1,0,8,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "_value_types_8_qt6_8hpp_source.html":[13,0,0,2,20,0,2,17],
 "_value_widget_8hpp_source.html":[13,0,0,2,4,0,0,0,5],
 "_value_write_back_8hpp_source.html":[13,0,0,2,20,0,2,18],
-"_variant_based_node_8hpp_source.html":[13,0,0,1,1,7,1,6],
-"_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,14]
+"_variant_based_node_8hpp_source.html":[13,0,0,1,1,7,1,6]
 };

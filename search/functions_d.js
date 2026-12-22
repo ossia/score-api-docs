@@ -13,7 +13,7 @@ var searchData=
   ['newitemsinspected_10',['newItemsInspected',['../class_inspector_panel_1_1_inspector_panel_widget.html#a6722a5be4536d5ad8663f79796b466d5',1,'InspectorPanel::InspectorPanelWidget']]],
   ['newnodeposition_11',['newNodePosition',['../class_scenario_1_1_central_nodal_display.html#aee1763c2b8d9847ac6ad92c257d16c94',1,'Scenario::CentralNodalDisplay']]],
   ['newprocessedfilepath_12',['newProcessedFilePath',['../namespacescore.html#a32796149f51ff5e6483f20895442a6b3',1,'score']]],
-  ['newprocesspositionafter_13',['newProcessPositionAfter',['../namespace_scenario.html#a3a2143946d1434c1332112fd93798592',1,'Scenario']]],
+  ['newprocesspositionafter_13',['newProcessPositionAfter',['../namespace_scenario.html#a4d606664840a67b42de3d6668a71c662',1,'Scenario']]],
   ['newprocesspositionaround_14',['newProcessPositionAround',['../namespace_scenario.html#acecc8359e0b5a8bd5cbc028c8a472ef9',1,'Scenario']]],
   ['newprocesspositionbefore_15',['newProcessPositionBefore',['../namespace_scenario.html#acb8c083cc8a66482ce6482bf7207df3a',1,'Scenario']]],
   ['next_5fdate_16',['next_date',['../struct_nodes_1_1_metro_1_1_node.html#af720e30bf4fad8d732a46f84704f3c81',1,'Nodes::Metro::Node']]],

@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('classscore_1_1_example_card.html','');
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
@@ -126,6 +127,22 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad75be78dc6274e3cd215400f7285f6c2" id="r_ad75be78dc6274e3cd215400f7285f6c2"><td class="memItemLeft" align="right" valign="top"><a id="ad75be78dc6274e3cd215400f7285f6c2" name="ad75be78dc6274e3cd215400f7285f6c2"></a>
 const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>path</b> () const noexcept</td></tr>
 <tr class="separator:ad75be78dc6274e3cd215400f7285f6c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a35f28a035aeb6c1e6cb411b68c569249" id="r_a35f28a035aeb6c1e6cb411b68c569249"><td class="memItemLeft" align="right" valign="top"><a id="a35f28a035aeb6c1e6cb411b68c569249" name="a35f28a035aeb6c1e6cb411b68c569249"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setPageUrl</b> (const QString &amp;url)</td></tr>
+<tr class="memdesc:a35f28a035aeb6c1e6cb411b68c569249"><td class="mdescLeft">&#160;</td><td class="mdescRight">Its documentation page: a button on the card opens it. <br /></td></tr>
+<tr class="separator:a35f28a035aeb6c1e6cb411b68c569249"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a637ab57c340d792f55ab7604f027b304" id="r_a637ab57c340d792f55ab7604f027b304"><td class="memItemLeft" align="right" valign="top"><a id="a637ab57c340d792f55ab7604f027b304" name="a637ab57c340d792f55ab7604f027b304"></a>
+const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>pageUrl</b> () const noexcept</td></tr>
+<tr class="separator:a637ab57c340d792f55ab7604f027b304"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac70518e0c15e2234d1e5bad4b4700588" id="r_ac70518e0c15e2234d1e5bad4b4700588"><td class="memItemLeft" align="right" valign="top"><a id="ac70518e0c15e2234d1e5bad4b4700588" name="ac70518e0c15e2234d1e5bad4b4700588"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setOnlineId</b> (const QString &amp;id)</td></tr>
+<tr class="memdesc:ac70518e0c15e2234d1e5bad4b4700588"><td class="mdescLeft">&#160;</td><td class="mdescRight">The id of the online example it shows, if it is one. <br /></td></tr>
+<tr class="separator:ac70518e0c15e2234d1e5bad4b4700588"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f4a0217a87cf57bee0ead37f7e7edc4" id="r_a3f4a0217a87cf57bee0ead37f7e7edc4"><td class="memItemLeft" align="right" valign="top"><a id="a3f4a0217a87cf57bee0ead37f7e7edc4" name="a3f4a0217a87cf57bee0ead37f7e7edc4"></a>
+const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>onlineId</b> () const noexcept</td></tr>
+<tr class="separator:a3f4a0217a87cf57bee0ead37f7e7edc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42dc7252f116ff6d30a3007a4875894a" id="r_a42dc7252f116ff6d30a3007a4875894a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_example_card.html#a42dc7252f116ff6d30a3007a4875894a">setProgress</a> (std::optional&lt; double &gt; p)</td></tr>
+<tr class="separator:a42dc7252f116ff6d30a3007a4875894a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae658e605145459da06c6c4dddb3c726d" id="r_ae658e605145459da06c6c4dddb3c726d"><td class="memItemLeft" align="right" valign="top"><a id="ae658e605145459da06c6c4dddb3c726d" name="ae658e605145459da06c6c4dddb3c726d"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setDownloadSize</b> (qint64 bytes)</td></tr>
 <tr class="separator:ae658e605145459da06c6c4dddb3c726d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -151,11 +168,18 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>matches</b> (const QS
 <tr class="memdesc:a7445a0267f65ee64f61173a103dbc8a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every one of <code>words</code> is in the name, author, description, path or keywords. <br /></td></tr>
 <tr class="separator:a7445a0267f65ee64f61173a103dbc8a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a4d6dc6924a41e548affbca3448ad7dca" id="r_a4d6dc6924a41e548affbca3448ad7dca"><td class="memItemLeft" align="right" valign="top"><a id="a4d6dc6924a41e548affbca3448ad7dca" name="a4d6dc6924a41e548affbca3448ad7dca"></a>
+static QRect&#160;</td><td class="memItemRight" valign="bottom"><b>pageButtonRect</b> () noexcept</td></tr>
+<tr class="memdesc:a4d6dc6924a41e548affbca3448ad7dca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the web page button is drawn, right of the title. <br /></td></tr>
+<tr class="separator:a4d6dc6924a41e548affbca3448ad7dca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ae023efa5091519db22175c94bbda505e" id="r_ae023efa5091519db22175c94bbda505e"><td class="memItemLeft" align="right" valign="top"><a id="ae023efa5091519db22175c94bbda505e" name="ae023efa5091519db22175c94bbda505e"></a>
 std::function&lt; void(const QString &amp;path, Qt::KeyboardModifiers mods)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>onActivated</b></td></tr>
-<tr class="memdesc:ae023efa5091519db22175c94bbda505e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ctrl (Cmd on macOS): the file is opened itself; Alt: no web page. <br /></td></tr>
+<tr class="memdesc:ae023efa5091519db22175c94bbda505e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ctrl (Cmd on macOS): the file is opened itself. <br /></td></tr>
 <tr class="separator:ae023efa5091519db22175c94bbda505e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7934eac686f16366c2b96726d5889897" id="r_a7934eac686f16366c2b96726d5889897"><td class="memItemLeft" align="right" valign="top"><a id="a7934eac686f16366c2b96726d5889897" name="a7934eac686f16366c2b96726d5889897"></a>
 std::function&lt; void(const QPoint &amp;globalPos)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>onContextMenu</b></td></tr>
@@ -179,6 +203,12 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:aed6d06ed96384bd62665ad15cc985d00" id="r_aed6d06ed96384bd62665ad15cc985d00"><td class="memItemLeft" align="right" valign="top"><a id="aed6d06ed96384bd62665ad15cc985d00" name="aed6d06ed96384bd62665ad15cc985d00"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>paintEvent</b> (QPaintEvent *) override</td></tr>
 <tr class="separator:aed6d06ed96384bd62665ad15cc985d00"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a873332f62f6f2bdd6b9552221ef96cd8" id="r_a873332f62f6f2bdd6b9552221ef96cd8"><td class="memItemLeft" align="right" valign="top"><a id="a873332f62f6f2bdd6b9552221ef96cd8" name="a873332f62f6f2bdd6b9552221ef96cd8"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>event</b> (QEvent *e) override</td></tr>
+<tr class="separator:a873332f62f6f2bdd6b9552221ef96cd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a137a1340b7556be7a3c57b9fe2ff3397" id="r_a137a1340b7556be7a3c57b9fe2ff3397"><td class="memItemLeft" align="right" valign="top"><a id="a137a1340b7556be7a3c57b9fe2ff3397" name="a137a1340b7556be7a3c57b9fe2ff3397"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>mouseMoveEvent</b> (QMouseEvent *e) override</td></tr>
+<tr class="separator:a137a1340b7556be7a3c57b9fe2ff3397"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af94662c5bc3976904d073b051ed02d81" id="r_af94662c5bc3976904d073b051ed02d81"><td class="memItemLeft" align="right" valign="top"><a id="af94662c5bc3976904d073b051ed02d81" name="af94662c5bc3976904d073b051ed02d81"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>enterEvent</b> (QEnterEvent *) override</td></tr>
 <tr class="separator:af94662c5bc3976904d073b051ed02d81"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -195,6 +225,34 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>mouseReleaseEvent</b>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>contextMenuEvent</b> (QContextMenuEvent *e) override</td></tr>
 <tr class="separator:af92207f5a88e6f120532cf8903f74f7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a42dc7252f116ff6d30a3007a4875894a" name="a42dc7252f116ff6d30a3007a4875894a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42dc7252f116ff6d30a3007a4875894a">&#9670;&#160;</a></span>setProgress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::ExampleCard::setProgress </td>
+          <td>(</td>
+          <td class="paramtype">std::optional&lt; double &gt;&#160;</td>
+          <td class="paramname"><em>p</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>While it downloads, from 0 to 1, a line along its bottom edge; -1 when the size is unknown. std::nullopt: not downloading. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="_start_screen_8hpp_source.html">StartScreen.hpp</a></li>
 </ul>

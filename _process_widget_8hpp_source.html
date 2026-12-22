@@ -218,10 +218,12 @@ $(document).ready(function(){initNavTree('_process_widget_8hpp_source.html','');
 <div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  <span class="keywordtype">void</span> editDescription(<span class="keyword">const</span> QString&amp; text, std::function&lt;<span class="keywordtype">void</span>(<span class="keyword">const</span> QString&amp;)&gt; save);</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="keywordtype">void</span> commitDescription();</div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>  QLineEdit* m_presetSearch{};</div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  std::function&lt;void()&gt; m_refreshPresetPreview;</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>};</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  <span class="keywordtype">bool</span> m_presetsApply{};</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  <span class="keywordtype">void</span> updatePresetsSize();</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  std::function&lt;void()&gt; m_refreshPresetPreview;</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>};</div>
 </div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>}</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>}</div>
 <div class="ttc" id="aclass_library_1_1_info_widget_html"><div class="ttname"><a href="class_library_1_1_info_widget.html">Library::InfoWidget</a></div><div class="ttdef"><b>Definition</b> ProcessWidget.cpp:55</div></div>
 <div class="ttc" id="aclass_library_1_1_library_interface_html"><div class="ttname"><a href="class_library_1_1_library_interface.html">Library::LibraryInterface</a></div><div class="ttdef"><b>Definition</b> LibraryInterface.hpp:26</div></div>
 <div class="ttc" id="aclass_library_1_1_preset_audition_html"><div class="ttname"><a href="class_library_1_1_preset_audition.html">Library::PresetAudition</a></div><div class="ttdef"><b>Definition</b> PresetAudition.hpp:24</div></div>

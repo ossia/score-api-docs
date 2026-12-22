@@ -127,6 +127,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac616a2465bdc1e37e64e84a4333d64d8" id="r_ac616a2465bdc1e37e64e84a4333d64d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscore_1_1_g_u_i_elements.html">score::GUIElements</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_application_plugin.html#ac616a2465bdc1e37e64e84a4333d64d8">makeGUIElements</a> () override</td></tr>
 <tr class="memdesc:ac616a2465bdc1e37e64e84a4333d64d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">makeGUIElements  <br /></td></tr>
 <tr class="separator:ac616a2465bdc1e37e64e84a4333d64d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5094b7d91437e18fc367086477d23cc0" id="r_a5094b7d91437e18fc367086477d23cc0"><td class="memItemLeft" align="right" valign="top">std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_application_plugin.html#a5094b7d91437e18fc367086477d23cc0">channels</a> () const</td></tr>
+<tr class="separator:a5094b7d91437e18fc367086477d23cc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:add8a9a93ef3c4c0a10f23c978aa8dbeb" id="r_add8a9a93ef3c4c0a10f23c978aa8dbeb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_application_plugin.html#add8a9a93ef3c4c0a10f23c978aa8dbeb">setPlayingDocument</a> (<a class="el" href="classscore_1_1_document.html">score::Document</a> *doc)</td></tr>
 <tr class="separator:add8a9a93ef3c4c0a10f23c978aa8dbeb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9b3e4699fab1f6f97d5443a371dbf276" id="r_a9b3e4699fab1f6f97d5443a371dbf276"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_application_plugin.html#a9b3e4699fab1f6f97d5443a371dbf276">engineAboutToChange</a> ()</td></tr>
@@ -198,6 +200,24 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>GUIElements</b> = <a
 <tr class="separator:a45b38739c51b1dd0e42e238a3f061e08 inherit pub_types_classscore_1_1_g_u_i_application_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a5094b7d91437e18fc367086477d23cc0" name="a5094b7d91437e18fc367086477d23cc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5094b7d91437e18fc367086477d23cc0">&#9670;&#160;</a></span>channels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::pair&lt; int, int &gt; Audio::ApplicationPlugin::channels </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The inputs and outputs of the sound card, as the audio device of a document has them: those of the running engine, else those the engine of the current settings opens when it starts. Not the counts saved in the settings: a "Default device" has the channels of the system's default one. </p>
+
+</div>
+</div>
 <a id="a9b3e4699fab1f6f97d5443a371dbf276" name="a9b3e4699fab1f6f97d5443a371dbf276"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9b3e4699fab1f6f97d5443a371dbf276">&#9670;&#160;</a></span>engineAboutToChange()</h2>
 

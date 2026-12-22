@@ -456,6 +456,7 @@ var namespacescore =
     [ "alignedOffset", "namespacescore.html#ad19d94e74de358c63f7160645239d281", null ],
     [ "anySerializers", "namespacescore.html#a0b6720796cb590c0cd175f0f5b83d981", null ],
     [ "applyDefaultPalette", "namespacescore.html#aecb3f3ed13189ae832d432b96ef89249", null ],
+    [ "availableDocumentTemplates", "namespacescore.html#a30a1c811e656b973e5f8f1671dc223f4", null ],
     [ "bangFill", "namespacescore.html#aad8e51c55fe3a5107a7361e84a6d1521", null ],
     [ "canSetGlobalScaleFactorLive", "namespacescore.html#a0dfe5e7c281bac8d274b55e963519a1b", null ],
     [ "closeRightClickWidget", "namespacescore.html#acaf49f94ce372b8ebddfe347b42bc5a8", null ],

@@ -24,10 +24,11 @@ var searchData=
   ['buffer_5fbytes_21',['buffer_bytes',['../struct_ui_1_1_buffer_view_1_1_frame.html#ad6967d8501280eb2eccdcd26f2c4ead8',1,'Ui::BufferView::Frame']]],
   ['buffer_5fusage_22',['buffer_usage',['../structscore_1_1gfx_1_1_graphics_s_s_b_o.html#a468d66d44ca15abf685306f104ee91af',1,'score::gfx::GraphicsSSBO']]],
   ['buffercount_23',['bufferCount',['../structscore_1_1gfx_1_1_kms_output_settings.html#a7cee682a4f09179c0b30ca10243f4873',1,'score::gfx::KmsOutputSettings']]],
-  ['builtin_24',['builtin',['../struct_library_1_1_preset_item_model_1_1_node.html#af8f7418a6472d5c3414c4d9eae08276c',1,'Library::PresetItemModel::Node']]],
-  ['builtins_25',['builtins',['../struct_library_1_1_preset_item_model_1_1_node.html#a3512cedb846a46750c502276992be6c6',1,'Library::PresetItemModel::Node']]],
-  ['busaddressable_26',['busAddressable',['../structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#aff2934743bef38f5ec46ca39396082f2',1,'score::gfx::interop::AmdGlExtensions']]],
-  ['buttons_5fafter_27',['buttons_after',['../struct_nodes_1_1_looper_1_1looper__view.html#abcfa80bbe195f3a0c3c267caabb27d32',1,'Nodes::Looper::looper_view']]],
-  ['by_28',['by',['../struct_nodes_1_1_looper_1_1pass__stack_1_1aside__state.html#a5dd429ff1878eae79dd05e7e49654707',1,'Nodes::Looper::pass_stack::aside_state']]],
-  ['bytes_29',['bytes',['../structmtk_1_1midi__clock_1_1message.html#ae8e2ef176d95584cef0f475e11b9999e',1,'mtk::midi_clock::message']]]
+  ['buildsowntree_24',['buildsOwnTree',['../struct_device_1_1_device_capas.html#a8fdf51f06655e065d437feb2408787d3',1,'Device::DeviceCapas']]],
+  ['builtin_25',['builtin',['../struct_library_1_1_preset_item_model_1_1_node.html#af8f7418a6472d5c3414c4d9eae08276c',1,'Library::PresetItemModel::Node']]],
+  ['builtins_26',['builtins',['../struct_library_1_1_preset_item_model_1_1_node.html#a3512cedb846a46750c502276992be6c6',1,'Library::PresetItemModel::Node']]],
+  ['busaddressable_27',['busAddressable',['../structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#aff2934743bef38f5ec46ca39396082f2',1,'score::gfx::interop::AmdGlExtensions']]],
+  ['buttons_5fafter_28',['buttons_after',['../struct_nodes_1_1_looper_1_1looper__view.html#abcfa80bbe195f3a0c3c267caabb27d32',1,'Nodes::Looper::looper_view']]],
+  ['by_29',['by',['../struct_nodes_1_1_looper_1_1pass__stack_1_1aside__state.html#a5dd429ff1878eae79dd05e7e49654707',1,'Nodes::Looper::pass_stack::aside_state']]],
+  ['bytes_30',['bytes',['../structmtk_1_1midi__clock_1_1message.html#ae8e2ef176d95584cef0f475e11b9999e',1,'mtk::midi_clock::message']]]
 ];

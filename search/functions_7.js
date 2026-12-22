@@ -33,12 +33,13 @@ var searchData=
   ['height_30',['height',['../struct_nodes_1_1_looper_1_1looper__view.html#aef1e360831818f56d3dc4438a4fd0a0c',1,'Nodes::Looper::looper_view']]],
   ['heldframes_31',['heldFrames',['../class_recording_1_1_count_in_hold.html#af8240bf3f28f7da7e4c2e73a9808c0ba',1,'Recording::CountInHold']]],
   ['hideallinlets_32',['hideAllInlets',['../namespaceoscr.html#ae627ed911512ad6a894d1a0cc83adc8f',1,'oscr']]],
-  ['hierarchicalscenariocomponent_33',['hierarchicalscenariocomponent',['../class_hierarchical_scenario_component.html#a790566cb77ec6c3421418e8971c2299d',1,'HierarchicalScenarioComponent::HierarchicalScenarioComponent(Args &amp;&amp;... args)'],['../class_hierarchical_scenario_component.html#af17743fb3449d212cac1fdf879bd4130',1,'HierarchicalScenarioComponent::HierarchicalScenarioComponent(score::lazy_init_t, Args &amp;&amp;... args)']]],
-  ['history_34',['history',['../classscore_1_1gfx_1_1_touch_history_renderer.html#a9f7cd071992b55d4bfe70533412c3f81',1,'score::gfx::TouchHistoryRenderer']]],
-  ['hold_35',['hold',['../class_process_1_1_port_probe_hover.html#ac25273da32929b2bc00c526a482a9c89',1,'Process::PortProbeHover']]],
-  ['holders_36',['holders',['../classscore_1_1gfx_1_1_idle_inhibitor.html#a0402c2b6d4a32bbf796e5cf8e2cda87d',1,'score::gfx::IdleInhibitor']]],
-  ['holds_37',['holds',['../class_execution_1_1_execution_action.html#a7a9ed3c84e28855a3924ee1048545bdf',1,'Execution::ExecutionAction::holds()'],['../struct_nodes_1_1_looper_1_1value__loop.html#aac6e8bbdc84362517ef4d81e7ed6e7ab',1,'Nodes::Looper::value_loop::holds()'],['../class_recording_1_1_count_in_hold.html#a315e5621943df5cfa900b0f5ce53a997',1,'Recording::CountInHold::holds()']]],
-  ['holdspointer_38',['holdsPointer',['../structscore_1_1_infinite_scroller.html#a9963b9c506ad5656811b35d04d6fc2a5',1,'score::InfiniteScroller']]],
-  ['hoverprobes_39',['hoverProbes',['../class_process_1_1_preview_settings.html#a507542a46143ca2f9387f733c2971619',1,'Process::PreviewSettings']]],
-  ['hwcodecname_40',['hwCodecName',['../namespacescore_1_1gfx.html#a92fd59953f2b6e16a7360894cee555b0',1,'score::gfx']]]
+  ['hierarchicalbasescenario_33',['HierarchicalBaseScenario',['../class_hierarchical_base_scenario.html#a6787b06bdd3bb839f3e34a44d390ef07',1,'HierarchicalBaseScenario']]],
+  ['hierarchicalscenariocomponent_34',['hierarchicalscenariocomponent',['../class_hierarchical_scenario_component.html#aded6eafff39f9ba70405ecb796d15d27',1,'HierarchicalScenarioComponent::HierarchicalScenarioComponent(Args &amp;&amp;... args)'],['../class_hierarchical_scenario_component.html#af17743fb3449d212cac1fdf879bd4130',1,'HierarchicalScenarioComponent::HierarchicalScenarioComponent(score::lazy_init_t, Args &amp;&amp;... args)']]],
+  ['history_35',['history',['../classscore_1_1gfx_1_1_touch_history_renderer.html#a9f7cd071992b55d4bfe70533412c3f81',1,'score::gfx::TouchHistoryRenderer']]],
+  ['hold_36',['hold',['../class_process_1_1_port_probe_hover.html#ac25273da32929b2bc00c526a482a9c89',1,'Process::PortProbeHover']]],
+  ['holders_37',['holders',['../classscore_1_1gfx_1_1_idle_inhibitor.html#a0402c2b6d4a32bbf796e5cf8e2cda87d',1,'score::gfx::IdleInhibitor']]],
+  ['holds_38',['holds',['../class_execution_1_1_execution_action.html#a7a9ed3c84e28855a3924ee1048545bdf',1,'Execution::ExecutionAction::holds()'],['../struct_nodes_1_1_looper_1_1value__loop.html#aac6e8bbdc84362517ef4d81e7ed6e7ab',1,'Nodes::Looper::value_loop::holds()'],['../class_recording_1_1_count_in_hold.html#a315e5621943df5cfa900b0f5ce53a997',1,'Recording::CountInHold::holds()']]],
+  ['holdspointer_39',['holdsPointer',['../structscore_1_1_infinite_scroller.html#a9963b9c506ad5656811b35d04d6fc2a5',1,'score::InfiniteScroller']]],
+  ['hoverprobes_40',['hoverProbes',['../class_process_1_1_preview_settings.html#a507542a46143ca2f9387f733c2971619',1,'Process::PreviewSettings']]],
+  ['hwcodecname_41',['hwCodecName',['../namespacescore_1_1gfx.html#a92fd59953f2b6e16a7360894cee555b0',1,'score::gfx']]]
 ];

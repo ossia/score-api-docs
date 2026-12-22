@@ -146,19 +146,20 @@ $(document).ready(function(){initNavTree('_pipe_wire_interface_8hpp_source.html'
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  QString prettyName() const override;</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <a class="code hl_namespace" href="namespacestd.html">std</a>::shared_ptr&lt;ossia::audio_engine&gt; make_engine(</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>      const Audio::Settings::Model&amp; set, const <a class="code hl_namespace" href="namespacescore.html">score</a>::ApplicationContext&amp; ctx) override;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  <span class="keywordtype">void</span> setupSettingsWidget(</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      QWidget* w, QFormLayout* lay, Audio::Settings::Model&amp; m, Audio::Settings::View&amp; v,</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      <a class="code hl_namespace" href="namespacescore.html">score</a>::SettingsCommandDispatcher&amp; m_disp);</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  QWidget* make_settings(</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>      Audio::Settings::Model&amp; m, Audio::Settings::View&amp; v,</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      <a class="code hl_namespace" href="namespacescore.html">score</a>::SettingsCommandDispatcher&amp; m_disp, QWidget* parent) override;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>private:</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <a class="code hl_namespace" href="namespacestd.html">std</a>::shared_ptr&lt;libremidi::pipewire::context&gt; m_client;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>};</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>}</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <a class="code hl_namespace" href="namespacestd.html">std</a>::pair&lt;<span class="keywordtype">int</span>, <span class="keywordtype">int</span>&gt; engineChannels(const Audio::Settings::Model&amp; set) override;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <span class="keywordtype">void</span> setupSettingsWidget(</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      QWidget* w, QFormLayout* lay, Audio::Settings::Model&amp; m, Audio::Settings::View&amp; v,</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <a class="code hl_namespace" href="namespacescore.html">score</a>::SettingsCommandDispatcher&amp; m_disp);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  QWidget* make_settings(</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      Audio::Settings::Model&amp; m, Audio::Settings::View&amp; v,</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      <a class="code hl_namespace" href="namespacescore.html">score</a>::SettingsCommandDispatcher&amp; m_disp, QWidget* parent) override;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>private:</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <a class="code hl_namespace" href="namespacestd.html">std</a>::shared_ptr&lt;libremidi::pipewire::context&gt; m_client;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">#endif</span></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
 </div><!-- fragment --></div><!-- contents -->

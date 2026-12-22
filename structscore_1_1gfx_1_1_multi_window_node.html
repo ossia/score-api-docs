@@ -131,7 +131,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ae66849ee43008a09e59c07255d4a6584" id="r_ae66849ee43008a09e59c07255d4a6584"><td class="memItemLeft" align="right" valign="top"><a id="ae66849ee43008a09e59c07255d4a6584" name="ae66849ee43008a09e59c07255d4a6584"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>MultiWindowNode</b> (<a class="el" href="structscore_1_1gfx_1_1_output_node_1_1_configuration.html">Configuration</a> conf, const std::vector&lt; <a class="el" href="struct_gfx_1_1_output_mapping.html">Gfx::OutputMapping</a> &gt; &amp;mappings)</td></tr>
+&#160;</td><td class="memItemRight" valign="bottom"><b>MultiWindowNode</b> (<a class="el" href="structscore_1_1gfx_1_1_output_node_1_1_configuration.html">Configuration</a> conf, const std::vector&lt; <a class="el" href="struct_gfx_1_1_output_mapping.html">Gfx::OutputMapping</a> &gt; &amp;<a class="el" href="structscore_1_1gfx_1_1_multi_window_node.html#ae756055117dde01ba5302ee9596693f0">mappings</a>)</td></tr>
 <tr class="separator:ae66849ee43008a09e59c07255d4a6584"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2d097cec8905100541117d53e7ec5579" id="r_a2d097cec8905100541117d53e7ec5579"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_multi_window_node.html#a2d097cec8905100541117d53e7ec5579">startRendering</a> () override</td></tr>
 <tr class="separator:a2d097cec8905100541117d53e7ec5579"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -184,12 +184,32 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setCornerWarp</b> (in
 <tr class="memitem:a5995db74fe6cb1e9a0c0e7feb2c465e0" id="r_a5995db74fe6cb1e9a0c0e7feb2c465e0"><td class="memItemLeft" align="right" valign="top"><a id="a5995db74fe6cb1e9a0c0e7feb2c465e0" name="a5995db74fe6cb1e9a0c0e7feb2c465e0"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setTransform</b> (int windowIndex, int rotation, bool mirrorX, bool mirrorY)</td></tr>
 <tr class="separator:a5995db74fe6cb1e9a0c0e7feb2c465e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab50e5f043dcd1a64fa583b3c29b376e5" id="r_ab50e5f043dcd1a64fa583b3c29b376e5"><td class="memItemLeft" align="right" valign="top"><a id="ab50e5f043dcd1a64fa583b3c29b376e5" name="ab50e5f043dcd1a64fa583b3c29b376e5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setWindowPosition</b> (int windowIndex, QPoint pos)</td></tr>
+<tr class="separator:ab50e5f043dcd1a64fa583b3c29b376e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac9d36afb61fd6b6dd895fb7a09e21186" id="r_ac9d36afb61fd6b6dd895fb7a09e21186"><td class="memItemLeft" align="right" valign="top"><a id="ac9d36afb61fd6b6dd895fb7a09e21186" name="ac9d36afb61fd6b6dd895fb7a09e21186"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setWindowSize</b> (int windowIndex, QSize size)</td></tr>
+<tr class="separator:ac9d36afb61fd6b6dd895fb7a09e21186"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c5691faaec928799e411888fd976134" id="r_a0c5691faaec928799e411888fd976134"><td class="memItemLeft" align="right" valign="top"><a id="a0c5691faaec928799e411888fd976134" name="a0c5691faaec928799e411888fd976134"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setWindowScreen</b> (int windowIndex, int screenIndex)</td></tr>
+<tr class="memdesc:a0c5691faaec928799e411888fd976134"><td class="mdescLeft">&#160;</td><td class="mdescRight">An index in QGuiApplication::screens() <br /></td></tr>
+<tr class="separator:a0c5691faaec928799e411888fd976134"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae756055117dde01ba5302ee9596693f0" id="r_ae756055117dde01ba5302ee9596693f0"><td class="memItemLeft" align="right" valign="top"><a id="ae756055117dde01ba5302ee9596693f0" name="ae756055117dde01ba5302ee9596693f0"></a>
+const std::vector&lt; <a class="el" href="struct_gfx_1_1_output_mapping.html">Gfx::OutputMapping</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>mappings</b> () const noexcept</td></tr>
+<tr class="memdesc:ae756055117dde01ba5302ee9596693f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the output windows are made from, with what the setters changed. <br /></td></tr>
+<tr class="separator:ae756055117dde01ba5302ee9596693f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a60c794d5059c32f86a0ad9f507b39d4c" id="r_a60c794d5059c32f86a0ad9f507b39d4c"><td class="memItemLeft" align="right" valign="top"><a id="a60c794d5059c32f86a0ad9f507b39d4c" name="a60c794d5059c32f86a0ad9f507b39d4c"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setSwapchainFlag</b> (Gfx::SwapchainFlag flag)</td></tr>
 <tr class="separator:a60c794d5059c32f86a0ad9f507b39d4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a00ea4c2691b388772600d411c52de436" id="r_a00ea4c2691b388772600d411c52de436"><td class="memItemLeft" align="right" valign="top"><a id="a00ea4c2691b388772600d411c52de436" name="a00ea4c2691b388772600d411c52de436"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setSwapchainFormat</b> (Gfx::SwapchainFormat format)</td></tr>
 <tr class="separator:a00ea4c2691b388772600d411c52de436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa07f7f272bdd55034a1a37cf08e60428" id="r_aa07f7f272bdd55034a1a37cf08e60428"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_multi_window_node.html#aa07f7f272bdd55034a1a37cf08e60428">setWindowVisible</a> (int windowIndex, bool visible)</td></tr>
+<tr class="separator:aa07f7f272bdd55034a1a37cf08e60428"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb89812bf859788bc7d3a2c753b38d33" id="r_abb89812bf859788bc7d3a2c753b38d33"><td class="memItemLeft" align="right" valign="top"><a id="abb89812bf859788bc7d3a2c753b38d33" name="abb89812bf859788bc7d3a2c753b38d33"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setWindowFullScreen</b> (int windowIndex, bool fullScreen)</td></tr>
+<tr class="memdesc:abb89812bf859788bc7d3a2c753b38d33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same, for whether the output window is full screen. <br /></td></tr>
+<tr class="separator:abb89812bf859788bc7d3a2c753b38d33"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1gfx_1_1_output_node"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1gfx_1_1_output_node')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a></td></tr>
 <tr class="memitem:a58ec922c2b9226a9ee609a9d43bc63cc inherit pub_methods_classscore_1_1gfx_1_1_output_node" id="r_a58ec922c2b9226a9ee609a9d43bc63cc"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structscore_1_1gfx_1_1_texture_render_target.html">TextureRenderTarget</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_output_node.html#a58ec922c2b9226a9ee609a9d43bc63cc">currentRenderTarget</a> () const noexcept</td></tr>
 <tr class="memdesc:a58ec922c2b9226a9ee609a9d43bc63cc inherit pub_methods_classscore_1_1gfx_1_1_output_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">The output's <em>current</em> backing render target + render-pass descriptor, as the upstream nodes should render into it NOW.  <br /></td></tr>
@@ -281,6 +301,8 @@ std::function&lt; void(float)&gt;&#160;</td><td class="memItemRight" valign="bot
 <tr class="memitem:a607b06281a0e0a655b7fd33338c680d1" id="r_a607b06281a0e0a655b7fd33338c680d1"><td class="memItemLeft" align="right" valign="top"><a id="a607b06281a0e0a655b7fd33338c680d1" name="a607b06281a0e0a655b7fd33338c680d1"></a>
 std::function&lt; void()&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>onWindowsCreated</b></td></tr>
 <tr class="separator:a607b06281a0e0a655b7fd33338c680d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a708edd0fa9765649d06bfbf53826f1d1" id="r_a708edd0fa9765649d06bfbf53826f1d1"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(int, bool)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_multi_window_node.html#a708edd0fa9765649d06bfbf53826f1d1">onWindowVisibilityChanged</a></td></tr>
+<tr class="separator:a708edd0fa9765649d06bfbf53826f1d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_attribs_classscore_1_1gfx_1_1_output_node"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_classscore_1_1gfx_1_1_output_node')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a></td></tr>
 <tr class="memitem:aca6c564e76012512318bc41f6876db52 inherit pub_attribs_classscore_1_1gfx_1_1_output_node" id="r_aca6c564e76012512318bc41f6876db52"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_output_node.html#aca6c564e76012512318bc41f6876db52">preview</a> {}</td></tr>
 <tr class="separator:aca6c564e76012512318bc41f6876db52 inherit pub_attribs_classscore_1_1gfx_1_1_output_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -655,6 +677,35 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_deviceLost</b> {}</
 
 </div>
 </div>
+<a id="aa07f7f272bdd55034a1a37cf08e60428" name="aa07f7f272bdd55034a1a37cf08e60428"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa07f7f272bdd55034a1a37cf08e60428">&#9670;&#160;</a></span>setWindowVisible()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::MultiWindowNode::setWindowVisible </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>windowIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>visible</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Shows or hides an output window. Kept for the windows created afterwards: a hidden output stays hidden when the outputs are rebuilt. </p>
+
+</div>
+</div>
 <a id="a2d097cec8905100541117d53e7ec5579" name="a2d097cec8905100541117d53e7ec5579"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2d097cec8905100541117d53e7ec5579">&#9670;&#160;</a></span>startRendering()</h2>
 
@@ -734,6 +785,22 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_deviceLost</b> {}</
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a708edd0fa9765649d06bfbf53826f1d1" name="a708edd0fa9765649d06bfbf53826f1d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a708edd0fa9765649d06bfbf53826f1d1">&#9670;&#160;</a></span>onWindowVisibilityChanged</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;void(int, bool)&gt; score::gfx::MultiWindowNode::onWindowVisibilityChanged</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>An output window was shown or hidden, whatever did it: closing it, setWindowVisible... Not called when the outputs are destroyed. </p>
 
 </div>
 </div>

@@ -132,11 +132,10 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a790566cb77ec6c3421418e8971c2299d" id="r_a790566cb77ec6c3421418e8971c2299d"><td class="memTemplParams" colspan="2"><a id="a790566cb77ec6c3421418e8971c2299d" name="a790566cb77ec6c3421418e8971c2299d"></a>
-template&lt;typename... Args&gt; </td></tr>
-<tr class="memitem:a790566cb77ec6c3421418e8971c2299d"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>HierarchicalScenarioComponent</b> (Args &amp;&amp;... args)</td></tr>
-<tr class="memdesc:a790566cb77ec6c3421418e8971c2299d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The default constructor will also initialize the children. <br /></td></tr>
-<tr class="separator:a790566cb77ec6c3421418e8971c2299d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aded6eafff39f9ba70405ecb796d15d27" id="r_aded6eafff39f9ba70405ecb796d15d27"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; <br />
+requires requires { Component_T{std::declval&lt;Args&gt;()...}; }</td></tr>
+<tr class="memitem:aded6eafff39f9ba70405ecb796d15d27"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_hierarchical_scenario_component.html#aded6eafff39f9ba70405ecb796d15d27">HierarchicalScenarioComponent</a> (Args &amp;&amp;... args)</td></tr>
+<tr class="separator:aded6eafff39f9ba70405ecb796d15d27"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af17743fb3449d212cac1fdf879bd4130" id="r_af17743fb3449d212cac1fdf879bd4130"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
 <tr class="memitem:af17743fb3449d212cac1fdf879bd4130"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_hierarchical_scenario_component.html#af17743fb3449d212cac1fdf879bd4130">HierarchicalScenarioComponent</a> (<a class="el" href="structscore_1_1lazy__init__t.html">score::lazy_init_t</a>, Args &amp;&amp;... args)</td></tr>
 <tr class="separator:af17743fb3449d212cac1fdf879bd4130"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -165,8 +164,40 @@ template&lt;typename elt_t &gt; </td></tr>
 <tr class="separator:a04c14d911eea61ade8928ea1ee3b248b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="aded6eafff39f9ba70405ecb796d15d27" name="aded6eafff39f9ba70405ecb796d15d27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aded6eafff39f9ba70405ecb796d15d27">&#9670;&#160;</a></span>HierarchicalScenarioComponent() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Component_T , typename Scenario_T , typename IntervalComponent_T , typename EventComponent_T , typename TimeSyncComponent_T , typename StateComponent_T , bool HasOwnership = true&gt; </div>
+<div class="memtemplate">
+template&lt;typename... Args&gt; <br />
+requires requires { Component_T{std::declval&lt;Args&gt;()...}; }</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_hierarchical_scenario_component.html">HierarchicalScenarioComponent</a>&lt; Component_T, Scenario_T, IntervalComponent_T, EventComponent_T, TimeSyncComponent_T, StateComponent_T, HasOwnership &gt;<a class="el" href="class_hierarchical_scenario_component.html">::HierarchicalScenarioComponent</a> </td>
+          <td>(</td>
+          <td class="paramtype">Args &amp;&amp;...&#160;</td>
+          <td class="paramname"><em>args</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The default constructor will also initialize the children Constrained so that it does not take over the implicit move constructor of a derived class, which an exported derived class instantiates </p>
+
+</div>
+</div>
 <a id="af17743fb3449d212cac1fdf879bd4130" name="af17743fb3449d212cac1fdf879bd4130"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af17743fb3449d212cac1fdf879bd4130">&#9670;&#160;</a></span>HierarchicalScenarioComponent()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af17743fb3449d212cac1fdf879bd4130">&#9670;&#160;</a></span>HierarchicalScenarioComponent() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

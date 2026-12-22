@@ -1264,8 +1264,7 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>defaultDocumentTem
 QString&#160;</td><td class="memItemRight" valign="bottom"><b>firstRunDocumentTemplate</b> ()</td></tr>
 <tr class="memdesc:aff1f95bf21d79efef25a7bd8cbfafa05"><td class="mdescLeft">&#160;</td><td class="mdescRight">The guided score for first-time users, or an empty string. <br /></td></tr>
 <tr class="separator:aff1f95bf21d79efef25a7bd8cbfafa05"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a30a1c811e656b973e5f8f1671dc223f4" id="r_a30a1c811e656b973e5f8f1671dc223f4"><td class="memItemLeft" align="right" valign="top"><a id="a30a1c811e656b973e5f8f1671dc223f4" name="a30a1c811e656b973e5f8f1671dc223f4"></a>
-std::vector&lt; <a class="el" href="structscore_1_1_document_template.html">DocumentTemplate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>availableDocumentTemplates</b> ()</td></tr>
+<tr class="memitem:a30a1c811e656b973e5f8f1671dc223f4" id="r_a30a1c811e656b973e5f8f1671dc223f4"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structscore_1_1_document_template.html">DocumentTemplate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a30a1c811e656b973e5f8f1671dc223f4">availableDocumentTemplates</a> ()</td></tr>
 <tr class="separator:a30a1c811e656b973e5f8f1671dc223f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a29ecdebb7e7e13af7df6ebc5aae566a8" id="r_a29ecdebb7e7e13af7df6ebc5aae566a8"><td class="memItemLeft" align="right" valign="top"><a id="a29ecdebb7e7e13af7df6ebc5aae566a8" name="a29ecdebb7e7e13af7df6ebc5aae566a8"></a>
 std::vector&lt; <a class="el" href="structscore_1_1_document_template.html">DocumentTemplate</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>availableExampleDocuments</b> ()</td></tr>
@@ -2132,6 +2131,24 @@ TimeMode&#160;</td><td class="memItemRight" valign="bottom"><b>globalTimeMode</b
 </div><div class="memdoc">
 <p>Runs <code>f</code> now and on every skin change. Needed for any size derived from a font: the window and the toolbars are built before the first skin loads.</p>
 <p>Callable during that construction &ndash; Skin::instance() needs the application context, so the subscription is deferred by one event loop turn. The built-in widget colours, applied over whatever the style gave us. Shared with the startup path, which runs before the <a class="el" href="classscore_1_1_skin.html">Skin</a> can be built. </p>
+
+</div>
+</div>
+<a id="a30a1c811e656b973e5f8f1671dc223f4" name="a30a1c811e656b973e5f8f1671dc223f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30a1c811e656b973e5f8f1671dc223f4">&#9670;&#160;</a></span>availableDocumentTemplates()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structscore_1_1_document_template.html">DocumentTemplate</a> &gt; score::availableDocumentTemplates </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>These read the library's folders and every file listed: call them off the GUI thread, the library can be on a slow disk. </p>
 
 </div>
 </div>
