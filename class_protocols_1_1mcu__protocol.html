@@ -131,15 +131,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>blank</b> ()</td></tr
 <tr class="memitem:a69412ccb883c938233d3639f1659f184" id="r_a69412ccb883c938233d3639f1659f184"><td class="memItemLeft" align="right" valign="top"><a id="a69412ccb883c938233d3639f1659f184" name="a69412ccb883c938233d3639f1659f184"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>blank</b> (int i)</td></tr>
 <tr class="separator:a69412ccb883c938233d3639f1659f184"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6f5a55f32a6f3916e02df653368cdb5e" id="r_a6f5a55f32a6f3916e02df653368cdb5e"><td class="memItemLeft" align="right" valign="top"><a id="a6f5a55f32a6f3916e02df653368cdb5e" name="a6f5a55f32a6f3916e02df653368cdb5e"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><b>nameToLed</b> (QString n)</td></tr>
-<tr class="separator:a6f5a55f32a6f3916e02df653368cdb5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abf13940d55ff78637fd83ec470f19d51" id="r_abf13940d55ff78637fd83ec470f19d51"><td class="memItemLeft" align="right" valign="top"><a id="abf13940d55ff78637fd83ec470f19d51" name="abf13940d55ff78637fd83ec470f19d51"></a>
-std::string&#160;</td><td class="memItemRight" valign="bottom"><b>valueToLed</b> (const ossia::value &amp;v)</td></tr>
-<tr class="separator:abf13940d55ff78637fd83ec470f19d51"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa1acdb1c5feb19295fb9528377a5294" id="r_aaa1acdb1c5feb19295fb9528377a5294"><td class="memItemLeft" align="right" valign="top"><a id="aaa1acdb1c5feb19295fb9528377a5294" name="aaa1acdb1c5feb19295fb9528377a5294"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>centerText</b> (std::string &amp;txt)</td></tr>
-<tr class="separator:aaa1acdb1c5feb19295fb9528377a5294"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc497056e5806c886578ddc467926d5c" id="r_abc497056e5806c886578ddc467926d5c"><td class="memItemLeft" align="right" valign="top"><a id="abc497056e5806c886578ddc467926d5c" name="abc497056e5806c886578ddc467926d5c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>display</b> (int pos, std::string text)</td></tr>
+<tr class="separator:abc497056e5806c886578ddc467926d5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad25e38765dd9341fdced2be7e23ff646" id="r_ad25e38765dd9341fdced2be7e23ff646"><td class="memItemLeft" align="right" valign="top"><a id="ad25e38765dd9341fdced2be7e23ff646" name="ad25e38765dd9341fdced2be7e23ff646"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>on_control_name_changed</b> (Process::RemoteControlInterface::ControllerHandle index, QString name)</td></tr>
 <tr class="separator:ad25e38765dd9341fdced2be7e23ff646"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -215,9 +209,9 @@ std::bitset&lt; 9 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_f
 <tr class="memitem:a3873285c43024f5fd0a517ea60c7fb36" id="r_a3873285c43024f5fd0a517ea60c7fb36"><td class="memItemLeft" align="right" valign="top"><a id="a3873285c43024f5fd0a517ea60c7fb36" name="a3873285c43024f5fd0a517ea60c7fb36"></a>
 std::vector&lt; Process::RemoteControlInterface::ControllerHandle &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_knob_handles</b></td></tr>
 <tr class="separator:a3873285c43024f5fd0a517ea60c7fb36"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af15ec7ff4855e595d0dc7bb3692c39c7" id="r_af15ec7ff4855e595d0dc7bb3692c39c7"><td class="memItemLeft" align="right" valign="top"><a id="af15ec7ff4855e595d0dc7bb3692c39c7" name="af15ec7ff4855e595d0dc7bb3692c39c7"></a>
-std::vector&lt; Process::RemoteControlInterface::ControllerHandle &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_knob_button_handles</b></td></tr>
-<tr class="separator:af15ec7ff4855e595d0dc7bb3692c39c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addaf0ad269411c6fb6f6c9de05dbfa49" id="r_addaf0ad269411c6fb6f6c9de05dbfa49"><td class="memItemLeft" align="right" valign="top"><a id="addaf0ad269411c6fb6f6c9de05dbfa49" name="addaf0ad269411c6fb6f6c9de05dbfa49"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_lcd</b> = std::string(112, ' ')</td></tr>
+<tr class="separator:addaf0ad269411c6fb6f6c9de05dbfa49"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a19e174dce2ce54e3e6d52cf660d172fd" id="r_a19e174dce2ce54e3e6d52cf660d172fd"><td class="memItemLeft" align="right" valign="top"><a id="a19e174dce2ce54e3e6d52cf660d172fd" name="a19e174dce2ce54e3e6d52cf660d172fd"></a>
 std::vector&lt; Process::RemoteControlInterface::ControllerHandle &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_fader_handles</b></td></tr>
 <tr class="separator:a19e174dce2ce54e3e6d52cf660d172fd"><td class="memSeparator" colspan="2">&#160;</td></tr>

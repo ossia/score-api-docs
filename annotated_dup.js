@@ -3724,10 +3724,12 @@ var annotated_dup =
       [ "RemoveControl", "classvst_1_1_remove_control.html", null ],
       [ "SetControl", "classvst_1_1_set_control.html", null ],
       [ "SettingsWidget", "classvst_1_1_settings_widget.html", null ],
+      [ "ShellPlugin", "structvst_1_1_shell_plugin.html", null ],
       [ "vst_node", "classvst_1_1vst__node.html", "classvst_1_1vst__node" ],
       [ "vst_node_base", "classvst_1_1vst__node__base.html", "classvst_1_1vst__node__base" ],
       [ "VSTFloatSlider", "structvst_1_1_v_s_t_float_slider.html", null ],
-      [ "VSTInfo", "structvst_1_1_v_s_t_info.html", null ],
+      [ "VSTInfo", "structvst_1_1_v_s_t_info.html", "structvst_1_1_v_s_t_info" ],
+      [ "VSTInfoV1", "structvst_1_1_v_s_t_info_v1.html", null ],
       [ "Window", "classvst_1_1_window.html", null ]
     ] ],
     [ "vst3", null, [
