@@ -16,6 +16,7 @@ var class_recording_1_1_record_session =
     [ "start", "class_recording_1_1_record_session.html#a6c787560a550b5e21ee28bf50577d1f2", null ],
     [ "stop", "class_recording_1_1_record_session.html#a5ac6a13d2020c1178dfc6e4bb5d963da", null ],
     [ "stopNow", "class_recording_1_1_record_session.html#afebfdc231fc7b236c67105cd1d41aee6", null ],
+    [ "valueCapacity", "class_recording_1_1_record_session.html#a428b70bb05d9c4cc79b5945ebce87e3e", null ],
     [ "waiting", "class_recording_1_1_record_session.html#a5b588be6221614bbf31a04c8a69d12d8", null ],
     [ "warnings", "class_recording_1_1_record_session.html#ad7423318cb1ba5f9a0d0b9f90d935a72", null ]
 ];

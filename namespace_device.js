@@ -16,6 +16,7 @@ var namespace_device =
     [ "FullAddressAccessorSettings", "struct_device_1_1_full_address_accessor_settings.html", null ],
     [ "FullAddressSettings", "struct_device_1_1_full_address_settings.html", null ],
     [ "HardwarePortDeviceResource", "struct_device_1_1_hardware_port_device_resource.html", null ],
+    [ "ListenerList", "class_device_1_1_listener_list.html", "class_device_1_1_listener_list" ],
     [ "NodeBasedItemModel", "class_device_1_1_node_based_item_model.html", null ],
     [ "OwningDeviceInterface", "class_device_1_1_owning_device_interface.html", null ],
     [ "ProtocolFactory", "class_device_1_1_protocol_factory.html", "class_device_1_1_protocol_factory" ],

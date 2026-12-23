@@ -106,6 +106,7 @@ $(document).ready(function(){initNavTree('class_execution_1_1_state_component_ba
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="class_execution_1_1_state_component_base-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Execution::StateComponentBase Class Reference</div></div>
@@ -204,6 +205,17 @@ Static Public Attributes</h2></td></tr>
 static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_unique</b> = true</td></tr>
 <tr class="separator:ac5773c7ab2f7d6cb8819c39d687fcd7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a08856769c6d68339c34b200f2752f181" id="r_a08856769c6d68339c34b200f2752f181"><td class="memItemLeft" align="right" valign="top"><a id="a08856769c6d68339c34b200f2752f181" name="a08856769c6d68339c34b200f2752f181"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>rebuildNow</b> ()</td></tr>
+<tr class="memdesc:a08856769c6d68339c34b200f2752f181"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the state sends, converted again for its node. <br /></td></tr>
+<tr class="separator:a08856769c6d68339c34b200f2752f181"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14344ddf26e1ce86063963860b0ebb2c" id="r_a14344ddf26e1ce86063963860b0ebb2c"><td class="memItemLeft" align="right" valign="top"><a id="a14344ddf26e1ce86063963860b0ebb2c" name="a14344ddf26e1ce86063963860b0ebb2c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>flushRebuild</b> ()</td></tr>
+<tr class="memdesc:a14344ddf26e1ce86063963860b0ebb2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same, if a change waits for it. <br /></td></tr>
+<tr class="separator:a14344ddf26e1ce86063963860b0ebb2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
 <tr class="memitem:aa81538c08a917ac0817f61729ee44047" id="r_aa81538c08a917ac0817f61729ee44047"><td class="memItemLeft" align="right" valign="top"><a id="aa81538c08a917ac0817f61729ee44047" name="aa81538c08a917ac0817f61729ee44047"></a>
@@ -212,12 +224,18 @@ QPointer&lt; const <a class="el" href="class_scenario_1_1_state_model.html">Scen
 <tr class="memitem:a6af1aa51c09cb9c92f8beacec48f7c58" id="r_a6af1aa51c09cb9c92f8beacec48f7c58"><td class="memItemLeft" align="right" valign="top"><a id="a6af1aa51c09cb9c92f8beacec48f7c58" name="a6af1aa51c09cb9c92f8beacec48f7c58"></a>
 std::shared_ptr&lt; ossia::time_event &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_ev</b></td></tr>
 <tr class="separator:a6af1aa51c09cb9c92f8beacec48f7c58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1867f0cf6292798ba3b4db5c20307e31" id="r_a1867f0cf6292798ba3b4db5c20307e31"><td class="memItemLeft" align="right" valign="top"><a id="a1867f0cf6292798ba3b4db5c20307e31" name="a1867f0cf6292798ba3b4db5c20307e31"></a>
+std::weak_ptr&lt; ossia::execution_state &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_execState</b></td></tr>
+<tr class="separator:a1867f0cf6292798ba3b4db5c20307e31"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aacd68ab9b08e2ccbe91853ba4fa00c33" id="r_aacd68ab9b08e2ccbe91853ba4fa00c33"><td class="memItemLeft" align="right" valign="top"><a id="aacd68ab9b08e2ccbe91853ba4fa00c33" name="aacd68ab9b08e2ccbe91853ba4fa00c33"></a>
 std::shared_ptr&lt; ossia::nodes::state_writer &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_node</b></td></tr>
 <tr class="separator:aacd68ab9b08e2ccbe91853ba4fa00c33"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab93f8365da64f39bc09cb06b9c7a6e05" id="r_ab93f8365da64f39bc09cb06b9c7a6e05"><td class="memItemLeft" align="right" valign="top"><a id="ab93f8365da64f39bc09cb06b9c7a6e05" name="ab93f8365da64f39bc09cb06b9c7a6e05"></a>
 score::hash_map&lt; <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt;, std::shared_ptr&lt; <a class="el" href="class_execution_1_1_process_component.html">ProcessComponent</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_processes</b></td></tr>
 <tr class="separator:ab93f8365da64f39bc09cb06b9c7a6e05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23109a05220b48e0a98cd16f02c00198" id="r_a23109a05220b48e0a98cd16f02c00198"><td class="memItemLeft" align="right" valign="top"><a id="a23109a05220b48e0a98cd16f02c00198" name="a23109a05220b48e0a98cd16f02c00198"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_rebuildPending</b> {}</td></tr>
+<tr class="separator:a23109a05220b48e0a98cd16f02c00198"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_state_execution_8hpp_source.html">StateExecution.hpp</a></li>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"_sink_node_8hpp_source.html":[13,0,0,2,17,1,4,66],
 "_skin_8hpp_source.html":[13,0,0,1,1,7,24],
 "_skin_editor_widget_8hpp_source.html":[13,0,0,2,32,4,10,4],
 "_slot_8hpp_source.html":[13,0,0,2,32,4,3,5,16],
@@ -118,7 +119,7 @@ var NAVTREEINDEX7 =
 "_texgen_node_8hpp_source.html":[13,0,0,2,17,1,4,68],
 "_text_box_8hpp_source.html":[13,0,0,2,37,0,8],
 "_text_dialog_8hpp_source.html":[13,0,0,2,32,4,0,1,5],
-"_text_item_8hpp_source.html":[13,0,0,1,1,5,20],
+"_text_item_8hpp_source.html":[13,0,0,1,1,5,21],
 "_text_label_8hpp_source.html":[13,0,0,1,1,13,33],
 "_text_node_8hpp_source.html":[13,0,0,2,17,1,4,69],
 "_text_to_mesh_8hpp_source.html":[13,0,0,2,35,0,73],
@@ -188,7 +189,7 @@ var NAVTREEINDEX7 =
 "_tuner_8hpp_source.html":[13,0,0,2,37,0,10],
 "_type_combo_box_8hpp_source.html":[13,0,0,2,4,0,0,0,4],
 "_type_conversion_8hpp_source.html":[13,0,0,2,3,4,61],
-"_type_in_widget_8hpp_source.html":[13,0,0,1,1,5,21],
+"_type_in_widget_8hpp_source.html":[13,0,0,1,1,5,22],
 "_types_8hpp_source.html":[13,0,0,2,16,0,40],
 "_u_d_p_widget_8hpp_source.html":[13,0,0,2,29,0,16,4],
 "_u_i_placement_8hpp_source.html":[13,0,0,2,3,4,62],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "_value_take_drop_8hpp_source.html":[13,0,0,2,7,0,10],
 "_value_take_file_8hpp_source.html":[13,0,0,2,3,4,65],
 "_value_types_8_qt5_8hpp_source.html":[13,0,0,2,20,0,2,16],
-"_value_types_8_qt6_8hpp_source.html":[13,0,0,2,20,0,2,17],
-"_value_widget_8hpp_source.html":[13,0,0,2,4,0,0,0,5]
+"_value_types_8_qt6_8hpp_source.html":[13,0,0,2,20,0,2,17]
 };

@@ -131,9 +131,21 @@ $(document).ready(function(){initNavTree('_recorded_values_8hpp_source.html','')
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>std::optional&lt;std::vector&lt;double&gt;&gt; numbersOf(<span class="keyword">const</span> ossia::value&amp; v);</div>
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keywordtype">int</span> numericComponents(<span class="keyword">const</span> std::vector&lt;ValueTake::Event&gt;&amp; events);</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>std::optional&lt;std::size_t&gt; numberCount(<span class="keyword">const</span> ossia::value&amp; v);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>std::optional&lt;double&gt; numberOf(<span class="keyword">const</span> ossia::value&amp; v, <span class="keywordtype">int</span> component);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>std::optional&lt;double&gt; numberOf(<span class="keyword">const</span> ossia::value&amp; v, <span class="keywordtype">int</span> component, std::size_t count);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>std::vector&lt;std::size_t&gt; numberCounts(<span class="keyword">const</span> std::vector&lt;ValueTake::Event&gt;&amp; events);</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keywordtype">int</span> numericComponents(<span class="keyword">const</span> std::vector&lt;ValueTake::Event&gt;&amp; events);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>}</div>
 <div class="ttc" id="anamespace_process_html_adaf17856e24479afa7a4ca8f3826e292"><div class="ttname"><a href="namespace_process.html#adaf17856e24479afa7a4ca8f3826e292">Process::valueTakeJson</a></div><div class="ttdeci">std::string valueTakeJson(const ValueTakeHeader &amp;h, std::span&lt; const ValueTakeEvent &gt; events)</div><div class="ttdoc">The file of the events, sorted by frame.</div><div class="ttdef"><b>Definition</b> ValueTakeFile.cpp:236</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

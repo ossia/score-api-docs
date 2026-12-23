@@ -122,59 +122,73 @@ $(document).ready(function(){initNavTree('_value_recorder_8hpp_source.html','');
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;score_plugin_recording_export.h&gt;</span></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;atomic&gt;</span></div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">namespace </span>Recording</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
-<div class="foldopen" id="foldopen00022" data-start="{" data-end="};">
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take.html">   22</a></span><span class="keyword">struct </span>SCORE_PLUGIN_RECORDING_EXPORT <a class="code hl_struct" href="struct_recording_1_1_value_take.html">ValueTake</a> : <a class="code hl_struct" href="struct_recording_1_1_take_state.html">TakeState</a></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>{</div>
-<div class="foldopen" id="foldopen00024" data-start="{" data-end="};">
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take_1_1_event.html">   24</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_recording_1_1_value_take_1_1_event.html">Event</a></div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  {</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take_1_1_event.html#a1b0d3798a5df9089e06341b334bb2e02">   27</a></span>    int64_t date{};</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    ossia::value value;</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  };</div>
-</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;bit&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;cstdint&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#include &lt;memory&gt;</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">namespace </span>Recording</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>{</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="keyword">inline</span> <span class="keyword">constexpr</span> std::size_t valueTakeMaxCapacity = 8192;</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">inline</span> <span class="keyword">constexpr</span> std::size_t valueTakeMinCapacity = 255;</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="keyword">explicit</span> <a class="code hl_struct" href="struct_recording_1_1_value_take.html">ValueTake</a>(std::size_t capacity);</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <a class="code hl_struct" href="struct_recording_1_1_value_take.html">~ValueTake</a>();</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="comment">// GUI thread -&gt; audio thread</span></div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  std::atomic&lt;bool&gt; startOnFirstEvent{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="comment">// Audio thread -&gt; GUI thread</span></div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  std::atomic&lt;int64_t&gt; events{0};</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take.html#a2da406263e4b53d0185bd2db610b960d">   40</a></span>  std::atomic&lt;int64_t&gt; lastEventDate{0};</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  std::atomic&lt;int64_t&gt; droppedEvents{0};</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  ossia::spsc_queue&lt;Event&gt; queue;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>};</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">constexpr</span> std::size_t valueTakeSlots(std::size_t capacity) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>{</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  <span class="keywordflow">if</span>(capacity &lt; 1024)</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keywordflow">return</span> std::bit_ceil(capacity + 1);</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  <span class="keywordflow">return</span> 512 * ((capacity + 1021) / 511);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>}</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>SCORE_PLUGIN_RECORDING_EXPORT</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>std::size_t valueTakeCapacity(std::size_t takes, std::size_t budget) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="};">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take.html">   54</a></span><span class="keyword">struct </span>SCORE_PLUGIN_RECORDING_EXPORT <a class="code hl_struct" href="struct_recording_1_1_value_take.html">ValueTake</a> : <a class="code hl_struct" href="struct_recording_1_1_take_state.html">TakeState</a></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>{</div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="};">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take_1_1_event.html">   56</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_recording_1_1_value_take_1_1_event.html">Event</a></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  {</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take_1_1_event.html#a1b0d3798a5df9089e06341b334bb2e02">   59</a></span>    int64_t date{};</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    ossia::value value;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  };</div>
 </div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="foldopen" id="foldopen00051" data-start="{" data-end="};">
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_recording_1_1value__record__node.html">   51</a></span><span class="keyword">class </span>SCORE_PLUGIN_RECORDING_EXPORT <a class="code hl_class" href="class_recording_1_1value__record__node.html">value_record_node</a> final : <span class="keyword">public</span> ossia::graph_node</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>{</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <a class="code hl_class" href="class_recording_1_1value__record__node.html">value_record_node</a>(std::shared_ptr&lt;ValueTake&gt; take, std::shared_ptr&lt;ossia::graph_node&gt; clock);</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  <a class="code hl_class" href="class_recording_1_1value__record__node.html">~value_record_node</a>() <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  std::string label() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span> { <span class="keywordflow">return</span> <span class="stringliteral">&quot;value recorder&quot;</span>; }</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  <span class="keywordtype">void</span> run(<span class="keyword">const</span> ossia::token_request&amp;, ossia::exec_state_facade e) <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  std::shared_ptr&lt;ValueTake&gt; m_take;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  std::shared_ptr&lt;ossia::graph_node&gt; m_clock;</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  <a class="code hl_class" href="class_recording_1_1_take_clock.html">TakeClock</a> m_clockRun;</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>};</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  <span class="keyword">explicit</span> <a class="code hl_struct" href="struct_recording_1_1_value_take.html">ValueTake</a>(std::size_t capacity);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  <a class="code hl_struct" href="struct_recording_1_1_value_take.html">~ValueTake</a>();</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  <span class="comment">// GUI thread -&gt; audio thread</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  std::atomic&lt;bool&gt; startOnFirstEvent{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  <span class="comment">// Audio thread -&gt; GUI thread</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  std::atomic&lt;int64_t&gt; events{0};</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno"><a class="line" href="struct_recording_1_1_value_take.html#a2da406263e4b53d0185bd2db610b960d">   72</a></span>  std::atomic&lt;int64_t&gt; lastEventDate{0};</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  std::atomic&lt;int64_t&gt; droppedEvents{0};</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  ossia::spsc_queue&lt;Event&gt; queue;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>};</div>
 </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>}</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="foldopen" id="foldopen00083" data-start="{" data-end="};">
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno"><a class="line" href="class_recording_1_1value__record__node.html">   83</a></span><span class="keyword">class </span>SCORE_PLUGIN_RECORDING_EXPORT <a class="code hl_class" href="class_recording_1_1value__record__node.html">value_record_node</a> final : <span class="keyword">public</span> ossia::graph_node</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>{</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <a class="code hl_class" href="class_recording_1_1value__record__node.html">value_record_node</a>(std::shared_ptr&lt;ValueTake&gt; take, std::shared_ptr&lt;ossia::graph_node&gt; clock);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  <a class="code hl_class" href="class_recording_1_1value__record__node.html">~value_record_node</a>() <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  std::string label() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span> { <span class="keywordflow">return</span> <span class="stringliteral">&quot;value recorder&quot;</span>; }</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  <span class="keywordtype">void</span> run(<span class="keyword">const</span> ossia::token_request&amp;, ossia::exec_state_facade e) <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  std::shared_ptr&lt;ValueTake&gt; m_take;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  std::shared_ptr&lt;ossia::graph_node&gt; m_clock;</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <a class="code hl_class" href="class_recording_1_1_take_clock.html">TakeClock</a> m_clockRun;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>};</div>
+</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>}</div>
 <div class="ttc" id="aclass_recording_1_1_take_clock_html"><div class="ttname"><a href="class_recording_1_1_take_clock.html">Recording::TakeClock</a></div><div class="ttdef"><b>Definition</b> TakeClock.hpp:52</div></div>
-<div class="ttc" id="aclass_recording_1_1value__record__node_html"><div class="ttname"><a href="class_recording_1_1value__record__node.html">Recording::value_record_node</a></div><div class="ttdef"><b>Definition</b> ValueRecorder.hpp:52</div></div>
+<div class="ttc" id="aclass_recording_1_1value__record__node_html"><div class="ttname"><a href="class_recording_1_1value__record__node.html">Recording::value_record_node</a></div><div class="ttdef"><b>Definition</b> ValueRecorder.hpp:84</div></div>
 <div class="ttc" id="astruct_recording_1_1_take_state_html"><div class="ttname"><a href="struct_recording_1_1_take_state.html">Recording::TakeState</a></div><div class="ttdef"><b>Definition</b> Take.hpp:13</div></div>
-<div class="ttc" id="astruct_recording_1_1_value_take_1_1_event_html"><div class="ttname"><a href="struct_recording_1_1_value_take_1_1_event.html">Recording::ValueTake::Event</a></div><div class="ttdef"><b>Definition</b> ValueRecorder.hpp:25</div></div>
-<div class="ttc" id="astruct_recording_1_1_value_take_html"><div class="ttname"><a href="struct_recording_1_1_value_take.html">Recording::ValueTake</a></div><div class="ttdef"><b>Definition</b> ValueRecorder.hpp:23</div></div>
+<div class="ttc" id="astruct_recording_1_1_value_take_1_1_event_html"><div class="ttname"><a href="struct_recording_1_1_value_take_1_1_event.html">Recording::ValueTake::Event</a></div><div class="ttdef"><b>Definition</b> ValueRecorder.hpp:57</div></div>
+<div class="ttc" id="astruct_recording_1_1_value_take_html"><div class="ttname"><a href="struct_recording_1_1_value_take.html">Recording::ValueTake</a></div><div class="ttdef"><b>Definition</b> ValueRecorder.hpp:55</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

@@ -226,7 +226,6 @@ var annotated_dup =
       [ "EditionSettings", "class_curve_1_1_edition_settings.html", null ],
       [ "EditionToolForCreate", "class_curve_1_1_edition_tool_for_create.html", null ],
       [ "MatchedCurveTransition", "class_curve_1_1_matched_curve_transition.html", null ],
-      [ "MinMaxPyramid", "class_curve_1_1_min_max_pyramid.html", "class_curve_1_1_min_max_pyramid" ],
       [ "Model", "class_curve_1_1_model.html", "class_curve_1_1_model" ],
       [ "MoveOnAnything_Transition", "class_curve_1_1_move_on_anything___transition.html", null ],
       [ "MovePoint", "class_curve_1_1_move_point.html", null ],
@@ -234,7 +233,6 @@ var annotated_dup =
       [ "MoveSegmentCommandObject", "class_curve_1_1_move_segment_command_object.html", null ],
       [ "OngoingState", "class_curve_1_1_ongoing_state.html", null ],
       [ "PenCommandObject", "class_curve_1_1_pen_command_object.html", null ],
-      [ "PixelColumns", "struct_curve_1_1_pixel_columns.html", null ],
       [ "PointId", "struct_curve_1_1_point_id.html", null ],
       [ "PointInspectorWidget", "class_curve_1_1_point_inspector_widget.html", null ],
       [ "PointModel", "class_curve_1_1_point_model.html", null ],
@@ -342,6 +340,7 @@ var annotated_dup =
       [ "FullAddressAccessorSettings", "struct_device_1_1_full_address_accessor_settings.html", null ],
       [ "FullAddressSettings", "struct_device_1_1_full_address_settings.html", null ],
       [ "HardwarePortDeviceResource", "struct_device_1_1_hardware_port_device_resource.html", null ],
+      [ "ListenerList", "class_device_1_1_listener_list.html", "class_device_1_1_listener_list" ],
       [ "NodeBasedItemModel", "class_device_1_1_node_based_item_model.html", null ],
       [ "OwningDeviceInterface", "class_device_1_1_owning_device_interface.html", null ],
       [ "ProtocolFactory", "class_device_1_1_protocol_factory.html", "class_device_1_1_protocol_factory" ],
@@ -355,6 +354,9 @@ var annotated_dup =
     ] ],
     [ "Engine", "namespace_engine.html", [
       [ "score_to_ossia", null, [
+        [ "detail", null, [
+          [ "curve_segment_jump", "struct_engine_1_1score__to__ossia_1_1detail_1_1curve__segment__jump.html", null ]
+        ] ],
         [ "CurveTraits", "struct_engine_1_1score__to__ossia_1_1_curve_traits.html", null ],
         [ "CurveTraits< double >", "struct_engine_1_1score__to__ossia_1_1_curve_traits_3_01double_01_4.html", null ],
         [ "CurveTraits< float >", "struct_engine_1_1score__to__ossia_1_1_curve_traits_3_01float_01_4.html", null ],
@@ -3202,6 +3204,7 @@ var annotated_dup =
       [ "MetaAction", "structscore_1_1_meta_action.html", null ],
       [ "MinimalApplication", "classscore_1_1_minimal_application.html", "classscore_1_1_minimal_application" ],
       [ "MinimalGUIApplication", "classscore_1_1_minimal_g_u_i_application.html", null ],
+      [ "MinMaxPyramid", "classscore_1_1_min_max_pyramid.html", "classscore_1_1_min_max_pyramid" ],
       [ "MissingCommandException", "classscore_1_1_missing_command_exception.html", null ],
       [ "ModelMetadata", "classscore_1_1_model_metadata.html", "classscore_1_1_model_metadata" ],
       [ "NetworkSessionInterface", "classscore_1_1_network_session_interface.html", "classscore_1_1_network_session_interface" ],
@@ -3220,6 +3223,7 @@ var annotated_dup =
       [ "PanelStatus", "structscore_1_1_panel_status.html", null ],
       [ "PathInfo", "structscore_1_1_path_info.html", null ],
       [ "PathRoots", "structscore_1_1_path_roots.html", "structscore_1_1_path_roots" ],
+      [ "PixelColumns", "structscore_1_1_pixel_columns.html", null ],
       [ "Plugin", "structscore_1_1_plugin.html", null ],
       [ "Plugin_QtInterface", "classscore_1_1_plugin___qt_interface.html", null ],
       [ "PluginWindow", "classscore_1_1_plugin_window.html", "classscore_1_1_plugin_window" ],

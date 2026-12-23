@@ -42,12 +42,13 @@ var searchData=
   ['log2chromah_39',['log2ChromaH',['../structscore_1_1gfx_1_1_pixel_format_info.html#a7b53de3ad1a60f30b257f6fc741e8de8',1,'score::gfx::PixelFormatInfo']]],
   ['log2chromaw_40',['log2chromaw',['../structscore_1_1gfx_1_1_pixel_format_info.html#a21f313c9e0af07549038b962f0a8b2c2',1,'score::gfx::PixelFormatInfo::log2ChromaW'],['../structscore_1_1gfx_1_1_planar_y_u_v_layout.html#ae3384386be42edeb134288638506369a',1,'score::gfx::PlanarYUVLayout::log2ChromaW']]],
   ['loop_41',['loop',['../struct_process_1_1clip__file__metadata.html#ad60b2cec1ea507c5e8d5a20a06081667',1,'Process::clip_file_metadata']]],
-  ['loop_5fbefore_42',['loop_before',['../struct_nodes_1_1_looper_1_1audio__layer.html#aa523eff803be367eedf2334c9f0aab18',1,'Nodes::Looper::audio_layer::loop_before'],['../struct_nodes_1_1_looper_1_1tagged__pass.html#ab8fdb320f31c4c2716ada5e9e78b3ef3',1,'Nodes::Looper::tagged_pass::loop_before']]],
+  ['loop_5fbefore_42',['loop_before',['../struct_nodes_1_1_looper_1_1tagged__pass.html#ab8fdb320f31c4c2716ada5e9e78b3ef3',1,'Nodes::Looper::tagged_pass::loop_before'],['../struct_nodes_1_1_looper_1_1audio__layer.html#aa523eff803be367eedf2334c9f0aab18',1,'Nodes::Looper::audio_layer::loop_before']]],
   ['loopfixedlength_43',['loopFixedLength',['../struct_recording_1_1_record_options.html#a447dbc067376a5f2e0c87fedacc25304',1,'Recording::RecordOptions']]],
   ['loopindex_44',['loopIndex',['../class_process_1_1_layer_view.html#a42c018b43d08ea444eaa96229e246c40',1,'Process::LayerView']]],
   ['loops_45',['loops',['../struct_recording_1_1_record_menu_sources.html#af25eaa4162c3d78a7885f9ac9ce018a5',1,'Recording::RecordMenuSources::loops'],['../struct_recording_1_1_record_into.html#aaa54e927ecc494bce161825aae17dc75',1,'Recording::RecordInto::loops']]],
   ['lost_5fa_46',['lost_a',['../struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html#a0d0a678881e8df930971e29edcdfe3b5',1,'Nodes::Looper::audio_layers::merge_state']]],
   ['lostchannels_47',['lostChannels',['../struct_recording_1_1_audio_take.html#ac9838ff456062d3be89ee4c16051641e',1,'Recording::AudioTake']]],
-  ['lsb_48',['lsb',['../struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#aedd3bfe6632fce71068d503bb18ec6f3',1,'Protocols::MIDIDevices::Message']]],
-  ['luid_49',['luid',['../structscore_1_1gfx_1_1_gpu_description.html#a43337431f13ab4201a345727e7ac09ef',1,'score::gfx::GpuDescription']]]
+  ['lowest_48',['lowest',['../class_process_1_1_live_take.html#afb7ecadf412659aeb4cab09907a4fde9',1,'Process::LiveTake']]],
+  ['lsb_49',['lsb',['../struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#aedd3bfe6632fce71068d503bb18ec6f3',1,'Protocols::MIDIDevices::Message']]],
+  ['luid_50',['luid',['../structscore_1_1gfx_1_1_gpu_description.html#a43337431f13ab4201a345727e7ac09ef',1,'score::gfx::GpuDescription']]]
 ];

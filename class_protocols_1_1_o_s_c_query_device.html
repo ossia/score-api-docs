@@ -277,6 +277,24 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>logOutbound</b> (cons
 <tr class="memitem:a9f8374f042772d605469dbbba1dff785 inherit pub_methods_class_device_1_1_device_interface" id="r_a9f8374f042772d605469dbbba1dff785"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>connectionChanged</b> (bool arg_1) const</td></tr>
 <tr class="separator:a9f8374f042772d605469dbbba1dff785 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68a9bdfe2ccd2045c30c4cb461f61d97 inherit pub_methods_class_device_1_1_device_interface" id="r_a68a9bdfe2ccd2045c30c4cb461f61d97"><td class="memTemplParams" colspan="2">
+template&lt;auto mem_fn, typename T &gt; </td></tr>
+<tr class="memitem:a68a9bdfe2ccd2045c30c4cb461f61d97 inherit pub_methods_class_device_1_1_device_interface"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>connectValueUpdated</b> (T &amp;listener)</td></tr>
+<tr class="separator:a68a9bdfe2ccd2045c30c4cb461f61d97 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2abba6b5ff71282aaa8a2f6d5df75c65 inherit pub_methods_class_device_1_1_device_interface" id="r_a2abba6b5ff71282aaa8a2f6d5df75c65"><td class="memTemplParams" colspan="2">template&lt;auto mem_fn, typename T &gt; </td></tr>
+<tr class="memitem:a2abba6b5ff71282aaa8a2f6d5df75c65 inherit pub_methods_class_device_1_1_device_interface"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#a2abba6b5ff71282aaa8a2f6d5df75c65">disconnectValueUpdated</a> (T &amp;listener)</td></tr>
+<tr class="separator:a2abba6b5ff71282aaa8a2f6d5df75c65 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad66b9e3555c34caf1b8f9ed8d4a2bfed inherit pub_methods_class_device_1_1_device_interface" id="r_ad66b9e3555c34caf1b8f9ed8d4a2bfed"><td class="memTemplParams" colspan="2">template&lt;auto mem_fn, typename T &gt; </td></tr>
+<tr class="memitem:ad66b9e3555c34caf1b8f9ed8d4a2bfed inherit pub_methods_class_device_1_1_device_interface"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#ad66b9e3555c34caf1b8f9ed8d4a2bfed">detachValueUpdated</a> (T &amp;listener)</td></tr>
+<tr class="separator:ad66b9e3555c34caf1b8f9ed8d4a2bfed inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66f492433fb6a0f17d87861d0f69245f inherit pub_methods_class_device_1_1_device_interface" id="r_a66f492433fb6a0f17d87861d0f69245f"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>valueListenersIdle</b> ()</td></tr>
+<tr class="memdesc:a66f492433fb6a0f17d87861d0f69245f inherit pub_methods_class_device_1_1_device_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether no listener detached so far can still be running. Never blocks. <br /></td></tr>
+<tr class="separator:a66f492433fb6a0f17d87861d0f69245f inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4be3d128660b638ba48250323dba5b5c inherit pub_methods_class_device_1_1_device_interface" id="r_a4be3d128660b638ba48250323dba5b5c"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>waitValueListenersIdle</b> ()</td></tr>
+<tr class="memdesc:a4be3d128660b638ba48250323dba5b5c inherit pub_methods_class_device_1_1_device_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Waits until <a class="el" href="class_device_1_1_device_interface.html#a66f492433fb6a0f17d87861d0f69245f" title="Whether no listener detached so far can still be running. Never blocks.">valueListenersIdle()</a>, as long as the calls in flight take. <br /></td></tr>
+<tr class="separator:a4be3d128660b638ba48250323dba5b5c inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -284,10 +302,6 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a1fb59127436f22b8151699195e9e996d inherit pub_static_methods_class_device_1_1_device_interface" id="r_a1fb59127436f22b8151699195e9e996d"><td class="memItemLeft" align="right" valign="top">
 static void&#160;</td><td class="memItemRight" valign="bottom"><b>w_GetAccessSpecifierHelper</b> (std::integral_constant&lt; decltype((&amp;W_ThisType::connected)), &amp;W_ThisType::connected &gt;)</td></tr>
 <tr class="separator:a1fb59127436f22b8151699195e9e996d inherit pub_static_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pub_attribs_class_device_1_1_device_interface"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_class_device_1_1_device_interface')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a></td></tr>
-<tr class="memitem:a09d3bc9a0282f525a07e831af4171011 inherit pub_attribs_class_device_1_1_device_interface" id="r_a09d3bc9a0282f525a07e831af4171011"><td class="memItemLeft" align="right" valign="top">
-Nano::Signal&lt; void(const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;, const ossia::value &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>valueUpdated</b></td></tr>
-<tr class="separator:a09d3bc9a0282f525a07e831af4171011 inherit pub_attribs_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_types_class_device_1_1_device_interface"><td colspan="2" onclick="javascript:toggleInherit('pro_types_class_device_1_1_device_interface')"><img src="closed.png" alt="-"/>&#160;Protected Types inherited from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a></td></tr>
 <tr class="memitem:ad01137ca80c37bdd702a84948e4561da inherit pro_types_class_device_1_1_device_interface" id="r_ad01137ca80c37bdd702a84948e4561da"><td class="memItemLeft" align="right" valign="top">
 using&#160;</td><td class="memItemRight" valign="bottom"><b>callback_pair</b> = std::pair&lt; ossia::net::parameter_base *, ossia::callback_container&lt; ossia::value_callback &gt;::iterator &gt;</td></tr>

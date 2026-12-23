@@ -105,7 +105,9 @@ $(document).ready(function(){initNavTree('class_threedim_1_1_camera_array.html',
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="class_threedim_1_1_camera_array-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Threedim::CameraArray Class Reference</div></div>
 </div><!--header-->
@@ -131,6 +133,9 @@ camera_array_avnd&#160;</td><td class="memItemRight" valign="bottom"><b>halp_met
 <tr class="memitem:a0765b1fa19e7ab8772b1ecf506ea9373" id="r_a0765b1fa19e7ab8772b1ecf506ea9373"><td class="memItemLeft" align="right" valign="top"><a id="a0765b1fa19e7ab8772b1ecf506ea9373" name="a0765b1fa19e7ab8772b1ecf506ea9373"></a>
 camera_array_avnd Create six cameras oriented along cubemap faces for multiview rendering&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (authors, &quot;ossia team&quot;) halp_meta(uuid</td></tr>
 <tr class="separator:a0765b1fa19e7ab8772b1ecf506ea9373"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25a8b3bb75fcde29c6171458e11b467f" id="r_a25a8b3bb75fcde29c6171458e11b467f"><td class="memItemLeft" align="right" valign="top"><a id="a25a8b3bb75fcde29c6171458e11b467f" name="a25a8b3bb75fcde29c6171458e11b467f"></a>
+QQuaternion&#160;</td><td class="memItemRight" valign="bottom"><b>rigRotation</b> () const</td></tr>
+<tr class="separator:a25a8b3bb75fcde29c6171458e11b467f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1ad7b2d01dd4fe35b652c224fadc7900" id="r_a1ad7b2d01dd4fe35b652c224fadc7900"><td class="memItemLeft" align="right" valign="top"><a id="a1ad7b2d01dd4fe35b652c224fadc7900" name="a1ad7b2d01dd4fe35b652c224fadc7900"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>rebuild</b> ()</td></tr>
 <tr class="separator:a1ad7b2d01dd4fe35b652c224fadc7900"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -146,6 +151,11 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>update</b> (<a class=
 <tr class="memitem:a01fd00b6e1c980fd515c1e0045ce09da" id="r_a01fd00b6e1c980fd515c1e0045ce09da"><td class="memItemLeft" align="right" valign="top"><a id="a01fd00b6e1c980fd515c1e0045ce09da" name="a01fd00b6e1c980fd515c1e0045ce09da"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>release</b> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;r)</td></tr>
 <tr class="separator:a01fd00b6e1c980fd515c1e0045ce09da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ab9fd28a33f4470558b5100e9eb8abd9e" id="r_ab9fd28a33f4470558b5100e9eb8abd9e"><td class="memItemLeft" align="right" valign="top">static QQuaternion&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_threedim_1_1_camera_array.html#ab9fd28a33f4470558b5100e9eb8abd9e">faceRotation</a> (int i, const QQuaternion &amp;rig)</td></tr>
+<tr class="separator:ab9fd28a33f4470558b5100e9eb8abd9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -179,7 +189,81 @@ ossia::gpu_slot_ref&#160;</td><td class="memItemRight" valign="bottom"><b>m_arra
 <tr class="memitem:a08478859335d9da99299a3b1bba2ec5b" id="r_a08478859335d9da99299a3b1bba2ec5b"><td class="memItemLeft" align="right" valign="top"><a id="a08478859335d9da99299a3b1bba2ec5b" name="a08478859335d9da99299a3b1bba2ec5b"></a>
 ossia::gpu_slot_ref&#160;</td><td class="memItemRight" valign="bottom"><b>m_xform_array_ref</b> [6] {}</td></tr>
 <tr class="separator:a08478859335d9da99299a3b1bba2ec5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a69acbd765648e5757324ca7bd30951c4" id="r_a69acbd765648e5757324ca7bd30951c4"><td class="memItemLeft" align="right" valign="top">static constexpr std::array&lt; <a class="el" href="struct_threedim_1_1_camera_array_1_1_face.html">Face</a>, 6 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_threedim_1_1_camera_array.html#a69acbd765648e5757324ca7bd30951c4">kFaces</a></td></tr>
+<tr class="separator:a69acbd765648e5757324ca7bd30951c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="ab9fd28a33f4470558b5100e9eb8abd9e" name="ab9fd28a33f4470558b5100e9eb8abd9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9fd28a33f4470558b5100e9eb8abd9e">&#9670;&#160;</a></span>faceRotation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static QQuaternion Threedim::CameraArray::faceRotation </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QQuaternion &amp;&#160;</td>
+          <td class="paramname"><em>rig</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p><a class="el" href="struct_threedim_1_1_camera_array_1_1_face.html">Face</a> <code>i's</code> orientation turned by <code>rig:</code> local -Z (where a GL camera looks) along the face's forward, local +Y along its up. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a69acbd765648e5757324ca7bd30951c4" name="a69acbd765648e5757324ca7bd30951c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69acbd765648e5757324ca7bd30951c4">&#9670;&#160;</a></span>kFaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::array&lt;<a class="el" href="struct_threedim_1_1_camera_array_1_1_face.html">Face</a>, 6&gt; Threedim::CameraArray::kFaces</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">{{</div>
+<div class="line">      {{ 1.f,  0.f,  0.f}, {0.f, -1.f,  0.f}},  </div>
+<div class="line">      {{-1.f,  0.f,  0.f}, {0.f, -1.f,  0.f}},  </div>
+<div class="line">      {{ 0.f,  1.f,  0.f}, {0.f,  0.f,  1.f}},  </div>
+<div class="line">      {{ 0.f, -1.f,  0.f}, {0.f,  0.f, -1.f}},  </div>
+<div class="line">      {{ 0.f,  0.f,  1.f}, {0.f, -1.f,  0.f}},  </div>
+<div class="line">      {{ 0.f,  0.f, -1.f}, {0.f, -1.f,  0.f}},  </div>
+<div class="line">  }}</div>
+</div><!-- fragment -->
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_camera_array_8hpp_source.html">CameraArray.hpp</a></li>
 <li><b>CameraArray.cpp</b></li>

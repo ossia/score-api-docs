@@ -20,7 +20,6 @@ var namespace_curve =
     [ "EditionSettings", "class_curve_1_1_edition_settings.html", null ],
     [ "EditionToolForCreate", "class_curve_1_1_edition_tool_for_create.html", null ],
     [ "MatchedCurveTransition", "class_curve_1_1_matched_curve_transition.html", null ],
-    [ "MinMaxPyramid", "class_curve_1_1_min_max_pyramid.html", "class_curve_1_1_min_max_pyramid" ],
     [ "Model", "class_curve_1_1_model.html", "class_curve_1_1_model" ],
     [ "MoveOnAnything_Transition", "class_curve_1_1_move_on_anything___transition.html", null ],
     [ "MovePoint", "class_curve_1_1_move_point.html", null ],
@@ -28,7 +27,6 @@ var namespace_curve =
     [ "MoveSegmentCommandObject", "class_curve_1_1_move_segment_command_object.html", null ],
     [ "OngoingState", "class_curve_1_1_ongoing_state.html", null ],
     [ "PenCommandObject", "class_curve_1_1_pen_command_object.html", null ],
-    [ "PixelColumns", "struct_curve_1_1_pixel_columns.html", null ],
     [ "PointId", "struct_curve_1_1_point_id.html", null ],
     [ "PointInspectorWidget", "class_curve_1_1_point_inspector_widget.html", null ],
     [ "PointModel", "class_curve_1_1_point_model.html", null ],
@@ -57,8 +55,6 @@ var namespace_curve =
     [ "View", "class_curve_1_1_view.html", null ],
     [ "checkValidity", "namespace_curve.html#a20c3ab65b88b13055068b277421d9baf", null ],
     [ "createPointAt", "namespace_curve.html#a5d5615337a98cc043c8309a162b68159", null ],
-    [ "envelope", "namespace_curve.html#a283c7cc23c683a279b2dcf56748c1e1f", null ],
-    [ "envelopeColumns", "namespace_curve.html#a2c2e46563438698e01c4699453f9b01f", null ],
     [ "isValidCurve", "namespace_curve.html#a2d9be37c6d31e700a431e849070d3b49", null ],
     [ "removeSegments", "namespace_curve.html#a4df7a169a6a21f535eb6da8401981406", null ]
 ];

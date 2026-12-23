@@ -9,6 +9,7 @@ var dir_627af2094b2b3222c2931512850bbdc5 =
     [ "DefaultGraphicsKnobImpl.hpp", "_default_graphics_knob_impl_8hpp_source.html", null ],
     [ "DefaultGraphicsSliderImpl.hpp", "_default_graphics_slider_impl_8hpp_source.html", null ],
     [ "DefaultGraphicsSpinboxImpl.hpp", "_default_graphics_spinbox_impl_8hpp_source.html", null ],
+    [ "lib/score/graphics/Envelope.hpp", "lib_2score_2graphics_2_envelope_8hpp_source.html", null ],
     [ "FirstUserInput.hpp", "_first_user_input_8hpp_source.html", null ],
     [ "GraphicsItem.hpp", "_graphics_item_8hpp_source.html", null ],
     [ "GraphicsLayout.hpp", "_graphics_layout_8hpp_source.html", null ],

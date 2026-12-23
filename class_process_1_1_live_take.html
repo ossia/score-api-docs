@@ -125,7 +125,7 @@ Inheritance diagram for Process::LiveTake:</div>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_live_take_1_1_note.html">Note</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_live_take_1_1_point.html">Point</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_live_take_1_1_series.html">Series</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
@@ -142,6 +142,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2cf822c74f69afed178cb7b170de9ec6" id="r_a2cf822c74f69afed178cb7b170de9ec6"><td class="memItemLeft" align="right" valign="top"><a id="a2cf822c74f69afed178cb7b170de9ec6" name="a2cf822c74f69afed178cb7b170de9ec6"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>LiveTake</b> (QObject *<a class="el" href="class_process_1_1_live_take.html#ab24ddceb9cf370d4c37cd4ce9f5f3ce3">interval</a>, Kind kind, QString name)</td></tr>
 <tr class="separator:a2cf822c74f69afed178cb7b170de9ec6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a793c36a7b8c8ab681f45e0db6eff0247" id="r_a793c36a7b8c8ab681f45e0db6eff0247"><td class="memItemLeft" align="right" valign="top"><a id="a793c36a7b8c8ab681f45e0db6eff0247" name="a793c36a7b8c8ab681f45e0db6eff0247"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>addValue</b> (int64_t date, double value, int component)</td></tr>
+<tr class="memdesc:a793c36a7b8c8ab681f45e0db6eff0247"><td class="mdescLeft">&#160;</td><td class="mdescRight">A value of the number <code>component</code>, dated in the box, after the others. <br /></td></tr>
+<tr class="separator:a793c36a7b8c8ab681f45e0db6eff0247"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b9bd0f503519a23e18cf07692a695b1" id="r_a3b9bd0f503519a23e18cf07692a695b1"><td class="memItemLeft" align="right" valign="top"><a id="a3b9bd0f503519a23e18cf07692a695b1" name="a3b9bd0f503519a23e18cf07692a695b1"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>valueCount</b> () const noexcept</td></tr>
+<tr class="separator:a3b9bd0f503519a23e18cf07692a695b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a112fa78fd74f355cced4222f9c7e6427" id="r_a112fa78fd74f355cced4222f9c7e6427"><td class="memItemLeft" align="right" valign="top"><a id="a112fa78fd74f355cced4222f9c7e6427" name="a112fa78fd74f355cced4222f9c7e6427"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>changed</b> ()</td></tr>
 <tr class="separator:a112fa78fd74f355cced4222f9c7e6427"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -214,14 +221,38 @@ int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>peakPeriod</b> {1}
 <tr class="memitem:ad1112dabb43d45dd35c8d76287b34707" id="r_ad1112dabb43d45dd35c8d76287b34707"><td class="memItemLeft" align="right" valign="top"><a id="ad1112dabb43d45dd35c8d76287b34707" name="ad1112dabb43d45dd35c8d76287b34707"></a>
 std::vector&lt; <a class="el" href="struct_process_1_1_live_take_1_1_note.html">Note</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>notes</b></td></tr>
 <tr class="separator:ad1112dabb43d45dd35c8d76287b34707"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aab8436e837b184347d7279a87ecbd0d2" id="r_aab8436e837b184347d7279a87ecbd0d2"><td class="memItemLeft" align="right" valign="top"><a id="aab8436e837b184347d7279a87ecbd0d2" name="aab8436e837b184347d7279a87ecbd0d2"></a>
-std::vector&lt; <a class="el" href="struct_process_1_1_live_take_1_1_point.html">Point</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>values</b></td></tr>
-<tr class="separator:aab8436e837b184347d7279a87ecbd0d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46ba04d8e7147fc2b121a9a80bc59066" id="r_a46ba04d8e7147fc2b121a9a80bc59066"><td class="memItemLeft" align="right" valign="top"><a id="a46ba04d8e7147fc2b121a9a80bc59066" name="a46ba04d8e7147fc2b121a9a80bc59066"></a>
+std::vector&lt; <a class="el" href="struct_process_1_1_live_take_1_1_series.html">Series</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>values</b></td></tr>
+<tr class="separator:a46ba04d8e7147fc2b121a9a80bc59066"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb7ecadf412659aeb4cab09907a4fde9" id="r_afb7ecadf412659aeb4cab09907a4fde9"><td class="memItemLeft" align="right" valign="top"><a id="afb7ecadf412659aeb4cab09907a4fde9" name="afb7ecadf412659aeb4cab09907a4fde9"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>lowest</b> {std::numeric_limits&lt;double&gt;::max()}</td></tr>
+<tr class="memdesc:afb7ecadf412659aeb4cab09907a4fde9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The range of every value received. <br /></td></tr>
+<tr class="separator:afb7ecadf412659aeb4cab09907a4fde9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a25c460138d46bc2fd1199bdfcf7cc999" id="r_a25c460138d46bc2fd1199bdfcf7cc999"><td class="memItemLeft" align="right" valign="top"><a id="a25c460138d46bc2fd1199bdfcf7cc999" name="a25c460138d46bc2fd1199bdfcf7cc999"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>highest</b> {std::numeric_limits&lt;double&gt;<a class="el" href="class_process_1_1_live_take.html#afb7ecadf412659aeb4cab09907a4fde9">::lowest</a>()}</td></tr>
+<tr class="separator:a25c460138d46bc2fd1199bdfcf7cc999"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e731b1578e42d13dfe9b04c4997a0bb" id="r_a7e731b1578e42d13dfe9b04c4997a0bb"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_live_take.html#a7e731b1578e42d13dfe9b04c4997a0bb">changedFrom</a> {std::numeric_limits&lt;int64_t&gt;::max()}</td></tr>
+<tr class="separator:a7e731b1578e42d13dfe9b04c4997a0bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9c1353c14fd662dcfb8950c9be2f355c" id="r_a9c1353c14fd662dcfb8950c9be2f355c"><td class="memItemLeft" align="right" valign="top"><a id="a9c1353c14fd662dcfb8950c9be2f355c" name="a9c1353c14fd662dcfb8950c9be2f355c"></a>
 int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>frames</b> {}</td></tr>
 <tr class="separator:a9c1353c14fd662dcfb8950c9be2f355c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a7e731b1578e42d13dfe9b04c4997a0bb" name="a7e731b1578e42d13dfe9b04c4997a0bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7e731b1578e42d13dfe9b04c4997a0bb">&#9670;&#160;</a></span>changedFrom</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t Process::LiveTake::changedFrom {std::numeric_limits&lt;int64_t&gt;::max()}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The earliest date of the values added since it was last reset, for the views to redraw only from there when changed() comes </p>
+
+</div>
+</div>
 <a id="a461090c3c4fa4a5202803240c4e60ce1" name="a461090c3c4fa4a5202803240c4e60ce1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a461090c3c4fa4a5202803240c4e60ce1">&#9670;&#160;</a></span>length</h2>
 

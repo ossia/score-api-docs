@@ -151,7 +151,7 @@ var NAVTREEINDEX2 =
 "_file_watch_8hpp_source.html":[13,0,0,1,1,12,15],
 "_filter_2_preview_widget_8hpp_source.html":[13,0,0,2,17,1,1,4],
 "_find_string_in_file_8hpp_source.html":[13,0,0,1,1,12,16],
-"_first_user_input_8hpp_source.html":[13,0,0,1,1,5,9],
+"_first_user_input_8hpp_source.html":[13,0,0,1,1,5,10],
 "_fixed_tab_widget_8hpp_source.html":[13,0,0,1,0,9,1],
 "_fixture_database_8hpp_source.html":[13,0,0,2,29,0,0,6],
 "_fixture_dialog_8hpp_source.html":[13,0,0,2,29,0,0,7],

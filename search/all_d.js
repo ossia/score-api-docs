@@ -452,7 +452,7 @@ var searchData=
   ['minmaxfloatoutletitem_449',['MinMaxFloatOutletItem',['../class_dataflow_1_1_min_max_float_outlet_item.html',1,'Dataflow']]],
   ['minmaxfloatoutletminipanel_450',['MinMaxFloatOutletMiniPanel',['../class_dataflow_1_1_min_max_float_outlet_mini_panel.html',1,'Dataflow']]],
   ['minmaxheaderdelegate_451',['MinMaxHeaderDelegate',['../class_automation_1_1_min_max_header_delegate.html',1,'Automation']]],
-  ['minmaxpyramid_452',['MinMaxPyramid',['../class_curve_1_1_min_max_pyramid.html',1,'Curve']]],
+  ['minmaxpyramid_452',['MinMaxPyramid',['../classscore_1_1_min_max_pyramid.html',1,'score']]],
   ['minuitdevice_453',['MinuitDevice',['../class_protocols_1_1_minuit_device.html',1,'Protocols']]],
   ['minuitprotocolfactory_454',['MinuitProtocolFactory',['../class_protocols_1_1_minuit_protocol_factory.html',1,'Protocols']]],
   ['minuitprotocolsettingswidget_455',['MinuitProtocolSettingsWidget',['../class_protocols_1_1_minuit_protocol_settings_widget.html',1,'Protocols']]],

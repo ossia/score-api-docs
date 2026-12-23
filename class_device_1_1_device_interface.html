@@ -105,7 +105,6 @@ $(document).ready(function(){initNavTree('class_device_1_1_device_interface.html
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
-<a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pro-types">Protected Types</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
@@ -308,18 +307,34 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>logOutbound</b> (cons
 <tr class="memitem:a9f8374f042772d605469dbbba1dff785" id="r_a9f8374f042772d605469dbbba1dff785"><td class="memItemLeft" align="right" valign="top"><a id="a9f8374f042772d605469dbbba1dff785" name="a9f8374f042772d605469dbbba1dff785"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>connectionChanged</b> (bool arg_1) const</td></tr>
 <tr class="separator:a9f8374f042772d605469dbbba1dff785"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">Value listeners</div></td></tr>
+<tr><td colspan="2"><div class="groupText"><p>Called with the values of the addresses listened to (setListening), from the thread that sets them: a device's thread, the audio thread for a value the engine sends, or the GUI thread when listening starts. They must not block or call back into the device. Calling them never waits for the GUI: see <a class="el" href="class_device_1_1_listener_list.html" title="Listeners called from any thread while one thread edits them.">Device::ListenerList</a>.</p>
+<p>Connect and disconnect from the GUI thread. A listener is connected once, however many times connectValueUpdated is called; it is not disconnected when it is destroyed: disconnect it before. </p>
+</div></td></tr>
+<tr class="memitem:a68a9bdfe2ccd2045c30c4cb461f61d97" id="r_a68a9bdfe2ccd2045c30c4cb461f61d97"><td class="memTemplParams" colspan="2"><a id="a68a9bdfe2ccd2045c30c4cb461f61d97" name="a68a9bdfe2ccd2045c30c4cb461f61d97"></a>
+template&lt;auto mem_fn, typename T &gt; </td></tr>
+<tr class="memitem:a68a9bdfe2ccd2045c30c4cb461f61d97"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>connectValueUpdated</b> (T &amp;listener)</td></tr>
+<tr class="separator:a68a9bdfe2ccd2045c30c4cb461f61d97"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2abba6b5ff71282aaa8a2f6d5df75c65" id="r_a2abba6b5ff71282aaa8a2f6d5df75c65"><td class="memTemplParams" colspan="2">template&lt;auto mem_fn, typename T &gt; </td></tr>
+<tr class="memitem:a2abba6b5ff71282aaa8a2f6d5df75c65"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#a2abba6b5ff71282aaa8a2f6d5df75c65">disconnectValueUpdated</a> (T &amp;listener)</td></tr>
+<tr class="separator:a2abba6b5ff71282aaa8a2f6d5df75c65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad66b9e3555c34caf1b8f9ed8d4a2bfed" id="r_ad66b9e3555c34caf1b8f9ed8d4a2bfed"><td class="memTemplParams" colspan="2">template&lt;auto mem_fn, typename T &gt; </td></tr>
+<tr class="memitem:ad66b9e3555c34caf1b8f9ed8d4a2bfed"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#ad66b9e3555c34caf1b8f9ed8d4a2bfed">detachValueUpdated</a> (T &amp;listener)</td></tr>
+<tr class="separator:ad66b9e3555c34caf1b8f9ed8d4a2bfed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66f492433fb6a0f17d87861d0f69245f" id="r_a66f492433fb6a0f17d87861d0f69245f"><td class="memItemLeft" align="right" valign="top"><a id="a66f492433fb6a0f17d87861d0f69245f" name="a66f492433fb6a0f17d87861d0f69245f"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>valueListenersIdle</b> ()</td></tr>
+<tr class="memdesc:a66f492433fb6a0f17d87861d0f69245f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether no listener detached so far can still be running. Never blocks. <br /></td></tr>
+<tr class="separator:a66f492433fb6a0f17d87861d0f69245f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4be3d128660b638ba48250323dba5b5c" id="r_a4be3d128660b638ba48250323dba5b5c"><td class="memItemLeft" align="right" valign="top"><a id="a4be3d128660b638ba48250323dba5b5c" name="a4be3d128660b638ba48250323dba5b5c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>waitValueListenersIdle</b> ()</td></tr>
+<tr class="memdesc:a4be3d128660b638ba48250323dba5b5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Waits until <a class="el" href="class_device_1_1_device_interface.html#a66f492433fb6a0f17d87861d0f69245f" title="Whether no listener detached so far can still be running. Never blocks.">valueListenersIdle()</a>, as long as the calls in flight take. <br /></td></tr>
+<tr class="separator:a4be3d128660b638ba48250323dba5b5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a1fb59127436f22b8151699195e9e996d" id="r_a1fb59127436f22b8151699195e9e996d"><td class="memItemLeft" align="right" valign="top"><a id="a1fb59127436f22b8151699195e9e996d" name="a1fb59127436f22b8151699195e9e996d"></a>
 static void&#160;</td><td class="memItemRight" valign="bottom"><b>w_GetAccessSpecifierHelper</b> (std::integral_constant&lt; decltype((&amp;W_ThisType::connected)), &amp;W_ThisType::connected &gt;)</td></tr>
 <tr class="separator:a1fb59127436f22b8151699195e9e996d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Public Attributes</h2></td></tr>
-<tr class="memitem:a09d3bc9a0282f525a07e831af4171011" id="r_a09d3bc9a0282f525a07e831af4171011"><td class="memItemLeft" align="right" valign="top"><a id="a09d3bc9a0282f525a07e831af4171011" name="a09d3bc9a0282f525a07e831af4171011"></a>
-Nano::Signal&lt; void(const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;, const ossia::value &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>valueUpdated</b></td></tr>
-<tr class="separator:a09d3bc9a0282f525a07e831af4171011"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-types" name="pro-types"></a>
 Protected Types</h2></td></tr>
@@ -370,6 +385,35 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
 <tr class="separator:a2b91473be2a79f5f63847fcf153c5aa1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ad66b9e3555c34caf1b8f9ed8d4a2bfed" name="ad66b9e3555c34caf1b8f9ed8d4a2bfed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad66b9e3555c34caf1b8f9ed8d4a2bfed">&#9670;&#160;</a></span>detachValueUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;auto mem_fn, typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Device::DeviceInterface::detachValueUpdated </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&#160;</td>
+          <td class="paramname"><em>listener</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Calls from now on do not reach the listener; those in flight may still run it until <a class="el" href="class_device_1_1_device_interface.html#a66f492433fb6a0f17d87861d0f69245f" title="Whether no listener detached so far can still be running. Never blocks.">valueListenersIdle()</a> or <a class="el" href="class_device_1_1_device_interface.html#a4be3d128660b638ba48250323dba5b5c" title="Waits until valueListenersIdle(), as long as the calls in flight take.">waitValueListenersIdle()</a>. </p>
+
+</div>
+</div>
 <a id="ac65b39668e9241d44b218eb4e25f6a29" name="ac65b39668e9241d44b218eb4e25f6a29"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac65b39668e9241d44b218eb4e25f6a29">&#9670;&#160;</a></span>deviceClearing()</h2>
 
@@ -386,6 +430,35 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
       </table>
 </div><div class="memdoc">
 <p>Emitted by disconnect() before it destroys the device's nodes: holders of parameter pointers into that tree must drop them here, deviceChanged comes after the nodes are gone. </p>
+
+</div>
+</div>
+<a id="a2abba6b5ff71282aaa8a2f6d5df75c65" name="a2abba6b5ff71282aaa8a2f6d5df75c65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2abba6b5ff71282aaa8a2f6d5df75c65">&#9670;&#160;</a></span>disconnectValueUpdated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;auto mem_fn, typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Device::DeviceInterface::disconnectValueUpdated </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&#160;</td>
+          <td class="paramname"><em>listener</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Returns once the listener is not running and will not be: it may be destroyed then. Waits for the calls in flight, not from a listener. </p>
 
 </div>
 </div>
@@ -423,7 +496,7 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
 
 <p>Starts or stops listening to the value of an address. </p>
 <p>The request is remembered independently of the device's connection: the callbacks are re-installed by <a class="el" href="class_device_1_1_device_interface.html#a482dd61ff69d174fcda52b33b002b03a" title="Re-installs the value callbacks for every requested address that exists.">restoreListening()</a> whenever the device is rebuilt (reconnect, recreate, refresh...), so that an address the explorer shows keeps being listened to across those.</p>
-<p>Starting to listen reports the value the address holds through valueUpdated, unless reportCurrentValue is false: then only the values that arrive afterwards are. </p>
+<p>Starting to listen reports the value the address holds to the value listeners, unless reportCurrentValue is false: then only the values that arrive afterwards are. </p>
 
 </div>
 </div>

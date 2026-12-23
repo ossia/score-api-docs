@@ -150,13 +150,11 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>sources</b> () const n
 <a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>placedBox</b> () const noexcept</td></tr>
 <tr class="memdesc:a811fd0875e017b45d6e72873875e5c84"><td class="mdescLeft">&#160;</td><td class="mdescRight">The box the takes of addresses were placed in. <br /></td></tr>
 <tr class="separator:a811fd0875e017b45d6e72873875e5c84"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6c787560a550b5e21ee28bf50577d1f2" id="r_a6c787560a550b5e21ee28bf50577d1f2"><td class="memItemLeft" align="right" valign="top"><a id="a6c787560a550b5e21ee28bf50577d1f2" name="a6c787560a550b5e21ee28bf50577d1f2"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>start</b> ()</td></tr>
-<tr class="memdesc:a6c787560a550b5e21ee28bf50577d1f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Starts the recording, or waits for playback (<a class="el" href="struct_recording_1_1_record_options.html#aaf633b84460d75dda265db77a06cf8aa">RecordOptions::Start</a>) <br /></td></tr>
+<tr class="memitem:a6c787560a550b5e21ee28bf50577d1f2" id="r_a6c787560a550b5e21ee28bf50577d1f2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_record_session.html#a6c787560a550b5e21ee28bf50577d1f2">start</a> ()</td></tr>
 <tr class="separator:a6c787560a550b5e21ee28bf50577d1f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1f2963e7f24aeb292d216edef073762e" id="r_a1f2963e7f24aeb292d216edef073762e"><td class="memItemLeft" align="right" valign="top"><a id="a1f2963e7f24aeb292d216edef073762e" name="a1f2963e7f24aeb292d216edef073762e"></a>
 const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>error</b> () const noexcept</td></tr>
-<tr class="memdesc:a1f2963e7f24aeb292d216edef073762e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why <a class="el" href="class_recording_1_1_record_session.html#a6c787560a550b5e21ee28bf50577d1f2" title="Starts the recording, or waits for playback (RecordOptions::Start)">start()</a> refused, for the user. <br /></td></tr>
+<tr class="memdesc:a1f2963e7f24aeb292d216edef073762e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why <a class="el" href="class_recording_1_1_record_session.html#a6c787560a550b5e21ee28bf50577d1f2">start()</a> refused, for the user. <br /></td></tr>
 <tr class="separator:a1f2963e7f24aeb292d216edef073762e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5ac6a13d2020c1178dfc6e4bb5d963da" id="r_a5ac6a13d2020c1178dfc6e4bb5d963da"><td class="memItemLeft" align="right" valign="top"><a id="a5ac6a13d2020c1178dfc6e4bb5d963da" name="a5ac6a13d2020c1178dfc6e4bb5d963da"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>stop</b> ()</td></tr>
@@ -187,6 +185,8 @@ const std::vector&lt; <a class="el" href="struct_recording_1_1_record_session_1_
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>linkedAny</b> () const noexcept</td></tr>
 <tr class="memdesc:a21293b0fc779b41780612f1a538ff67a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Once playback ran: whether any source could be recorded at all. <br /></td></tr>
 <tr class="separator:a21293b0fc779b41780612f1a538ff67a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a428b70bb05d9c4cc79b5945ebce87e3e" id="r_a428b70bb05d9c4cc79b5945ebce87e3e"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1_record_session.html#a428b70bb05d9c4cc79b5945ebce87e3e">valueCapacity</a> () const noexcept</td></tr>
+<tr class="separator:a428b70bb05d9c4cc79b5945ebce87e3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a29fad5c458b051c888ee7180c44e6caa" id="r_a29fad5c458b051c888ee7180c44e6caa"><td class="memItemLeft" align="right" valign="top"><a id="a29fad5c458b051c888ee7180c44e6caa" name="a29fad5c458b051c888ee7180c44e6caa"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>countInBeats</b> () const noexcept</td></tr>
 <tr class="memdesc:a29fad5c458b051c888ee7180c44e6caa"><td class="mdescLeft">&#160;</td><td class="mdescRight">The beats the count-in clicked, while it counts in. <br /></td></tr>
@@ -353,6 +353,24 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>countInBeats</b> () co
 
 </div>
 </div>
+<a id="a6c787560a550b5e21ee28bf50577d1f2" name="a6c787560a550b5e21ee28bf50577d1f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c787560a550b5e21ee28bf50577d1f2">&#9670;&#160;</a></span>start()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Recording::RecordSession::start </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Starts the recording, or waits for playback (<a class="el" href="struct_recording_1_1_record_options.html#aaf633b84460d75dda265db77a06cf8aa">RecordOptions::Start</a>). Returns at once: the recorders are linked on the audio engine's next tick, what the addresses get until then is kept (see checkLinks). </p>
+
+</div>
+</div>
 <a id="afebfdc231fc7b236c67105cd1d41aee6" name="afebfdc231fc7b236c67105cd1d41aee6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afebfdc231fc7b236c67105cd1d41aee6">&#9670;&#160;</a></span>stopNow()</h2>
 
@@ -368,6 +386,32 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>countInBeats</b> () co
       </table>
 </div><div class="memdoc">
 <p>Ends it before returning, its takes placed: for when its document goes away. Waits for the audio engine's next tick. </p>
+
+</div>
+</div>
+<a id="a428b70bb05d9c4cc79b5945ebce87e3e" name="a428b70bb05d9c4cc79b5945ebce87e3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a428b70bb05d9c4cc79b5945ebce87e3e">&#9670;&#160;</a></span>valueCapacity()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t Recording::RecordSession::valueCapacity </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Once started: the values each message source holds between two drains of the writer (<a class="el" href="struct_recording_1_1_record_options.html#a32cbcf9d805df891dad44f1f62fefa00">RecordOptions::valueMemory</a> shared among them) </p>
 
 </div>
 </div>

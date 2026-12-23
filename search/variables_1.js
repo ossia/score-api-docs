@@ -4,7 +4,7 @@ var searchData=
   ['bank_1',['bank',['../struct_protocols_1_1_m_i_d_i_devices_1_1_message.html#a06723e7cf1b35ac2c6be58bdfda13eb8',1,'Protocols::MIDIDevices::Message']]],
   ['bar_2',['bar',['../struct_scenario_1_1_musical_position.html#a8af8870f051062e5785d9dae672dce2f',1,'Scenario::MusicalPosition']]],
   ['bars_3',['bars',['../struct_midi_1_1_bar_grid_1_1_lines.html#a6d88c10525815139b7808c131c8c3a8d',1,'Midi::BarGrid::Lines::bars'],['../struct_recording_1_1_record_options_1_1_click.html#a1c81130d626dd8e9751f1ce15fafdb0a',1,'Recording::RecordOptions::Click::bars']]],
-  ['base_4',['base',['../struct_ui_1_1_monitor_1_1_buffer_1_1_gather_params.html#a92962faf5e460647359fe1b1c86c7ed4',1,'Ui::Monitor::Buffer::GatherParams']]],
+  ['base_4',['base',['../struct_process_1_1_live_take_1_1_series.html#adef569707e3da6692d4c5ca4a4caa28f',1,'Process::LiveTake::Series::base'],['../struct_ui_1_1_monitor_1_1_buffer_1_1_gather_params.html#a92962faf5e460647359fe1b1c86c7ed4',1,'Ui::Monitor::Buffer::GatherParams::base']]],
   ['baseinstancesupported_5',['baseInstanceSupported',['../structscore_1_1gfx_1_1_mesh_buffers.html#aecf580081c2a0460772e79c4c9b026be',1,'score::gfx::MeshBuffers']]],
   ['beat_6',['beat',['../class_media_1_1_metro_1_1_model.html#a74d4e70bfb8c7282d08399799d1bac3d',1,'Media::Metro::Model::beat'],['../struct_patternist_1_1_step_slot.html#adca211fe241ade8c40d7b182fc3f2430',1,'Patternist::StepSlot::beat']]],
   ['beats_7',['beats',['../class_recording_1_1count__in__node.html#aea006c24bb49380881a8a6ffb2ee9bff',1,'Recording::count_in_node::beats'],['../struct_recording_1_1_wav_stream_writer_1_1_acid.html#ae5ff7fb3b47cae3f130cfbc6b616ef73',1,'Recording::WavStreamWriter::Acid::beats']]],

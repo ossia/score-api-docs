@@ -210,6 +210,8 @@ std::optional&lt; QRectF &gt;&#160;</td><td class="memItemRight" valign="bottom"
 <tr class="memitem:a0525a08008d8ed54a8f5ffb9a8b13da4" id="r_a0525a08008d8ed54a8f5ffb9a8b13da4"><td class="memItemLeft" align="right" valign="top"><a id="a0525a08008d8ed54a8f5ffb9a8b13da4" name="a0525a08008d8ed54a8f5ffb9a8b13da4"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>layoutLiveTakes</b> ()</td></tr>
 <tr class="separator:a0525a08008d8ed54a8f5ffb9a8b13da4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a578b7b7b840d9ce39eda14cabffd2d4e" id="r_a578b7b7b840d9ce39eda14cabffd2d4e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_interval_presenter.html#a578b7b7b840d9ce39eda14cabffd2d4e">layoutLiveTakesLater</a> ()</td></tr>
+<tr class="separator:a578b7b7b840d9ce39eda14cabffd2d4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af26f0b49e6a02608bb54c35e5285bf17" id="r_af26f0b49e6a02608bb54c35e5285bf17"><td class="memItemLeft" align="right" valign="top"><a id="af26f0b49e6a02608bb54c35e5285bf17" name="af26f0b49e6a02608bb54c35e5285bf17"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>updateChildren</b> ()</td></tr>
 <tr class="separator:af26f0b49e6a02608bb54c35e5285bf17"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -240,8 +242,37 @@ std::vector&lt; <a class="el" href="struct_scenario_1_1_slot_presenter.html">Slo
 <tr class="memitem:ad062823537ba1470bce3cb49823f4f29" id="r_ad062823537ba1470bce3cb49823f4f29"><td class="memItemLeft" align="right" valign="top"><a id="ad062823537ba1470bce3cb49823f4f29" name="ad062823537ba1470bce3cb49823f4f29"></a>
 std::vector&lt; QPointer&lt; <a class="el" href="class_process_1_1_live_take_span.html">Process::LiveTakeSpan</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_liveTakes</b></td></tr>
 <tr class="separator:ad062823537ba1470bce3cb49823f4f29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad84fe59a5c3a81a416546f1a858a0e5" id="r_aad84fe59a5c3a81a416546f1a858a0e5"><td class="memItemLeft" align="right" valign="top"><a id="aad84fe59a5c3a81a416546f1a858a0e5" name="aad84fe59a5c3a81a416546f1a858a0e5"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_liveTakesLayoutPending</b> {}</td></tr>
+<tr class="separator:aad84fe59a5c3a81a416546f1a858a0e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a578b7b7b840d9ce39eda14cabffd2d4e" name="a578b7b7b840d9ce39eda14cabffd2d4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a578b7b7b840d9ce39eda14cabffd2d4e">&#9670;&#160;</a></span>layoutLiveTakesLater()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::IntervalPresenter::layoutLiveTakesLater </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Once for all the takes added or removed in one pass of the event loop: a session adds all of its takes at once </p>
+
+</div>
+</div>
 <a id="a299d1201416d74b065a68179283a4d3d" name="a299d1201416d74b065a68179283a4d3d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a299d1201416d74b065a68179283a4d3d">&#9670;&#160;</a></span>rackBottom()</h2>
 

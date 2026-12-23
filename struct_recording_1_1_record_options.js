@@ -42,5 +42,6 @@ var struct_recording_1_1_record_options =
     [ "takesIn", "struct_recording_1_1_record_options.html#a0dd0af21bdf4e6344e2b7f5c02525223", null ],
     [ "takesInto", "struct_recording_1_1_record_options.html#a21d6a82899ad055124e91a393c4cc987", null ],
     [ "touch", "struct_recording_1_1_record_options.html#a0255d00f0a53923fb75bf6a6d880516e", null ],
+    [ "valueMemory", "struct_recording_1_1_record_options.html#a32cbcf9d805df891dad44f1f62fefa00", null ],
     [ "video", "struct_recording_1_1_record_options.html#aebb7866ae7dc5f18ad58a15b5a2ee8c0", null ]
 ];

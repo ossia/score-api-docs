@@ -10,7 +10,7 @@ var dir_f8299ef4164e854b5e2248e47e6641c2 =
     [ "ClassicalBeat.hpp", "_classical_beat_8hpp_source.html", null ],
     [ "DebugFx.hpp", "_debug_fx_8hpp_source.html", null ],
     [ "EmptyMapping.hpp", "_empty_mapping_8hpp_source.html", null ],
-    [ "score-plugin-fx/Fx/Envelope.hpp", "score-plugin-fx_2_fx_2_envelope_8hpp_source.html", null ],
+    [ "plugins/score-plugin-fx/Fx/Envelope.hpp", "plugins_2score-plugin-fx_2_fx_2_envelope_8hpp_source.html", null ],
     [ "FactorOracle.hpp", "_factor_oracle_8hpp_source.html", null ],
     [ "FactorOracle2.hpp", "_factor_oracle2_8hpp_source.html", null ],
     [ "FactorOracle2MIDI.hpp", "_factor_oracle2_m_i_d_i_8hpp_source.html", null ],

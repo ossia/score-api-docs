@@ -126,6 +126,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a23d8dfae1d7debd83bb02a4c4bc28cca" id="r_a23d8dfae1d7debd83bb02a4c4bc28cca"><td class="memItemLeft" align="right" valign="top"><a id="a23d8dfae1d7debd83bb02a4c4bc28cca" name="a23d8dfae1d7debd83bb02a4c4bc28cca"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>DeviceExplorerModel</b> (DeviceDocumentPlugin &amp;, QObject *parent)</td></tr>
 <tr class="separator:a23d8dfae1d7debd83bb02a4c4bc28cca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b3a03d843d6e42a7a9c24534c7d5f8c" id="r_a8b3a03d843d6e42a7a9c24534c7d5f8c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_device_explorer_model.html#a8b3a03d843d6e42a7a9c24534c7d5f8c">findNode</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr) const</td></tr>
+<tr class="separator:a8b3a03d843d6e42a7a9c24534c7d5f8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab49384b3ddd599c83b50bfa4c4b1b861" id="r_ab49384b3ddd599c83b50bfa4c4b1b861"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_device_explorer_model.html#ab49384b3ddd599c83b50bfa4c4b1b861">rootNode</a> () override</td></tr>
 <tr class="separator:ab49384b3ddd599c83b50bfa4c4b1b861"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade2b125da650b8602cc4495c87c3b95f" id="r_ade2b125da650b8602cc4495c87c3b95f"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_device_explorer_model.html#ade2b125da650b8602cc4495c87c3b95f">rootNode</a> () const override</td></tr>
@@ -402,6 +404,25 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>node_type</b> = <a c
 
 <p><a class="el" href="class_explorer_1_1_device_explorer_model.html#a4ef0c7b20d9e8b0ccdb8c6ed38a36596" title="DeviceExplorerModel::editData.">DeviceExplorerModel::editData</a>. </p>
 <p>This functions gets called by the command that edit the columns. </p>
+
+</div>
+</div>
+<a id="a8b3a03d843d6e42a7a9c24534c7d5f8c" name="a8b3a03d843d6e42a7a9c24534c7d5f8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b3a03d843d6e42a7a9c24534c7d5f8c">&#9670;&#160;</a></span>findNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> * Explorer::DeviceExplorerModel::findNode </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"><em>addr</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The node of an address, as Device::try_getNodeFromAddress finds it: by the names of its parents the first time, then at once until the tree's rows or names change </p>
 
 </div>
 </div>

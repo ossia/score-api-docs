@@ -236,6 +236,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>engineLatency</b> {fa
 <tr class="memitem:a6d8c0b68c96505991b41402034e050c2" id="r_a6d8c0b68c96505991b41402034e050c2"><td class="memItemLeft" align="right" valign="top"><a id="a6d8c0b68c96505991b41402034e050c2" name="a6d8c0b68c96505991b41402034e050c2"></a>
 int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>touchRelease</b> {ossia::quarter_duration&lt;int64_t&gt;}</td></tr>
 <tr class="separator:a6d8c0b68c96505991b41402034e050c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a32cbcf9d805df891dad44f1f62fefa00" id="r_a32cbcf9d805df891dad44f1f62fefa00"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_recording_1_1_record_options.html#a32cbcf9d805df891dad44f1f62fefa00">valueMemory</a> {defaultValueMemory}</td></tr>
+<tr class="separator:a32cbcf9d805df891dad44f1f62fefa00"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="a833e73c2bd3d8aba24490e0eb87b0d0b" name="a833e73c2bd3d8aba24490e0eb87b0d0b"></a>
@@ -570,6 +572,21 @@ int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>touchRelease</b> {
       </table>
 </div><div class="memdoc">
 <p><a class="el" href="struct_recording_1_1_record_options.html#a89c4369017849fe6e9074b33f5c5729dad4d6c78681563d3b727178c942c74ae7" title="Into an existing process of the box: into">Target::Into</a> an automation: its curve is replaced only where values came, each time until <code>touchRelease</code> (flicks) after the last one; it plays meanwhile. Else (latch) from the first value to the end, silent meanwhile. </p>
+
+</div>
+</div>
+<a id="a32cbcf9d805df891dad44f1f62fefa00" name="a32cbcf9d805df891dad44f1f62fefa00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32cbcf9d805df891dad44f1f62fefa00">&#9670;&#160;</a></span>valueMemory</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t Recording::RecordOptions::valueMemory {defaultValueMemory}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Bytes the queues of the values recorded share, allocated when the session starts; each source keeps at least valueTakeMinCapacity values </p>
 
 </div>
 </div>

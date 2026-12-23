@@ -39,7 +39,7 @@ var searchData=
   ['buffer_5freused_36',['buffer_reused',['../struct_nodes_1_1_looper_1_1audio__layers.html#ab710029af7af5720ca727edbb991c340',1,'Nodes::Looper::audio_layers']]],
   ['bufferoffsetalignment_37',['bufferOffsetAlignment',['../namespacescore_1_1gfx.html#af8ba3758d0ce7170c29d75529fa73e9b',1,'score::gfx']]],
   ['buffertypefor_38',['bufferTypeFor',['../namespacescore_1_1gfx.html#a318887c25edd0426cc55730f2f08a4b0',1,'score::gfx']]],
-  ['build_39',['build',['../class_curve_1_1_min_max_pyramid.html#a9fee3ec07ce978380d2955f0e3c635a4',1,'Curve::MinMaxPyramid']]],
+  ['build_39',['build',['../classscore_1_1_min_max_pyramid.html#ac6698430bff40ea4f4dc6ac7be4c29ed',1,'score::MinMaxPyramid']]],
   ['build_5fsummary_40',['build_summary',['../struct_media_1_1_audio_file_1_1_view_handle.html#a817c17225c1a009c6f7215eafd67833f',1,'Media::AudioFile::ViewHandle']]],
   ['build_5fvoice_5finput_41',['build_voice_input',['../class_clap_1_1clap__node__mono.html#a55f353bb9cad3abc9e69425053d4891f',1,'Clap::clap_node_mono']]],
   ['buildextrabindings_42',['buildExtraBindings',['../namespacescore_1_1gfx.html#a3a95f9f5a14a7be8bd3a62cc4f7ffb23',1,'score::gfx']]],
