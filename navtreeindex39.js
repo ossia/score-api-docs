@@ -1,5 +1,6 @@
 var NAVTREEINDEX39 =
 {
+"score__plugin__fx_8hpp_source.html":[13,0,0,2,16,1],
 "score__plugin__gfx_8hpp_source.html":[13,0,0,2,17,3],
 "score__plugin__inspector_8hpp_source.html":[13,0,0,2,18,1],
 "score__plugin__jit_8hpp_source.html":[13,0,0,2,19,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX39 =
 "struct_execution_1_1_process_component___t.html":[12,0,16,36],
 "struct_execution_1_1_process_component___t.html":[11,0,4,34],
 "struct_execution_1_1_queues.html":[11,0,4,38],
-"struct_execution_1_1_queues.html":[12,0,16,40],
-"struct_execution_1_1_recompute_propagate.html":[12,0,16,41]
+"struct_execution_1_1_queues.html":[12,0,16,40]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX40 =
 {
+"struct_execution_1_1_recompute_propagate.html":[12,0,16,41],
 "struct_execution_1_1_recompute_propagate.html":[11,0,4,39],
 "struct_execution_1_1_reconnect_outlets.html":[12,0,16,42],
 "struct_execution_1_1_reconnect_outlets.html":[11,0,4,40],
@@ -248,6 +249,5 @@ var NAVTREEINDEX40 =
 "struct_gfx_1_1_spout_node.html#a7d59bd8c48e80ac37161cf17a7b0bccd":[12,0,22,144,1],
 "struct_gfx_1_1_stream_options.html":[11,0,5,122],
 "struct_gfx_1_1_stream_options.html":[12,0,22,147],
-"struct_gfx_1_1_texture_size_widget.html":[11,0,5,131],
-"struct_gfx_1_1_texture_size_widget.html":[12,0,22,156]
+"struct_gfx_1_1_texture_size_widget.html":[11,0,5,131]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX56 =
 {
+"structscore_1_1gfx_1_1_g_p_u_buffer_scatter_1_1_prepared_op.html":[12,0,55,2,54,2],
 "structscore_1_1gfx_1_1_g_p_u_index_widen_1_1_params.html":[11,0,12,0,53,0],
 "structscore_1_1gfx_1_1_g_p_u_index_widen_1_1_params.html":[12,0,55,2,56,0],
 "structscore_1_1gfx_1_1_g_p_u_index_widen_1_1_prepared_op.html":[11,0,12,0,53,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX56 =
 "structscore_1_1gfx_1_1_kms_output_settings.html":[11,0,12,0,83],
 "structscore_1_1gfx_1_1_kms_output_settings.html#a4d965cd6dbf9b6d9c4e4119dac324787":[12,0,55,2,86,5],
 "structscore_1_1gfx_1_1_kms_output_settings.html#a4d965cd6dbf9b6d9c4e4119dac324787":[11,0,12,0,83,5],
-"structscore_1_1gfx_1_1_kms_output_settings.html#a7cee682a4f09179c0b30ca10243f4873":[11,0,12,0,83,0],
-"structscore_1_1gfx_1_1_kms_output_settings.html#a7cee682a4f09179c0b30ca10243f4873":[12,0,55,2,86,0]
+"structscore_1_1gfx_1_1_kms_output_settings.html#a7cee682a4f09179c0b30ca10243f4873":[11,0,12,0,83,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"struct_nodes_1_1_midi_looper_1_1_node_1_1ui.html":[12,0,42,23,0,1],
 "struct_nodes_1_1_midi_looper_1_1_node_1_1ui_1_1bus.html":[12,0,42,23,0,1,0],
 "struct_nodes_1_1_midi_looper_1_1_node_1_1worker__t.html":[12,0,42,23,0,2],
 "struct_nodes_1_1_midi_to_array_1_1_node.html":[12,0,42,24,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "struct_process_1_1_file_entry.html#a8e15b06cb167180d8c4d42c848a424e5":[11,0,10,49,2],
 "struct_process_1_1_file_entry.html#a8e15b06cb167180d8c4d42c848a424e5":[12,0,48,48,2],
 "struct_process_1_1_file_entry.html#aa79bae7c9167c7ef18e7d8d576d6f7f9":[11,0,10,49,9],
-"struct_process_1_1_file_entry.html#aa79bae7c9167c7ef18e7d8d576d6f7f9":[12,0,48,48,9],
-"struct_process_1_1_file_entry.html#abb417c937370ad7e2d9e6868af99ae06":[12,0,48,48,0]
+"struct_process_1_1_file_entry.html#aa79bae7c9167c7ef18e7d8d576d6f7f9":[12,0,48,48,9]
 };

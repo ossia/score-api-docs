@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"structmtk_1_1_m_i_d_i_sync_out.html#afbbed4ba1143e5b742212819cc7700a6":[12,0,40,1,8],
 "structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html":[12,0,40,1,2],
 "structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html#a86713174a386a0fca2f47d96de21b5ab":[12,0,40,1,2,0],
 "structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html#ad3aa476db66a9c5f807a74318e201d11":[12,0,40,1,2,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "structoscr_1_1ui__wakeups.html#aeec8b46cfc03536bfa2901a3193d159e":[12,0,43,83,1],
 "structoscr_1_1update__control__in__value__in__ui.html":[12,0,43,85],
 "structoscr_1_1update__control__in__value__in__ui.html":[11,0,8,85],
-"structoscr_1_1update__control__out__value__in__ui.html":[12,0,43,86],
-"structoscr_1_1update__control__out__value__in__ui.html":[11,0,8,86]
+"structoscr_1_1update__control__out__value__in__ui.html":[12,0,43,86]
 };

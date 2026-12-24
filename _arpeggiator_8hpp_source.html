@@ -340,232 +340,255 @@ $(document).ready(function(){initNavTree('_arpeggiator_8hpp_source.html',''); in
 <div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>        spans_octaves = <span class="keyword">true</span>;</div>
 <div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>        <span class="keywordflow">break</span>;</div>
 <div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>      }</div>
-<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>      <span class="keywordflow">case</span> 12: <span class="comment">// As played</span></div>
-<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>      {</div>
-<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>        arpeggio.clear();</div>
-<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>        <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; order_count; i++)</div>
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>          <span class="keywordflow">if</span>(<span class="keyword">auto</span> it = notes.find(<a class="code hl_variable" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#a4023e44c4da30e7be2e322775e92a9ef">order</a>[i]); it != notes.end())</div>
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>            arpeggio.push_back(chord{*it});</div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>      }</div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>    }</div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span> </div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>    <span class="comment">// Apply repeat: each step N times, expanded in place from the back</span></div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>    <span class="keywordflow">if</span>(previous_repeat &gt; 1)</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    {</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>      <span class="keyword">const</span> std::size_t n = arpeggio.size();</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>      <span class="keyword">const</span> std::size_t rep = previous_repeat;</div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>      arpeggio.resize(n * rep);</div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>      <span class="keywordflow">for</span>(std::size_t i = n; i-- &gt; 0;)</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        <span class="keywordflow">for</span>(std::size_t r = rep; r-- &gt; 0;)</div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>          arpeggio[i * rep + r] = arpeggio[i];</div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>    }</div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span> </div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>    <span class="comment">// These patterns already run across the octaves.</span></div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>    <span class="keywordflow">if</span>(spans_octaves)</div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span> </div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>    <span class="keyword">const</span> std::size_t orig_size = arpeggio.size();</div>
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span> </div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>    <span class="comment">// Create the octave duplicates based on octave mode</span></div>
-<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>    <span class="comment">// 0 = Both, 1 = Above, 2 = Below</span></div>
-<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>    <span class="keywordflow">if</span>(previous_octave_mode != 2) <span class="comment">// Above or Both</span></div>
-<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>    {</div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 1; i &lt; previous_octave; i++)</div>
-<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>        octavize(orig_size, i);</div>
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    }</div>
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    <span class="keywordflow">if</span>(previous_octave_mode != 1) <span class="comment">// Below or Both</span></div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>      <span class="keywordflow">case</span> 13: <span class="comment">// Up/Down by octave: the held chord in each octave in turn</span></div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>      <span class="keywordflow">case</span> 14: <span class="comment">// Down/Up by octave</span></div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>      {</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>        <span class="comment">// Not sorted across the octaves: a chord spread over more than one</span></div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>        <span class="comment">// plays whole, from its lowest note, before its copy an octave above.</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>        arpeggio.clear();</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> lo_oct = previous_octave_mode != 1 ? -(previous_octave - 1) : 0;</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> hi_oct = previous_octave_mode != 2 ? (previous_octave - 1) : 0;</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        <span class="keywordflow">for</span>(<span class="keywordtype">int</span> o = lo_oct; o &lt;= hi_oct; o++)</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>          <span class="keywordflow">for</span>(<span class="keyword">const</span> std::pair note : notes)</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>            if(const int p = note.first + 12 * o; p &gt;= 0 &amp;&amp; p &lt;= 127)</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>              arpeggio.push_back(chord{{<span class="keywordtype">byte</span>(p), note.second}});</div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> n = arpeggio.size();</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = n - 2; i &gt; 0; i--)</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>        {</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>          <span class="keyword">const</span> chord back = arpeggio[i];</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>          arpeggio.push_back(back);</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        }</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        <span class="keywordflow">if</span>(previous_arpeggio == 14 &amp;&amp; n &gt; 1)</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>          std::rotate(arpeggio.begin(), arpeggio.begin() + (n - 1), arpeggio.end());</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>        spans_octaves = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>      }</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>      <span class="keywordflow">case</span> 12: <span class="comment">// As played</span></div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>      {</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>        arpeggio.clear();</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>        <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; order_count; i++)</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>          <span class="keywordflow">if</span>(<span class="keyword">auto</span> it = notes.find(<a class="code hl_variable" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#a4023e44c4da30e7be2e322775e92a9ef">order</a>[i]); it != notes.end())</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>            arpeggio.push_back(chord{*it});</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>      }</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>    }</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span> </div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>    <span class="comment">// Apply repeat: each step N times, expanded in place from the back</span></div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    <span class="keywordflow">if</span>(previous_repeat &gt; 1)</div>
 <div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    {</div>
-<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 1; i &lt; previous_octave; i++)</div>
-<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>        octavize(orig_size, -i);</div>
-<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    }</div>
-<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>  }</div>
-<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span> </div>
-<div class="foldopen" id="foldopen00276" data-start="{" data-end="}">
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171">  276</a></span>  std::span&lt;const std::pair&lt;byte, byte&gt;&gt; <a class="code hl_function" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171">notes_over_octaves</a>() noexcept</div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>  {</div>
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>    std::array&lt;int16_t, 128&gt; velocity_of;</div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    velocity_of.fill(-1);</div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> lo_oct = previous_octave_mode != 1 ? -(previous_octave - 1) : 0;</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> hi_oct = previous_octave_mode != 2 ? (previous_octave - 1) : 0;</div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> o = lo_oct; o &lt;= hi_oct; o++)</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>      <span class="keywordflow">for</span>(std::pair note : notes)</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>      {</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> p = note.first + 12 * o;</div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>        <span class="keywordflow">if</span>(p &gt;= 0 &amp;&amp; p &lt;= 127 &amp;&amp; velocity_of[p] &lt; 0)</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>          velocity_of[p] = note.second;</div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>      }</div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>    m_ext_count = 0;</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> p = 0; p &lt; 128; p++)</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>      <span class="keywordflow">if</span>(velocity_of[p] &gt;= 0)</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>        m_ext[m_ext_count++] = {byte(p), byte(velocity_of[p])};</div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>    <span class="keywordflow">return</span> {m_ext.data(), std::size_t(m_ext_count)};</div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>  }</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>      <span class="keyword">const</span> std::size_t n = arpeggio.size();</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>      <span class="keyword">const</span> std::size_t rep = previous_repeat;</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>      arpeggio.resize(n * rep);</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>      <span class="keywordflow">for</span>(std::size_t i = n; i-- &gt; 0;)</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>        <span class="keywordflow">for</span>(std::size_t r = rep; r-- &gt; 0;)</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>          arpeggio[i * rep + r] = arpeggio[i];</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    }</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span> </div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    <span class="comment">// These patterns already run across the octaves.</span></div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>    <span class="keywordflow">if</span>(spans_octaves)</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span> </div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <span class="keyword">const</span> std::size_t orig_size = arpeggio.size();</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span> </div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="comment">// Create the octave duplicates based on octave mode</span></div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    <span class="comment">// 0 = Both, 1 = Above, 2 = Below</span></div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    <span class="keywordflow">if</span>(previous_octave_mode != 2) <span class="comment">// Above or Both</span></div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>    {</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 1; i &lt; previous_octave; i++)</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>        octavize(orig_size, i);</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    }</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>    <span class="keywordflow">if</span>(previous_octave_mode != 1) <span class="comment">// Below or Both</span></div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>    {</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>      <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 1; i &lt; previous_octave; i++)</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>        octavize(orig_size, -i);</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>    }</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>  }</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span> </div>
+<div class="foldopen" id="foldopen00299" data-start="{" data-end="}">
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171">  299</a></span>  std::span&lt;const std::pair&lt;byte, byte&gt;&gt; <a class="code hl_function" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171">notes_over_octaves</a>() noexcept</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>  {</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    std::array&lt;int16_t, 128&gt; velocity_of;</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>    velocity_of.fill(-1);</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> lo_oct = previous_octave_mode != 1 ? -(previous_octave - 1) : 0;</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> hi_oct = previous_octave_mode != 2 ? (previous_octave - 1) : 0;</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> o = lo_oct; o &lt;= hi_oct; o++)</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>      <span class="keywordflow">for</span>(std::pair note : notes)</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>      {</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> p = note.first + 12 * o;</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>        <span class="keywordflow">if</span>(p &gt;= 0 &amp;&amp; p &lt;= 127 &amp;&amp; velocity_of[p] &lt; 0)</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>          velocity_of[p] = note.second;</div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>      }</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>    m_ext_count = 0;</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> p = 0; p &lt; 128; p++)</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>      <span class="keywordflow">if</span>(velocity_of[p] &gt;= 0)</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>        m_ext[m_ext_count++] = {byte(p), byte(velocity_of[p])};</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>    <span class="keywordflow">return</span> {m_ext.data(), std::size_t(m_ext_count)};</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>  }</div>
 </div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span> </div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>  <span class="keywordtype">void</span> arpeggiate(<span class="keywordtype">int</span> size_mult)</div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>  {</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>    arpeggio.clear();</div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>    arpeggio.reserve(notes.size() * size_mult);</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>    <span class="keywordflow">for</span>(std::pair note : notes)</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>    {</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>      arpeggio.push_back(chord{note});</div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>    }</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>  }</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span> </div>
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>  <span class="keywordtype">void</span> octavize(std::size_t orig_size, <span class="keywordtype">int</span> i)</div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>  {</div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>    <span class="keywordflow">for</span>(std::size_t j = 0; j &lt; orig_size; j++)</div>
-<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>    {</div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>      <span class="keyword">auto</span> copy = arpeggio[j];</div>
-<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span> it = copy.begin(); it != copy.end();)</div>
-<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>      {</div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>        <span class="keyword">auto</span>&amp; note = *it;</div>
-<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>        <span class="keywordtype">int</span> res = note.first + 12 * i;</div>
-<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>        <span class="keywordflow">if</span>(res &gt;= 0 &amp;&amp; res &lt;= 127)</div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>        {</div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>          note.first = res;</div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>          ++it;</div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>        }</div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>        <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>        {</div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>          it = copy.erase(it);</div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>        }</div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>      }</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span> </div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>      arpeggio.push_back(std::move(copy));</div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>    }</div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>  }</div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span> </div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Out&gt;</div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>  <span class="keywordtype">void</span> all_off(Out&amp; out, <span class="keywordtype">int</span> date)</div>
-<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>  {</div>
-<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> k = 0; k &lt; 128; k++)</div>
-<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>    {</div>
-<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>      <span class="keywordflow">while</span>(in_flight[k] &gt; 0)</div>
-<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>      {</div>
-<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>        out.note_off(1, k, 0).timestamp = date;</div>
-<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>        in_flight[k]--;</div>
-<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>      }</div>
-<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>    }</div>
-<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>  }</div>
-<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span> </div>
-<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> In, <span class="keyword">typename</span> Out&gt;</div>
-<div class="foldopen" id="foldopen00345" data-start="{" data-end="}">
-<div class="line"><a id="l00345" name="l00345"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">  345</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">process</a>(</div>
-<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>      <span class="keyword">const</span> In&amp; msgs, Out&amp; out, <span class="keywordtype">int</span> octave, <span class="keywordtype">int</span> octave_mode, <span class="keywordtype">int</span> repeat,</div>
-<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>      <span class="keywordtype">int</span> arpeggio_mode, <span class="keyword">const</span> halp::tick_musical&amp; tk, <span class="keywordtype">double</span> rate)</div>
-<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span>  {</div>
-<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>    <span class="comment">// Update the &quot;running&quot; notes. A note-on of velocity 0 is a note-off.</span></div>
-<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; note : msgs)</div>
-<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>    {</div>
-<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>      <span class="keyword">const</span> <span class="keyword">auto</span> type = note.get_message_type();</div>
-<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>      <span class="keywordflow">if</span>(type == libremidi::message_type::NOTE_ON &amp;&amp; note.bytes[2] != 0)</div>
-<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>        notes.insert({note.bytes[1], note.bytes[2]});</div>
-<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>      <span class="keywordflow">else</span> <span class="keywordflow">if</span>(</div>
-<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>          type == libremidi::message_type::NOTE_OFF</div>
-<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>          || type == libremidi::message_type::NOTE_ON)</div>
-<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>        notes.erase(note.bytes[1]);</div>
-<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>    }</div>
-<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span> </div>
-<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>    <span class="comment">// Update the arpeggio itself</span></div>
-<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> mustUpdateArpeggio = msgs.size() &gt; 0 || octave != previous_octave</div>
-<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>                                    || octave_mode != previous_octave_mode</div>
-<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>                                    || repeat != previous_repeat</div>
-<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span>                                    || arpeggio_mode != previous_arpeggio;</div>
-<div class="line"><a id="l00366" name="l00366"></a><span class="lineno">  366</span>    previous_octave = octave;</div>
-<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>    previous_octave_mode = octave_mode;</div>
-<div class="line"><a id="l00368" name="l00368"></a><span class="lineno">  368</span>    previous_repeat = repeat;</div>
-<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>    previous_arpeggio = arpeggio_mode;</div>
-<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span> </div>
-<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span>    <span class="keywordflow">if</span>(mustUpdateArpeggio)</div>
-<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>      update();</div>
-<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span> </div>
-<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>    <span class="keywordflow">if</span>(arpeggio.empty())</div>
-<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>    {</div>
-<div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>      all_off(out, 0);</div>
-<div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>    }</div>
-<div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span> </div>
-<div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>    <span class="keywordflow">if</span>(index &gt;= arpeggio.size())</div>
-<div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>      index = 0;</div>
-<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span> </div>
-<div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span>    <span class="comment">// Play the next note / chord if we&#39;re on a quantification marker</span></div>
-<div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span> [date, q] : tk.get_quantification_date_with_bars(rate))</div>
-<div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>    {</div>
-<div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span>      <span class="keywordflow">if</span>(date &gt;= tk.frames)</div>
-<div class="line"><a id="l00387" name="l00387"></a><span class="lineno">  387</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00388" name="l00388"></a><span class="lineno">  388</span> </div>
-<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span>      <span class="comment">// Finish previous notes</span></div>
-<div class="line"><a id="l00390" name="l00390"></a><span class="lineno">  390</span>      all_off(out, date);</div>
-<div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span> </div>
-<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>      <span class="comment">// Select the next index: random for Random mode, sequential otherwise</span></div>
-<div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span>      std::size_t play_index;</div>
-<div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>      <span class="keywordflow">if</span>(arpeggio_mode == 5) <span class="comment">// Random</span></div>
-<div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>      {</div>
-<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span>        std::uniform_int_distribution&lt;std::size_t&gt; dist(0, arpeggio.size() - 1);</div>
-<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>        play_index = dist(rng);</div>
-<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>      }</div>
-<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span>      {</div>
-<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>        play_index = index;</div>
-<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span>        index = (index + 1) % arpeggio.size();</div>
-<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>      }</div>
-<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span> </div>
-<div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span>      <span class="comment">// Start the next note in the chord</span></div>
-<div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; note : step(play_index))</div>
-<div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>      {</div>
-<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>        in_flight[note.first]++;</div>
-<div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span>        out.note_on(1, note.first, note.second).timestamp = date;</div>
-<div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>      }</div>
-<div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span>    }</div>
-<div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span>  }</div>
-</div>
-<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>};</div>
-</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span> </div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>  <span class="keywordtype">void</span> arpeggiate(<span class="keywordtype">int</span> size_mult)</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>  {</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>    arpeggio.clear();</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>    arpeggio.reserve(notes.size() * size_mult);</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>    <span class="keywordflow">for</span>(std::pair note : notes)</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>    {</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>      arpeggio.push_back(chord{note});</div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>    }</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>  }</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span> </div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>  <span class="keywordtype">void</span> octavize(std::size_t orig_size, <span class="keywordtype">int</span> i)</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>  {</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>    <span class="keywordflow">for</span>(std::size_t j = 0; j &lt; orig_size; j++)</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>    {</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>      <span class="keyword">auto</span> copy = arpeggio[j];</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span> it = copy.begin(); it != copy.end();)</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>      {</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>        <span class="keyword">auto</span>&amp; note = *it;</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>        <span class="keywordtype">int</span> res = note.first + 12 * i;</div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>        <span class="keywordflow">if</span>(res &gt;= 0 &amp;&amp; res &lt;= 127)</div>
+<div class="line"><a id="l00339" name="l00339"></a><span class="lineno">  339</span>        {</div>
+<div class="line"><a id="l00340" name="l00340"></a><span class="lineno">  340</span>          note.first = res;</div>
+<div class="line"><a id="l00341" name="l00341"></a><span class="lineno">  341</span>          ++it;</div>
+<div class="line"><a id="l00342" name="l00342"></a><span class="lineno">  342</span>        }</div>
+<div class="line"><a id="l00343" name="l00343"></a><span class="lineno">  343</span>        <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00344" name="l00344"></a><span class="lineno">  344</span>        {</div>
+<div class="line"><a id="l00345" name="l00345"></a><span class="lineno">  345</span>          it = copy.erase(it);</div>
+<div class="line"><a id="l00346" name="l00346"></a><span class="lineno">  346</span>        }</div>
+<div class="line"><a id="l00347" name="l00347"></a><span class="lineno">  347</span>      }</div>
+<div class="line"><a id="l00348" name="l00348"></a><span class="lineno">  348</span> </div>
+<div class="line"><a id="l00349" name="l00349"></a><span class="lineno">  349</span>      arpeggio.push_back(std::move(copy));</div>
+<div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>    }</div>
+<div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>  }</div>
+<div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span> </div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Out&gt;</div>
+<div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>  <span class="keywordtype">void</span> all_off(Out&amp; out, <span class="keywordtype">int</span> date)</div>
+<div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>  {</div>
+<div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> k = 0; k &lt; 128; k++)</div>
+<div class="line"><a id="l00357" name="l00357"></a><span class="lineno">  357</span>    {</div>
+<div class="line"><a id="l00358" name="l00358"></a><span class="lineno">  358</span>      <span class="keywordflow">while</span>(in_flight[k] &gt; 0)</div>
+<div class="line"><a id="l00359" name="l00359"></a><span class="lineno">  359</span>      {</div>
+<div class="line"><a id="l00360" name="l00360"></a><span class="lineno">  360</span>        out.note_off(1, k, 0).timestamp = date;</div>
+<div class="line"><a id="l00361" name="l00361"></a><span class="lineno">  361</span>        in_flight[k]--;</div>
+<div class="line"><a id="l00362" name="l00362"></a><span class="lineno">  362</span>      }</div>
+<div class="line"><a id="l00363" name="l00363"></a><span class="lineno">  363</span>    }</div>
+<div class="line"><a id="l00364" name="l00364"></a><span class="lineno">  364</span>  }</div>
+<div class="line"><a id="l00365" name="l00365"></a><span class="lineno">  365</span> </div>
+<div class="line"><a id="l00367" name="l00367"></a><span class="lineno">  367</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> In, <span class="keyword">typename</span> Out&gt;</div>
+<div class="foldopen" id="foldopen00368" data-start="{" data-end="}">
+<div class="line"><a id="l00368" name="l00368"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">  368</a></span>  <span class="keywordtype">void</span> <a class="code hl_function" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">process</a>(</div>
+<div class="line"><a id="l00369" name="l00369"></a><span class="lineno">  369</span>      <span class="keyword">const</span> In&amp; msgs, Out&amp; out, <span class="keywordtype">int</span> octave, <span class="keywordtype">int</span> octave_mode, <span class="keywordtype">int</span> repeat,</div>
+<div class="line"><a id="l00370" name="l00370"></a><span class="lineno">  370</span>      <span class="keywordtype">int</span> arpeggio_mode, <span class="keyword">const</span> halp::tick_musical&amp; tk, <span class="keywordtype">double</span> rate)</div>
+<div class="line"><a id="l00371" name="l00371"></a><span class="lineno">  371</span>  {</div>
+<div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>    <span class="comment">// Update the &quot;running&quot; notes. A note-on of velocity 0 is a note-off.</span></div>
+<div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; note : msgs)</div>
+<div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>    {</div>
+<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>      <span class="keyword">const</span> <span class="keyword">auto</span> type = note.get_message_type();</div>
+<div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>      <span class="keywordflow">if</span>(type == libremidi::message_type::NOTE_ON &amp;&amp; note.bytes[2] != 0)</div>
+<div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>        notes.insert({note.bytes[1], note.bytes[2]});</div>
+<div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>      <span class="keywordflow">else</span> <span class="keywordflow">if</span>(</div>
+<div class="line"><a id="l00379" name="l00379"></a><span class="lineno">  379</span>          type == libremidi::message_type::NOTE_OFF</div>
+<div class="line"><a id="l00380" name="l00380"></a><span class="lineno">  380</span>          || type == libremidi::message_type::NOTE_ON)</div>
+<div class="line"><a id="l00381" name="l00381"></a><span class="lineno">  381</span>        notes.erase(note.bytes[1]);</div>
+<div class="line"><a id="l00382" name="l00382"></a><span class="lineno">  382</span>    }</div>
+<div class="line"><a id="l00383" name="l00383"></a><span class="lineno">  383</span> </div>
+<div class="line"><a id="l00384" name="l00384"></a><span class="lineno">  384</span>    <span class="comment">// Update the arpeggio itself</span></div>
+<div class="line"><a id="l00385" name="l00385"></a><span class="lineno">  385</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> mustUpdateArpeggio = msgs.size() &gt; 0 || octave != previous_octave</div>
+<div class="line"><a id="l00386" name="l00386"></a><span class="lineno">  386</span>                                    || octave_mode != previous_octave_mode</div>
+<div class="line"><a id="l00387" name="l00387"></a><span class="lineno">  387</span>                                    || repeat != previous_repeat</div>
+<div class="line"><a id="l00388" name="l00388"></a><span class="lineno">  388</span>                                    || arpeggio_mode != previous_arpeggio;</div>
+<div class="line"><a id="l00389" name="l00389"></a><span class="lineno">  389</span>    previous_octave = octave;</div>
+<div class="line"><a id="l00390" name="l00390"></a><span class="lineno">  390</span>    previous_octave_mode = octave_mode;</div>
+<div class="line"><a id="l00391" name="l00391"></a><span class="lineno">  391</span>    previous_repeat = repeat;</div>
+<div class="line"><a id="l00392" name="l00392"></a><span class="lineno">  392</span>    previous_arpeggio = arpeggio_mode;</div>
+<div class="line"><a id="l00393" name="l00393"></a><span class="lineno">  393</span> </div>
+<div class="line"><a id="l00394" name="l00394"></a><span class="lineno">  394</span>    <span class="keywordflow">if</span>(mustUpdateArpeggio)</div>
+<div class="line"><a id="l00395" name="l00395"></a><span class="lineno">  395</span>      update();</div>
+<div class="line"><a id="l00396" name="l00396"></a><span class="lineno">  396</span> </div>
+<div class="line"><a id="l00397" name="l00397"></a><span class="lineno">  397</span>    <span class="keywordflow">if</span>(arpeggio.empty())</div>
+<div class="line"><a id="l00398" name="l00398"></a><span class="lineno">  398</span>    {</div>
+<div class="line"><a id="l00399" name="l00399"></a><span class="lineno">  399</span>      all_off(out, 0);</div>
+<div class="line"><a id="l00400" name="l00400"></a><span class="lineno">  400</span>      <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00401" name="l00401"></a><span class="lineno">  401</span>    }</div>
+<div class="line"><a id="l00402" name="l00402"></a><span class="lineno">  402</span> </div>
+<div class="line"><a id="l00403" name="l00403"></a><span class="lineno">  403</span>    <span class="keywordflow">if</span>(index &gt;= arpeggio.size())</div>
+<div class="line"><a id="l00404" name="l00404"></a><span class="lineno">  404</span>      index = 0;</div>
+<div class="line"><a id="l00405" name="l00405"></a><span class="lineno">  405</span> </div>
+<div class="line"><a id="l00406" name="l00406"></a><span class="lineno">  406</span>    <span class="comment">// Play the next note / chord if we&#39;re on a quantification marker</span></div>
+<div class="line"><a id="l00407" name="l00407"></a><span class="lineno">  407</span>    <span class="keywordflow">for</span>(<span class="keyword">auto</span> [date, q] : tk.get_quantification_date_with_bars(rate))</div>
+<div class="line"><a id="l00408" name="l00408"></a><span class="lineno">  408</span>    {</div>
+<div class="line"><a id="l00409" name="l00409"></a><span class="lineno">  409</span>      <span class="keywordflow">if</span>(date &gt;= tk.frames)</div>
+<div class="line"><a id="l00410" name="l00410"></a><span class="lineno">  410</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00411" name="l00411"></a><span class="lineno">  411</span> </div>
+<div class="line"><a id="l00412" name="l00412"></a><span class="lineno">  412</span>      <span class="comment">// Finish previous notes</span></div>
+<div class="line"><a id="l00413" name="l00413"></a><span class="lineno">  413</span>      all_off(out, date);</div>
 <div class="line"><a id="l00414" name="l00414"></a><span class="lineno">  414</span> </div>
-<div class="foldopen" id="foldopen00415" data-start="{" data-end="};">
-<div class="line"><a id="l00415" name="l00415"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_arpeggiator_1_1_node.html">  415</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_nodes_1_1_arpeggiator_1_1_node.html">Node</a></div>
-<div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>{</div>
-<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>  halp_meta(name, <span class="stringliteral">&quot;Arpeggiator (old)&quot;</span>)</div>
-<div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>  halp_meta(c_name, <span class="stringliteral">&quot;Arpeggiator&quot;</span>)</div>
-<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>  halp_meta(category, <span class="stringliteral">&quot;Midi/Generators&quot;</span>)</div>
-<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>  halp_meta(author, <span class="stringliteral">&quot;ossia score&quot;</span>)</div>
-<div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>  halp_meta(</div>
-<div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>      manual_url,</div>
-<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>      <span class="stringliteral">&quot;https://ossia.io/score-docs/processes/midi-utilities.html#arpeggiator&quot;</span>)</div>
-<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>  halp_meta(description, <span class="stringliteral">&quot;Arpeggiator&quot;</span>)</div>
-<div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>  halp_flag(deprecated);</div>
-<div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>  halp_meta(uuid, <span class="stringliteral">&quot;0b98c7cd-f831-468f-81e3-706d6a97d705&quot;</span>)</div>
+<div class="line"><a id="l00415" name="l00415"></a><span class="lineno">  415</span>      <span class="comment">// Select the next index: random for Random mode, sequential otherwise</span></div>
+<div class="line"><a id="l00416" name="l00416"></a><span class="lineno">  416</span>      std::size_t play_index;</div>
+<div class="line"><a id="l00417" name="l00417"></a><span class="lineno">  417</span>      <span class="keywordflow">if</span>(arpeggio_mode == 5) <span class="comment">// Random</span></div>
+<div class="line"><a id="l00418" name="l00418"></a><span class="lineno">  418</span>      {</div>
+<div class="line"><a id="l00419" name="l00419"></a><span class="lineno">  419</span>        std::uniform_int_distribution&lt;std::size_t&gt; dist(0, arpeggio.size() - 1);</div>
+<div class="line"><a id="l00420" name="l00420"></a><span class="lineno">  420</span>        play_index = dist(rng);</div>
+<div class="line"><a id="l00421" name="l00421"></a><span class="lineno">  421</span>      }</div>
+<div class="line"><a id="l00422" name="l00422"></a><span class="lineno">  422</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00423" name="l00423"></a><span class="lineno">  423</span>      {</div>
+<div class="line"><a id="l00424" name="l00424"></a><span class="lineno">  424</span>        play_index = index;</div>
+<div class="line"><a id="l00425" name="l00425"></a><span class="lineno">  425</span>        index = (index + 1) % arpeggio.size();</div>
+<div class="line"><a id="l00426" name="l00426"></a><span class="lineno">  426</span>      }</div>
 <div class="line"><a id="l00427" name="l00427"></a><span class="lineno">  427</span> </div>
-<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>  <span class="comment">// FIXME &quot;note&quot; bus instead of midi bus ; the host handles passing all the non note messages</span></div>
-<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>  <span class="keyword">struct</span></div>
-<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>  {</div>
-<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>    halp::midi_bus&lt;<span class="stringliteral">&quot;in&quot;</span>, libremidi::message&gt; midi;</div>
-<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>    <a class="code hl_struct" href="struct_nodes_1_1_arpeggiator_1_1_arpeggios.html">Arpeggios</a> arpeggios;</div>
-<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>    halp::hslider_i32&lt;<span class="stringliteral">&quot;Octave&quot;</span>, halp::irange{1, 7, 1}&gt; octave;</div>
-<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>    <a class="code hl_struct" href="struct_nodes_1_1_arpeggiator_1_1_octave_mode.html">OctaveMode</a> octave_mode;</div>
-<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>    halp::hslider_i32&lt;<span class="stringliteral">&quot;Repeat&quot;</span>, halp::irange{1, 8, 1}&gt; repeat;</div>
-<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>    halp::hslider_i32&lt;<span class="stringliteral">&quot;Quantification&quot;</span>, halp::irange{1, 32, 8}&gt; quantification;</div>
-<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span>  } inputs;</div>
-<div class="line"><a id="l00438" name="l00438"></a><span class="lineno">  438</span>  <span class="keyword">struct</span></div>
-<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>  {</div>
-<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>    halp::midi_out_bus&lt;<span class="stringliteral">&quot;out&quot;</span>, libremidi::message&gt; midi;</div>
-<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>  } outputs;</div>
-<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span> </div>
-<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>  <a class="code hl_namespace" href="namespace_engine.html">Engine</a> engine;</div>
-<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span> </div>
-<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span>  <span class="keyword">using </span>tick = halp::tick_musical;</div>
-<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span>  <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> halp::tick_musical&amp; tk)</div>
-<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span>  {</div>
-<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>    engine.<a class="code hl_function" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">process</a>(</div>
-<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>        inputs.midi, outputs.midi, inputs.octave, inputs.octave_mode.value,</div>
-<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span>        inputs.repeat, inputs.arpeggios.value, tk, inputs.quantification.value);</div>
-<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>  }</div>
-<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>};</div>
+<div class="line"><a id="l00428" name="l00428"></a><span class="lineno">  428</span>      <span class="comment">// Start the next note in the chord</span></div>
+<div class="line"><a id="l00429" name="l00429"></a><span class="lineno">  429</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; note : step(play_index))</div>
+<div class="line"><a id="l00430" name="l00430"></a><span class="lineno">  430</span>      {</div>
+<div class="line"><a id="l00431" name="l00431"></a><span class="lineno">  431</span>        in_flight[note.first]++;</div>
+<div class="line"><a id="l00432" name="l00432"></a><span class="lineno">  432</span>        out.note_on(1, note.first, note.second).timestamp = date;</div>
+<div class="line"><a id="l00433" name="l00433"></a><span class="lineno">  433</span>      }</div>
+<div class="line"><a id="l00434" name="l00434"></a><span class="lineno">  434</span>    }</div>
+<div class="line"><a id="l00435" name="l00435"></a><span class="lineno">  435</span>  }</div>
 </div>
-<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>}</div>
-<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>}</div>
+<div class="line"><a id="l00436" name="l00436"></a><span class="lineno">  436</span>};</div>
+</div>
+<div class="line"><a id="l00437" name="l00437"></a><span class="lineno">  437</span> </div>
+<div class="foldopen" id="foldopen00438" data-start="{" data-end="};">
+<div class="line"><a id="l00438" name="l00438"></a><span class="lineno"><a class="line" href="struct_nodes_1_1_arpeggiator_1_1_node.html">  438</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_nodes_1_1_arpeggiator_1_1_node.html">Node</a></div>
+<div class="line"><a id="l00439" name="l00439"></a><span class="lineno">  439</span>{</div>
+<div class="line"><a id="l00440" name="l00440"></a><span class="lineno">  440</span>  halp_meta(name, <span class="stringliteral">&quot;Arpeggiator (old)&quot;</span>)</div>
+<div class="line"><a id="l00441" name="l00441"></a><span class="lineno">  441</span>  halp_meta(c_name, <span class="stringliteral">&quot;Arpeggiator&quot;</span>)</div>
+<div class="line"><a id="l00442" name="l00442"></a><span class="lineno">  442</span>  halp_meta(category, <span class="stringliteral">&quot;Midi/Generators&quot;</span>)</div>
+<div class="line"><a id="l00443" name="l00443"></a><span class="lineno">  443</span>  halp_meta(author, <span class="stringliteral">&quot;ossia score&quot;</span>)</div>
+<div class="line"><a id="l00444" name="l00444"></a><span class="lineno">  444</span>  halp_meta(</div>
+<div class="line"><a id="l00445" name="l00445"></a><span class="lineno">  445</span>      manual_url,</div>
+<div class="line"><a id="l00446" name="l00446"></a><span class="lineno">  446</span>      <span class="stringliteral">&quot;https://ossia.io/score-docs/processes/midi-utilities.html#arpeggiator&quot;</span>)</div>
+<div class="line"><a id="l00447" name="l00447"></a><span class="lineno">  447</span>  halp_meta(description, <span class="stringliteral">&quot;Arpeggiator&quot;</span>)</div>
+<div class="line"><a id="l00448" name="l00448"></a><span class="lineno">  448</span>  halp_flag(deprecated);</div>
+<div class="line"><a id="l00449" name="l00449"></a><span class="lineno">  449</span>  halp_meta(uuid, <span class="stringliteral">&quot;0b98c7cd-f831-468f-81e3-706d6a97d705&quot;</span>)</div>
+<div class="line"><a id="l00450" name="l00450"></a><span class="lineno">  450</span> </div>
+<div class="line"><a id="l00451" name="l00451"></a><span class="lineno">  451</span>  <span class="comment">// FIXME &quot;note&quot; bus instead of midi bus ; the host handles passing all the non note messages</span></div>
+<div class="line"><a id="l00452" name="l00452"></a><span class="lineno">  452</span>  <span class="keyword">struct</span></div>
+<div class="line"><a id="l00453" name="l00453"></a><span class="lineno">  453</span>  {</div>
+<div class="line"><a id="l00454" name="l00454"></a><span class="lineno">  454</span>    halp::midi_bus&lt;<span class="stringliteral">&quot;in&quot;</span>, libremidi::message&gt; midi;</div>
+<div class="line"><a id="l00455" name="l00455"></a><span class="lineno">  455</span>    <a class="code hl_struct" href="struct_nodes_1_1_arpeggiator_1_1_arpeggios.html">Arpeggios</a> arpeggios;</div>
+<div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>    halp::hslider_i32&lt;<span class="stringliteral">&quot;Octave&quot;</span>, halp::irange{1, 7, 1}&gt; octave;</div>
+<div class="line"><a id="l00457" name="l00457"></a><span class="lineno">  457</span>    <a class="code hl_struct" href="struct_nodes_1_1_arpeggiator_1_1_octave_mode.html">OctaveMode</a> octave_mode;</div>
+<div class="line"><a id="l00458" name="l00458"></a><span class="lineno">  458</span>    halp::hslider_i32&lt;<span class="stringliteral">&quot;Repeat&quot;</span>, halp::irange{1, 8, 1}&gt; repeat;</div>
+<div class="line"><a id="l00459" name="l00459"></a><span class="lineno">  459</span>    halp::hslider_i32&lt;<span class="stringliteral">&quot;Quantification&quot;</span>, halp::irange{1, 32, 8}&gt; quantification;</div>
+<div class="line"><a id="l00460" name="l00460"></a><span class="lineno">  460</span>  } inputs;</div>
+<div class="line"><a id="l00461" name="l00461"></a><span class="lineno">  461</span>  <span class="keyword">struct</span></div>
+<div class="line"><a id="l00462" name="l00462"></a><span class="lineno">  462</span>  {</div>
+<div class="line"><a id="l00463" name="l00463"></a><span class="lineno">  463</span>    halp::midi_out_bus&lt;<span class="stringliteral">&quot;out&quot;</span>, libremidi::message&gt; midi;</div>
+<div class="line"><a id="l00464" name="l00464"></a><span class="lineno">  464</span>  } outputs;</div>
+<div class="line"><a id="l00465" name="l00465"></a><span class="lineno">  465</span> </div>
+<div class="line"><a id="l00466" name="l00466"></a><span class="lineno">  466</span>  <a class="code hl_namespace" href="namespace_engine.html">Engine</a> engine;</div>
+<div class="line"><a id="l00467" name="l00467"></a><span class="lineno">  467</span> </div>
+<div class="line"><a id="l00468" name="l00468"></a><span class="lineno">  468</span>  <span class="keyword">using </span>tick = halp::tick_musical;</div>
+<div class="line"><a id="l00469" name="l00469"></a><span class="lineno">  469</span>  <span class="keywordtype">void</span> operator()(<span class="keyword">const</span> halp::tick_musical&amp; tk)</div>
+<div class="line"><a id="l00470" name="l00470"></a><span class="lineno">  470</span>  {</div>
+<div class="line"><a id="l00471" name="l00471"></a><span class="lineno">  471</span>    engine.<a class="code hl_function" href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">process</a>(</div>
+<div class="line"><a id="l00472" name="l00472"></a><span class="lineno">  472</span>        inputs.midi, outputs.midi, inputs.octave, inputs.octave_mode.value,</div>
+<div class="line"><a id="l00473" name="l00473"></a><span class="lineno">  473</span>        inputs.repeat, inputs.arpeggios.value, tk, inputs.quantification.value);</div>
+<div class="line"><a id="l00474" name="l00474"></a><span class="lineno">  474</span>  }</div>
+<div class="line"><a id="l00475" name="l00475"></a><span class="lineno">  475</span>};</div>
+</div>
+<div class="line"><a id="l00476" name="l00476"></a><span class="lineno">  476</span>}</div>
+<div class="line"><a id="l00477" name="l00477"></a><span class="lineno">  477</span>}</div>
 <div class="ttc" id="anamespace_engine_html"><div class="ttname"><a href="namespace_engine.html">Engine</a></div><div class="ttdoc">Link of score with the OSSIA API execution engine.</div><div class="ttdef"><b>Definition</b> CurveConversion.hpp:13</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_arpeggios_1_1range_html"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_arpeggios_1_1range.html">Nodes::Arpeggiator::Arpeggios::range</a></div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:37</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_arpeggios_html"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_arpeggios.html">Nodes::Arpeggiator::Arpeggios</a></div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:29</div></div>
@@ -573,10 +596,10 @@ $(document).ready(function(){initNavTree('_arpeggiator_8hpp_source.html',''); in
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_a4023e44c4da30e7be2e322775e92a9ef"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#a4023e44c4da30e7be2e322775e92a9ef">Nodes::Arpeggiator::Engine::order</a></div><div class="ttdeci">std::array&lt; byte, 128 &gt; order</div><div class="ttdoc">The held notes in the order they came, for &quot;As played&quot;.</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:78</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_a608b58af1278f45223eb6923d9ecad81"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#a608b58af1278f45223eb6923d9ecad81">Nodes::Arpeggiator::Engine::max_steps</a></div><div class="ttdeci">static constexpr std::size_t max_steps</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:100</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_a6ff7861bb17650f57d211eb04c706c49"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#a6ff7861bb17650f57d211eb04c706c49">Nodes::Arpeggiator::Engine::step</a></div><div class="ttdeci">const chord &amp; step(std::size_t i) const noexcept</div><div class="ttdoc">The notes of a step of the arpeggio.</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:114</div></div>
-<div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_ab531d9938f74bc11526ced838eaac171"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171">Nodes::Arpeggiator::Engine::notes_over_octaves</a></div><div class="ttdeci">std::span&lt; const std::pair&lt; byte, byte &gt; &gt; notes_over_octaves() noexcept</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:276</div></div>
-<div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_ac71c7a120bcf49938cbc4d7c8a062768"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">Nodes::Arpeggiator::Engine::process</a></div><div class="ttdeci">void process(const In &amp;msgs, Out &amp;out, int octave, int octave_mode, int repeat, int arpeggio_mode, const halp::tick_musical &amp;tk, double rate)</div><div class="ttdoc">rate is the grid's: 1 a whole note, 4 a quarter...</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:345</div></div>
+<div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_ab531d9938f74bc11526ced838eaac171"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ab531d9938f74bc11526ced838eaac171">Nodes::Arpeggiator::Engine::notes_over_octaves</a></div><div class="ttdeci">std::span&lt; const std::pair&lt; byte, byte &gt; &gt; notes_over_octaves() noexcept</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:299</div></div>
+<div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_ac71c7a120bcf49938cbc4d7c8a062768"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ac71c7a120bcf49938cbc4d7c8a062768">Nodes::Arpeggiator::Engine::process</a></div><div class="ttdeci">void process(const In &amp;msgs, Out &amp;out, int octave, int octave_mode, int repeat, int arpeggio_mode, const halp::tick_musical &amp;tk, double rate)</div><div class="ttdoc">rate is the grid's: 1 a whole note, 4 a quarter...</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:368</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_engine_html_ae583ca6ae1eafb2fc3eea2094f97d447"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_engine.html#ae583ca6ae1eafb2fc3eea2094f97d447">Nodes::Arpeggiator::Engine::max_chord</a></div><div class="ttdeci">static constexpr std::size_t max_chord</div><div class="ttdoc">The largest chord: 128 notes, each copied over 6 octaves above and 6 below.</div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:102</div></div>
-<div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_node_html"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_node.html">Nodes::Arpeggiator::Node</a></div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:416</div></div>
+<div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_node_html"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_node.html">Nodes::Arpeggiator::Node</a></div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:439</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_octave_mode_1_1range_html"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_octave_mode_1_1range.html">Nodes::Arpeggiator::OctaveMode::range</a></div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:54</div></div>
 <div class="ttc" id="astruct_nodes_1_1_arpeggiator_1_1_octave_mode_html"><div class="ttname"><a href="struct_nodes_1_1_arpeggiator_1_1_octave_mode.html">Nodes::Arpeggiator::OctaveMode</a></div><div class="ttdef"><b>Definition</b> Arpeggiator.hpp:46</div></div>
 </div><!-- fragment --></div><!-- contents -->

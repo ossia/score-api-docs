@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"plugins_2score-plugin-gfx_2_gfx_2_geometry_filter_2_metadata_8hpp_source.html":[13,0,0,2,17,1,2,3],
 "plugins_2score-plugin-gfx_2_gfx_2_graph_2_window_8hpp_source.html":[13,0,0,2,17,1,4,81],
 "plugins_2score-plugin-gfx_2_gfx_2_images_2_metadata_8hpp_source.html":[13,0,0,2,17,1,6,2],
 "plugins_2score-plugin-gfx_2_gfx_2_settings_2_presenter_8hpp_source.html":[13,0,0,2,17,1,9,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "score__plugin__dataflow_8hpp_source.html":[13,0,0,2,12,1],
 "score__plugin__deviceexplorer_8hpp_source.html":[13,0,0,2,13,1],
 "score__plugin__engine_8hpp_source.html":[13,0,0,2,14,3],
-"score__plugin__faust_8hpp_source.html":[13,0,0,2,15,1],
-"score__plugin__fx_8hpp_source.html":[13,0,0,2,16,1]
+"score__plugin__faust_8hpp_source.html":[13,0,0,2,15,1]
 };

@@ -1176,6 +1176,8 @@ template&lt;typename Vector &gt; </td></tr>
 <tr class="memitem:aa484f635de4907e08d3aedb492985e12" id="r_aa484f635de4907e08d3aedb492985e12"><td class="memItemLeft" align="right" valign="top"><a id="aa484f635de4907e08d3aedb492985e12" name="aa484f635de4907e08d3aedb492985e12"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>copySelectedElementsToJson</b> (<a class="el" href="class_j_s_o_n_reader.html">JSONReader</a> &amp;r, <a class="el" href="class_scenario_1_1_scenario_interface.html">ScenarioInterface</a> &amp;si, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
 <tr class="separator:aa484f635de4907e08d3aedb492985e12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae9d7adbd41284bdfba7c43b7ad047501" id="r_ae9d7adbd41284bdfba7c43b7ad047501"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#ae9d7adbd41284bdfba7c43b7ad047501">copyDraggedState</a> (<a class="el" href="class_j_s_o_n_reader.html">JSONReader</a> &amp;r, const <a class="el" href="class_scenario_1_1_state_model.html">StateModel</a> &amp;state, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
+<tr class="separator:ae9d7adbd41284bdfba7c43b7ad047501"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab7862df966f5143022995944db6a0219" id="r_ab7862df966f5143022995944db6a0219"><td class="memItemLeft" align="right" valign="top"><a id="ab7862df966f5143022995944db6a0219" name="ab7862df966f5143022995944db6a0219"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>copySelectedProcesses</b> (<a class="el" href="class_j_s_o_n_reader.html">JSONReader</a> &amp;r, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
 <tr class="separator:ab7862df966f5143022995944db6a0219"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2176,6 +2178,41 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_zoom_ba
       </table>
 </div><div class="memdoc">
 <p>Whether <code>proc</code> can be dropped on <code>cbl</code>: it has no cables yet and insertProcessInCable would connect at least one of its ports. </p>
+
+</div>
+</div>
+<a id="ae9d7adbd41284bdfba7c43b7ad047501" name="ae9d7adbd41284bdfba7c43b7ad047501"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae9d7adbd41284bdfba7c43b7ad047501">&#9670;&#160;</a></span>copyDraggedState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::copyDraggedState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_j_s_o_n_reader.html">JSONReader</a> &amp;&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_scenario_1_1_state_model.html">StateModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>state</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What is dragged from a state: the selection it is in, else itself, which becomes the selection. </p>
 
 </div>
 </div>

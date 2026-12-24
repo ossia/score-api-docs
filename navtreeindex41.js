@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"struct_gfx_1_1_texture_size_widget.html":[12,0,22,156],
 "struct_gfx_1_1_tree_control.html":[11,0,5,132],
 "struct_gfx_1_1_tree_control.html":[12,0,22,157],
 "struct_gfx_1_1_tree_control.html#a6c4ac7f37d09c1f9637ee07425e0e9d3":[11,0,5,132,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "struct_library_1_1_process_picker_1_1_impl.html":[12,0,32,24,0],
 "struct_library_1_1_process_picker_1_1_impl.html#a0dc869c3824fd67a1259abb57165f64f":[12,0,32,24,0,12],
 "struct_library_1_1_process_picker_1_1_impl.html#a226336531d6beb7c9df2b57f79467b77":[12,0,32,24,0,9],
-"struct_library_1_1_process_picker_1_1_impl.html#a3eec844bf686f15c2dd6839220091589":[12,0,32,24,0,6],
-"struct_library_1_1_process_picker_1_1_impl.html#a4c8ec14cf1a91d2e010c4d83f5b456b6":[12,0,32,24,0,3]
+"struct_library_1_1_process_picker_1_1_impl.html#a3eec844bf686f15c2dd6839220091589":[12,0,32,24,0,6]
 };

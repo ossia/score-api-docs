@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"structscore_1_1gfx_1_1_rendered_raw_raster_pipeline_node.html#ac1bee61516a96eedb7c3871f0c381d74":[11,0,12,0,161,11],
 "structscore_1_1gfx_1_1_rendered_raw_raster_pipeline_node.html#ae3039c0b47186449974ab2a44b14b627":[12,0,55,2,164,1],
 "structscore_1_1gfx_1_1_rendered_raw_raster_pipeline_node.html#ae3039c0b47186449974ab2a44b14b627":[11,0,12,0,161,1],
 "structscore_1_1gfx_1_1_rendered_scene_filter_node.html":[11,0,12,0,162],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "structscore_1_1gfx_1_1_v210_encoder.html#a9875ae56bdd2c8af4bd8c471991e3682":[12,0,55,2,212,6],
 "structscore_1_1gfx_1_1_v210_encoder.html#a9fac48602a98545901add15d8983d04c":[12,0,55,2,212,4],
 "structscore_1_1gfx_1_1_v210_encoder.html#a9fac48602a98545901add15d8983d04c":[11,0,12,0,209,4],
-"structscore_1_1gfx_1_1_v210_encoder.html#ab00a6bff1f2ab62eadeec4706c9c4acb":[11,0,12,0,209,2],
-"structscore_1_1gfx_1_1_v210_encoder.html#ab00a6bff1f2ab62eadeec4706c9c4acb":[12,0,55,2,212,2]
+"structscore_1_1gfx_1_1_v210_encoder.html#ab00a6bff1f2ab62eadeec4706c9c4acb":[11,0,12,0,209,2]
 };

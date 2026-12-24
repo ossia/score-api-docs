@@ -1,12 +1,12 @@
 var NAVTREEINDEX14 =
 {
-"class_inspector_1_1_inspector_widget_base.html":[11,0,6,1],
+"class_inspector_1_1_inspector_widget_base.html":[12,0,25,1],
 "class_inspector_1_1_inspector_widget_base.html#a9ddbe445a744a5293aa960911a16d865":[11,0,6,1,0],
 "class_inspector_1_1_inspector_widget_base.html#a9ddbe445a744a5293aa960911a16d865":[12,0,25,1,0],
-"class_inspector_1_1_inspector_widget_factory.html":[12,0,25,2],
 "class_inspector_1_1_inspector_widget_factory.html":[11,0,6,2],
-"class_inspector_1_1_inspector_widget_factory.html#a284c64c668af8524d0c65c018479be97":[12,0,25,2,0],
+"class_inspector_1_1_inspector_widget_factory.html":[12,0,25,2],
 "class_inspector_1_1_inspector_widget_factory.html#a284c64c668af8524d0c65c018479be97":[11,0,6,2,0],
+"class_inspector_1_1_inspector_widget_factory.html#a284c64c668af8524d0c65c018479be97":[12,0,25,2,0],
 "class_inspector_1_1_inspector_widget_list.html":[11,0,6,3],
 "class_inspector_1_1_inspector_widget_list.html":[12,0,25,3],
 "class_inspector_1_1_layout.html":[11,0,6,4],

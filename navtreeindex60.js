@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structscore_1_1gfx_1_1_v210_encoder.html#ab00a6bff1f2ab62eadeec4706c9c4acb":[12,0,55,2,212,2],
 "structscore_1_1gfx_1_1_v_u_y_a_decoder.html":[12,0,55,2,222],
 "structscore_1_1gfx_1_1_v_u_y_a_decoder.html":[11,0,12,0,219],
 "structscore_1_1gfx_1_1_v_u_y_a_decoder.html#a26fb2fe3d09cae8952f0f0cf94390455":[11,0,12,0,219,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structscore_1_1gfx_1_1image.html":[12,0,55,2,74],
 "structscore_1_1gfx_1_1image.html":[11,0,12,0,71],
 "structscore_1_1gfx_1_1interop_1_1_a_v_frame_d3_d11.html":[12,0,55,2,2,2],
-"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html":[12,0,55,2,2,0],
-"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a30bf0c827d4c05b576427298222495b8":[12,0,55,2,2,0,3]
+"structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html":[12,0,55,2,2,0]
 };

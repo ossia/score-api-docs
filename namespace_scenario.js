@@ -340,6 +340,7 @@ var namespace_scenario =
     [ "canInsertProcessInCable", "namespace_scenario.html#accf27758d067db097769f47052425e38", null ],
     [ "choosePresetDrop", "namespace_scenario.html#af1c165e73a42f2e2f45bc7f133de69de", null ],
     [ "copiedFromHere", "namespace_scenario.html#a703c69a715a9f34a8e8bc48f98a0dea5", null ],
+    [ "copyDraggedState", "namespace_scenario.html#ae9d7adbd41284bdfba7c43b7ad047501", null ],
     [ "copySelectedScenarioElements", "namespace_scenario.html#ac2a33c327c975cfaf7090fc11d323b9a", null ],
     [ "createCueState", "namespace_scenario.html#a5fc7bb0ca886c7a55a11b66f347d9fc7", null ],
     [ "draggedCopy", "namespace_scenario.html#a79d68c6c52de373419f9840c80283c5c", null ],

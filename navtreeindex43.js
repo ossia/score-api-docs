@@ -1,5 +1,6 @@
 var NAVTREEINDEX43 =
 {
+"struct_nodes_1_1_chord_1_1int__list.html#ab9b2f8d4b092ba8d47b126032294dbb2":[12,0,42,4,1,0],
 "struct_nodes_1_1_classical_beat_1_1_node.html":[12,0,42,5,0],
 "struct_nodes_1_1_debug_1_1_node.html":[12,0,42,6,0],
 "struct_nodes_1_1_direction.html":[12,0,42,33],
@@ -248,6 +249,5 @@ var NAVTREEINDEX43 =
 "struct_nodes_1_1_looper_1_1midi__loop.html#a36d7e538f2284ec886f31056b13838e3":[12,0,42,15,29,2],
 "struct_nodes_1_1_looper_1_1midi__loop.html#a38553ac5551ca704660c6ccc21c74c7a":[12,0,42,15,29,3],
 "struct_nodes_1_1_looper_1_1midi__loop.html#a5ca6fed5549eb0e643291eee2443d4b7":[12,0,42,15,29,1],
-"struct_nodes_1_1_looper_1_1midi__loop.html#aa740b01c74383c185429f805a8338c93":[12,0,42,15,29,0],
-"struct_nodes_1_1_looper_1_1midi__loop.html#ab5e68855570c334fd77cb9883a56b6be":[12,0,42,15,29,4]
+"struct_nodes_1_1_looper_1_1midi__loop.html#aa740b01c74383c185429f805a8338c93":[12,0,42,15,29,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"struct_scenario_1_1_musical_grid_1_1timings.html":[12,0,54,174,0],
 "struct_scenario_1_1_musical_grid_1_1timings.html":[11,0,11,172,0],
 "struct_scenario_1_1_musical_position.html":[12,0,54,175],
 "struct_scenario_1_1_musical_position.html":[11,0,11,173],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "struct_t_serializer_3_01_j_s_o_n_object_00_01boost_1_1container_1_1static__vector_3_01_t_00_01_n_01_4_01_4.html":[12,0,368],
 "struct_t_serializer_3_01_j_s_o_n_object_00_01boost_1_1container_1_1vector_3_01_args_8_8_8_01_4_01_4.html":[12,0,369],
 "struct_t_serializer_3_01_j_s_o_n_object_00_01oscr_1_1_custom_float_control_3_01_node_00_01_field_index_01_4_01_4.html":[12,0,374],
-"struct_t_serializer_3_01_j_s_o_n_object_00_01oscr_1_1_custom_generic_control_3_01_base_inlet_typcc65bae03f78f3131a33a8e6253813db.html":[12,0,375],
-"struct_t_serializer_3_01_j_s_o_n_object_00_01oscr_1_1_process_model_3_01_info_01_4_01_4.html":[12,0,376]
+"struct_t_serializer_3_01_j_s_o_n_object_00_01oscr_1_1_custom_generic_control_3_01_base_inlet_typcc65bae03f78f3131a33a8e6253813db.html":[12,0,375]
 };

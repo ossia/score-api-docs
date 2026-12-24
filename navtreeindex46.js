@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"struct_process_1_1_file_entry.html#abb417c937370ad7e2d9e6868af99ae06":[12,0,48,48,0],
 "struct_process_1_1_file_entry.html#abb417c937370ad7e2d9e6868af99ae06":[11,0,10,49,0],
 "struct_process_1_1_file_entry.html#afa426b44bf2a50dd63ad5e570b6967ca":[12,0,48,48,7],
 "struct_process_1_1_file_entry.html#afa426b44bf2a50dd63ad5e570b6967ca":[11,0,10,49,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "struct_protocols_1_1_m_i_d_i_specific_settings.html":[12,0,49,70],
 "struct_protocols_1_1_m_i_d_i_specific_settings.html#a83d871f731eb7aa86caee4dc00d92e03":[12,0,49,70,0],
 "struct_protocols_1_1_m_q_t_t_specific_settings.html":[12,0,49,78],
-"struct_protocols_1_1_minuit_specific_settings.html":[12,0,49,74],
-"struct_protocols_1_1_o_f_l_1_1_fixture_definition.html":[12,0,49,3,0]
+"struct_protocols_1_1_minuit_specific_settings.html":[12,0,49,74]
 };

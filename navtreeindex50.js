@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"struct_ui_1_1_loudness_1_1_node.html#a3fb74586bc7c429a575621897d93c4c8":[12,0,64,2,2,4],
 "struct_ui_1_1_loudness_1_1_node.html#a4451feda394c2eb1be66e3e0e901c452":[12,0,64,2,2,3],
 "struct_ui_1_1_loudness_1_1_node.html#a71014db8d56cabdae21fe316430ceb80":[12,0,64,2,2,5],
 "struct_ui_1_1_loudness_1_1_node.html#acb1de6cad31fddfe986e6db89ec1c5a7":[12,0,64,2,2,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "struct_widget_factory_1_1_time_chooser_t.html":[12,0,68,28],
 "struct_widget_factory_1_1_time_signature_validator.html":[12,0,68,29],
 "struct_widget_factory_1_1_toggle.html":[12,0,68,30],
-"struct_widget_factory_1_1_updating_normalizer.html":[12,0,68,31],
-"struct_widget_factory_1_1_value_list.html":[12,0,68,32]
+"struct_widget_factory_1_1_updating_normalizer.html":[12,0,68,31]
 };

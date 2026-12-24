@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"namespacescore.html#afa69978ed6986d498fce6c42f43f11dba6c202a3e4da56e22285ca5da9d905913":[11,0,12,394,24],
 "namespacescore.html#afa69978ed6986d498fce6c42f43f11dba722969577a96ca3953e84e3d949dee81":[11,0,12,394,13],
 "namespacescore.html#afa69978ed6986d498fce6c42f43f11dba7795110b6b966d5e4ec3a431653ce255":[11,0,12,394,23],
 "namespacescore.html#afa69978ed6986d498fce6c42f43f11dbaad39746cdba57cad436b509f2f991d22":[11,0,12,394,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "plugins_2score-plugin-faust_2_faust_2commands_8hpp_source.html":[13,0,0,2,15,0,0],
 "plugins_2score-plugin-fx_2_fx_2_envelope_8hpp_source.html":[13,0,0,2,16,0,10],
 "plugins_2score-plugin-gfx_2_gfx_2_c_s_f_2_metadata_8hpp_source.html":[13,0,0,2,17,1,0,3],
-"plugins_2score-plugin-gfx_2_gfx_2_filter_2_metadata_8hpp_source.html":[13,0,0,2,17,1,1,3],
-"plugins_2score-plugin-gfx_2_gfx_2_geometry_filter_2_metadata_8hpp_source.html":[13,0,0,2,17,1,2,3]
+"plugins_2score-plugin-gfx_2_gfx_2_filter_2_metadata_8hpp_source.html":[13,0,0,2,17,1,1,3]
 };

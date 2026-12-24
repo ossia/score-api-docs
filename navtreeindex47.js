@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"struct_protocols_1_1_o_f_l_1_1_fixture_definition.html":[12,0,49,3,0],
 "struct_protocols_1_1_o_f_l_1_1_fixture_mode.html":[12,0,49,3,1],
 "struct_protocols_1_1_o_f_l_1_1_fixture_mode.html#a38abc49ff5e3f49027c8c54f569d7317":[12,0,49,3,1,0],
 "struct_protocols_1_1_o_s_c_compatible_check.html":[12,0,49,82],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "struct_scenario_1_1_magnetic_states.html":[12,0,54,142],
 "struct_scenario_1_1_magnetic_states.html":[11,0,11,140],
 "struct_scenario_1_1_move_on_slot_handle___event.html":[12,0,54,167],
-"struct_scenario_1_1_move_on_slot_handle___event.html":[11,0,11,165],
-"struct_scenario_1_1_musical_grid_1_1timings.html":[12,0,54,174,0]
+"struct_scenario_1_1_move_on_slot_handle___event.html":[11,0,11,165]
 };

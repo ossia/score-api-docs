@@ -1,5 +1,6 @@
 var NAVTREEINDEX49 =
 {
+"struct_t_serializer_3_01_j_s_o_n_object_00_01oscr_1_1_process_model_3_01_info_01_4_01_4.html":[12,0,376],
 "struct_t_serializer_3_01_j_s_o_n_object_00_01ossia_1_1domain__base_3_01_t_01_4_01_4.html":[12,0,380],
 "struct_t_serializer_3_01_j_s_o_n_object_00_01ossia_1_1domain__base_3_01bool_01_4_01_4.html":[12,0,377],
 "struct_t_serializer_3_01_j_s_o_n_object_00_01ossia_1_1domain__base_3_01ossia_1_1impulse_01_4_01_4.html":[12,0,378],
@@ -248,6 +249,5 @@ var NAVTREEINDEX49 =
 "struct_ui_1_1_loudness_1_1_loudness_monitor.html#ab2e356ddd97a35de0dd576c6d300d26a":[12,0,64,2,1,2],
 "struct_ui_1_1_loudness_1_1_loudness_monitor.html#ac6ed4f32b9b59294228e4c1263eb1137":[12,0,64,2,1,1],
 "struct_ui_1_1_loudness_1_1_node.html":[12,0,64,2,2],
-"struct_ui_1_1_loudness_1_1_node.html#a1b1c44e9878e0236f50d4d3380e74659":[12,0,64,2,2,2],
-"struct_ui_1_1_loudness_1_1_node.html#a3fb74586bc7c429a575621897d93c4c8":[12,0,64,2,2,4]
+"struct_ui_1_1_loudness_1_1_node.html#a1b1c44e9878e0236f50d4d3380e74659":[12,0,64,2,2,2]
 };

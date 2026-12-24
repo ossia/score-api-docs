@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"struct_nodes_1_1_looper_1_1midi__loop.html#ab5e68855570c334fd77cb9883a56b6be":[12,0,42,15,29,4],
 "struct_nodes_1_1_looper_1_1midi__loop.html#aeeb9f828f8edad4c4797b840c3fc4868":[12,0,42,15,29,6],
 "struct_nodes_1_1_looper_1_1midi__note.html":[12,0,42,15,30],
 "struct_nodes_1_1_looper_1_1midi__note.html#a0babb56ec6c98c45cdad61fe610fa737":[12,0,42,15,30,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "struct_nodes_1_1_midi_looper_1_1_node.html#a81be596eb105e13f443748e0b66f0571":[12,0,42,23,0,7],
 "struct_nodes_1_1_midi_looper_1_1_node.html#ac3c3d5104e12d152ed9dd56148dfae32":[12,0,42,23,0,4],
 "struct_nodes_1_1_midi_looper_1_1_node.html#ad5849aa5e0eb349ad64b2e4b9adba7d9":[12,0,42,23,0,6],
-"struct_nodes_1_1_midi_looper_1_1_node_1_1ins.html":[12,0,42,23,0,0],
-"struct_nodes_1_1_midi_looper_1_1_node_1_1ui.html":[12,0,42,23,0,1]
+"struct_nodes_1_1_midi_looper_1_1_node_1_1ins.html":[12,0,42,23,0,0]
 };

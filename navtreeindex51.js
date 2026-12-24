@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"struct_widget_factory_1_1_value_list.html":[12,0,68,32],
 "struct_widget_factory_1_1_waveform_inlet_items.html":[12,0,68,33],
 "struct_widget_factory_1_1_x_y_slider.html":[12,0,68,34],
 "struct_widget_factory_1_1_x_y_spinboxes.html":[12,0,68,35],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "structmtk_1_1_m_i_d_i_sync_out.html#add3829a3c4ed4dcfeb6479ed0b5947b3":[12,0,40,1,21],
 "structmtk_1_1_m_i_d_i_sync_out.html#ae26c2c44a1e3131bde756b278931735f":[12,0,40,1,5],
 "structmtk_1_1_m_i_d_i_sync_out.html#aed0744f8549d904e3124335584fa72a4":[12,0,40,1,20],
-"structmtk_1_1_m_i_d_i_sync_out.html#af3664ab08ebca610272f1f0137fa0981":[12,0,40,1,22],
-"structmtk_1_1_m_i_d_i_sync_out.html#afbbed4ba1143e5b742212819cc7700a6":[12,0,40,1,8]
+"structmtk_1_1_m_i_d_i_sync_out.html#af3664ab08ebca610272f1f0137fa0981":[12,0,40,1,22]
 };
