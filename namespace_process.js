@@ -230,6 +230,7 @@ var namespace_process =
       [ "ExternalUIEmbeddable", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a3a7d8a0abd1c49424fb28e959aa54438", null ],
       [ "ExternalSourceRefreshable", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a483c6cbe563529e05ad8cf8ad53f7323", null ],
       [ "HoldsProcesses", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a0e661f4c0c4bcbbeabb3a3b3c2efc406", null ],
+      [ "OwnsLoopUpdates", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1ac086f56968867839f5612a6487e0e5a1", null ],
       [ "SupportsLasting", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a29b3036018dcd388b9502a6aae1912b2", null ],
       [ "ExternalEffect", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1ac0745b11b10f8e4cdc8476e3d2862695", null ],
       [ "SupportsAll", "namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1accb6c989f8513bacb617f1d00fb237d9", null ]
@@ -262,6 +263,7 @@ var namespace_process =
     [ "find_clip_metadata", "namespace_process.html#aacdbd14af1d98f2c169e3ca2f3e283b1", null ],
     [ "generateWaveform", "namespace_process.html#a29be834a37f815a13cd882d52082811a", null ],
     [ "isControlPort", "namespace_process.html#afeb0c182535d6083788e992d66e12bd4", null ],
+    [ "isVisibleInBody", "namespace_process.html#a99260e81f69818a60e5b0ee89315f494", null ],
     [ "isVisibleWhenFolded", "namespace_process.html#afb0b96266a82507dd33e7675aa20c9ff", null ],
     [ "learnAddress", "namespace_process.html#a1f3166358de9b28ee8f4d90470efbeae", null ],
     [ "listPortAddresses", "namespace_process.html#a03b5901704d27c73c4952b9e25c88291", null ],

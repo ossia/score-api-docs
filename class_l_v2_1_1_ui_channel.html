@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('class_l_v2_1_1_ui_channel.html',''); i
 
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
@@ -114,6 +115,13 @@ $(document).ready(function(){initNavTree('class_l_v2_1_1_ui_channel.html',''); i
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>What a plug-in and its UI say to each other, from the main thread to the audio thread and back, in storage allocated up front for the largest sequence of its atom ports: rings of 16 such sequences, as jalv's. </p>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a8c7d6e08916082dbca7eeb431aabffb0" id="r_a8c7d6e08916082dbca7eeb431aabffb0"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#a8c7d6e08916082dbca7eeb431aabffb0">patch_origin</a> : uint32_t { <a class="el" href="class_l_v2_1_1_ui_channel.html#a8c7d6e08916082dbca7eeb431aabffb0a8fd9390c3cc34f50bd3c8f3f6c9edbe7">told_by_plugin</a>
+, <a class="el" href="class_l_v2_1_1_ui_channel.html#a8c7d6e08916082dbca7eeb431aabffb0a4a5c02188f3a7864f65cf8d4ad828d77">given_to_plugin</a>
+ }</td></tr>
+<tr class="separator:a8c7d6e08916082dbca7eeb431aabffb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a10748541a353f62fce213f13c1a1c5e9" id="r_a10748541a353f62fce213f13c1a1c5e9"><td class="memItemLeft" align="right" valign="top"><a id="a10748541a353f62fce213f13c1a1c5e9" name="a10748541a353f62fce213f13c1a1c5e9"></a>
@@ -127,6 +135,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aab14bcb3eb09ee121339d05f797e383c" id="r_aab14bcb3eb09ee121339d05f797e383c"><td class="memTemplParams" colspan="2">template&lt;typename F &gt; </td></tr>
 <tr class="memitem:aab14bcb3eb09ee121339d05f797e383c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#aab14bcb3eb09ee121339d05f797e383c">read_for_ui</a> (F &amp;&amp;f)</td></tr>
 <tr class="separator:aab14bcb3eb09ee121339d05f797e383c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adae8c851a455ddca233f8ebceeabd2d0" id="r_adae8c851a455ddca233f8ebceeabd2d0"><td class="memTemplParams" colspan="2">template&lt;typename F &gt; </td></tr>
+<tr class="memitem:adae8c851a455ddca233f8ebceeabd2d0"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#adae8c851a455ddca233f8ebceeabd2d0">read_patches</a> (F &amp;&amp;f)</td></tr>
+<tr class="separator:adae8c851a455ddca233f8ebceeabd2d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf4b92c4832895c94110d0751a9a1000" id="r_aaf4b92c4832895c94110d0751a9a1000"><td class="memItemLeft" align="right" valign="top"><a id="aaf4b92c4832895c94110d0751a9a1000" name="aaf4b92c4832895c94110d0751a9a1000"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clear_for_ui</b> ()</td></tr>
 <tr class="memdesc:aaf4b92c4832895c94110d0751a9a1000"><td class="mdescLeft">&#160;</td><td class="mdescRight">[main thread] Drops what the plug-in said for a UI that closed <br /></td></tr>
@@ -144,6 +155,8 @@ Static Public Member Functions</h2></td></tr>
 static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>sequence_room</b> (uint32_t capacity) noexcept</td></tr>
 <tr class="memdesc:a01c26c4065f7f40a2df0de64320b0f66"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a sequence of <code>capacity</code> bytes has room for, in events. <br /></td></tr>
 <tr class="separator:a01c26c4065f7f40a2df0de64320b0f66"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a94473f8baeb15209903353534b0a6ae7" id="r_a94473f8baeb15209903353534b0a6ae7"><td class="memItemLeft" align="right" valign="top">static uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#a94473f8baeb15209903353534b0a6ae7">patch_room</a> (const <a class="el" href="struct_l_v2_1_1_l_v2_data.html">LV2Data</a> &amp;data) noexcept</td></tr>
+<tr class="separator:a94473f8baeb15209903353534b0a6ae7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -153,6 +166,8 @@ Public Attributes</h2></td></tr>
 <tr class="separator:afd228a606fdc404a70013a8298258c05"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5e9134f48662237278714cbee8f99ba6" id="r_a5e9134f48662237278714cbee8f99ba6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_l_v2_1_1message__ring.html">message_ring</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#a5e9134f48662237278714cbee8f99ba6">to_ui</a></td></tr>
 <tr class="separator:a5e9134f48662237278714cbee8f99ba6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7d3c3563a31de8f72b8182cd4c0fbdf" id="r_ad7d3c3563a31de8f72b8182cd4c0fbdf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_l_v2_1_1message__ring.html">message_ring</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#ad7d3c3563a31de8f72b8182cd4c0fbdf">from_patch</a></td></tr>
+<tr class="separator:ad7d3c3563a31de8f72b8182cd4c0fbdf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a700a975de725284a36bcac65b52868c0" id="r_a700a975de725284a36bcac65b52868c0"><td class="memItemLeft" align="right" valign="top"><a id="a700a975de725284a36bcac65b52868c0" name="a700a975de725284a36bcac65b52868c0"></a>
 std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>listening</b> {false}</td></tr>
 <tr class="memdesc:a700a975de725284a36bcac65b52868c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">A UI is open and reads to_ui. <br /></td></tr>
@@ -167,7 +182,31 @@ Static Public Attributes</h2></td></tr>
 <tr class="memitem:afa26895b2a0eadd14ae80acd86ef9972" id="r_afa26895b2a0eadd14ae80acd86ef9972"><td class="memItemLeft" align="right" valign="top"><a id="afa26895b2a0eadd14ae80acd86ef9972" name="afa26895b2a0eadd14ae80acd86ef9972"></a>
 static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>sequences_in_ring</b> = 16</td></tr>
 <tr class="separator:afa26895b2a0eadd14ae80acd86ef9972"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a074ac1e48e87092b3bbbbdca07ecd812" id="r_a074ac1e48e87092b3bbbbdca07ecd812"><td class="memItemLeft" align="right" valign="top">static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1_ui_channel.html#a074ac1e48e87092b3bbbbdca07ecd812">patch_set_header</a></td></tr>
+<tr class="memdesc:a074ac1e48e87092b3bbbbdca07ecd812"><td class="mdescLeft">&#160;</td><td class="mdescRight">What precedes the value in the body of a patch:Set.  <br /></td></tr>
+<tr class="separator:a074ac1e48e87092b3bbbbdca07ecd812"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Enumeration Documentation</h2>
+<a id="a8c7d6e08916082dbca7eeb431aabffb0" name="a8c7d6e08916082dbca7eeb431aabffb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c7d6e08916082dbca7eeb431aabffb0">&#9670;&#160;</a></span>patch_origin</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="class_l_v2_1_1_ui_channel.html#a8c7d6e08916082dbca7eeb431aabffb0">LV2::UiChannel::patch_origin</a> : uint32_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a8c7d6e08916082dbca7eeb431aabffb0a8fd9390c3cc34f50bd3c8f3f6c9edbe7" name="a8c7d6e08916082dbca7eeb431aabffb0a8fd9390c3cc34f50bd3c8f3f6c9edbe7"></a>told_by_plugin&#160;</td><td class="fielddoc"><p>The plug-in has set it itself. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8c7d6e08916082dbca7eeb431aabffb0a4a5c02188f3a7864f65cf8d4ad828d77" name="a8c7d6e08916082dbca7eeb431aabffb0a4a5c02188f3a7864f65cf8d4ad828d77"></a>given_to_plugin&#160;</td><td class="fielddoc"><p>The plug-in has run with the one score sent. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <h2 class="groupheader">Member Function Documentation</h2>
 <a id="a314da3cabc759939483cbbda3c79b11f" name="a314da3cabc759939483cbbda3c79b11f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a314da3cabc759939483cbbda3c79b11f">&#9670;&#160;</a></span>event_size()</h2>
@@ -222,6 +261,33 @@ static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom">
 
 </div>
 </div>
+<a id="a94473f8baeb15209903353534b0a6ae7" name="a94473f8baeb15209903353534b0a6ae7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94473f8baeb15209903353534b0a6ae7">&#9670;&#160;</a></span>patch_room()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static uint32_t LV2::UiChannel::patch_room </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_l_v2_1_1_l_v2_data.html">LV2Data</a> &amp;&#160;</td>
+          <td class="paramname"><em>data</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The largest value of a patch:writable parameter, in bytes: what the port it is sent to has room for once in a patch:Set </p>
+
+</div>
+</div>
 <a id="aab14bcb3eb09ee121339d05f797e383c" name="aab14bcb3eb09ee121339d05f797e383c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aab14bcb3eb09ee121339d05f797e383c">&#9670;&#160;</a></span>read_for_ui()</h2>
 
@@ -248,6 +314,35 @@ template&lt;typename F &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>[main thread] f(port index, protocol, size, bytes) for each message of the plug-in for its UI </p>
+
+</div>
+</div>
+<a id="adae8c851a455ddca233f8ebceeabd2d0" name="adae8c851a455ddca233f8ebceeabd2d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adae8c851a455ddca233f8ebceeabd2d0">&#9670;&#160;</a></span>read_patches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename F &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LV2::UiChannel::read_patches </td>
+          <td>(</td>
+          <td class="paramtype">F &amp;&amp;&#160;</td>
+          <td class="paramname"><em>f</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>[main thread] f(parameter index, patch_origin, size, bytes) for each value of a patch:writable parameter </p>
 
 </div>
 </div>
@@ -279,6 +374,47 @@ template&lt;typename F &gt; </div>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="ad7d3c3563a31de8f72b8182cd4c0fbdf" name="ad7d3c3563a31de8f72b8182cd4c0fbdf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7d3c3563a31de8f72b8182cd4c0fbdf">&#9670;&#160;</a></span>from_patch</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_l_v2_1_1message__ring.html">message_ring</a> LV2::UiChannel::from_patch</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>audio thread -&gt; main thread: the values of the patch:writable parameters, by index, whether a UI is open or not. When it is full, the node keeps the last value of each to write it later: only values since replaced are lost. </p>
+
+</div>
+</div>
+<a id="a074ac1e48e87092b3bbbbdca07ecd812" name="a074ac1e48e87092b3bbbbdca07ecd812"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a074ac1e48e87092b3bbbbdca07ecd812">&#9670;&#160;</a></span>patch_set_header</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint32_t LV2::UiChannel::patch_set_header</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Initial value:</b><div class="fragment"><div class="line">= <span class="keyword">sizeof</span>(LV2_Atom_Object_Body) + 2 * <span class="keyword">sizeof</span>(LV2_Atom_Property_Body)</div>
+<div class="line">        + <span class="keyword">sizeof</span>(uint64_t)</div>
+</div><!-- fragment -->
+<p>What precedes the value in the body of a patch:Set. </p>
+
+</div>
+</div>
 <a id="a5e9134f48662237278714cbee8f99ba6" name="a5e9134f48662237278714cbee8f99ba6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e9134f48662237278714cbee8f99ba6">&#9670;&#160;</a></span>to_ui</h2>
 

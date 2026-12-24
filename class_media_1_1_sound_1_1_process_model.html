@@ -139,6 +139,18 @@ template&lt;typename Impl &gt; </td></tr>
 <tr class="memitem:a963707f96407f135d24b3ab0d89d504a" id="r_a963707f96407f135d24b3ab0d89d504a"><td class="memItemLeft" align="right" valign="top"><a id="a963707f96407f135d24b3ab0d89d504a" name="a963707f96407f135d24b3ab0d89d504a"></a>
 QString&#160;</td><td class="memItemRight" valign="bottom"><b>userFilePath</b> () const noexcept</td></tr>
 <tr class="separator:a963707f96407f135d24b3ab0d89d504a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93a33df9876ddc1357f3026863fcdd49" id="r_a93a33df9876ddc1357f3026863fcdd49"><td class="memItemLeft" align="right" valign="top"><a id="a93a33df9876ddc1357f3026863fcdd49" name="a93a33df9876ddc1357f3026863fcdd49"></a>
+<a class="el" href="struct_media_1_1_sound_1_1_playback_state.html">PlaybackState</a>&#160;</td><td class="memItemRight" valign="bottom"><b>playbackState</b> () const</td></tr>
+<tr class="separator:a93a33df9876ddc1357f3026863fcdd49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a036ef27d661a16d005a05093746adaa0" id="r_a036ef27d661a16d005a05093746adaa0"><td class="memItemLeft" align="right" valign="top"><a id="a036ef27d661a16d005a05093746adaa0" name="a036ef27d661a16d005a05093746adaa0"></a>
+<a class="el" href="struct_media_1_1_sound_1_1_audio_import.html">AudioImport</a>&#160;</td><td class="memItemRight" valign="bottom"><b>importFile</b> (const QString &amp;file, std::optional&lt; ossia::audio_stretch_mode &gt; mode={}) const</td></tr>
+<tr class="separator:a036ef27d661a16d005a05093746adaa0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe79b1bb61b3ac5df48ba8ef315e4603" id="r_abe79b1bb61b3ac5df48ba8ef315e4603"><td class="memItemLeft" align="right" valign="top"><a id="abe79b1bb61b3ac5df48ba8ef315e4603" name="abe79b1bb61b3ac5df48ba8ef315e4603"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>applyPlayback</b> (const <a class="el" href="struct_media_1_1_sound_1_1_playback_state.html">PlaybackState</a> &amp;state)</td></tr>
+<tr class="separator:abe79b1bb61b3ac5df48ba8ef315e4603"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abc5d7c66dedfdc8a08d8bce997ef27fd" id="r_abc5d7c66dedfdc8a08d8bce997ef27fd"><td class="memItemLeft" align="right" valign="top"><a id="abc5d7c66dedfdc8a08d8bce997ef27fd" name="abc5d7c66dedfdc8a08d8bce997ef27fd"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>publishingFile</b> () const noexcept</td></tr>
+<tr class="separator:abc5d7c66dedfdc8a08d8bce997ef27fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7caecc3a8abe15d1e3acc5c41ed74327" id="r_a7caecc3a8abe15d1e3acc5c41ed74327"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_sound_1_1_process_model.html#a7caecc3a8abe15d1e3acc5c41ed74327">setFileForced</a> (const QString &amp;file, int stream=-1)</td></tr>
 <tr class="separator:a7caecc3a8abe15d1e3acc5c41ed74327"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a58e03aeb919087530304cf6b7b4559e2" id="r_a58e03aeb919087530304cf6b7b4559e2"><td class="memItemLeft" align="right" valign="top"><a id="a58e03aeb919087530304cf6b7b4559e2" name="a58e03aeb919087530304cf6b7b4559e2"></a>
@@ -188,6 +200,10 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>on_mediaChanged</b> (
 double&#160;</td><td class="memItemRight" valign="bottom"><b>fileTempoRatio</b> () const noexcept</td></tr>
 <tr class="memdesc:ad1f4a65eb0a6338787034b376203f816"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seconds of the file per second of score's timeline. <br /></td></tr>
 <tr class="separator:ad1f4a65eb0a6338787034b376203f816"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04a0b8ed5e0ddc59f45642965f927e8f" id="r_a04a0b8ed5e0ddc59f45642965f927e8f"><td class="memItemLeft" align="right" valign="top"><a id="a04a0b8ed5e0ddc59f45642965f927e8f" name="a04a0b8ed5e0ddc59f45642965f927e8f"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>materialTimeRatio</b> () const noexcept</td></tr>
+<tr class="memdesc:a04a0b8ed5e0ddc59f45642965f927e8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">File seconds per second of startOffset / loopDuration, not interval time. <br /></td></tr>
+<tr class="separator:a04a0b8ed5e0ddc59f45642965f927e8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3325ef220bc78b18f495d1cda426347a" id="r_a3325ef220bc78b18f495d1cda426347a"><td class="memItemLeft" align="right" valign="top"><a id="a3325ef220bc78b18f495d1cda426347a" name="a3325ef220bc78b18f495d1cda426347a"></a>
 std::optional&lt; <a class="el" href="struct_process_1_1_media_range.html">Process::MediaRange</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>usedFileRange</b> () const noexcept</td></tr>
 <tr class="memdesc:a3325ef220bc78b18f495d1cda426347a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The region of the file this process reads, in the file's own seconds. <br /></td></tr>

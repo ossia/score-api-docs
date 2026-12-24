@@ -165,6 +165,7 @@ var hierarchy =
     [ "Nodes::Looper::audio_snapshot", "struct_nodes_1_1_looper_1_1audio__snapshot.html", null ],
     [ "Nodes::Looper::audio_stop_take", "struct_nodes_1_1_looper_1_1audio__stop__take.html", null ],
     [ "Gfx::GStreamer::AudioBuffer", "struct_gfx_1_1_g_streamer_1_1_audio_buffer.html", null ],
+    [ "Media::detail::AudioFileGeneration", "struct_media_1_1detail_1_1_audio_file_generation.html", null ],
     [ "Recording::Settings::AudioFormats", "struct_recording_1_1_settings_1_1_audio_formats.html", null ],
     [ "Gfx::AudioFrameEncoder", "struct_gfx_1_1_audio_frame_encoder.html", [
       [ "Gfx::DblIAudioFrameEncoder", "struct_gfx_1_1_dbl_i_audio_frame_encoder.html", null ],
@@ -177,7 +178,14 @@ var hierarchy =
       [ "Gfx::S32IAudioFrameEncoder", "struct_gfx_1_1_s32_i_audio_frame_encoder.html", null ],
       [ "Gfx::S32PAudioFrameEncoder", "struct_gfx_1_1_s32_p_audio_frame_encoder.html", null ]
     ] ],
-    [ "Media::AudioInfo", "struct_media_1_1_audio_info.html", null ],
+    [ "Media::Sound::AudioImport", "struct_media_1_1_sound_1_1_audio_import.html", null ],
+    [ "Media::AudioInfo", "struct_media_1_1_audio_info.html", [
+      [ "Media::AudioProbe", "struct_media_1_1_audio_probe.html", null ]
+    ] ],
+    [ "Media::AudioLoopMetadata", "struct_media_1_1_audio_loop_metadata.html", [
+      [ "Media::AiffMetadata", "struct_media_1_1_aiff_metadata.html", null ],
+      [ "Media::WavMetadata", "class_media_1_1_wav_metadata.html", null ]
+    ] ],
     [ "avnd_tools::AudioRecorder", "structavnd__tools_1_1_audio_recorder.html", null ],
     [ "Video::AudioRingBuffer", "struct_video_1_1_audio_ring_buffer.html", null ],
     [ "score::gfx::AudioTexture", "structscore_1_1gfx_1_1_audio_texture.html", null ],
@@ -227,6 +235,8 @@ var hierarchy =
     [ "avnd_tools::value_serialization::basic_json_writer< Writer >", "structavnd__tools_1_1value__serialization_1_1basic__json__writer.html", null ],
     [ "score::SelectionStack::Batch", "classscore_1_1_selection_stack_1_1_batch.html", null ],
     [ "avnd_tools::btrk::beat_dll", "structavnd__tools_1_1btrk_1_1beat__dll.html", null ],
+    [ "Media::WavMetadata::BeatMarker", "struct_media_1_1_wav_metadata_1_1_beat_marker.html", null ],
+    [ "Media::WavMetadata::BeatPoint", "struct_media_1_1_wav_metadata_1_1_beat_point.html", null ],
     [ "avnd_tools::BeatTracker", "structavnd__tools_1_1_beat_tracker.html", null ],
     [ "avnd_tools::value_serialization::binary_field", "structavnd__tools_1_1value__serialization_1_1binary__field.html", null ],
     [ "avnd_tools::value_serialization::binary_layout", "structavnd__tools_1_1value__serialization_1_1binary__layout.html", null ],
@@ -2421,6 +2431,7 @@ var hierarchy =
     [ "WidgetFactory::IntRangeSpinBox", "struct_widget_factory_1_1_int_range_spin_box.html", null ],
     [ "WidgetFactory::IntSlider", "struct_widget_factory_1_1_int_slider.html", null ],
     [ "WidgetFactory::IntSpinBox", "struct_widget_factory_1_1_int_spin_box.html", null ],
+    [ "Media::detail::InvalidatedFile", "struct_media_1_1detail_1_1_invalidated_file.html", null ],
     [ "JS::InValueMessage", "struct_j_s_1_1_in_value_message.html", null ],
     [ "Threedim::InverseKinematics", "class_threedim_1_1_inverse_kinematics.html", null ],
     [ "invisible_window", "structinvisible__window.html", null ],
@@ -2598,6 +2609,8 @@ var hierarchy =
       [ "TSerializer< JSONObject, std::unordered_map< T, U, H, E, A > >", "struct_t_serializer_3_01_j_s_o_n_object_00_01std_1_1unordered__map_3_01_t_00_01_u_00_01_h_00_01_e_00_01_a_01_4_01_4.html", null ]
     ] ],
     [ "Protocols::MCUSpecificSettings::MapSlot", "struct_protocols_1_1_m_c_u_specific_settings_1_1_map_slot.html", null ],
+    [ "Media::AiffMetadata::Marker", "struct_media_1_1_aiff_metadata_1_1_marker.html", null ],
+    [ "Media::WavMetadata::Marker", "struct_media_1_1_wav_metadata_1_1_marker.html", null ],
     [ "clang::ast_matchers::MatchFinder::MatchCallback", null, [
       [ "MethodPrinter", "class_method_printer.html", null ]
     ] ],
@@ -3168,6 +3181,10 @@ var hierarchy =
     [ "Nodes::Looper::pass_stack< value_loop, tagged_pass, MaxLayers >", "struct_nodes_1_1_looper_1_1pass__stack.html", null ],
     [ "Recording::Settings::PassKinds", "struct_recording_1_1_settings_1_1_pass_kinds.html", null ],
     [ "Patternist::View::PasteTarget", "struct_patternist_1_1_view_1_1_paste_target.html", null ],
+    [ "LV2::lv2_node< OnExecStart, OnExecFinished >::patch", "struct_l_v2_1_1lv2__node_1_1patch.html", null ],
+    [ "LV2::patch_message", "class_l_v2_1_1patch__message.html", null ],
+    [ "LV2::patch_set", "struct_l_v2_1_1patch__set.html", null ],
+    [ "LV2::PatchParameter", "struct_l_v2_1_1_patch_parameter.html", null ],
     [ "Pd::PatchSpec", "struct_pd_1_1_patch_spec.html", null ],
     [ "Path< Object >", "class_path.html", null ],
     [ "Path< Automation::ProcessModel >", "class_path.html", null ],
@@ -3276,6 +3293,7 @@ var hierarchy =
     [ "score::gfx::YUVPlanarEncoder::PlaneResources", "structscore_1_1gfx_1_1_y_u_v_planar_encoder_1_1_plane_resources.html", null ],
     [ "score::gfx::GPUVideoDecoder::PlaneRows", "structscore_1_1gfx_1_1_g_p_u_video_decoder_1_1_plane_rows.html", null ],
     [ "avnd_tools::DeviceRecorder::playback_message", "structavnd__tools_1_1_device_recorder_1_1playback__message.html", null ],
+    [ "Media::Sound::PlaybackState", "struct_media_1_1_sound_1_1_playback_state.html", null ],
     [ "avnd_tools::DeviceRecorder::player_thread", "structavnd__tools_1_1_device_recorder_1_1player__thread.html", null ],
     [ "Execution::PlayFromIntervalScenarioPruner", "struct_execution_1_1_play_from_interval_scenario_pruner.html", null ],
     [ "Scenario::PlayToolState", "class_scenario_1_1_play_tool_state.html", null ],
@@ -3394,6 +3412,7 @@ var hierarchy =
     [ "Threedim::PrimitiveOutputs", "struct_threedim_1_1_primitive_outputs.html", null ],
     [ "boost::spirit::traits::print_attribute_debug< Out, QString, Enable >", "structboost_1_1spirit_1_1traits_1_1print__attribute__debug_3_01_out_00_01_q_string_00_01_enable_01_4.html", null ],
     [ "Explorer::print_node_rec", "struct_explorer_1_1print__node__rec.html", null ],
+    [ "Media::detail::ProbeRead", "class_media_1_1detail_1_1_probe_read.html", null ],
     [ "avnd_tools::AudioRecorder::process_message", "structavnd__tools_1_1_audio_recorder_1_1process__message.html", null ],
     [ "avnd_tools::DeviceRecorder::process_message", "structavnd__tools_1_1_device_recorder_1_1process__message.html", null ],
     [ "ProcessComponentBase_T", null, [
@@ -5361,6 +5380,9 @@ var hierarchy =
     [ "Nodes::Looper::solo_memory", "struct_nodes_1_1_looper_1_1solo__memory.html", null ],
     [ "Threedim::InverseKinematics::Solution", "struct_threedim_1_1_inverse_kinematics_1_1_solution.html", null ],
     [ "Audio::AudioPreviewExecutor::sound", "struct_audio_1_1_audio_preview_executor_1_1sound.html", null ],
+    [ "ossia::nodes::sound_mmap", null, [
+      [ "Media::MappedSound", "class_media_1_1_mapped_sound.html", null ]
+    ] ],
     [ "Media::Metro::sound_set", "struct_media_1_1_metro_1_1sound__set.html", null ],
     [ "Media::SoundComponentSetup", "class_media_1_1_sound_component_setup.html", null ],
     [ "oscr::SoundSetEntry", "structoscr_1_1_sound_set_entry.html", null ],
@@ -5966,6 +5988,8 @@ var hierarchy =
     [ "Media::Sound::WaveformRequest", "struct_media_1_1_sound_1_1_waveform_request.html", null ],
     [ "Media::WaveformSummary", "struct_media_1_1_waveform_summary.html", null ],
     [ "Process::WavetableData", "struct_process_1_1_wavetable_data.html", null ],
+    [ "Media::WavProbeExtras", "struct_media_1_1_wav_probe_extras.html", null ],
+    [ "Media::WavSource", "struct_media_1_1_wav_source.html", null ],
     [ "Recording::WavStreamWriter", "class_recording_1_1_wav_stream_writer.html", null ],
     [ "Threedim::LiveLink::weights_record", "struct_threedim_1_1_live_link_1_1weights__record.html", null ],
     [ "Protocols::WiimoteSpecificSettings", "struct_protocols_1_1_wiimote_specific_settings.html", null ],

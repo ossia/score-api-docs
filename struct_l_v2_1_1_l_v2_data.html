@@ -121,6 +121,14 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ae3905695351ef2cfde65cc43194bb89c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8cca5a812950f905a389e85715257769" id="r_a8cca5a812950f905a389e85715257769"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_l_v2_data.html#a8cca5a812950f905a389e85715257769">isSampleRatePort</a> (int port_index) const</td></tr>
 <tr class="separator:a8cca5a812950f905a389e85715257769"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8fa8e1e39e11c4d35ffd263a98a5adb" id="r_af8fa8e1e39e11c4d35ffd263a98a5adb"><td class="memItemLeft" align="right" valign="top"><a id="af8fa8e1e39e11c4d35ffd263a98a5adb" name="af8fa8e1e39e11c4d35ffd263a98a5adb"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasProperty</b> (int port_index, const Lilv::Node &amp;property) const</td></tr>
+<tr class="separator:af8fa8e1e39e11c4d35ffd263a98a5adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af0b0cda012c0e5d31728fac61c5159c5" id="r_af0b0cda012c0e5d31728fac61c5159c5"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_l_v2_data.html#af0b0cda012c0e5d31728fac61c5159c5">portUnitSuffix</a> (int port_index) const</td></tr>
+<tr class="separator:af0b0cda012c0e5d31728fac61c5159c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf7e255e27ffbe4cce93c7585e3b4b4f" id="r_aaf7e255e27ffbe4cce93c7585e3b4b4f"><td class="memItemLeft" align="right" valign="top"><a id="aaf7e255e27ffbe4cce93c7585e3b4b4f" name="aaf7e255e27ffbe4cce93c7585e3b4b4f"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>parameterUnitSuffix</b> (const <a class="el" href="struct_l_v2_1_1_patch_parameter.html">PatchParameter</a> &amp;p) const</td></tr>
+<tr class="separator:aaf7e255e27ffbe4cce93c7585e3b4b4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -174,6 +182,11 @@ ossia::small_vector&lt; int, 2 &gt;&#160;</td><td class="memItemRight" valign="b
 <tr class="memitem:aa84ab2c300e71fc21652e996611aaaa9" id="r_aa84ab2c300e71fc21652e996611aaaa9"><td class="memItemLeft" align="right" valign="top"><a id="aa84ab2c300e71fc21652e996611aaaa9" name="aa84ab2c300e71fc21652e996611aaaa9"></a>
 ossia::small_vector&lt; int, 2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>time_Position_ports</b> {}</td></tr>
 <tr class="separator:aa84ab2c300e71fc21652e996611aaaa9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28bcde7804f28f3299c6910508fe0850" id="r_a28bcde7804f28f3299c6910508fe0850"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_l_v2_1_1_patch_parameter.html">PatchParameter</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_l_v2_data.html#a28bcde7804f28f3299c6910508fe0850">patch_parameters</a></td></tr>
+<tr class="separator:a28bcde7804f28f3299c6910508fe0850"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a497fb145dc128e9a60409dbb8fc529ce" id="r_a497fb145dc128e9a60409dbb8fc529ce"><td class="memItemLeft" align="right" valign="top"><a id="a497fb145dc128e9a60409dbb8fc529ce" name="a497fb145dc128e9a60409dbb8fc529ce"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>patch_port</b> {-1}</td></tr>
+<tr class="separator:a497fb145dc128e9a60409dbb8fc529ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac3350eb31d4f95783181e81c1a301ac4" id="r_ac3350eb31d4f95783181e81c1a301ac4"><td class="memItemLeft" align="right" valign="top"><a id="ac3350eb31d4f95783181e81c1a301ac4" name="ac3350eb31d4f95783181e81c1a301ac4"></a>
 std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>atom_minimum_sizes</b></td></tr>
 <tr class="memdesc:ac3350eb31d4f95783181e81c1a301ac4"><td class="mdescLeft">&#160;</td><td class="mdescRight">rsz:minimumSize of each port, by port index; 0 when not given. <br /></td></tr>
@@ -258,6 +271,41 @@ std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"
       </table>
 </div><div class="memdoc">
 <p>lv2:minimum, lv2:maximum and lv2:default of each port, by port index. What the plug-in leaves out is filled in: minimum 0, maximum one more than the minimum (or twice the default above it), default the minimum. </p>
+
+</div>
+</div>
+<a id="af0b0cda012c0e5d31728fac61c5159c5" name="af0b0cda012c0e5d31728fac61c5159c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0b0cda012c0e5d31728fac61c5159c5">&#9670;&#160;</a></span>portUnitSuffix()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString LV2::LV2Data::portUnitSuffix </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>port_index</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What to write after a value in the units:unit of a port, of a parameter: " dB", "%" </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a28bcde7804f28f3299c6910508fe0850" name="a28bcde7804f28f3299c6910508fe0850"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28bcde7804f28f3299c6910508fe0850">&#9670;&#160;</a></span>patch_parameters</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="struct_l_v2_1_1_patch_parameter.html">PatchParameter</a>&gt; LV2::LV2Data::patch_parameters</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The parameters the plug-in takes in patch:Set messages, in the order of their URIs, and the input port these go to. None without such a port. </p>
 
 </div>
 </div>

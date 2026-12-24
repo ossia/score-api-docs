@@ -105,6 +105,7 @@ $(document).ready(function(){initNavTree('struct_ui_1_1_signal_display_1_1_node_
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="struct_ui_1_1_signal_display_1_1_node_1_1_layer-members.html">List of all members</a>  </div>
@@ -161,6 +162,19 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>refresh</b> (<a class
 <tr class="memitem:a87475c9ce06ade3836b4c3357bb00c6b" id="r_a87475c9ce06ade3836b4c3357bb00c6b"><td class="memItemLeft" align="right" valign="top"><a id="a87475c9ce06ade3836b4c3357bb00c6b" name="a87475c9ce06ade3836b4c3357bb00c6b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>addTimeline</b> (const <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;s)</td></tr>
 <tr class="separator:a87475c9ce06ade3836b4c3357bb00c6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c08b28c9cff2e5471fa3bd603ae6dd6" id="r_a5c08b28c9cff2e5471fa3bd603ae6dd6"><td class="memItemLeft" align="right" valign="top"><a id="a5c08b28c9cff2e5471fa3bd603ae6dd6" name="a5c08b28c9cff2e5471fa3bd603ae6dd6"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>clearTimeline</b> () noexcept</td></tr>
+<tr class="separator:a5c08b28c9cff2e5471fa3bd603ae6dd6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd69507fc96388ef4dba2fef15e28165" id="r_acd69507fc96388ef4dba2fef15e28165"><td class="memItemLeft" align="right" valign="top"><a id="acd69507fc96388ef4dba2fef15e28165" name="acd69507fc96388ef4dba2fef15e28165"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>merged</b> () const noexcept</td></tr>
+<tr class="memdesc:acd69507fc96388ef4dba2fef15e28165"><td class="mdescLeft">&#160;</td><td class="mdescRight">Values received and not shown as their own point. <br /></td></tr>
+<tr class="separator:acd69507fc96388ef4dba2fef15e28165"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f1b3d3f6e233877c0054b733089f282" id="r_a6f1b3d3f6e233877c0054b733089f282"><td class="memItemLeft" align="right" valign="top"><a id="a6f1b3d3f6e233877c0054b733089f282" name="a6f1b3d3f6e233877c0054b733089f282"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>placeBucket</b> (std::size_t at, const <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;lo, const <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;hi) noexcept</td></tr>
+<tr class="memdesc:a6f1b3d3f6e233877c0054b733089f282"><td class="mdescLeft">&#160;</td><td class="mdescRight">A bucket as two values in the order of their positions. <br /></td></tr>
+<tr class="separator:a6f1b3d3f6e233877c0054b733089f282"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28fcf23848149ca908b5e9d0f2c322ad" id="r_a28fcf23848149ca908b5e9d0f2c322ad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a28fcf23848149ca908b5e9d0f2c322ad">reduceTimeline</a> () noexcept</td></tr>
+<tr class="separator:a28fcf23848149ca908b5e9d0f2c322ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0e1a5887e020877ea79920e5aa076059" id="r_a0e1a5887e020877ea79920e5aa076059"><td class="memItemLeft" align="right" valign="top"><a id="a0e1a5887e020877ea79920e5aa076059" name="a0e1a5887e020877ea79920e5aa076059"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>addRecent</b> (const <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;s)</td></tr>
 <tr class="separator:a0e1a5887e020877ea79920e5aa076059"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -309,6 +323,11 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>dragMove</b> (const Q
 void&#160;</td><td class="memItemRight" valign="bottom"><b>dragLeave</b> (const QPointF &amp;pos, const QMimeData &amp;arg_2)</td></tr>
 <tr class="separator:a30123585a33c72146132d2b189b7e2ab inherit pub_methods_class_process_1_1_layer_view"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a6dd2cfc66bbf49055adb2885ee4cab54" id="r_a6dd2cfc66bbf49055adb2885ee4cab54"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a6dd2cfc66bbf49055adb2885ee4cab54">extendBucket</a> (<a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;lo, <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;hi, const <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;s) noexcept</td></tr>
+<tr class="separator:a6dd2cfc66bbf49055adb2885ee4cab54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ad2419d13186463bb845674625b0fc0f8" id="r_ad2419d13186463bb845674625b0fc0f8"><td class="memItemLeft" align="right" valign="top"><a id="ad2419d13186463bb845674625b0fc0f8" name="ad2419d13186463bb845674625b0fc0f8"></a>
@@ -383,6 +402,21 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>m_waterfall_row</b> {}
 <tr class="memitem:a5f3982b0ae88a3772578bfce169f36ac" id="r_a5f3982b0ae88a3772578bfce169f36ac"><td class="memItemLeft" align="right" valign="top"><a id="a5f3982b0ae88a3772578bfce169f36ac" name="a5f3982b0ae88a3772578bfce169f36ac"></a>
 uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_dropped</b> {}</td></tr>
 <tr class="separator:a5f3982b0ae88a3772578bfce169f36ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30c117b81ce02680cf87d5096ea0f7fb" id="r_a30c117b81ce02680cf87d5096ea0f7fb"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#a30c117b81ce02680cf87d5096ea0f7fb">m_bucket</a> {1}</td></tr>
+<tr class="separator:a30c117b81ce02680cf87d5096ea0f7fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa836c870dd398ca87181d5f851508c9b" id="r_aa836c870dd398ca87181d5f851508c9b"><td class="memItemLeft" align="right" valign="top"><a id="aa836c870dd398ca87181d5f851508c9b" name="aa836c870dd398ca87181d5f851508c9b"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_pending</b> {}</td></tr>
+<tr class="memdesc:aa836c870dd398ca87181d5f851508c9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Values in the last bucket, which is still filling. <br /></td></tr>
+<tr class="separator:aa836c870dd398ca87181d5f851508c9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb392601b82f0165aaa297be133dadfd" id="r_aeb392601b82f0165aaa297be133dadfd"><td class="memItemLeft" align="right" valign="top"><a id="aeb392601b82f0165aaa297be133dadfd" name="aeb392601b82f0165aaa297be133dadfd"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_received</b> {}</td></tr>
+<tr class="separator:aeb392601b82f0165aaa297be133dadfd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a10bb749b1be7e65c427f531748ee2833" id="r_a10bb749b1be7e65c427f531748ee2833"><td class="memItemLeft" align="right" valign="top"><a id="a10bb749b1be7e65c427f531748ee2833" name="a10bb749b1be7e65c427f531748ee2833"></a>
+<a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_bucket_lo</b></td></tr>
+<tr class="separator:a10bb749b1be7e65c427f531748ee2833"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afcf18f1c6b05cc2fc5376a77aaa78a82" id="r_afcf18f1c6b05cc2fc5376a77aaa78a82"><td class="memItemLeft" align="right" valign="top"><a id="afcf18f1c6b05cc2fc5376a77aaa78a82" name="afcf18f1c6b05cc2fc5376a77aaa78a82"></a>
+<a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_bucket_hi</b></td></tr>
+<tr class="separator:afcf18f1c6b05cc2fc5376a77aaa78a82"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7bcdb0885e278d708a1015a41a259bd8" id="r_a7bcdb0885e278d708a1015a41a259bd8"><td class="memItemLeft" align="right" valign="top"><a id="a7bcdb0885e278d708a1015a41a259bd8" name="a7bcdb0885e278d708a1015a41a259bd8"></a>
 std::optional&lt; QPointF &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_hover</b></td></tr>
 <tr class="separator:a7bcdb0885e278d708a1015a41a259bd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -506,6 +540,49 @@ qreal&#160;</td><td class="memItemRight" valign="bottom"><b>m_defaultWidth</b> {
 
 </div>
 </div>
+<a id="a6dd2cfc66bbf49055adb2885ee4cab54" name="a6dd2cfc66bbf49055adb2885ee4cab54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dd2cfc66bbf49055adb2885ee4cab54">&#9670;&#160;</a></span>extendBucket()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void Ui::SignalDisplay::Node::Layer::extendBucket </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;&#160;</td>
+          <td class="paramname"><em>lo</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;&#160;</td>
+          <td class="paramname"><em>hi</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_ui_1_1_signal_display_1_1_sample.html">Sample</a> &amp;&#160;</td>
+          <td class="paramname"><em>s</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Widens the bucket from lo to hi with s: each component spans the lowest to the highest value, and the two stand where the first component had its extremes, at a position they really had. </p>
+
+</div>
+</div>
 <a id="a0349cd52f1d08602f7a7bda9fbfcc32d" name="a0349cd52f1d08602f7a7bda9fbfcc32d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0349cd52f1d08602f7a7bda9fbfcc32d">&#9670;&#160;</a></span>mousePressEvent()</h2>
 
@@ -561,6 +638,32 @@ qreal&#160;</td><td class="memItemRight" valign="bottom"><b>m_defaultWidth</b> {
 
 </div>
 </div>
+<a id="a28fcf23848149ca908b5e9d0f2c322ad" name="a28fcf23848149ca908b5e9d0f2c322ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28fcf23848149ca908b5e9d0f2c322ad">&#9670;&#160;</a></span>reduceTimeline()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Ui::SignalDisplay::Node::Layer::reduceTimeline </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The whole timeline at half its resolution, in place: every four values, two buckets or four values not reduced yet, become one bucket. Called with every bucket complete. </p>
+
+</div>
+</div>
 <a id="a9dd853af6c7d91481e88e20f293a5639" name="a9dd853af6c7d91481e88e20f293a5639"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9dd853af6c7d91481e88e20f293a5639">&#9670;&#160;</a></span>visibleValues()</h2>
 
@@ -601,6 +704,22 @@ qreal&#160;</td><td class="memItemRight" valign="bottom"><b>m_defaultWidth</b> {
 </table>
 </div><div class="memdoc">
 <p>The values of the timeline shown between x0 and x1, with one more on each side so that the lines reach the edges </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a30c117b81ce02680cf87d5096ea0f7fb" name="a30c117b81ce02680cf87d5096ea0f7fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30c117b81ce02680cf87d5096ea0f7fb">&#9670;&#160;</a></span>m_bucket</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::size_t Ui::SignalDisplay::Node::Layer::m_bucket {1}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Past timeline_capacity, the timeline keeps buckets of m_bucket values each, as two: the lowest and the highest. 1 while not reduced. </p>
 
 </div>
 </div>

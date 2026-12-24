@@ -1173,6 +1173,9 @@ var annotated_dup =
       [ "message_ring", "class_l_v2_1_1message__ring.html", "class_l_v2_1_1message__ring" ],
       [ "on_finish", "struct_l_v2_1_1on__finish.html", null ],
       [ "on_start", "struct_l_v2_1_1on__start.html", null ],
+      [ "patch_message", "class_l_v2_1_1patch__message.html", "class_l_v2_1_1patch__message" ],
+      [ "patch_set", "struct_l_v2_1_1patch__set.html", null ],
+      [ "PatchParameter", "struct_l_v2_1_1_patch_parameter.html", "struct_l_v2_1_1_patch_parameter" ],
       [ "PluginInfo", "struct_l_v2_1_1_plugin_info.html", null ],
       [ "SettingsWidget", "class_l_v2_1_1_settings_widget.html", null ],
       [ "UiChannel", "class_l_v2_1_1_ui_channel.html", "class_l_v2_1_1_ui_channel" ],
@@ -1205,6 +1208,11 @@ var annotated_dup =
       [ "SetMappingTargetMin", "class_mapping_1_1_set_mapping_target_min.html", null ]
     ] ],
     [ "Media", null, [
+      [ "detail", null, [
+        [ "AudioFileGeneration", "struct_media_1_1detail_1_1_audio_file_generation.html", null ],
+        [ "InvalidatedFile", "struct_media_1_1detail_1_1_invalidated_file.html", null ],
+        [ "ProbeRead", "class_media_1_1detail_1_1_probe_read.html", null ]
+      ] ],
       [ "Merger", null, [
         [ "InspectorFactory", "class_media_1_1_merger_1_1_inspector_factory.html", null ],
         [ "InspectorWidget", "class_media_1_1_merger_1_1_inspector_widget.html", null ],
@@ -1226,6 +1234,7 @@ var annotated_dup =
         [ "View", "class_media_1_1_settings_1_1_view.html", null ]
       ] ],
       [ "Sound", null, [
+        [ "AudioImport", "struct_media_1_1_sound_1_1_audio_import.html", null ],
         [ "AudioPreviewWidget", "class_media_1_1_sound_1_1_audio_preview_widget.html", null ],
         [ "ComputedWaveform", "struct_media_1_1_sound_1_1_computed_waveform.html", null ],
         [ "DropHandler", "class_media_1_1_sound_1_1_drop_handler.html", "class_media_1_1_sound_1_1_drop_handler" ],
@@ -1236,6 +1245,7 @@ var annotated_dup =
         [ "LayerPresenter", "class_media_1_1_sound_1_1_layer_presenter.html", null ],
         [ "LayerView", "class_media_1_1_sound_1_1_layer_view.html", "class_media_1_1_sound_1_1_layer_view" ],
         [ "LibraryHandler", "class_media_1_1_sound_1_1_library_handler.html", null ],
+        [ "PlaybackState", "struct_media_1_1_sound_1_1_playback_state.html", null ],
         [ "ProcessModel", "class_media_1_1_sound_1_1_process_model.html", "class_media_1_1_sound_1_1_process_model" ],
         [ "QImagePool", "struct_media_1_1_sound_1_1_q_image_pool.html", "struct_media_1_1_sound_1_1_q_image_pool" ],
         [ "WaveformComputer", "struct_media_1_1_sound_1_1_waveform_computer.html", "struct_media_1_1_sound_1_1_waveform_computer" ],
@@ -1254,10 +1264,13 @@ var annotated_dup =
         [ "StepsGesture", "class_media_1_1_step_1_1_steps_gesture.html", "class_media_1_1_step_1_1_steps_gesture" ],
         [ "View", "class_media_1_1_step_1_1_view.html", "class_media_1_1_step_1_1_view" ]
       ] ],
+      [ "AiffMetadata", "struct_media_1_1_aiff_metadata.html", "struct_media_1_1_aiff_metadata" ],
       [ "AudioDecoder", "class_media_1_1_audio_decoder.html", "class_media_1_1_audio_decoder" ],
       [ "AudioFile", "struct_media_1_1_audio_file.html", "struct_media_1_1_audio_file" ],
       [ "AudioFileManager", "class_media_1_1_audio_file_manager.html", "class_media_1_1_audio_file_manager" ],
       [ "AudioInfo", "struct_media_1_1_audio_info.html", null ],
+      [ "AudioLoopMetadata", "struct_media_1_1_audio_loop_metadata.html", null ],
+      [ "AudioProbe", "struct_media_1_1_audio_probe.html", null ],
       [ "AudioTrimmer", "class_media_1_1_audio_trimmer.html", "class_media_1_1_audio_trimmer" ],
       [ "AVCodecContext_Free", "struct_media_1_1_a_v_codec_context___free.html", null ],
       [ "AVFormatContext_Free", "struct_media_1_1_a_v_format_context___free.html", null ],
@@ -1267,6 +1280,7 @@ var annotated_dup =
       [ "DecodingSetup", "struct_media_1_1_decoding_setup.html", null ],
       [ "FloatPair", "struct_media_1_1_float_pair.html", null ],
       [ "LoadProcessedAudioFile", "class_media_1_1_load_processed_audio_file.html", null ],
+      [ "MappedSound", "class_media_1_1_mapped_sound.html", null ],
       [ "RelocateAudioFile", "class_media_1_1_relocate_audio_file.html", null ],
       [ "RMSData", "struct_media_1_1_r_m_s_data.html", "struct_media_1_1_r_m_s_data" ],
       [ "SetMax", "class_media_1_1_set_max.html", null ],
@@ -1277,7 +1291,10 @@ var annotated_dup =
       [ "SetStepCount", "class_media_1_1_set_step_count.html", null ],
       [ "SndfileDecoder", "class_media_1_1_sndfile_decoder.html", null ],
       [ "SoundComponentSetup", "class_media_1_1_sound_component_setup.html", null ],
-      [ "WaveformSummary", "struct_media_1_1_waveform_summary.html", "struct_media_1_1_waveform_summary" ]
+      [ "WaveformSummary", "struct_media_1_1_waveform_summary.html", "struct_media_1_1_waveform_summary" ],
+      [ "WavMetadata", "class_media_1_1_wav_metadata.html", "class_media_1_1_wav_metadata" ],
+      [ "WavProbeExtras", "struct_media_1_1_wav_probe_extras.html", null ],
+      [ "WavSource", "struct_media_1_1_wav_source.html", null ]
     ] ],
     [ "Midi", null, [
       [ "Executor", null, [
@@ -3281,7 +3298,7 @@ var annotated_dup =
       [ "QGraphicsRangeSlider", "classscore_1_1_q_graphics_range_slider.html", "classscore_1_1_q_graphics_range_slider" ],
       [ "QGraphicsSelectablePixmapToggle", "classscore_1_1_q_graphics_selectable_pixmap_toggle.html", null ],
       [ "QGraphicsSlider", "classscore_1_1_q_graphics_slider.html", null ],
-      [ "QGraphicsSliderBase", "structscore_1_1_q_graphics_slider_base.html", null ],
+      [ "QGraphicsSliderBase", "structscore_1_1_q_graphics_slider_base.html", "structscore_1_1_q_graphics_slider_base" ],
       [ "QGraphicsSpinbox", "classscore_1_1_q_graphics_spinbox.html", "classscore_1_1_q_graphics_spinbox" ],
       [ "QGraphicsTextButton", "classscore_1_1_q_graphics_text_button.html", "classscore_1_1_q_graphics_text_button" ],
       [ "QGraphicsTimeChooser", "classscore_1_1_q_graphics_time_chooser.html", "classscore_1_1_q_graphics_time_chooser" ],

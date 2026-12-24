@@ -123,6 +123,8 @@ Inheritance diagram for LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;:</div
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node_1_1buffer__span.html">buffer_span</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node_1_1patch.html">patch</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node_1_1ui__input.html">ui_input</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -131,6 +133,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a84a85b08da78a63fcddf9333231585f4" id="r_a84a85b08da78a63fcddf9333231585f4"><td class="memItemLeft" align="right" valign="top"><a id="a84a85b08da78a63fcddf9333231585f4" name="a84a85b08da78a63fcddf9333231585f4"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>lv2_node</b> (const <a class="el" href="struct_l_v2_1_1_l_v2_data.html">LV2Data</a> &amp;dat, int sampleRate, <a class="el" href="struct_l_v2_1_1voice__strategy.html">voice_strategy</a> strat, OnExecStart os, OnExecFinished of)</td></tr>
 <tr class="separator:a84a85b08da78a63fcddf9333231585f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac57889a33db8cb2f15666628fccc7869" id="r_ac57889a33db8cb2f15666628fccc7869"><td class="memItemLeft" align="right" valign="top"><a id="ac57889a33db8cb2f15666628fccc7869" name="ac57889a33db8cb2f15666628fccc7869"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>read_state_values</b> (const LilvState *state)</td></tr>
+<tr class="separator:ac57889a33db8cb2f15666628fccc7869"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ff8adc10aebd585ad1065aad14b40f6" id="r_a2ff8adc10aebd585ad1065aad14b40f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a2ff8adc10aebd585ad1065aad14b40f6">init_patch</a> (std::size_t k, const ossia::value &amp;v, bool model_has_it)</td></tr>
+<tr class="separator:a2ff8adc10aebd585ad1065aad14b40f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeba556ce60db15153c64be985967e800" id="r_aeba556ce60db15153c64be985967e800"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#aeba556ce60db15153c64be985967e800">sync_patch</a> (std::size_t k, const ossia::value &amp;v, bool has_it) noexcept</td></tr>
+<tr class="separator:aeba556ce60db15153c64be985967e800"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aadbab2ebc0886de65d641917884e343a" id="r_aadbab2ebc0886de65d641917884e343a"><td class="memItemLeft" align="right" valign="top"><a id="aadbab2ebc0886de65d641917884e343a" name="aadbab2ebc0886de65d641917884e343a"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>add_ui_input</b> (int port)</td></tr>
 <tr class="separator:aadbab2ebc0886de65d641917884e343a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -169,6 +178,27 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>activate_voice</b> (<
 void&#160;</td><td class="memItemRight" valign="bottom"><b>write_ui_messages</b> (<a class="el" href="struct_iterator.html">Iterator</a> &amp;it, std::size_t k) noexcept</td></tr>
 <tr class="memdesc:a33fb87b892434da9371d58c9276f339a"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the UI sent to UI input <code>k</code>, at the start of the run. <br /></td></tr>
 <tr class="separator:a33fb87b892434da9371d58c9276f339a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac5cdf92d72b7f51e62f6037c0c794d22" id="r_ac5cdf92d72b7f51e62f6037c0c794d22"><td class="memItemLeft" align="right" valign="top"><a id="ac5cdf92d72b7f51e62f6037c0c794d22" name="ac5cdf92d72b7f51e62f6037c0c794d22"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>begin_execution</b> () noexcept override</td></tr>
+<tr class="separator:ac5cdf92d72b7f51e62f6037c0c794d22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4743453df58fd2bf4348db6bb41adeac" id="r_a4743453df58fd2bf4348db6bb41adeac"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a4743453df58fd2bf4348db6bb41adeac">inlets_end</a> () const noexcept</td></tr>
+<tr class="separator:a4743453df58fd2bf4348db6bb41adeac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab62fbedf375949ba43a4784c01d374a7" id="r_ab62fbedf375949ba43a4784c01d374a7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#ab62fbedf375949ba43a4784c01d374a7">in_tick</a> (const ossia::timed_value &amp;v) const noexcept</td></tr>
+<tr class="separator:ab62fbedf375949ba43a4784c01d374a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa497b1f6a5627618ecc5be6d99b39241" id="r_aa497b1f6a5627618ecc5be6d99b39241"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#aa497b1f6a5627618ecc5be6d99b39241">read_patch_inlets</a> () noexcept</td></tr>
+<tr class="separator:aa497b1f6a5627618ecc5be6d99b39241"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81ec969feb7ccf97efce47175d9c3044" id="r_a81ec969feb7ccf97efce47175d9c3044"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a81ec969feb7ccf97efce47175d9c3044">tick_frame</a> (int64_t timestamp) const noexcept</td></tr>
+<tr class="separator:a81ec969feb7ccf97efce47175d9c3044"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc6b9c0fd6122fbd3fb11e7835578b72" id="r_acc6b9c0fd6122fbd3fb11e7835578b72"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#acc6b9c0fd6122fbd3fb11e7835578b72">write_patches</a> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, <a class="el" href="struct_iterator.html">Iterator</a> &amp;it, std::size_t k, std::size_t &amp;next, int64_t until=std::numeric_limits&lt; int64_t &gt;::max()) noexcept</td></tr>
+<tr class="separator:acc6b9c0fd6122fbd3fb11e7835578b72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1c25fbb39aa8e99d55d3eebec9fb777" id="r_ab1c25fbb39aa8e99d55d3eebec9fb777"><td class="memItemLeft" align="right" valign="top"><a id="ab1c25fbb39aa8e99d55d3eebec9fb777" name="ab1c25fbb39aa8e99d55d3eebec9fb777"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>patches_given</b> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v) noexcept</td></tr>
+<tr class="memdesc:ab1c25fbb39aa8e99d55d3eebec9fb777"><td class="mdescLeft">&#160;</td><td class="mdescRight">After a run: what was written has been given. <br /></td></tr>
+<tr class="separator:ab1c25fbb39aa8e99d55d3eebec9fb777"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5138526a026191245824b6eeda39b92d" id="r_a5138526a026191245824b6eeda39b92d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a5138526a026191245824b6eeda39b92d">tell_patches</a> () noexcept</td></tr>
+<tr class="separator:a5138526a026191245824b6eeda39b92d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af68a62538ddfb5bf1cc9df7c78fb78f7" id="r_af68a62538ddfb5bf1cc9df7c78fb78f7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#af68a62538ddfb5bf1cc9df7c78fb78f7">read_patch_outputs</a> () noexcept</td></tr>
+<tr class="separator:af68a62538ddfb5bf1cc9df7c78fb78f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e59af6a6207fa10788ee053bc407940" id="r_a6e59af6a6207fa10788ee053bc407940"><td class="memItemLeft" align="right" valign="top"><a id="a6e59af6a6207fa10788ee053bc407940" name="a6e59af6a6207fa10788ee053bc407940"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clear_ui_messages</b> () noexcept</td></tr>
 <tr class="separator:a6e59af6a6207fa10788ee053bc407940"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -191,6 +221,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>updateTime</b> (const
 <tr class="memitem:aa6526e5f5bc4c21f001481e713d36ae4" id="r_aa6526e5f5bc4c21f001481e713d36ae4"><td class="memItemLeft" align="right" valign="top"><a id="aa6526e5f5bc4c21f001481e713d36ae4" name="aa6526e5f5bc4c21f001481e713d36ae4"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>forgeTime</b> (uint8_t *buffer, const ossia::token_request &amp;tk, ossia::exec_state_facade st, float speed)</td></tr>
 <tr class="separator:aa6526e5f5bc4c21f001481e713d36ae4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a02a5f4269b2c1dcbcc5b513412a33c38" id="r_a02a5f4269b2c1dcbcc5b513412a33c38"><td class="memTemplParams" colspan="2">template&lt;typename Values &gt; </td></tr>
+<tr class="memitem:a02a5f4269b2c1dcbcc5b513412a33c38"><td class="memTemplItemLeft" align="right" valign="top">float&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a02a5f4269b2c1dcbcc5b513412a33c38">trigger_value</a> (std::size_t i, const Values &amp;in) const noexcept</td></tr>
+<tr class="separator:a02a5f4269b2c1dcbcc5b513412a33c38"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a10c6fedbccd61543ec8cf0498d7dba05" id="r_a10c6fedbccd61543ec8cf0498d7dba05"><td class="memItemLeft" align="right" valign="top"><a id="a10c6fedbccd61543ec8cf0498d7dba05" name="a10c6fedbccd61543ec8cf0498d7dba05"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>preProcessVoice</b> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, std::size_t voice_idx)</td></tr>
 <tr class="separator:a10c6fedbccd61543ec8cf0498d7dba05"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -263,6 +296,10 @@ ossia::float_vector&#160;</td><td class="memItemRight" valign="bottom"><b>fParam
 <tr class="memitem:a60563ae99b3b10405db9d6bf361711c5" id="r_a60563ae99b3b10405db9d6bf361711c5"><td class="memItemLeft" align="right" valign="top"><a id="a60563ae99b3b10405db9d6bf361711c5" name="a60563ae99b3b10405db9d6bf361711c5"></a>
 ossia::float_vector&#160;</td><td class="memItemRight" valign="bottom"><b>fOutScale</b></td></tr>
 <tr class="separator:a60563ae99b3b10405db9d6bf361711c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63bf80ed3418cce912beff58ef0d8b11" id="r_a63bf80ed3418cce912beff58ef0d8b11"><td class="memItemLeft" align="right" valign="top"><a id="a63bf80ed3418cce912beff58ef0d8b11" name="a63bf80ed3418cce912beff58ef0d8b11"></a>
+std::vector&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>fInTrigger</b></td></tr>
+<tr class="memdesc:a63bf80ed3418cce912beff58ef0d8b11"><td class="mdescLeft">&#160;</td><td class="mdescRight">pprops:trigger, by control index: on for the run its value comes in only <br /></td></tr>
+<tr class="separator:a63bf80ed3418cce912beff58ef0d8b11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa31deb99c5a389014bfbb873512856fc" id="r_aa31deb99c5a389014bfbb873512856fc"><td class="memItemLeft" align="right" valign="top"><a id="aa31deb99c5a389014bfbb873512856fc" name="aa31deb99c5a389014bfbb873512856fc"></a>
 std::unique_ptr&lt; uint8_t[]&gt;&#160;</td><td class="memItemRight" valign="bottom"><b>timePositionBuffer</b> {}</td></tr>
 <tr class="separator:aa31deb99c5a389014bfbb873512856fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -299,6 +336,27 @@ OnExecFinished&#160;</td><td class="memItemRight" valign="bottom"><b>on_finished
 <tr class="memitem:a00abb7ff05b4c654fbc3c4390459e730" id="r_a00abb7ff05b4c654fbc3c4390459e730"><td class="memItemLeft" align="right" valign="top"><a id="a00abb7ff05b4c654fbc3c4390459e730" name="a00abb7ff05b4c654fbc3c4390459e730"></a>
 std::vector&lt; <a class="el" href="struct_l_v2_1_1lv2__node_1_1ui__input.html">ui_input</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_uiInputs</b></td></tr>
 <tr class="separator:a00abb7ff05b4c654fbc3c4390459e730"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac6a6e7b00581bff29ec8bcd3ff8a335f" id="r_ac6a6e7b00581bff29ec8bcd3ff8a335f"><td class="memItemLeft" align="right" valign="top"><a id="ac6a6e7b00581bff29ec8bcd3ff8a335f" name="ac6a6e7b00581bff29ec8bcd3ff8a335f"></a>
+std::vector&lt; <a class="el" href="struct_l_v2_1_1lv2__node_1_1patch.html">patch</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_patches</b></td></tr>
+<tr class="separator:ac6a6e7b00581bff29ec8bcd3ff8a335f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ca9581e78a3406ca10bca59b046681d" id="r_a2ca9581e78a3406ca10bca59b046681d"><td class="memItemLeft" align="right" valign="top"><a id="a2ca9581e78a3406ca10bca59b046681d" name="a2ca9581e78a3406ca10bca59b046681d"></a>
+std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_patchOrder</b></td></tr>
+<tr class="memdesc:a2ca9581e78a3406ca10bca59b046681d"><td class="mdescLeft">&#160;</td><td class="mdescRight">By frame. <br /></td></tr>
+<tr class="separator:a2ca9581e78a3406ca10bca59b046681d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d13efedd7a67cdd1ede1ae7fd6f224e" id="r_a1d13efedd7a67cdd1ede1ae7fd6f224e"><td class="memItemLeft" align="right" valign="top"><a id="a1d13efedd7a67cdd1ede1ae7fd6f224e" name="a1d13efedd7a67cdd1ede1ae7fd6f224e"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_patchInput</b> {}</td></tr>
+<tr class="separator:a1d13efedd7a67cdd1ede1ae7fd6f224e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a06f53ef705814ab7f4cdf31f4d0a8508" id="r_a06f53ef705814ab7f4cdf31f4d0a8508"><td class="memItemLeft" align="right" valign="top"><a id="a06f53ef705814ab7f4cdf31f4d0a8508" name="a06f53ef705814ab7f4cdf31f4d0a8508"></a>
+int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_inletsUntil</b> {<a class="el" href="struct_l_v2_1_1lv2__node.html#a0990f9d6cc644ff0192a65d0a32e982b">no_frame</a>}</td></tr>
+<tr class="separator:a06f53ef705814ab7f4cdf31f4d0a8508"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60877474a019ef5c52cfe6d66f0fa30a" id="r_a60877474a019ef5c52cfe6d66f0fa30a"><td class="memItemLeft" align="right" valign="top"><a id="a60877474a019ef5c52cfe6d66f0fa30a" name="a60877474a019ef5c52cfe6d66f0fa30a"></a>
+std::vector&lt; std::optional&lt; ossia::value &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_stateValues</b></td></tr>
+<tr class="memdesc:a60877474a019ef5c52cfe6d66f0fa30a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Those the state of the other instances was made from had, by parameter. <br /></td></tr>
+<tr class="separator:a60877474a019ef5c52cfe6d66f0fa30a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a272077b15535152bccfa574b85e2f231" id="r_a272077b15535152bccfa574b85e2f231"><td class="memItemLeft" align="right" valign="top"><a id="a272077b15535152bccfa574b85e2f231" name="a272077b15535152bccfa574b85e2f231"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_renewed</b> {}</td></tr>
+<tr class="memdesc:a272077b15535152bccfa574b85e2f231"><td class="mdescLeft">&#160;</td><td class="mdescRight">Voice 0 is not the instance of the Model, see renew_primary_instance. <br /></td></tr>
+<tr class="separator:a272077b15535152bccfa574b85e2f231"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac5c52defc2b55f83b37ecc26993c709a" id="r_ac5c52defc2b55f83b37ecc26993c709a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#ac5c52defc2b55f83b37ecc26993c709a">m_notesOff</a> {}</td></tr>
 <tr class="separator:ac5c52defc2b55f83b37ecc26993c709a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad05020e763c4ab9ad39c88ac5824c5ac" id="r_ad05020e763c4ab9ad39c88ac5824c5ac"><td class="memItemLeft" align="right" valign="top"><a id="ad05020e763c4ab9ad39c88ac5824c5ac" name="ad05020e763c4ab9ad39c88ac5824c5ac"></a>
@@ -307,6 +365,8 @@ struct <a class="el" href="struct_l_v2_1_1lv2__node_1_1buffer__span.html">LV2::l
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
+<tr class="memitem:a0990f9d6cc644ff0192a65d0a32e982b" id="r_a0990f9d6cc644ff0192a65d0a32e982b"><td class="memItemLeft" align="right" valign="top">static constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a0990f9d6cc644ff0192a65d0a32e982b">no_frame</a> = std::numeric_limits&lt;int64_t&gt;::min()</td></tr>
+<tr class="separator:a0990f9d6cc644ff0192a65d0a32e982b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abb7d6b8d6f28ccfe99e13f75f6965a39" id="r_abb7d6b8d6f28ccfe99e13f75f6965a39"><td class="memItemLeft" align="right" valign="top"><a id="abb7d6b8d6f28ccfe99e13f75f6965a39" name="abb7d6b8d6f28ccfe99e13f75f6965a39"></a>
 static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>kVoicePoolReserve</b> = 256</td></tr>
 <tr class="separator:abb7d6b8d6f28ccfe99e13f75f6965a39"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -408,6 +468,164 @@ template&lt;typename F &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>What voice 0 wrote on its atom outputs, MIDI or not, for the UI: f(port index, atom) for each event. </p>
+
+</div>
+</div>
+<a id="ab62fbedf375949ba43a4784c01d374a7" name="ab62fbedf375949ba43a4784c01d374a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab62fbedf375949ba43a4784c01d374a7">&#9670;&#160;</a></span>in_tick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::in_tick </td>
+          <td>(</td>
+          <td class="paramtype">const ossia::timed_value &amp;&#160;</td>
+          <td class="paramname"><em>v</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A value of an inlet is for this tick. The first one of the buffer has those from before it, as what is changed by hand comes at 0. </p>
+
+</div>
+</div>
+<a id="a2ff8adc10aebd585ad1065aad14b40f6" name="a2ff8adc10aebd585ad1065aad14b40f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ff8adc10aebd585ad1065aad14b40f6">&#9670;&#160;</a></span>init_patch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::init_patch </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>k</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ossia::value &amp;&#160;</td>
+          <td class="paramname"><em>v</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>model_has_it</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>[main thread] Before the node runs: the value of parameter <code>k</code>, and whether the instance of the Model has it. The others have what the state they were made with holds. </p>
+
+</div>
+</div>
+<a id="a4743453df58fd2bf4348db6bb41adeac" name="a4743453df58fd2bf4348db6bb41adeac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4743453df58fd2bf4348db6bb41adeac">&#9670;&#160;</a></span>inlets_end()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::inlets_end </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Where the values of this tick end. The last one of the buffer has the rest, and so does one of no frame, which may be alone: nothing runs then, the parameters keep what they are given for the next. </p>
+
+</div>
+</div>
+<a id="aa497b1f6a5627618ecc5be6d99b39241" name="aa497b1f6a5627618ecc5be6d99b39241"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa497b1f6a5627618ecc5be6d99b39241">&#9670;&#160;</a></span>read_patch_inlets()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::read_patch_inlets </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What came in the inlets of the patch:writable parameters: the last value of the tick, at its sample. </p>
+
+</div>
+</div>
+<a id="af68a62538ddfb5bf1cc9df7c78fb78f7" name="af68a62538ddfb5bf1cc9df7c78fb78f7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af68a62538ddfb5bf1cc9df7c78fb78f7">&#9670;&#160;</a></span>read_patch_outputs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::read_patch_outputs </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What voice 0 says it has set its parameters to. An echo of what it was given is no news. The other instances that run were given the same messages, and did the same: they are not sent it back. Those of the channels that are not there yet are, when they first run. </p>
 
 </div>
 </div>
@@ -523,6 +741,149 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
 
 </div>
 </div>
+<a id="aeba556ce60db15153c64be985967e800" name="aeba556ce60db15153c64be985967e800"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeba556ce60db15153c64be985967e800">&#9670;&#160;</a></span>sync_patch()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::sync_patch </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>k</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ossia::value &amp;&#160;</td>
+          <td class="paramname"><em>v</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>has_it</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>[audio thread] The state of voice 0, the instance of the Model, was replaced: the value parameter <code>k</code> is to have, and whether that instance has it now. The others were left as they are. </p>
+
+</div>
+</div>
+<a id="a5138526a026191245824b6eeda39b92d" name="a5138526a026191245824b6eeda39b92d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5138526a026191245824b6eeda39b92d">&#9670;&#160;</a></span>tell_patches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::tell_patches </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The values voice 0 has that the main thread was not told. When it does not read for a while and the queue is full, the last ones are told later. </p>
+
+</div>
+</div>
+<a id="a81ec969feb7ccf97efce47175d9c3044" name="a81ec969feb7ccf97efce47175d9c3044"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81ec969feb7ccf97efce47175d9c3044">&#9670;&#160;</a></span>tick_frame()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::tick_frame </td>
+          <td>(</td>
+          <td class="paramtype">int64_t&#160;</td>
+          <td class="paramname"><em>timestamp</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Port timestamps are relative to the buffer, the plug-in's to the tick: as the VST3 host does, what falls outside it goes to its nearest end. </p>
+
+</div>
+</div>
+<a id="a02a5f4269b2c1dcbcc5b513412a33c38" name="a02a5f4269b2c1dcbcc5b513412a33c38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02a5f4269b2c1dcbcc5b513412a33c38">&#9670;&#160;</a></span>trigger_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<div class="memtemplate">
+template&lt;typename Values &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::trigger_value </td>
+          <td>(</td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Values &amp;&#160;</td>
+          <td class="paramname"><em>in</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A pprops:trigger port is at its default, but for the run it is triggered in: by a bang, or by any value other than the default, which is what the UI of a plug-in writes to it before it writes the default back. </p>
+
+</div>
+</div>
 <a id="ae64cf2addfdfce19ed370da313c4dd50" name="ae64cf2addfdfce19ed370da313c4dd50"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae64cf2addfdfce19ed370da313c4dd50">&#9670;&#160;</a></span>write_notes_off()</h2>
 
@@ -549,6 +910,63 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>CC#120 (All Sound Off) and CC#123 (All Notes Off) on every channel, when all_notes_off() asked for them </p>
+
+</div>
+</div>
+<a id="acc6b9c0fd6122fbd3fb11e7835578b72" name="acc6b9c0fd6122fbd3fb11e7835578b72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc6b9c0fd6122fbd3fb11e7835578b72">&#9670;&#160;</a></span>write_patches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::write_patches </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;&#160;</td>
+          <td class="paramname"><em>v</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_iterator.html">Iterator</a> &amp;&#160;</td>
+          <td class="paramname"><em>it</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>k</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t &amp;&#160;</td>
+          <td class="paramname"><em>next</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64_t&#160;</td>
+          <td class="paramname"><em>until</em> = <code>std::numeric_limits&lt;int64_t&gt;::max()</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The parameters this instance does not have the value of, when <code>k</code> is the input they go to: from the <code>next</code>th in time order, those up to sample <code>until</code>. One that finds no room waits for the next run. </p>
 
 </div>
 </div>
@@ -676,6 +1094,31 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Set by the process when the transport stops: the next (empty) tick tells the plug-in, runs it once, and nothing else. </p>
+
+</div>
+</div>
+<a id="a0990f9d6cc644ff0192a65d0a32e982b" name="a0990f9d6cc644ff0192a65d0a32e982b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0990f9d6cc644ff0192a65d0a32e982b">&#9670;&#160;</a></span>no_frame</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr int64_t <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::no_frame = std::numeric_limits&lt;int64_t&gt;::min()</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The plug-in has run with what is in the inlets up to this frame of the buffer: all of it stays there for the next ticks of the same buffer </p>
 
 </div>
 </div>

@@ -192,6 +192,11 @@ std::vector&lt; <a class="el" href="struct_atom_buffer.html">AtomBuffer</a> &gt;
 <tr class="memitem:aff491b94485354b22ece4fe43751b40a" id="r_aff491b94485354b22ece4fe43751b40a"><td class="memItemLeft" align="right" valign="top"><a id="aff491b94485354b22ece4fe43751b40a" name="aff491b94485354b22ece4fe43751b40a"></a>
 std::vector&lt; <a class="el" href="struct_l_v2_1_1voice_1_1_time_port.html">TimePort</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>atom_timePosition_owned</b></td></tr>
 <tr class="separator:aff491b94485354b22ece4fe43751b40a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a44e1054807532611d4eceb707cffeb13" id="r_a44e1054807532611d4eceb707cffeb13"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1voice.html#a44e1054807532611d4eceb707cffeb13">patch_given</a></td></tr>
+<tr class="separator:a44e1054807532611d4eceb707cffeb13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aece0076d4fd494958f58748f2c51976f" id="r_aece0076d4fd494958f58748f2c51976f"><td class="memItemLeft" align="right" valign="top"><a id="aece0076d4fd494958f58748f2c51976f" name="aece0076d4fd494958f58748f2c51976f"></a>
+std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>patch_written</b></td></tr>
+<tr class="separator:aece0076d4fd494958f58748f2c51976f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac8ec826b18bddd02b320220021a1d949" id="r_ac8ec826b18bddd02b320220021a1d949"><td class="memItemLeft" align="right" valign="top"><a id="ac8ec826b18bddd02b320220021a1d949" name="ac8ec826b18bddd02b320220021a1d949"></a>
 const LV2_Worker_Interface *&#160;</td><td class="memItemRight" valign="bottom"><b>worker</b> {}</td></tr>
 <tr class="memdesc:ac8ec826b18bddd02b320220021a1d949"><td class="mdescLeft">&#160;</td><td class="mdescRight">The worker interface of the instance, when it has a worker. <br /></td></tr>
@@ -300,6 +305,21 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ran</b> {}</td></tr>
       </table>
 </div><div class="memdoc">
 <p>A system-exclusive message reaches the plug-in as one MIDI event, F0 to F7, once the last of its SysEx7 packets is in. </p>
+
+</div>
+</div>
+<a id="a44e1054807532611d4eceb707cffeb13" name="a44e1054807532611d4eceb707cffeb13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44e1054807532611d4eceb707cffeb13">&#9670;&#160;</a></span>patch_given</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint32_t&gt; LV2::voice::patch_given</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>By patch:writable parameter, the version the instance has been given, and the one written for the coming run, 0 for none: it is given once that run takes place. </p>
 
 </div>
 </div>

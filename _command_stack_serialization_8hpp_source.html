@@ -128,7 +128,7 @@ $(document).ready(function(){initNavTree('_command_stack_serialization_8hpp_sour
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  writer.writeTo(undoStack);</div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  writer.writeTo(redoStack);</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  writer.<a class="code hl_function" href="class_data_stream_writer.html#ae5394117c6269533c28737b5092138a9">checkDelimiter</a>();</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  writer.checkDelimiter();</div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
 <div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  <span class="comment">// The stack owns its commands (see ~CommandStack).</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  qDeleteAll(stack.undoable());</div>
@@ -182,7 +182,6 @@ $(document).ready(function(){initNavTree('_command_stack_serialization_8hpp_sour
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>}</div>
 <div class="ttc" id="a_data_stream_visitor_8hpp_html"><div class="ttname"><a href="_data_stream_visitor_8hpp.html">DataStreamVisitor.hpp</a></div></div>
 <div class="ttc" id="aclass_data_stream_writer_html"><div class="ttname"><a href="class_data_stream_writer.html">DataStreamWriter</a></div><div class="ttdef"><b>Definition</b> DataStreamVisitor.hpp:202</div></div>
-<div class="ttc" id="aclass_data_stream_writer_html_ae5394117c6269533c28737b5092138a9"><div class="ttname"><a href="class_data_stream_writer.html#ae5394117c6269533c28737b5092138a9">DataStreamWriter::checkDelimiter</a></div><div class="ttdeci">void checkDelimiter()</div><div class="ttdoc">checkDelimiter</div><div class="ttdef"><b>Definition</b> DataStreamVisitor.cpp:51</div></div>
 <div class="ttc" id="aclassscore_1_1_application_components_html"><div class="ttname"><a href="classscore_1_1_application_components.html">score::ApplicationComponents</a></div><div class="ttdef"><b>Definition</b> ApplicationComponents.hpp:68</div></div>
 <div class="ttc" id="aclassscore_1_1_command_html"><div class="ttname"><a href="classscore_1_1_command.html">score::Command</a></div><div class="ttdoc">The Command class.</div><div class="ttdef"><b>Definition</b> Command.hpp:34</div></div>
 <div class="ttc" id="aclassscore_1_1_command_stack_html"><div class="ttname"><a href="classscore_1_1_command_stack.html">score::CommandStack</a></div><div class="ttdef"><b>Definition</b> CommandStack.hpp:27</div></div>

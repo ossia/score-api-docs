@@ -18,10 +18,11 @@ var searchData=
   ['height_15',['height',['../struct_process_1_1_mode_switch.html#ae8deaca6fd3f2c8bf5ec5b6def88b2ee',1,'Process::ModeSwitch']]],
   ['held_16',['held',['../struct_nodes_1_1_looper_1_1audio__layers.html#a5ec63a52260e5f50a410b9a748a4837f',1,'Nodes::Looper::audio_layers::held'],['../struct_patternist_1_1pattern__node_1_1lane__state.html#a5eed478ce09884fea855f0c3ec411993',1,'Patternist::pattern_node::lane_state::held']]],
   ['held_5fon_17',['held_on',['../struct_patternist_1_1pattern__node_1_1lane__state.html#a0cb02ab07c5da49a17802d379b45b02b',1,'Patternist::pattern_node::lane_state']]],
-  ['hide_18',['hide',['../struct_local_tree_1_1_scriptable_roots.html#aafde39f0fe00c22d3b7b9498d6921a0f',1,'LocalTree::ScriptableRoots']]],
-  ['history_5fper_5fsecond_19',['history_per_second',['../struct_ui_1_1_audio_scope_1_1_layer.html#ad446ad2e9dcf0f770aed3040b2f26754',1,'Ui::AudioScope::Layer']]],
-  ['hitradius_20',['hitRadius',['../class_dataflow_1_1_port_item.html#a8e8b5c2e111e8cd14b8e99d86c27169a',1,'Dataflow::PortItem']]],
-  ['horizontalsubsampling_21',['horizontalSubsampling',['../struct_video_1_1_video_pixel_format_info.html#adc4bfe0c931d56bbcfcbae72bcf3a305',1,'Video::VideoPixelFormatInfo']]],
-  ['host_22',['host',['../structscore_1_1gfx_1_1interop_1_1_host_pinned_slot.html#a0bd6e5a37dfc2195b54ab5f49007626d',1,'score::gfx::interop::HostPinnedSlot']]],
-  ['hotspot_23',['hotspot',['../structscore_1_1_cursor_artwork_info.html#a0ac6d6d9adfd91ba489fe3b33e017e6c',1,'score::CursorArtworkInfo::hotspot'],['../structscore_1_1_cursor_geometry.html#aa6d57526a59166d6eafba5261c462972',1,'score::CursorGeometry::hotspot']]]
+  ['hiddeninbody_18',['hiddenInBody',['../class_process_1_1_port.html#aa4dba2375a11d1223f45d7e6410b0361',1,'Process::Port']]],
+  ['hide_19',['hide',['../struct_local_tree_1_1_scriptable_roots.html#aafde39f0fe00c22d3b7b9498d6921a0f',1,'LocalTree::ScriptableRoots']]],
+  ['history_5fper_5fsecond_20',['history_per_second',['../struct_ui_1_1_audio_scope_1_1_layer.html#ad446ad2e9dcf0f770aed3040b2f26754',1,'Ui::AudioScope::Layer']]],
+  ['hitradius_21',['hitRadius',['../class_dataflow_1_1_port_item.html#a8e8b5c2e111e8cd14b8e99d86c27169a',1,'Dataflow::PortItem']]],
+  ['horizontalsubsampling_22',['horizontalSubsampling',['../struct_video_1_1_video_pixel_format_info.html#adc4bfe0c931d56bbcfcbae72bcf3a305',1,'Video::VideoPixelFormatInfo']]],
+  ['host_23',['host',['../structscore_1_1gfx_1_1interop_1_1_host_pinned_slot.html#a0bd6e5a37dfc2195b54ab5f49007626d',1,'score::gfx::interop::HostPinnedSlot']]],
+  ['hotspot_24',['hotspot',['../structscore_1_1_cursor_artwork_info.html#a0ac6d6d9adfd91ba489fe3b33e017e6c',1,'score::CursorArtworkInfo::hotspot'],['../structscore_1_1_cursor_geometry.html#aa6d57526a59166d6eafba5261c462972',1,'score::CursorGeometry::hotspot']]]
 ];

@@ -1,5 +1,9 @@
 var NAVTREEINDEX3 =
 {
+"_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5aeaa57a9b4248ce3968e718895e1c2f04":[13,0,0,2,17,1,4,2,30,4,5],
+"_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5afac777d230cd7175697748a8c5260df6":[13,0,0,2,17,1,4,2,30,4,4],
+"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906":[13,0,0,2,17,1,4,2,30,3],
+"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a0a5b7edb55b772c60bfa8af868b679cf":[13,0,0,2,17,1,4,2,30,3,2],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,3,3],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906aaea23489ce3aa9b6406ebb28e0cda430":[13,0,0,2,17,1,4,2,30,3,1],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906aedc9f0a5a5d57797bf68e37364743831":[13,0,0,2,17,1,4,2,30,3,0],
@@ -212,13 +216,13 @@ var NAVTREEINDEX3 =
 "_layout_selection_8hpp_source.html":[13,0,0,1,1,5,0,6],
 "_learn_rollback_8hpp_source.html":[13,0,0,2,13,0,3,13],
 "_left_brace_8hpp_source.html":[13,0,0,2,32,4,3,5,2,0,1],
-"_libav_8hpp_source.html":[13,0,0,2,24,0,12],
+"_libav_8hpp_source.html":[13,0,0,2,24,0,16],
 "_libav_device_8hpp_source.html":[13,0,0,2,17,1,7,1],
 "_libav_encoder_8hpp_source.html":[13,0,0,2,17,1,7,2],
 "_libav_encoder_node_8hpp_source.html":[13,0,0,2,17,1,7,3],
 "_libav_interrupt_8hpp_source.html":[13,0,0,2,24,2,9],
-"_libav_introspection_8hpp_source.html":[13,0,0,2,24,0,13],
-"_libav_media_info_8hpp_source.html":[13,0,0,2,24,0,14],
+"_libav_introspection_8hpp_source.html":[13,0,0,2,24,0,17],
+"_libav_media_info_8hpp_source.html":[13,0,0,2,24,0,18],
 "_libav_output_settings_8hpp_source.html":[13,0,0,2,17,1,7,4],
 "_libav_output_stream_8hpp_source.html":[13,0,0,2,17,1,7,5],
 "_libav_settings_widget_8hpp_source.html":[13,0,0,2,17,1,7,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX3 =
 "_live_take_8hpp_source.html":[13,0,0,2,3,4,33],
 "_load_cables_8hpp_source.html":[13,0,0,2,32,0,0,3],
 "_load_device_8hpp_source.html":[13,0,0,2,13,0,0,0,1],
-"_load_preset_8hpp_source.html":[13,0,0,2,3,4,2,1],
-"_load_preset_command_8hpp_source.html":[13,0,0,2,32,4,1,11],
-"_load_preset_command_factory_8hpp_source.html":[13,0,0,2,3,4,2,2],
-"_loader_8hpp_source.html":[13,0,0,2,38,0,6],
-"_local_device_8hpp_source.html":[13,0,0,2,14,2,0,0]
+"_load_preset_8hpp_source.html":[13,0,0,2,3,4,2,1]
 };

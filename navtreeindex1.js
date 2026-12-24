@@ -1,5 +1,9 @@
 var NAVTREEINDEX1 =
 {
+"_coding_style.html#Inheritance":[0,2],
+"_coding_style.html#Philosophy":[0,0],
+"_coding_style.html#Qt":[0,1],
+"_coding_style.html#Templates":[0,4],
 "_coding_style.html#Values":[0,3],
 "_coherency_checker_factory_interface_8hpp_source.html":[13,0,0,2,32,4,5,0],
 "_collapsible_section_8hpp_source.html":[13,0,0,2,17,1,19,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX1 =
 "_displayed_elements_provider_list_8hpp_source.html":[13,0,0,2,32,4,3,3,6],
 "_displayed_elements_tool_palette_factory_8hpp_source.html":[13,0,0,2,32,4,3,3,0,3],
 "_displayed_elements_tool_palette_factory_list_8hpp_source.html":[13,0,0,2,32,4,3,3,0,4],
-"_dma_buf_import_capture_8hpp.html":[13,0,0,2,17,1,4,2,16],
-"_dma_buf_import_capture_8hpp_source.html":[13,0,0,2,17,1,4,2,16],
-"_dma_lock_policy_8hpp.html":[13,0,0,2,17,1,4,2,17],
-"_dma_lock_policy_8hpp_source.html":[13,0,0,2,17,1,4,2,17],
-"_do_for_selected_intervals_8hpp_source.html":[13,0,0,2,32,4,1,0,3]
+"_dma_buf_import_capture_8hpp.html":[13,0,0,2,17,1,4,2,16]
 };

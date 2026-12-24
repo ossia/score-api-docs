@@ -140,17 +140,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>on_startDecode</b> (Q
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a9cde4c4b2dc50c7a88d46c130799b71b" id="r_a9cde4c4b2dc50c7a88d46c130799b71b"><td class="memItemLeft" align="right" valign="top"><a id="a9cde4c4b2dc50c7a88d46c130799b71b" name="a9cde4c4b2dc50c7a88d46c130799b71b"></a>
-static std::optional&lt; <a class="el" href="struct_media_1_1_audio_info.html">AudioInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>do_probe</b> (const QString &amp;path)</td></tr>
-<tr class="separator:a9cde4c4b2dc50c7a88d46c130799b71b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a063adbed3a9f89a5f0e955ecdfb40a11" id="r_a063adbed3a9f89a5f0e955ecdfb40a11"><td class="memItemLeft" align="right" valign="top"><a id="a063adbed3a9f89a5f0e955ecdfb40a11" name="a063adbed3a9f89a5f0e955ecdfb40a11"></a>
+static std::optional&lt; <a class="el" href="struct_media_1_1_audio_probe.html">AudioProbe</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>do_probe</b> (const QString &amp;path)</td></tr>
+<tr class="separator:a063adbed3a9f89a5f0e955ecdfb40a11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a39ab4c1e7860ee829fbcec88935a269a" id="r_a39ab4c1e7860ee829fbcec88935a269a"><td class="memItemLeft" align="right" valign="top"><a id="a39ab4c1e7860ee829fbcec88935a269a" name="a39ab4c1e7860ee829fbcec88935a269a"></a>
 static std::optional&lt; std::pair&lt; <a class="el" href="struct_media_1_1_audio_info.html">AudioInfo</a>, audio_array &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>decode_synchronous</b> (const QString &amp;path, int rate)</td></tr>
 <tr class="separator:a39ab4c1e7860ee829fbcec88935a269a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4e04d4d5d970ea36d944794f83cd0ad3" id="r_a4e04d4d5d970ea36d944794f83cd0ad3"><td class="memItemLeft" align="right" valign="top">static std::optional&lt; <a class="el" href="struct_media_1_1_audio_info.html">AudioInfo</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_decoder.html#a4e04d4d5d970ea36d944794f83cd0ad3">find_info</a> (const QString &amp;path)</td></tr>
-<tr class="separator:a4e04d4d5d970ea36d944794f83cd0ad3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3a611ca897388c0588c3269beebffd45" id="r_a3a611ca897388c0588c3269beebffd45"><td class="memItemLeft" align="right" valign="top"><a id="a3a611ca897388c0588c3269beebffd45" name="a3a611ca897388c0588c3269beebffd45"></a>
-static void&#160;</td><td class="memItemRight" valign="bottom"><b>store_info</b> (const QString &amp;path, const <a class="el" href="struct_media_1_1_audio_info.html">AudioInfo</a> &amp;info)</td></tr>
-<tr class="separator:a3a611ca897388c0588c3269beebffd45"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2225981de5cf6c90a19b122709c828d8" id="r_a2225981de5cf6c90a19b122709c828d8"><td class="memItemLeft" align="right" valign="top">static std::optional&lt; <a class="el" href="struct_media_1_1_audio_probe.html">AudioProbe</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_decoder.html#a2225981de5cf6c90a19b122709c828d8">find_info</a> (const QString &amp;path)</td></tr>
+<tr class="separator:a2225981de5cf6c90a19b122709c828d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -168,12 +165,14 @@ int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>track</b> {-1}</td
 <tr class="separator:ae21547b11f66462bf5f1e941ec00ab6c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a804bde0e2d2eac5ba424d0f600c2806e" id="r_a804bde0e2d2eac5ba424d0f600c2806e"><td class="memItemLeft" align="right" valign="top">std::atomic&lt; std::size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_decoder.html#a804bde0e2d2eac5ba424d0f600c2806e">decoded</a> {}</td></tr>
 <tr class="separator:a804bde0e2d2eac5ba424d0f600c2806e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aee16aabebeb2ee02a56989f8df016e9e" id="r_aee16aabebeb2ee02a56989f8df016e9e"><td class="memItemLeft" align="right" valign="top">std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_media_1_1_audio_decoder.html#aee16aabebeb2ee02a56989f8df016e9e">produced</a> {}</td></tr>
+<tr class="memitem:aee16aabebeb2ee02a56989f8df016e9e" id="r_aee16aabebeb2ee02a56989f8df016e9e"><td class="memItemLeft" align="right" valign="top"><a id="aee16aabebeb2ee02a56989f8df016e9e" name="aee16aabebeb2ee02a56989f8df016e9e"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>produced</b> {}</td></tr>
+<tr class="memdesc:aee16aabebeb2ee02a56989f8df016e9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Final PCM length used by synchronous decoding to trim its allocation. <br /></td></tr>
 <tr class="separator:aee16aabebeb2ee02a56989f8df016e9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a4e04d4d5d970ea36d944794f83cd0ad3" name="a4e04d4d5d970ea36d944794f83cd0ad3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e04d4d5d970ea36d944794f83cd0ad3">&#9670;&#160;</a></span>find_info()</h2>
+<a id="a2225981de5cf6c90a19b122709c828d8" name="a2225981de5cf6c90a19b122709c828d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2225981de5cf6c90a19b122709c828d8">&#9670;&#160;</a></span>find_info()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -182,7 +181,7 @@ int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>track</b> {-1}</td
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::optional&lt; <a class="el" href="struct_media_1_1_audio_info.html">AudioInfo</a> &gt; Media::AudioDecoder::find_info </td>
+          <td class="memname">std::optional&lt; <a class="el" href="struct_media_1_1_audio_probe.html">AudioProbe</a> &gt; Media::AudioDecoder::find_info </td>
           <td>(</td>
           <td class="paramtype">const QString &amp;&#160;</td>
           <td class="paramname"><em>path</em></td><td>)</td>
@@ -212,21 +211,6 @@ int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>track</b> {-1}</td
       </table>
 </div><div class="memdoc">
 <p>Written by the decode thread once the samples below it are in place, read by the owner (newData / finishedDecoding handlers, playback) while decoding goes on. </p>
-
-</div>
-</div>
-<a id="aee16aabebeb2ee02a56989f8df016e9e" name="aee16aabebeb2ee02a56989f8df016e9e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aee16aabebeb2ee02a56989f8df016e9e">&#9670;&#160;</a></span>produced</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::size_t Media::AudioDecoder::produced {}</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Frames the file produced: <code>decoded</code> without the padding decodeRemaining() adds up to the buffer size </p>
 
 </div>
 </div>

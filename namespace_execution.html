@@ -189,7 +189,7 @@ Live modification during execution.</h1>
 <div class="line">         v</div>
 <div class="line">[ The execution algorithm applies the</div>
 <div class="line">  commands at the end of the current tick ]</div>
-<div class="ttc" id="anamespace_execution_html"><div class="ttname"><a href="namespace_execution.html">Execution</a></div><div class="ttdoc">Components used for the execution of a score.</div><div class="ttdef"><b>Definition</b> PortTap.cpp:26</div></div>
+<div class="ttc" id="anamespace_execution_html"><div class="ttname"><a href="namespace_execution.html">Execution</a></div><div class="ttdoc">Components used for the execution of a score.</div><div class="ttdef"><b>Definition</b> LoopUpdates.hpp:10</div></div>
 <div class="ttc" id="astruct_execution_1_1_context_html_a1a0fd8f494c0a427dc09b7da3e94bf36"><div class="ttname"><a href="struct_execution_1_1_context.html#a1a0fd8f494c0a427dc09b7da3e94bf36">Execution::Context::executionQueue</a></div><div class="ttdeci">ExecutionCommandQueue &amp; executionQueue</div><div class="ttdef"><b>Definition</b> ExecutionContext.hpp:254</div></div>
 </div><!-- fragment --><p>For modification of values, for instance the duration of a Interval, this is easily visible. See for instance <a class="el" href="class_execution_1_1_interval_component_base.html">Execution::IntervalComponentBase</a> 's constructor. <br  />
  For creation and removal of objects, this should be handled automatically by the various ComponentHierarchy classes which take care of creating and removing the objects in the correct order. The Component classes just have to provide functions that will do the actual instantiation, and pre- &amp; post- removal steps. <br  />
@@ -372,6 +372,9 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>ScenarioComponentFac
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:ae7cfbd60c30e299913271932b9d09a78" id="r_ae7cfbd60c30e299913271932b9d09a78"><td class="memItemLeft" align="right" valign="top"><a id="ae7cfbd60c30e299913271932b9d09a78" name="ae7cfbd60c30e299913271932b9d09a78"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setupLoopUpdates</b> (<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;model, const std::shared_ptr&lt; ossia::time_process &gt; &amp;process, const <a class="el" href="struct_execution_1_1_context.html">Context</a> &amp;context, QObject *receiver)</td></tr>
+<tr class="separator:ae7cfbd60c30e299913271932b9d09a78"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acf081e232bac22781ea4f4c051392f3f" id="r_acf081e232bac22781ea4f4c051392f3f"><td class="memItemLeft" align="right" valign="top"><a id="acf081e232bac22781ea4f4c051392f3f" name="acf081e232bac22781ea4f4c051392f3f"></a>
 ossia::net::node_base *&#160;</td><td class="memItemRight" valign="bottom"><b>findNode</b> (const ossia::execution_state &amp;st, const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr)</td></tr>
 <tr class="separator:acf081e232bac22781ea4f4c051392f3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
