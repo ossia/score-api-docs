@@ -205,6 +205,8 @@ const <a class="el" href="struct_media_1_1_r_m_s_data.html">RMSData</a> &amp;&#1
 <tr class="separator:ab48a43020ddf1c1a248dc1c566cbb8fd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2a8992f15be3ec64c2bfa51ac1484a79" id="r_a2a8992f15be3ec64c2bfa51ac1484a79"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="struct_media_1_1_waveform_summary.html">WaveformSummary</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_media_1_1_audio_file.html#a2a8992f15be3ec64c2bfa51ac1484a79">waveformSummary</a> () const noexcept</td></tr>
 <tr class="separator:a2a8992f15be3ec64c2bfa51ac1484a79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af2c25b68cfdee56cbab577098aa9f65a" id="r_af2c25b68cfdee56cbab577098aa9f65a"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const <a class="el" href="struct_media_1_1_waveform_summary.html">WaveformSummary</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_media_1_1_audio_file.html#af2c25b68cfdee56cbab577098aa9f65a">builtWaveformSummary</a> () const noexcept</td></tr>
+<tr class="separator:af2c25b68cfdee56cbab577098aa9f65a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a38c1c58d26bcc7b997fb3993394b0a49" id="r_a38c1c58d26bcc7b997fb3993394b0a49"><td class="memItemLeft" align="right" valign="top"><a id="a38c1c58d26bcc7b997fb3993394b0a49" name="a38c1c58d26bcc7b997fb3993394b0a49"></a>
 ossia::audio_array&#160;</td><td class="memItemRight" valign="bottom"><b>getAudioArray</b> () const</td></tr>
 <tr class="memdesc:a38c1c58d26bcc7b997fb3993394b0a49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a copy of the audio array, as 32 bit floats, whatever the input format is. <br /></td></tr>
@@ -247,6 +249,32 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>SoundComponentSetup<
 <tr class="separator:a6bfa5df17a99adc9106b2376def1d1db"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="af2c25b68cfdee56cbab577098aa9f65a" name="af2c25b68cfdee56cbab577098aa9f65a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af2c25b68cfdee56cbab577098aa9f65a">&#9670;&#160;</a></span>builtWaveformSummary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; const <a class="el" href="struct_media_1_1_waveform_summary.html">WaveformSummary</a> &gt; Media::AudioFile::builtWaveformSummary </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The summary if a waveform thread has built it already, else null: never builds it, nor waits for it. For the GUI thread. </p>
+
+</div>
+</div>
 <a id="a2a8992f15be3ec64c2bfa51ac1484a79" name="a2a8992f15be3ec64c2bfa51ac1484a79"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2a8992f15be3ec64c2bfa51ac1484a79">&#9670;&#160;</a></span>waveformSummary()</h2>
 

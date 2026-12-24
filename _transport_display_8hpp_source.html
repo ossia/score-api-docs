@@ -145,45 +145,48 @@ $(document).ready(function(){initNavTree('_transport_display_8hpp_source.html','
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  <span class="keyword">static</span> std::vector&lt;std::function&lt;void(QMenu&amp;)&gt;&gt;&amp; menuEntries();</div>
 <div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  QSize sizeHint()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_size; }</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  QSize minimumSizeHint()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_size; }</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno"><a class="line" href="class_scenario_1_1_transport_display.html#a66eed9bb59430f0f58f78e9a531e0603">   58</a></span>  <span class="keyword">const</span> QFont&amp; <a class="code hl_function" href="class_scenario_1_1_transport_display.html#a66eed9bb59430f0f58f78e9a531e0603">smallFont</a>() const noexcept { <span class="keywordflow">return</span> m_smallFont; }</div>
 <div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keyword">protected</span>:</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  <span class="keywordtype">void</span> paintEvent(QPaintEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  <span class="keywordtype">void</span> contextMenuEvent(QContextMenuEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  <span class="keywordtype">void</span> mousePressEvent(QMouseEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  <span class="keywordtype">void</span> resizeEvent(QResizeEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span> </div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>  <span class="keywordtype">bool</span> showMenu();</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  <span class="keywordtype">void</span> applySkin();</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  <span class="keywordtype">int</span> contentHeight() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  <span class="keywordtype">void</span> layout();</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <span class="keywordtype">void</span> paintGrid(QPainter&amp; p) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  QFont m_timeFont;</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  QFont m_barsFont;</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  QFont m_smallFont;</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  QSize m_size;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  QRect m_textRect;</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  QRect m_gridRect;</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="keywordtype">int</span> m_barsBaseline{};</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keywordtype">int</span> m_smallBaseline{};</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  QString m_timeText;</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  QString m_barsText;</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  int64_t m_milliseconds{-1};</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <a class="code hl_struct" href="struct_scenario_1_1_musical_position.html">MusicalPosition</a> m_position{};</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  <span class="keywordtype">bool</span> m_hasPosition{};</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  <span class="keywordtype">bool</span> m_running{};</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  <span class="keywordtype">bool</span> m_musical{};</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>};</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  QSize sizeHint()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_size; }</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  QSize minimumSizeHint()<span class="keyword"> const override </span>{ <span class="keywordflow">return</span> m_size; }</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span> </div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  <span class="keywordtype">void</span> paintEvent(QPaintEvent* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  <span class="keywordtype">void</span> changeEvent(QEvent* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  <span class="keywordtype">void</span> contextMenuEvent(QContextMenuEvent* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  <span class="keywordtype">void</span> mousePressEvent(QMouseEvent* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>  <span class="keywordtype">void</span> resizeEvent(QResizeEvent* event) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <span class="keywordtype">bool</span> showMenu();</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  <span class="keywordtype">void</span> applySkin();</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  <span class="keywordtype">int</span> contentHeight() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keywordtype">void</span> layout();</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  <span class="keywordtype">void</span> paintGrid(QPainter&amp; p) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  QFont m_timeFont;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  QFont m_barsFont;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  QFont m_smallFont;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  QSize m_size;</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  QRect m_textRect;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  QRect m_gridRect;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordtype">int</span> m_barsBaseline{};</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  <span class="keywordtype">int</span> m_smallBaseline{};</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  QString m_timeText;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  QString m_barsText;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  int64_t m_milliseconds{-1};</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  MusicalPosition m_position{};</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>  <span class="keywordtype">bool</span> m_hasPosition{};</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordtype">bool</span> m_running{};</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  <span class="keywordtype">bool</span> m_musical{};</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>};</div>
 </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>}</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>}</div>
 <div class="ttc" id="aclass_scenario_1_1_interval_model_html"><div class="ttname"><a href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a></div><div class="ttdef"><b>Definition</b> IntervalModel.hpp:50</div></div>
 <div class="ttc" id="aclass_scenario_1_1_transport_display_html"><div class="ttname"><a href="class_scenario_1_1_transport_display.html">Scenario::TransportDisplay</a></div><div class="ttdoc">The transport's position readout.</div><div class="ttdef"><b>Definition</b> TransportDisplay.hpp:33</div></div>
+<div class="ttc" id="aclass_scenario_1_1_transport_display_html_a66eed9bb59430f0f58f78e9a531e0603"><div class="ttname"><a href="class_scenario_1_1_transport_display.html#a66eed9bb59430f0f58f78e9a531e0603">Scenario::TransportDisplay::smallFont</a></div><div class="ttdeci">const QFont &amp; smallFont() const noexcept</div><div class="ttdoc">The second line's: half the clock's, or a pixel skin's own small font.</div><div class="ttdef"><b>Definition</b> TransportDisplay.hpp:58</div></div>
 <div class="ttc" id="anamespace_scenario_html"><div class="ttname"><a href="namespace_scenario.html">Scenario</a></div><div class="ttdoc">Main plug-in of score.</div><div class="ttdef"><b>Definition</b> ConnectionsList.hpp:22</div></div>
-<div class="ttc" id="astruct_scenario_1_1_musical_position_html"><div class="ttname"><a href="struct_scenario_1_1_musical_position.html">Scenario::MusicalPosition</a></div><div class="ttdoc">Where a date falls in the bars of a time signature map.</div><div class="ttdef"><b>Definition</b> MusicalPosition.hpp:53</div></div>
 <div class="ttc" id="astruct_time_val_html"><div class="ttname"><a href="struct_time_val.html">TimeVal</a></div><div class="ttdef"><b>Definition</b> TimeValue.hpp:21</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

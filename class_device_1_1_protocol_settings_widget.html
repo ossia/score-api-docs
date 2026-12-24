@@ -157,6 +157,15 @@ virtual <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d
 <tr class="memitem:a19b0364e9d2ec8f0bead9adf0e286755" id="r_a19b0364e9d2ec8f0bead9adf0e286755"><td class="memItemLeft" align="right" valign="top"><a id="a19b0364e9d2ec8f0bead9adf0e286755" name="a19b0364e9d2ec8f0bead9adf0e286755"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setSettings</b> (const <a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> &amp;settings)=0</td></tr>
 <tr class="separator:a19b0364e9d2ec8f0bead9adf0e286755"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60e705be677fc02f417df036b50a38fb" id="r_a60e705be677fc02f417df036b50a38fb"><td class="memItemLeft" align="right" valign="top"><a id="a60e705be677fc02f417df036b50a38fb" name="a60e705be677fc02f417df036b50a38fb"></a>
+virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setDocumentContext</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;, const QString &amp;)</td></tr>
+<tr class="memdesc:a60e705be677fc02f417df036b50a38fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called before setSettings(). The original name is empty for new devices. <br /></td></tr>
+<tr class="separator:a60e705be677fc02f417df036b50a38fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab944995ea650ec3b48040a4ac6b72a9d" id="r_ab944995ea650ec3b48040a4ac6b72a9d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_protocol_settings_widget.html#ab944995ea650ec3b48040a4ac6b72a9d">setValidationError</a> (const QString &amp;message)</td></tr>
+<tr class="separator:ab944995ea650ec3b48040a4ac6b72a9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89bb8f6942d0bb92773fa72d0bf95f92" id="r_a89bb8f6942d0bb92773fa72d0bf95f92"><td class="memItemLeft" align="right" valign="top"><a id="a89bb8f6942d0bb92773fa72d0bf95f92" name="a89bb8f6942d0bb92773fa72d0bf95f92"></a>
+const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>validationError</b> () const noexcept</td></tr>
+<tr class="separator:a89bb8f6942d0bb92773fa72d0bf95f92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6df79273f483aed16ac85f544100b72a" id="r_a6df79273f483aed16ac85f544100b72a"><td class="memItemLeft" align="right" valign="top"><a id="a6df79273f483aed16ac85f544100b72a" name="a6df79273f483aed16ac85f544100b72a"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>changed</b> ()</td></tr>
 <tr class="separator:a6df79273f483aed16ac85f544100b72a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -205,6 +214,33 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>checkForChanges</b> (
       </table>
 </div><div class="memdoc">
 <p>Calls f when the edit of a code editor ends. QCodeEditor's signals are inline: with hidden inline visibility, only this library's copy is the one its meta-object knows, so a connect() from another library fails. </p>
+
+</div>
+</div>
+<a id="ab944995ea650ec3b48040a4ac6b72a9d" name="ab944995ea650ec3b48040a4ac6b72a9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab944995ea650ec3b48040a4ac6b72a9d">&#9670;&#160;</a></span>setValidationError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Device::ProtocolSettingsWidget::setValidationError </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>message</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Optional guidance for incomplete settings. Set before emitting changed(). Keep this on the widget: the document must not store transient UI errors. </p>
 
 </div>
 </div>

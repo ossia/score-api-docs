@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"_document_8hpp_source.html":[13,0,0,1,0,2,1],
 "_document_backup_manager_8hpp_source.html":[13,0,0,1,0,2,2],
 "_document_backups_8hpp_source.html":[13,0,0,1,0,2,3],
 "_document_builder_8hpp_source.html":[13,0,0,1,0,2,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5aeaa57a9b4248ce3968e718895e1c2f04":[13,0,0,2,17,1,4,2,30,4,5],
 "_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5afac777d230cd7175697748a8c5260df6":[13,0,0,2,17,1,4,2,30,4,4],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906":[13,0,0,2,17,1,4,2,30,3],
-"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a0a5b7edb55b772c60bfa8af868b679cf":[13,0,0,2,17,1,4,2,30,3,2],
-"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,3,3]
+"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a0a5b7edb55b772c60bfa8af868b679cf":[13,0,0,2,17,1,4,2,30,3,2]
 };

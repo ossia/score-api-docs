@@ -74,5 +74,6 @@ var searchData=
   ['quiesce_71',['quiesce',['../structscore_1_1gfx_1_1_direct_video_output_backend.html#a865601899e118eef07d34f76c7235692',1,'score::gfx::DirectVideoOutputBackend']]],
   ['quiescent_72',['quiescent',['../class_device_1_1_listener_list.html#a797ee787d5985a0a26a7c574d82b94a0',1,'Device::ListenerList']]],
   ['quiet_73',['quiet',['../struct_send_strategy_1_1_quiet.html',1,'SendStrategy::Quiet'],['../struct_redo_strategy_1_1_quiet.html',1,'RedoStrategy::Quiet']]],
-  ['quirks_74',['Quirks',['../structscore_1_1gfx_1_1_quirks.html',1,'score::gfx']]]
+  ['quietedge_74',['quietEdge',['../namespacescore.html#a4dc988d4a8ce2a4b1ba96c0eadfaf864',1,'score']]],
+  ['quirks_75',['Quirks',['../structscore_1_1gfx_1_1_quirks.html',1,'score::gfx']]]
 ];

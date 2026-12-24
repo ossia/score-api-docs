@@ -217,14 +217,14 @@ $(document).ready(function(){initNavTree('_d_r_m_prime_8hpp_source.html',''); in
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>    std::size_t operator()(<span class="keyword">const</span> DmaBufImportKey&amp; k) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>    {</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>      std::size_t h = std::hash&lt;unsigned long long&gt;{}(k.ino);</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      <span class="keyword">auto</span> mix = [&amp;h](std::size_t v) { h ^= v + 0x9e3779b9 + (h &lt;&lt; 6) + (h &gt;&gt; 2); };</div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>      mix(std::hash&lt;unsigned long long&gt;{}(k.dev));</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>      mix(std::hash&lt;uint64_t&gt;{}(k.modifier));</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>      mix(std::hash&lt;long long&gt;{}(k.offset));</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>      mix(std::hash&lt;long long&gt;{}(k.pitch));</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      mix(std::hash&lt;int&gt;{}(k.w));</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      mix(std::hash&lt;int&gt;{}(k.h));</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>      mix(std::hash&lt;uint32_t&gt;{}(k.fmt));</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      <span class="keyword">auto</span> <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a> = [&amp;h](std::size_t v) { h ^= v + 0x9e3779b9 + (h &lt;&lt; 6) + (h &gt;&gt; 2); };</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;unsigned long long&gt;{}(k.dev));</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;uint64_t&gt;{}(k.modifier));</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;long long&gt;{}(k.offset));</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;long long&gt;{}(k.pitch));</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;int&gt;{}(k.w));</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;int&gt;{}(k.h));</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>      <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(std::hash&lt;uint32_t&gt;{}(k.fmt));</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>      <span class="keywordflow">return</span> h;</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    }</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  };</div>
@@ -826,6 +826,7 @@ $(document).ready(function(){initNavTree('_d_r_m_prime_8hpp_source.html',''); in
 <div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span><span class="preprocessor">#endif </span><span class="comment">// __linux__</span></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html"><div class="ttname"><a href="namespacescore_1_1gfx.html">score::gfx</a></div><div class="ttdoc">Graphics rendering pipeline for ossia score.</div><div class="ttdef"><b>Definition</b> Filter/PreviewWidget.hpp:11</div></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html_a488d8c7bfed5014274e6a982dfb1c756"><div class="ttname"><a href="namespacescore_1_1gfx.html#a488d8c7bfed5014274e6a982dfb1c756">score::gfx::makeShaders</a></div><div class="ttdeci">std::pair&lt; QShader, QShader &gt; makeShaders(const RenderState &amp;v, QString vert, QString frag, int multiViewCount)</div><div class="ttdoc">Get a pair of compiled vertex / fragment shaders from GLSL 4.5 sources.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.cpp:1751</div></div>
+<div class="ttc" id="anamespacescore_html_a6c4cc2dea9107ff58c977b7f4a91a850"><div class="ttname"><a href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">score::mix</a></div><div class="ttdeci">QColor mix(const QColor &amp;a, const QColor &amp;b, double t) noexcept</div><div class="ttdoc">a, moved towards b by t (0..1), alpha included</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:239</div></div>
 <div class="ttc" id="astruct_video_1_1_image_format_html"><div class="ttname"><a href="struct_video_1_1_image_format.html">Video::ImageFormat</a></div><div class="ttdef"><b>Definition</b> VideoInterface.hpp:29</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

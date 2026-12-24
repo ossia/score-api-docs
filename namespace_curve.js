@@ -11,7 +11,7 @@ var namespace_curve =
     [ "CurveDomain", "struct_curve_1_1_curve_domain.html", null ],
     [ "CurveEditor", "class_curve_1_1_curve_editor.html", null ],
     [ "CurveEvent", "struct_curve_1_1_curve_event.html", "struct_curve_1_1_curve_event" ],
-    [ "CurveLayerFactory_T", "class_curve_1_1_curve_layer_factory___t.html", null ],
+    [ "CurveLayerFactory_T", "class_curve_1_1_curve_layer_factory___t.html", "class_curve_1_1_curve_layer_factory___t" ],
     [ "CurveProcessModel", "class_curve_1_1_curve_process_model.html", "class_curve_1_1_curve_process_model" ],
     [ "CurveProcessPresenter", "class_curve_1_1_curve_process_presenter.html", null ],
     [ "CurveTool", "class_curve_1_1_curve_tool.html", null ],
@@ -56,5 +56,6 @@ var namespace_curve =
     [ "checkValidity", "namespace_curve.html#a20c3ab65b88b13055068b277421d9baf", null ],
     [ "createPointAt", "namespace_curve.html#a5d5615337a98cc043c8309a162b68159", null ],
     [ "isValidCurve", "namespace_curve.html#a2d9be37c6d31e700a431e849070d3b49", null ],
+    [ "paintSchematic", "namespace_curve.html#a0fcc73f78c3ec517690492c7b324c970", null ],
     [ "removeSegments", "namespace_curve.html#a4df7a169a6a21f535eb6da8401981406", null ]
 ];

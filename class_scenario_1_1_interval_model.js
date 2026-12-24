@@ -6,5 +6,8 @@ var class_scenario_1_1_interval_model =
     [ "legacyNodalOffset", "class_scenario_1_1_interval_model.html#a7a2b95edd76d006965c94d93bbfdfb3d", null ],
     [ "nodalCenter", "class_scenario_1_1_interval_model.html#ac26237d3ef3e4709374263232918d63a", null ],
     [ "restoreSmallView", "class_scenario_1_1_interval_model.html#ac62621ccd09b7591595afbeea882b52d", null ],
+    [ "setSlotHeight", "class_scenario_1_1_interval_model.html#ac5c5b66406c6dfa2cd28edeec836bfda", null ],
+    [ "storedSlotHeight", "class_scenario_1_1_interval_model.html#a641e88a89e4bcd12a6e1206f18c4d3e4", null ],
+    [ "viewModeSettled", "class_scenario_1_1_interval_model.html#a18337ae123f2a631f61ff8c733d6bc85", null ],
     [ "processes", "class_scenario_1_1_interval_model.html#ad39d590d7ad5fee373fb74b020ba7030", null ]
 ];

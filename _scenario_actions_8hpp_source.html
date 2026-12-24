@@ -284,24 +284,36 @@ $(document).ready(function(){initNavTree('_scenario_actions_8hpp_source.html',''
 <div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>SCORE_DECLARE_ACTION(</div>
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>    ShowCables, &quot;&amp;Show cables&quot;, Dataflow, QKeySequence(QObject::tr(&quot;Alt+Shift+G&quot;)))</div>
 <div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span> </div>
-<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>SCORE_DECLARE_ACTION(</div>
-<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>    AutoScroll, &quot;&amp;Auto-scroll&quot;, Dataflow, QKeySequence(QObject::tr(&quot;Alt+Shift+A&quot;)))</div>
-<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span> </div>
-<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span><span class="comment">// Navigation</span></div>
-<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>SCORE_DECLARE_ACTION(MoveUp, &quot;&amp;Move up&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::UpArrow)</div>
-<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>SCORE_DECLARE_ACTION(MoveDown, &quot;&amp;Move down&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::DownArrow)</div>
-<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>SCORE_DECLARE_ACTION(MoveLeft, &quot;&amp;Move left&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::LeftArrow)</div>
-<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>SCORE_DECLARE_ACTION(MoveRight, &quot;&amp;Move right&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::RightArrow)</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span><span class="comment">// The views of the displayed interval. The keyboards that type digits with</span></div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span><span class="comment">// Shift (AZERTY) send Ctrl+Shift+1 for the same keys.</span></div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>SCORE_DECLARE_ACTION_2S(</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>    TimelineView, &quot;&amp;Timeline&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, QKeySequence(QObject::tr(&quot;Ctrl+1&quot;)),</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>    QKeySequence(QObject::tr(&quot;Ctrl+Shift+1&quot;)))</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>SCORE_DECLARE_ACTION_2S(</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>    NodesView, &quot;&amp;Nodes&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, QKeySequence(QObject::tr(&quot;Ctrl+2&quot;)),</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>    QKeySequence(QObject::tr(&quot;Ctrl+Shift+2&quot;)))</div>
 <div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>SCORE_DECLARE_ACTION(</div>
-<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    GoToParent, &quot;&amp;Go to parent&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, QKeySequence(QObject::tr(&quot;Ctrl+Up&quot;)))</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>    SwitchView, &quot;Switch between timeline and nodes&quot;, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, QKeySequence{})</div>
 <div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span> </div>
-<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(</div>
-<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>    SCORE_PLUGIN_SCENARIO_EXPORT, ScenarioObjectContextMenu)</div>
-<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(</div>
-<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>    SCORE_PLUGIN_SCENARIO_EXPORT, ScenarioModelContextMenu)</div>
-<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(SCORE_PLUGIN_SCENARIO_EXPORT, IntervalContextMenu)</div>
-<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(SCORE_PLUGIN_SCENARIO_EXPORT, EventContextMenu)</div>
-<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(SCORE_PLUGIN_SCENARIO_EXPORT, StateContextMenu)</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>SCORE_DECLARE_ACTION(</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>    AutoScroll, <span class="stringliteral">&quot;&amp;Auto-scroll&quot;</span>, Dataflow, QKeySequence(QObject::tr(<span class="stringliteral">&quot;Alt+Shift+A&quot;</span>)))</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span> </div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span><span class="comment">// Navigation</span></div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>SCORE_DECLARE_ACTION(MoveUp, <span class="stringliteral">&quot;&amp;Move up&quot;</span>, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::UpArrow)</div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>SCORE_DECLARE_ACTION(MoveDown, <span class="stringliteral">&quot;&amp;Move down&quot;</span>, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::DownArrow)</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>SCORE_DECLARE_ACTION(MoveLeft, <span class="stringliteral">&quot;&amp;Move left&quot;</span>, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::LeftArrow)</div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>SCORE_DECLARE_ACTION(MoveRight, <span class="stringliteral">&quot;&amp;Move right&quot;</span>, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, Qt::RightArrow)</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>SCORE_DECLARE_ACTION(</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>    GoToParent, <span class="stringliteral">&quot;&amp;Go to parent&quot;</span>, <a class="code hl_namespace" href="namespace_scenario.html">Scenario</a>, QKeySequence(QObject::tr(<span class="stringliteral">&quot;Ctrl+Up&quot;</span>)))</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span> </div>
+<div class="line"><a id="l00195" name="l00195"></a><span class="lineno">  195</span> </div>
+<div class="line"><a id="l00196" name="l00196"></a><span class="lineno">  196</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(</div>
+<div class="line"><a id="l00197" name="l00197"></a><span class="lineno">  197</span>    SCORE_PLUGIN_SCENARIO_EXPORT, ScenarioObjectContextMenu)</div>
+<div class="line"><a id="l00198" name="l00198"></a><span class="lineno">  198</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(</div>
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno">  199</span>    SCORE_PLUGIN_SCENARIO_EXPORT, ScenarioModelContextMenu)</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(SCORE_PLUGIN_SCENARIO_EXPORT, IntervalContextMenu)</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(SCORE_PLUGIN_SCENARIO_EXPORT, EventContextMenu)</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>SCORE_PROCESS_DECLARE_CONTEXT_MENU(SCORE_PLUGIN_SCENARIO_EXPORT, StateContextMenu)</div>
 <div class="ttc" id="a_action_8hpp_html"><div class="ttname"><a href="_action_8hpp.html">Action.hpp</a></div></div>
 <div class="ttc" id="a_action_8hpp_html_a3545013abd611231a3fd12761826e3c9"><div class="ttname"><a href="_action_8hpp.html#a3545013abd611231a3fd12761826e3c9">SCORE_DECLARE_DOCUMENT_CONDITION</a></div><div class="ttdeci">#define SCORE_DECLARE_DOCUMENT_CONDITION(Type)</div><div class="ttdef"><b>Definition</b> Action.hpp:415</div></div>
 <div class="ttc" id="a_action_8hpp_html_a721a700c0245029b9eb7c39c18275a3c"><div class="ttname"><a href="_action_8hpp.html#a721a700c0245029b9eb7c39c18275a3c">SCORE_DECLARE_SELECTED_OBJECT_CONDITION</a></div><div class="ttdeci">#define SCORE_DECLARE_SELECTED_OBJECT_CONDITION(Type)</div><div class="ttdef"><b>Definition</b> Action.hpp:312</div></div>

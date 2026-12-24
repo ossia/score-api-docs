@@ -113,7 +113,8 @@ $(document).ready(function(){initNavTree('classscore_1_1_toolbar.html',''); init
  <a href="classscore_1_1_toolbar.html#details">More...</a></p>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A toolbar provided by an application plug-in. </p>
-<p>Owned by <a class="el" href="classscore_1_1_toolbar_manager.html">ToolbarManager</a> once registered. The main window may reparent and destroy it, so toolbar() returns nullptr once the QToolBar is gone. </p>
+<p>Owned by <a class="el" href="classscore_1_1_toolbar_manager.html">ToolbarManager</a> once registered. The main window may reparent and destroy it, so toolbar() returns nullptr once the QToolBar is gone.</p>
+<p>The row is the Qt::ToolBarArea it goes in. One registered in Qt::NoToolBarArea is a document toolbar: the window does not show it, the documents show its actions with the view they apply to (see setShownInViews). </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>

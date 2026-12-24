@@ -129,6 +129,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9551eef34c4892c16454ef677c0f8007" id="r_a9551eef34c4892c16454ef677c0f8007"><td class="memItemLeft" align="right" valign="top"><a id="a9551eef34c4892c16454ef677c0f8007" name="a9551eef34c4892c16454ef677c0f8007"></a>
 <a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>concreteKey</b> () const noexcept override</td></tr>
 <tr class="separator:a9551eef34c4892c16454ef677c0f8007"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e818430f8e888ce48987112d1441adc" id="r_a5e818430f8e888ce48987112d1441adc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_curve_1_1_curve_layer_factory___t.html#a5e818430f8e888ce48987112d1441adc">paintSchematic</a> (QPainter &amp;p, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;proc, const QRectF &amp;rect, const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;duration) const override</td></tr>
+<tr class="separator:a5e818430f8e888ce48987112d1441adc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace6337dee35426ade791fb5ade15ba22" id="r_ace6337dee35426ade791fb5ade15ba22"><td class="memItemLeft" align="right" valign="top">QColor&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_curve_1_1_curve_layer_factory___t.html#ace6337dee35426ade791fb5ade15ba22">schematicColor</a> (const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;) const override</td></tr>
+<tr class="separator:ace6337dee35426ade791fb5ade15ba22"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad56996f5e7e8ab6984ff504ce70aa8be" id="r_ad56996f5e7e8ab6984ff504ce70aa8be"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_curve_1_1_curve_layer_factory___t.html#ad56996f5e7e8ab6984ff504ce70aa8be">matches</a> (const <a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; &amp;p) const override</td></tr>
 <tr class="separator:ad56996f5e7e8ab6984ff504ce70aa8be"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a499495d543fcf0b7f936841735180c37" id="r_a499495d543fcf0b7f936841735180c37"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="struct_curve_1_1_style.html">Curve::Style</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_curve_1_1_curve_layer_factory___t.html#a499495d543fcf0b7f936841735180c37">style</a> () const override</td></tr>
@@ -351,6 +355,90 @@ template&lt;typename Model_T , typename LayerPresenter_T , typename LayerView_T 
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="class_process_1_1_layer_factory.html">Process::LayerFactory</a>.</p>
+
+</div>
+</div>
+<a id="a5e818430f8e888ce48987112d1441adc" name="a5e818430f8e888ce48987112d1441adc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e818430f8e888ce48987112d1441adc">&#9670;&#160;</a></span>paintSchematic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Model_T , typename LayerPresenter_T , typename LayerView_T , typename CurveColors_T , typename HeaderDelegate_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="class_curve_1_1_curve_layer_factory___t.html">Curve::CurveLayerFactory_T</a>&lt; Model_T, LayerPresenter_T, LayerView_T, CurveColors_T, HeaderDelegate_T &gt;::paintSchematic </td>
+          <td>(</td>
+          <td class="paramtype">QPainter &amp;&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRectF &amp;&#160;</td>
+          <td class="paramname"><em>rect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;&#160;</td>
+          <td class="paramname"><em>duration</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The process drawn small in <code>rect</code>, as in the overview beside the timeline, which spans <code>duration</code> of it from its start offset: one loop of it if it loops. See <a class="el" href="namespace_process.html#aad28f256325e6046e9644d742a18b462">Process::schematicDataRect</a>. By default a block in the colour of its outputs. Called from <a class="el" href="namespace_process.html#a355b4f300b4e63251c0c330b3d97570c">Process::paintSchematic</a>. </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_layer_factory.html#a771488f01385d84a231cbf7569ef853e">Process::LayerFactory</a>.</p>
+
+</div>
+</div>
+<a id="ace6337dee35426ade791fb5ade15ba22" name="ace6337dee35426ade791fb5ade15ba22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace6337dee35426ade791fb5ade15ba22">&#9670;&#160;</a></span>schematicColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Model_T , typename LayerPresenter_T , typename LayerView_T , typename CurveColors_T , typename HeaderDelegate_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QColor <a class="el" href="class_curve_1_1_curve_layer_factory___t.html">Curve::CurveLayerFactory_T</a>&lt; Model_T, LayerPresenter_T, LayerView_T, CurveColors_T, HeaderDelegate_T &gt;::schematicColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The main colour the process is drawn with in the timeline; by default, the colour of what it outputs. </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_layer_factory.html#a7b128972bf3e9a54cdcbf76fd20e2ab3">Process::LayerFactory</a>.</p>
 
 </div>
 </div>

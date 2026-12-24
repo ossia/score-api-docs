@@ -148,6 +148,11 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setZoomRatio</b> (qre
 <tr class="memitem:a54b957b40094c64e247e7880f9c930ae" id="r_a54b957b40094c64e247e7880f9c930ae"><td class="memItemLeft" align="right" valign="top"><a id="a54b957b40094c64e247e7880f9c930ae" name="a54b957b40094c64e247e7880f9c930ae"></a>
 qreal&#160;</td><td class="memItemRight" valign="bottom"><b>zoom</b> () const</td></tr>
 <tr class="separator:a54b957b40094c64e247e7880f9c930ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:addb6772a53f0f254faf497260fc4fa0a" id="r_addb6772a53f0f254faf497260fc4fa0a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_mini_layer.html#addb6772a53f0f254faf497260fc4fa0a">setVerticalScale</a> (qreal)</td></tr>
+<tr class="separator:addb6772a53f0f254faf497260fc4fa0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5268fb2db8694fe98cac4c33443acd9a" id="r_a5268fb2db8694fe98cac4c33443acd9a"><td class="memItemLeft" align="right" valign="top"><a id="a5268fb2db8694fe98cac4c33443acd9a" name="a5268fb2db8694fe98cac4c33443acd9a"></a>
+qreal&#160;</td><td class="memItemRight" valign="bottom"><b>verticalScale</b> () const noexcept</td></tr>
+<tr class="separator:a5268fb2db8694fe98cac4c33443acd9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -155,6 +160,26 @@ Protected Member Functions</h2></td></tr>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>paint_impl</b> (QPainter *) const =0</td></tr>
 <tr class="separator:a36451bfb1dc442c849ae61b4154e6907"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="addb6772a53f0f254faf497260fc4fa0a" name="addb6772a53f0f254faf497260fc4fa0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addb6772a53f0f254faf497260fc4fa0a">&#9670;&#160;</a></span>setVerticalScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Process::MiniLayer::setVerticalScale </td>
+          <td>(</td>
+          <td class="paramtype">qreal&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>How a pixel of the process's layer maps to the height of this one. At 0 (the default) the layer is a compact strip, as in the timeline's top minimap; above, it spans the process's whole layer, scaled by that factor, as in the vertical minimap beside the timeline. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_layer_view_8hpp_source.html">LayerView.hpp</a></li>
 <li><b>LayerView.cpp</b></li>

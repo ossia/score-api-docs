@@ -213,6 +213,11 @@ ViewMode&#160;</td><td class="memItemRight" valign="bottom"><b>viewMode</b> () c
 <tr class="memitem:a862847fe28aff128eac85382d88683aa" id="r_a862847fe28aff128eac85382d88683aa"><td class="memItemLeft" align="right" valign="top"><a id="a862847fe28aff128eac85382d88683aa" name="a862847fe28aff128eac85382d88683aa"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setViewMode</b> (ViewMode v)</td></tr>
 <tr class="separator:a862847fe28aff128eac85382d88683aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a18337ae123f2a631f61ff8c733d6bc85" id="r_a18337ae123f2a631f61ff8c733d6bc85"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_interval_model.html#a18337ae123f2a631f61ff8c733d6bc85">viewModeSettled</a> () const noexcept</td></tr>
+<tr class="separator:a18337ae123f2a631f61ff8c733d6bc85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a42085a16730e69051605dafe3251b6c8" id="r_a42085a16730e69051605dafe3251b6c8"><td class="memItemLeft" align="right" valign="top"><a id="a42085a16730e69051605dafe3251b6c8" name="a42085a16730e69051605dafe3251b6c8"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setViewModeSettled</b> () noexcept</td></tr>
+<tr class="separator:a42085a16730e69051605dafe3251b6c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac946cd6833de8bf3d95077d575a5e060" id="r_ac946cd6833de8bf3d95077d575a5e060"><td class="memItemLeft" align="right" valign="top"><a id="ac946cd6833de8bf3d95077d575a5e060" name="ac946cd6833de8bf3d95077d575a5e060"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>viewModeChanged</b> (ViewMode v)</td></tr>
 <tr class="separator:ac946cd6833de8bf3d95077d575a5e060"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -294,8 +299,11 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>swapSlots</b> (int po
 <tr class="memitem:af74ff46ace2e9a8c721d7c2fb3194d29" id="r_af74ff46ace2e9a8c721d7c2fb3194d29"><td class="memItemLeft" align="right" valign="top"><a id="af74ff46ace2e9a8c721d7c2fb3194d29" name="af74ff46ace2e9a8c721d7c2fb3194d29"></a>
 double&#160;</td><td class="memItemRight" valign="bottom"><b>getSlotHeight</b> (const <a class="el" href="struct_scenario_1_1_slot_id.html">SlotId</a> &amp;slot) const</td></tr>
 <tr class="separator:af74ff46ace2e9a8c721d7c2fb3194d29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a641e88a89e4bcd12a6e1206f18c4d3e4" id="r_a641e88a89e4bcd12a6e1206f18c4d3e4"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_interval_model.html#a641e88a89e4bcd12a6e1206f18c4d3e4">storedSlotHeight</a> (const <a class="el" href="struct_scenario_1_1_slot_id.html">SlotId</a> &amp;slot) const</td></tr>
+<tr class="separator:a641e88a89e4bcd12a6e1206f18c4d3e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac5c5b66406c6dfa2cd28edeec836bfda" id="r_ac5c5b66406c6dfa2cd28edeec836bfda"><td class="memItemLeft" align="right" valign="top"><a id="ac5c5b66406c6dfa2cd28edeec836bfda" name="ac5c5b66406c6dfa2cd28edeec836bfda"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setSlotHeight</b> (const <a class="el" href="struct_scenario_1_1_slot_id.html">SlotId</a> &amp;slot, double height)</td></tr>
+<tr class="memdesc:ac5c5b66406c6dfa2cd28edeec836bfda"><td class="mdescLeft">&#160;</td><td class="mdescRight">0 sets the full view's nodal slot back to following the small view's <br /></td></tr>
 <tr class="separator:ac5c5b66406c6dfa2cd28edeec836bfda"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:accec79b3107c346df2b7d20d20a473b6" id="r_accec79b3107c346df2b7d20d20a473b6"><td class="memItemLeft" align="right" valign="top"><a id="accec79b3107c346df2b7d20d20a473b6" name="accec79b3107c346df2b7d20d20a473b6"></a>
 double&#160;</td><td class="memItemRight" valign="bottom"><b>getHeight</b> () const noexcept</td></tr>
@@ -705,6 +713,51 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
       </table>
 </div><div class="memdoc">
 <p>Same result as replaceSmallView, but when <code>other</code> only adds one slot or one layer to the current rack (what undoing a process removal does), it is applied incrementally: the presenters then create that slot or layer instead of rebuilding every slot of the interval. </p>
+
+</div>
+</div>
+<a id="a641e88a89e4bcd12a6e1206f18c4d3e4" name="a641e88a89e4bcd12a6e1206f18c4d3e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a641e88a89e4bcd12a6e1206f18c4d3e4">&#9670;&#160;</a></span>storedSlotHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double Scenario::IntervalModel::storedSlotHeight </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_scenario_1_1_slot_id.html">SlotId</a> &amp;&#160;</td>
+          <td class="paramname"><em>slot</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What setSlotHeight takes back: 0 for the full view's nodal slot while it follows the small view's, else the height </p>
+
+</div>
+</div>
+<a id="a18337ae123f2a631f61ff8c733d6bc85" name="a18337ae123f2a631f61ff8c733d6bc85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18337ae123f2a631f61ff8c733d6bc85">&#9670;&#160;</a></span>viewModeSettled()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Scenario::IntervalModel::viewModeSettled </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the mode was decided: by the user, or when the interval was first shown. Until then it may still be chosen from what it holds. </p>
 
 </div>
 </div>

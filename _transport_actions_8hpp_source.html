@@ -144,28 +144,30 @@ $(document).ready(function(){initNavTree('_transport_actions_8hpp_source.html','
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">private</span>:</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  <span class="keywordtype">void</span> onPlay(<span class="keywordtype">bool</span> b);</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keywordtype">void</span> updateEnabled();</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a>&amp; m_context;</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  QAction* m_play{};</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  QAction* m_playGlobal{};</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  QAction* m_stop{};</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  <span class="comment">// QAction* m_goToStart{};</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  <span class="comment">// QAction* m_goToEnd{};</span></div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  QAction* m_stopAndInit{};</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="comment">// QAction* m_record{};</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  QToolBar* m_bar{};</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  QMenu* m_menu{};</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordtype">bool</span> m_localPlayShown{<span class="keyword">true</span>};</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="keyword">enum class</span> Scope : uint8_t</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  {</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>    Stopped,</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    Local,</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    Global</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  } m_scope{Scope::Stopped};</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  <span class="keywordtype">void</span> updateIcons(<span class="keywordtype">bool</span> localPauses, <span class="keywordtype">bool</span> globalPauses);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  <span class="keywordtype">void</span> updateHelp(<span class="keywordtype">bool</span> localPauses, <span class="keywordtype">bool</span> globalPauses);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <span class="keywordtype">void</span> updateEnabled();</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a>&amp; m_context;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  QAction* m_play{};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  QAction* m_playGlobal{};</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  QAction* m_stop{};</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="comment">// QAction* m_goToStart{};</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="comment">// QAction* m_goToEnd{};</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  QAction* m_stopAndInit{};</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>  <span class="comment">// QAction* m_record{};</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  QToolBar* m_bar{};</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  QMenu* m_menu{};</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  <span class="keywordtype">bool</span> m_localPlayShown{<span class="keyword">true</span>};</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  <span class="keyword">enum class</span> Scope : uint8_t</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  {</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    Stopped,</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    Local,</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    Global</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  } m_scope{Scope::Stopped};</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>};</div>
 </div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>}</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>}</div>
 <div class="ttc" id="aclass_scenario_1_1_transport_actions_html"><div class="ttname"><a href="class_scenario_1_1_transport_actions.html">Scenario::TransportActions</a></div><div class="ttdef"><b>Definition</b> TransportActions.hpp:18</div></div>
 <div class="ttc" id="anamespace_scenario_html"><div class="ttname"><a href="namespace_scenario.html">Scenario</a></div><div class="ttdoc">Main plug-in of score.</div><div class="ttdef"><b>Definition</b> ConnectionsList.hpp:22</div></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>

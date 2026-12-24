@@ -111,26 +111,121 @@ $(document).ready(function(){initNavTree('_application_style_8hpp_source.html','
 </div><!--header-->
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;QProxyStyle&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;score_lib_base_export.h&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacescore.html">score</a></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>{</div>
-<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="classscore_1_1_application_style.html">   15</a></span><span class="keyword">class </span>SCORE_LIB_BASE_EXPORT <a class="code hl_class" href="classscore_1_1_application_style.html">ApplicationStyle</a> final : <span class="keyword">public</span> QProxyStyle</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>{</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keyword">using </span>QProxyStyle::QProxyStyle;</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  QSize sizeFromContents(</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>      ContentsType type, <span class="keyword">const</span> QStyleOption* option, <span class="keyword">const</span> QSize&amp; size,</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>      <span class="keyword">const</span> QWidget* widget) <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;QColor&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QProxyStyle&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;score_lib_base_export.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">class </span>QComboBox;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">class </span>QFont;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">class </span>QPainter;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">class </span>QStyleOptionMenuItem;</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">class </span>QPalette;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">class </span>QPointF;</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacescore.html">score</a></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
+<div class="foldopen" id="foldopen00023" data-start="{" data-end="};">
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="structscore_1_1_surfaces.html">   23</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1_surfaces.html">Surfaces</a></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>{</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  QColor chrome;</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  QColor header;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  QColor panel;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  QColor divider;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="structscore_1_1_surfaces.html#a05fb429d3483cbc3a4c8b1fa2a26586f">   30</a></span>  QColor <a class="code hl_variable" href="structscore_1_1_surfaces.html#a05fb429d3483cbc3a4c8b1fa2a26586f">popup</a>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="structscore_1_1_surfaces.html#ae1f497575d53d1f729d7c1cc9210e262">   32</a></span>  QColor <a class="code hl_variable" href="structscore_1_1_surfaces.html#ae1f497575d53d1f729d7c1cc9210e262">popupEdge</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>};</div>
 </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
-<div class="ttc" id="aclassscore_1_1_application_style_html"><div class="ttname"><a href="classscore_1_1_application_style.html">score::ApplicationStyle</a></div><div class="ttdoc">Corrections over the base style for skins that ask for small text.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:16</div></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>SCORE_LIB_BASE_EXPORT <a class="code hl_struct" href="structscore_1_1_surfaces.html">Surfaces</a> surfaces(<span class="keyword">const</span> QPalette&amp; palette) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>SCORE_LIB_BASE_EXPORT QColor <a class="code hl_function" href="namespacescore.html#a5b5c2eb5b1d77dd750ffb5774166968b">accent</a>(<span class="keyword">const</span> QPalette&amp; palette) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>SCORE_LIB_BASE_EXPORT QColor <a class="code hl_function" href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">mix</a>(<span class="keyword">const</span> QColor&amp; a, <span class="keyword">const</span> QColor&amp; b, <span class="keywordtype">double</span> t) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>SCORE_LIB_BASE_EXPORT <span class="keywordtype">bool</span> <a class="code hl_function" href="namespacescore.html#a399f112a9b8f3ab5eee8f018a1c39268">hasBold</a>(<span class="keyword">const</span> QFont&amp; font);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>SCORE_LIB_BASE_EXPORT <span class="keywordtype">double</span> <a class="code hl_function" href="namespacescore.html#adf6e98e4f757f1fc6b5acd59cbf8b442">contrast</a>(<span class="keyword">const</span> QColor&amp; a, <span class="keyword">const</span> QColor&amp; b) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>SCORE_LIB_BASE_EXPORT QColor</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>readable(<span class="keyword">const</span> QColor&amp; fg, <span class="keyword">const</span> QColor&amp; bg, <span class="keywordtype">double</span> ratio) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>SCORE_LIB_BASE_EXPORT QColor <a class="code hl_function" href="namespacescore.html#ac094fc57a1aba18f0e9df912f6c0cccc">inkOn</a>(<span class="keyword">const</span> QPalette&amp; palette, <span class="keyword">const</span> QColor&amp; bg) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="foldopen" id="foldopen00060" data-start="{" data-end="};">
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="structscore_1_1_selection_colors.html">   60</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1_selection_colors.html">SelectionColors</a></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>{</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  QColor fill;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  QColor ink;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>};</div>
+</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>SCORE_LIB_BASE_EXPORT <a class="code hl_struct" href="structscore_1_1_selection_colors.html">SelectionColors</a></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>selection(<span class="keyword">const</span> QPalette&amp; palette, <span class="keyword">const</span> QColor&amp; surface) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>SCORE_LIB_BASE_EXPORT QColor <a class="code hl_function" href="namespacescore.html#a4dc988d4a8ce2a4b1ba96c0eadfaf864">quietEdge</a>(<span class="keyword">const</span> QPalette&amp; palette) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>SCORE_LIB_BASE_EXPORT QColor <a class="code hl_function" href="namespacescore.html#a39d6944eabb548ffb5a231495deb3b0a">accentInk</a>(<span class="keyword">const</span> QPalette&amp; palette) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>SCORE_LIB_BASE_EXPORT <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><a class="code hl_function" href="namespacescore.html#a7cab1f1c138f2106252c38daeebb7a5b">drawHairline</a>(QPainter&amp; p, QPointF from, QPointF to, <span class="keyword">const</span> QColor&amp; color);</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span> </div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>SCORE_LIB_BASE_EXPORT <span class="keywordtype">int</span> <a class="code hl_function" href="namespacescore.html#ada6e7c05465d4c1a0183f272fa2db067">headerHeight</a>() noexcept;</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="namespacescore.html#a9dd3baff04b745f545952caf975a2861">   88</a></span>inline constexpr const <span class="keywordtype">char</span>* <a class="code hl_variable" href="namespacescore.html#a9dd3baff04b745f545952caf975a2861">comboListRoom</a> = &quot;scoreComboListRoom&quot;;</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
+<div class="foldopen" id="foldopen00100" data-start="{" data-end="};">
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="classscore_1_1_application_style.html">  100</a></span>class SCORE_LIB_BASE_EXPORT <a class="code hl_class" href="classscore_1_1_application_style.html">ApplicationStyle</a> final : public QProxyStyle</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>{</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="keyword">using </span>QProxyStyle::QProxyStyle;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>  QSize sizeFromContents(</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>      ContentsType type, <span class="keyword">const</span> QStyleOption* option, <span class="keyword">const</span> QSize&amp; size,</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>      <span class="keyword">const</span> QWidget* widget) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="keywordtype">void</span> drawPrimitive(</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>      PrimitiveElement element, <span class="keyword">const</span> QStyleOption* option, QPainter* painter,</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>      <span class="keyword">const</span> QWidget* widget) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="keywordtype">void</span> drawControl(</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>      ControlElement element, <span class="keyword">const</span> QStyleOption* option, QPainter* painter,</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>      <span class="keyword">const</span> QWidget* widget) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="keywordtype">void</span> drawComplexControl(</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>      ComplexControl control, <span class="keyword">const</span> QStyleOptionComplex* option, QPainter* painter,</div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>      <span class="keyword">const</span> QWidget* widget = <span class="keyword">nullptr</span>) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  QRect subControlRect(</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>      ComplexControl control, <span class="keyword">const</span> QStyleOptionComplex* option, SubControl sub,</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>      <span class="keyword">const</span> QWidget* widget = <span class="keyword">nullptr</span>) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>  <span class="keywordtype">int</span> pixelMetric(</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      PixelMetric metric, <span class="keyword">const</span> QStyleOption* option = <span class="keyword">nullptr</span>,</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      <span class="keyword">const</span> QWidget* widget = <span class="keyword">nullptr</span>) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  <span class="keywordtype">int</span> styleHint(</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>      StyleHint hint, <span class="keyword">const</span> QStyleOption* option = <span class="keyword">nullptr</span>, <span class="keyword">const</span> QWidget* widget = <span class="keyword">nullptr</span>,</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>      QStyleHintReturn* returnData = <span class="keyword">nullptr</span>) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  <span class="keyword">using </span>QProxyStyle::polish;</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  <span class="keywordtype">void</span> polish(QWidget* widget) <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span> </div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>  <span class="keywordtype">int</span> layoutComboList(<span class="keyword">const</span> QComboBox&amp; cb, <span class="keywordtype">int</span> minWidth) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>  <span class="keywordtype">void</span> drawMenuItem(</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>      <span class="keyword">const</span> QStyleOptionMenuItem&amp; item, QPainter* painter, <span class="keyword">const</span> QWidget* widget) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>};</div>
+</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>}</div>
+<div class="ttc" id="aclassscore_1_1_application_style_html"><div class="ttname"><a href="classscore_1_1_application_style.html">score::ApplicationStyle</a></div><div class="ttdoc">score's look over the base style, from the skin's palette: the fields, buttons, check boxes,...</div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:101</div></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
+<div class="ttc" id="anamespacescore_html_a399f112a9b8f3ab5eee8f018a1c39268"><div class="ttname"><a href="namespacescore.html#a399f112a9b8f3ab5eee8f018a1c39268">score::hasBold</a></div><div class="ttdeci">bool hasBold(const QFont &amp;font)</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:246</div></div>
+<div class="ttc" id="anamespacescore_html_a39d6944eabb548ffb5a231495deb3b0a"><div class="ttname"><a href="namespacescore.html#a39d6944eabb548ffb5a231495deb3b0a">score::accentInk</a></div><div class="ttdeci">QColor accentInk(const QPalette &amp;palette) noexcept</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:355</div></div>
+<div class="ttc" id="anamespacescore_html_a4dc988d4a8ce2a4b1ba96c0eadfaf864"><div class="ttname"><a href="namespacescore.html#a4dc988d4a8ce2a4b1ba96c0eadfaf864">score::quietEdge</a></div><div class="ttdeci">QColor quietEdge(const QPalette &amp;palette) noexcept</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:348</div></div>
+<div class="ttc" id="anamespacescore_html_a5b5c2eb5b1d77dd750ffb5774166968b"><div class="ttname"><a href="namespacescore.html#a5b5c2eb5b1d77dd750ffb5774166968b">score::accent</a></div><div class="ttdeci">QColor accent(const QPalette &amp;palette) noexcept</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:228</div></div>
+<div class="ttc" id="anamespacescore_html_a6c4cc2dea9107ff58c977b7f4a91a850"><div class="ttname"><a href="namespacescore.html#a6c4cc2dea9107ff58c977b7f4a91a850">score::mix</a></div><div class="ttdeci">QColor mix(const QColor &amp;a, const QColor &amp;b, double t) noexcept</div><div class="ttdoc">a, moved towards b by t (0..1), alpha included</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:239</div></div>
+<div class="ttc" id="anamespacescore_html_a7cab1f1c138f2106252c38daeebb7a5b"><div class="ttname"><a href="namespacescore.html#a7cab1f1c138f2106252c38daeebb7a5b">score::drawHairline</a></div><div class="ttdeci">void drawHairline(QPainter &amp;p, QPointF from, QPointF to, const QColor &amp;color)</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:389</div></div>
+<div class="ttc" id="anamespacescore_html_a9dd3baff04b745f545952caf975a2861"><div class="ttname"><a href="namespacescore.html#a9dd3baff04b745f545952caf975a2861">score::comboListRoom</a></div><div class="ttdeci">constexpr const char * comboListRoom</div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:88</div></div>
+<div class="ttc" id="anamespacescore_html_ac094fc57a1aba18f0e9df912f6c0cccc"><div class="ttname"><a href="namespacescore.html#ac094fc57a1aba18f0e9df912f6c0cccc">score::inkOn</a></div><div class="ttdeci">QColor inkOn(const QPalette &amp;palette, const QColor &amp;bg) noexcept</div><div class="ttdoc">The colour among the palette's text roles that reads best on bg.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:322</div></div>
+<div class="ttc" id="anamespacescore_html_ada6e7c05465d4c1a0183f272fa2db067"><div class="ttname"><a href="namespacescore.html#ada6e7c05465d4c1a0183f272fa2db067">score::headerHeight</a></div><div class="ttdeci">int headerHeight() noexcept</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:399</div></div>
+<div class="ttc" id="anamespacescore_html_adf6e98e4f757f1fc6b5acd59cbf8b442"><div class="ttname"><a href="namespacescore.html#adf6e98e4f757f1fc6b5acd59cbf8b442">score::contrast</a></div><div class="ttdeci">double contrast(const QColor &amp;a, const QColor &amp;b) noexcept</div><div class="ttdoc">The WCAG contrast ratio of two opaque colours, from 1 to 21.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:295</div></div>
+<div class="ttc" id="astructscore_1_1_selection_colors_html"><div class="ttname"><a href="structscore_1_1_selection_colors.html">score::SelectionColors</a></div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:61</div></div>
+<div class="ttc" id="astructscore_1_1_surfaces_html"><div class="ttname"><a href="structscore_1_1_surfaces.html">score::Surfaces</a></div><div class="ttdoc">The levels of the window's surfaces, derived from a skin's palette.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:24</div></div>
+<div class="ttc" id="astructscore_1_1_surfaces_html_a05fb429d3483cbc3a4c8b1fa2a26586f"><div class="ttname"><a href="structscore_1_1_surfaces.html#a05fb429d3483cbc3a4c8b1fa2a26586f">score::Surfaces::popup</a></div><div class="ttdeci">QColor popup</div><div class="ttdoc">Menus and the lists of combo boxes: a step out from the panes.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:30</div></div>
+<div class="ttc" id="astructscore_1_1_surfaces_html_ae1f497575d53d1f729d7c1cc9210e262"><div class="ttname"><a href="structscore_1_1_surfaces.html#ae1f497575d53d1f729d7c1cc9210e262">score::Surfaces::popupEdge</a></div><div class="ttdeci">QColor popupEdge</div><div class="ttdoc">Their edge.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.hpp:32</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

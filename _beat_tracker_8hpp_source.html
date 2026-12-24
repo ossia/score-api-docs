@@ -2138,19 +2138,19 @@ $(document).ready(function(){initNavTree('_beat_tracker_8hpp_source.html',''); i
 <div class="line"><a id="l02021" name="l02021"></a><span class="lineno"> 2021</span>    <span class="comment">// we actually have. With both sources, take whichever is more sure.</span></div>
 <div class="line"><a id="l02022" name="l02022"></a><span class="lineno"> 2022</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> rel_rms</div>
 <div class="line"><a id="l02023" name="l02023"></a><span class="lineno"> 2023</span>        = m_dll.e2 &gt; 0. ? std::sqrt(m_dll.innovation_rms) / m_dll.e2 : 1.;</div>
-<div class="line"><a id="l02024" name="l02024"></a><span class="lineno"> 2024</span>    <span class="keywordtype">double</span> contrast = m_ct.last_contrast;</div>
+<div class="line"><a id="l02024" name="l02024"></a><span class="lineno"> 2024</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="namespacescore.html#adf6e98e4f757f1fc6b5acd59cbf8b442">contrast</a> = m_ct.last_contrast;</div>
 <div class="line"><a id="l02025" name="l02025"></a><span class="lineno"> 2025</span>    <span class="keywordtype">double</span> est_conf = m_est.confidence;</div>
 <div class="line"><a id="l02026" name="l02026"></a><span class="lineno"> 2026</span>    <span class="keywordflow">if</span>(inputs.source.value != source_mode::audio)</div>
 <div class="line"><a id="l02027" name="l02027"></a><span class="lineno"> 2027</span>    {</div>
 <div class="line"><a id="l02028" name="l02028"></a><span class="lineno"> 2028</span>      <span class="keyword">const</span> <span class="keywordtype">double</span> ev = (m_now - m_last_event_time) &lt; <a class="code hl_function" href="structavnd__tools_1_1_beat_tracker.html#afc37694fbbfe579a6c5de4973d186342">event_hang</a>() ? m_ev.confidence : 0.;</div>
 <div class="line"><a id="l02029" name="l02029"></a><span class="lineno"> 2029</span>      <span class="keywordflow">if</span>(inputs.source.value == source_mode::events)</div>
 <div class="line"><a id="l02030" name="l02030"></a><span class="lineno"> 2030</span>      {</div>
-<div class="line"><a id="l02031" name="l02031"></a><span class="lineno"> 2031</span>        contrast = ev;</div>
+<div class="line"><a id="l02031" name="l02031"></a><span class="lineno"> 2031</span>        <a class="code hl_function" href="namespacescore.html#adf6e98e4f757f1fc6b5acd59cbf8b442">contrast</a> = ev;</div>
 <div class="line"><a id="l02032" name="l02032"></a><span class="lineno"> 2032</span>        est_conf = ev;</div>
 <div class="line"><a id="l02033" name="l02033"></a><span class="lineno"> 2033</span>      }</div>
 <div class="line"><a id="l02034" name="l02034"></a><span class="lineno"> 2034</span>      <span class="keywordflow">else</span></div>
 <div class="line"><a id="l02035" name="l02035"></a><span class="lineno"> 2035</span>      {</div>
-<div class="line"><a id="l02036" name="l02036"></a><span class="lineno"> 2036</span>        contrast = std::max(contrast, ev);</div>
+<div class="line"><a id="l02036" name="l02036"></a><span class="lineno"> 2036</span>        <a class="code hl_function" href="namespacescore.html#adf6e98e4f757f1fc6b5acd59cbf8b442">contrast</a> = std::max(contrast, ev);</div>
 <div class="line"><a id="l02037" name="l02037"></a><span class="lineno"> 2037</span>        est_conf = std::max(est_conf, ev);</div>
 <div class="line"><a id="l02038" name="l02038"></a><span class="lineno"> 2038</span>      }</div>
 <div class="line"><a id="l02039" name="l02039"></a><span class="lineno"> 2039</span>    }</div>
@@ -2233,6 +2233,7 @@ $(document).ready(function(){initNavTree('_beat_tracker_8hpp_source.html',''); i
 <div class="line"><a id="l02116" name="l02116"></a><span class="lineno"> 2116</span>};</div>
 </div>
 <div class="line"><a id="l02117" name="l02117"></a><span class="lineno"> 2117</span>}</div>
+<div class="ttc" id="anamespacescore_html_adf6e98e4f757f1fc6b5acd59cbf8b442"><div class="ttname"><a href="namespacescore.html#adf6e98e4f757f1fc6b5acd59cbf8b442">score::contrast</a></div><div class="ttdeci">double contrast(const QColor &amp;a, const QColor &amp;b) noexcept</div><div class="ttdoc">The WCAG contrast ratio of two opaque colours, from 1 to 21.</div><div class="ttdef"><b>Definition</b> ApplicationStyle.cpp:295</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
 <div class="ttc" id="astructavnd__tools_1_1_beat_tracker_1_1ins_html"><div class="ttname"><a href="structavnd__tools_1_1_beat_tracker_1_1ins.html">avnd_tools::BeatTracker::ins</a></div><div class="ttdef"><b>Definition</b> BeatTracker.hpp:1039</div></div>
 <div class="ttc" id="astructavnd__tools_1_1_beat_tracker_1_1ui_html"><div class="ttname"><a href="structavnd__tools_1_1_beat_tracker_1_1ui.html">avnd_tools::BeatTracker::ui</a></div><div class="ttdef"><b>Definition</b> BeatTracker.hpp:1365</div></div>

@@ -1,7 +1,7 @@
 var namespace_scenario =
 [
     [ "AddressAccessorCurveCreator", "struct_scenario_1_1_address_accessor_curve_creator.html", null ],
-    [ "AddressBarWidget", "class_scenario_1_1_address_bar_widget.html", null ],
+    [ "AddressBarWidget", "class_scenario_1_1_address_bar_widget.html", "class_scenario_1_1_address_bar_widget" ],
     [ "AmovibleSlotFooter", "class_scenario_1_1_amovible_slot_footer.html", null ],
     [ "AutomationDropHandler", "class_scenario_1_1_automation_drop_handler.html", null ],
     [ "BaseElementContext", "class_scenario_1_1_base_element_context.html", null ],
@@ -178,6 +178,7 @@ var namespace_scenario =
     [ "NeighbourSelector", "class_scenario_1_1_neighbour_selector.html", null ],
     [ "NodalContainer", "struct_scenario_1_1_nodal_container.html", null ],
     [ "NodalIntervalView", "class_scenario_1_1_nodal_interval_view.html", "class_scenario_1_1_nodal_interval_view" ],
+    [ "NodalOverview", "class_scenario_1_1_nodal_overview.html", "class_scenario_1_1_nodal_overview" ],
     [ "NodalSlotPresenter", "struct_scenario_1_1_nodal_slot_presenter.html", null ],
     [ "NodeGeometry", "struct_scenario_1_1_node_geometry.html", null ],
     [ "NodePlacement", "struct_scenario_1_1_node_placement.html", null ],
@@ -326,6 +327,7 @@ var namespace_scenario =
     [ "value_size", "struct_scenario_1_1value__size.html", null ],
     [ "ValueItemDelegate", "class_scenario_1_1_value_item_delegate.html", null ],
     [ "VerticalExtent", "struct_scenario_1_1_vertical_extent.html", null ],
+    [ "VerticalMinimap", "class_scenario_1_1_vertical_minimap.html", "class_scenario_1_1_vertical_minimap" ],
     [ "ZPos", "class_scenario_1_1_z_pos.html", null ],
     [ "ReversedNames", "namespace_scenario.html#ad50a3826d7831570e9da2fc0499a9847", null ],
     [ "addPickedProcess", "namespace_scenario.html#a6a25d5ac8eeb98f3671b92754a67660e", null ],

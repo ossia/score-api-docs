@@ -132,6 +132,11 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ab49384b3ddd599c83b50bfa4c4b1b861"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade2b125da650b8602cc4495c87c3b95f" id="r_ade2b125da650b8602cc4495c87c3b95f"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_device_explorer_model.html#ade2b125da650b8602cc4495c87c3b95f">rootNode</a> () const override</td></tr>
 <tr class="separator:ade2b125da650b8602cc4495c87c3b95f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa6dca4e328722ff76150bc682a27f5b" id="r_afa6dca4e328722ff76150bc682a27f5b"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_explorer_1_1_device_explorer_model.html#afa6dca4e328722ff76150bc682a27f5b">devicesForConnection</a> () const</td></tr>
+<tr class="separator:afa6dca4e328722ff76150bc682a27f5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c3e29cf6430ab56e94ff78a1797ed8c" id="r_a8c3e29cf6430ab56e94ff78a1797ed8c"><td class="memItemLeft" align="right" valign="top"><a id="a8c3e29cf6430ab56e94ff78a1797ed8c" name="a8c3e29cf6430ab56e94ff78a1797ed8c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>loadDevices</b> (const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;devices)</td></tr>
+<tr class="separator:a8c3e29cf6430ab56e94ff78a1797ed8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab60b68abdd3a23c1b060cc5fb80d85fc" id="r_ab60b68abdd3a23c1b060cc5fb80d85fc"><td class="memItemLeft" align="right" valign="top"><a id="ab60b68abdd3a23c1b060cc5fb80d85fc" name="ab60b68abdd3a23c1b060cc5fb80d85fc"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setView</b> (<a class="el" href="class_explorer_1_1_device_explorer_view.html">DeviceExplorerView</a> *v)</td></tr>
 <tr class="separator:ab60b68abdd3a23c1b060cc5fb80d85fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -168,6 +173,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>addNode</b> (<a class
 <tr class="memitem:ab94bfa31bac1d937dc44c2f3d88a9436" id="r_ab94bfa31bac1d937dc44c2f3d88a9436"><td class="memItemLeft" align="right" valign="top"><a id="ab94bfa31bac1d937dc44c2f3d88a9436" name="ab94bfa31bac1d937dc44c2f3d88a9436"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>updateValue</b> (<a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> *n, const <a class="el" href="struct_state_1_1_address_accessor.html">State::AddressAccessor</a> &amp;addr, const ossia::value &amp;v)</td></tr>
 <tr class="separator:ab94bfa31bac1d937dc44c2f3d88a9436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b8d1eb5e5ae82d2a09a7bac0e3a47cd" id="r_a5b8d1eb5e5ae82d2a09a7bac0e3a47cd"><td class="memItemLeft" align="right" valign="top"><a id="a5b8d1eb5e5ae82d2a09a7bac0e3a47cd" name="a5b8d1eb5e5ae82d2a09a7bac0e3a47cd"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>deviceValidationError</b> (const <a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> &amp;settings, const QString &amp;originalName={}, const QString &amp;protocolError={}) const</td></tr>
+<tr class="separator:a5b8d1eb5e5ae82d2a09a7bac0e3a47cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac79723a31d0519160a0c54767aea16b6" id="r_ac79723a31d0519160a0c54767aea16b6"><td class="memItemLeft" align="right" valign="top"><a id="ac79723a31d0519160a0c54767aea16b6" name="ac79723a31d0519160a0c54767aea16b6"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>checkDeviceInstantiatable</b> (const <a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> &amp;n) const</td></tr>
 <tr class="separator:ac79723a31d0519160a0c54767aea16b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -342,6 +350,32 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>node_type</b> = <a c
       </table>
 </div><div class="memdoc">
 <p>What Copy puts on the clipboard for the nodes at <code>indexes</code>: the nodes, their addresses as text, and the value of a single parameter. </p>
+
+</div>
+</div>
+<a id="afa6dca4e328722ff76150bc682a27f5b" name="afa6dca4e328722ff76150bc682a27f5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa6dca4e328722ff76150bc682a27f5b">&#9670;&#160;</a></span>devicesForConnection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp; Explorer::DeviceExplorerModel::devicesForConnection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A device may reconnect before the next sibling has been instantiated. Include the latter's saved assignments when resolving shared resources. </p>
 
 </div>
 </div>
@@ -524,6 +558,7 @@ using&#160;</td><td class="memItemRight" valign="bottom"><b>node_type</b> = <a c
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_device_explorer_model_8hpp_source.html">DeviceExplorerModel.hpp</a></li>
+<li><b>DeviceDocumentPluginSerialization.cpp</b></li>
 <li><b>DeviceExplorerModel.cpp</b></li>
 </ul>
 </div><!-- contents -->

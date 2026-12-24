@@ -1084,6 +1084,20 @@ qint64&#160;</td><td class="memItemRight" valign="bottom"><b>archiveContentsSize
 <tr class="memitem:a41a994d2e3245839f830a77722349e85" id="r_a41a994d2e3245839f830a77722349e85"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a41a994d2e3245839f830a77722349e85">reanchorProjectFiles</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
 <tr class="memdesc:a41a994d2e3245839f830a77722349e85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Turn every project-relative reference into the absolute file it currently points at.  <br /></td></tr>
 <tr class="separator:a41a994d2e3245839f830a77722349e85"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbcd65c0246576ceb7ba0fa32388e25c" id="r_acbcd65c0246576ceb7ba0fa32388e25c"><td class="memItemLeft" align="right" valign="top">QColor&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#acbcd65c0246576ceb7ba0fa32388e25c">schematicColor</a> (const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;proc)</td></tr>
+<tr class="separator:acbcd65c0246576ceb7ba0fa32388e25c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad28f256325e6046e9644d742a18b462" id="r_aad28f256325e6046e9644d742a18b462"><td class="memItemLeft" align="right" valign="top">QRectF&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#aad28f256325e6046e9644d742a18b462">schematicDataRect</a> (const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;proc, const QRectF &amp;rect, const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;duration)</td></tr>
+<tr class="separator:aad28f256325e6046e9644d742a18b462"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d96ebfd70339cacfd1e0d94265767bc" id="r_a3d96ebfd70339cacfd1e0d94265767bc"><td class="memItemLeft" align="right" valign="top"><a id="a3d96ebfd70339cacfd1e0d94265767bc" name="a3d96ebfd70339cacfd1e0d94265767bc"></a>
+QColor&#160;</td><td class="memItemRight" valign="bottom"><b>outputColor</b> (const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;proc)</td></tr>
+<tr class="memdesc:a3d96ebfd70339cacfd1e0d94265767bc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The colour of what the process outputs: audio, MIDI, values, video... <br /></td></tr>
+<tr class="separator:a3d96ebfd70339cacfd1e0d94265767bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdb730975c18458a9425363e3e280710" id="r_afdb730975c18458a9425363e3e280710"><td class="memItemLeft" align="right" valign="top"><a id="afdb730975c18458a9425363e3e280710" name="afdb730975c18458a9425363e3e280710"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>paintSchematicBlock</b> (QPainter &amp;p, const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;proc, const QRectF &amp;rect)</td></tr>
+<tr class="memdesc:afdb730975c18458a9425363e3e280710"><td class="mdescLeft">&#160;</td><td class="mdescRight">The drawing for a process with nothing more specific: a quiet block. <br /></td></tr>
+<tr class="separator:afdb730975c18458a9425363e3e280710"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a355b4f300b4e63251c0c330b3d97570c" id="r_a355b4f300b4e63251c0c330b3d97570c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a355b4f300b4e63251c0c330b3d97570c">paintSchematic</a> (QPainter &amp;p, const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;proc, const QRectF &amp;rect, const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;intervalDuration)</td></tr>
+<tr class="separator:a355b4f300b4e63251c0c330b3d97570c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac0d8608a1ceede18dfe9ede448b99b79" id="r_ac0d8608a1ceede18dfe9ede448b99b79"><td class="memItemLeft" align="right" valign="top"><a id="ac0d8608a1ceede18dfe9ede448b99b79" name="ac0d8608a1ceede18dfe9ede448b99b79"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setEditorTransparent</b> (QWidget *editor, bool transparent)</td></tr>
 <tr class="memdesc:ac0d8608a1ceede18dfe9ede448b99b79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the background of an editor widget's text areas (false restores it). <br /></td></tr>
@@ -2347,6 +2361,48 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
 
 </div>
 </div>
+<a id="a355b4f300b4e63251c0c330b3d97570c" name="a355b4f300b4e63251c0c330b3d97570c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a355b4f300b4e63251c0c330b3d97570c">&#9670;&#160;</a></span>paintSchematic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Process::paintSchematic </td>
+          <td>(</td>
+          <td class="paramtype">QPainter &amp;&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRectF &amp;&#160;</td>
+          <td class="paramname"><em>rect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;&#160;</td>
+          <td class="paramname"><em>intervalDuration</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A process drawn small and simply, as in an overview of the score: an automation's curve, a sound's waveform, or for any other process a block. In the colour the timeline draws it with, else the colour of its cables.</p>
+<p><code>rect</code> spans, horizontally, the interval holding the process from its start to <code>intervalDuration</code>, and the process's slot vertically. A process that loops is drawn once per loop. Its layer factory chooses the drawing: see <a class="el" href="class_process_1_1_layer_factory.html#a771488f01385d84a231cbf7569ef853e">LayerFactory::paintSchematic</a>. </p>
+
+</div>
+</div>
 <a id="a9bb3408855d40c158e6a7b2508f61d61" name="a9bb3408855d40c158e6a7b2508f61d61"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9bb3408855d40c158e6a7b2508f61d61">&#9670;&#160;</a></span>pasteControlValue()</h2>
 
@@ -2925,6 +2981,60 @@ template&lt;typename T , std::size_t N&gt; </div>
 
 <p>Everything the document references and cannot find right now. </p>
 <p>Cheap (one stat per reference) and side-effect free, which is what lets it run on every document load. Entries come back with <a class="el" href="namespace_process.html#a10d23874bbbd9dcf91f2054338003079a2aee0be2678ee90fd327cc186826438e" title="Not found.">FileAction::Missing</a>; references that resolve are reported as Unchanged so the caller can also answer "how many files does this project use". </p>
+
+</div>
+</div>
+<a id="acbcd65c0246576ceb7ba0fa32388e25c" name="acbcd65c0246576ceb7ba0fa32388e25c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acbcd65c0246576ceb7ba0fa32388e25c">&#9670;&#160;</a></span>schematicColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QColor Process::schematicColor </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The colour the timeline draws the process with, when it has one of its own, else outputColor: see <a class="el" href="class_process_1_1_layer_factory.html#a7b128972bf3e9a54cdcbf76fd20e2ab3">LayerFactory::schematicColor</a> </p>
+
+</div>
+</div>
+<a id="aad28f256325e6046e9644d742a18b462" name="aad28f256325e6046e9644d742a18b462"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad28f256325e6046e9644d742a18b462">&#9670;&#160;</a></span>schematicDataRect()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QRectF Process::schematicDataRect </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_process_model.html">ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRectF &amp;&#160;</td>
+          <td class="paramname"><em>rect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;&#160;</td>
+          <td class="paramname"><em>duration</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Where the process's own duration goes when <code>rect</code> spans <code>duration</code> of it from its start offset, as <a class="el" href="class_process_1_1_layer_factory.html#a771488f01385d84a231cbf7569ef853e">LayerFactory::paintSchematic</a> is asked to draw. Wider or narrower than <code>rect</code>, and starting before it with an offset. </p>
 
 </div>
 </div>

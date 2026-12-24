@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906a6311ae17c1ee52b36e68aaf4ad066387":[13,0,0,2,17,1,4,2,30,3,3],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906aaea23489ce3aa9b6406ebb28e0cda430":[13,0,0,2,17,1,4,2,30,3,1],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906aedc9f0a5a5d57797bf68e37364743831":[13,0,0,2,17,1,4,2,30,3,0],
 "_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4":[13,0,0,2,17,1,4,2,30,2],
@@ -56,9 +57,10 @@ var NAVTREEINDEX3 =
 "_h_w_vulkan_shared_8hpp_source.html":[13,0,0,2,17,1,4,0,17],
 "_hash_map_8hpp_source.html":[13,0,0,1,1,12,2,2],
 "_hash_map_serialization_8hpp_source.html":[13,0,0,1,1,12,2,3],
+"_header_bar_8hpp_source.html":[13,0,0,1,0,9,2],
 "_header_delegate_8hpp_source.html":[13,0,0,2,3,4,29],
 "_help_interaction_8hpp_source.html":[13,0,0,1,1,13,12],
-"_helper_panel_delegate_8hpp_source.html":[13,0,0,1,0,9,2],
+"_helper_panel_delegate_8hpp_source.html":[13,0,0,1,0,9,3],
 "_helpers_8hpp_source.html":[13,0,0,2,5,0,7],
 "_hide_rack_in_view_model_8hpp_source.html":[13,0,0,2,32,4,1,5,6],
 "_hierarchical_model_8hpp_source.html":[13,0,0,1,1,7,16],
@@ -192,6 +194,7 @@ var NAVTREEINDEX3 =
 "_joystick_protocol_settings_widget_8hpp_source.html":[13,0,0,2,29,0,8,2],
 "_joystick_specific_settings_8hpp_source.html":[13,0,0,2,29,0,8,3],
 "_keep_takes_8hpp_source.html":[13,0,0,2,30,0,6,0],
+"_keyboard_layout_8hpp_source.html":[13,0,0,1,1,0,2],
 "_kinect2_device_8hpp_source.html":[13,0,0,2,17,1,41],
 "_kms_output_node_8hpp.html":[13,0,0,2,17,1,4,30],
 "_kms_output_node_8hpp_source.html":[13,0,0,2,17,1,4,30],
@@ -246,8 +249,5 @@ var NAVTREEINDEX3 =
 "_load_preset_command_8hpp_source.html":[13,0,0,2,32,4,1,11],
 "_load_preset_command_factory_8hpp_source.html":[13,0,0,2,3,4,2,2],
 "_loader_8hpp_source.html":[13,0,0,2,38,0,6],
-"_local_device_8hpp_source.html":[13,0,0,2,14,2,0,0],
-"_local_protocol_factory_8hpp_source.html":[13,0,0,2,14,2,0,1],
-"_local_protocol_settings_widget_8hpp_source.html":[13,0,0,2,14,2,0,2],
-"_local_specific_settings_8hpp_source.html":[13,0,0,2,14,2,0,3]
+"_local_device_8hpp_source.html":[13,0,0,2,14,2,0,0]
 };

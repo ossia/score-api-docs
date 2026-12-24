@@ -11,6 +11,7 @@ var dir_bd652172bff30603eb5025b6ce39ae35 =
     [ "CurveEditor.hpp", "_curve_editor_8hpp_source.html", null ],
     [ "CurveModel.hpp", "_curve_model_8hpp_source.html", null ],
     [ "CurvePresenter.hpp", "_curve_presenter_8hpp_source.html", null ],
+    [ "CurveSchematic.hpp", "_curve_schematic_8hpp_source.html", null ],
     [ "CurveStyle.hpp", "_curve_style_8hpp_source.html", null ],
     [ "CurveView.hpp", "_curve_view_8hpp_source.html", null ]
 ];

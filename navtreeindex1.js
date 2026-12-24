@@ -136,6 +136,7 @@ var NAVTREEINDEX1 =
 "_curve_process_factory_8hpp_source.html":[13,0,0,2,11,0,3,0],
 "_curve_process_model_8hpp_source.html":[13,0,0,2,11,0,3,1],
 "_curve_process_presenter_8hpp_source.html":[13,0,0,2,11,0,3,2],
+"_curve_schematic_8hpp_source.html":[13,0,0,2,11,0,11],
 "_curve_segment_data_8hpp_source.html":[13,0,0,2,11,0,4,3],
 "_curve_segment_factory_8hpp_source.html":[13,0,0,2,11,0,4,4],
 "_curve_segment_list_8hpp_source.html":[13,0,0,2,11,0,4,5],
@@ -144,9 +145,9 @@ var NAVTREEINDEX1 =
 "_curve_segment_view_8hpp_source.html":[13,0,0,2,11,0,4,8],
 "_curve_settings_factory_8hpp_source.html":[13,0,0,2,11,0,5,0],
 "_curve_settings_model_8hpp_source.html":[13,0,0,2,11,0,5,1],
-"_curve_style_8hpp_source.html":[13,0,0,2,11,0,11],
+"_curve_style_8hpp_source.html":[13,0,0,2,11,0,12],
 "_curve_tool_8hpp_source.html":[13,0,0,2,11,0,1,2,0],
-"_curve_view_8hpp_source.html":[13,0,0,2,11,0,12],
+"_curve_view_8hpp_source.html":[13,0,0,2,11,0,13],
 "_custom_mesh_8hpp_source.html":[13,0,0,2,17,1,4,7],
 "_d3_d12_host_import_upload_8hpp.html":[13,0,0,2,17,1,4,2,12],
 "_d3_d12_host_import_upload_8hpp_source.html":[13,0,0,2,17,1,4,2,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "_dma_buf_import_capture_8hpp_source.html":[13,0,0,2,17,1,4,2,16],
 "_dma_lock_policy_8hpp.html":[13,0,0,2,17,1,4,2,17],
 "_dma_lock_policy_8hpp_source.html":[13,0,0,2,17,1,4,2,17],
-"_do_for_selected_intervals_8hpp_source.html":[13,0,0,2,32,4,1,0,3],
-"_document_8hpp_source.html":[13,0,0,1,0,2,1]
+"_do_for_selected_intervals_8hpp_source.html":[13,0,0,2,32,4,1,0,3]
 };

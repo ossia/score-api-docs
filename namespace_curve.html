@@ -441,6 +441,8 @@ const <a class="el" href="class_string_key.html">CommandGroupKey</a> &amp;&#160;
 <tr class="memitem:abd4ac8a37ade55097f9fb22dae1e615e" id="r_abd4ac8a37ade55097f9fb22dae1e615e"><td class="memItemLeft" align="right" valign="top"><a id="abd4ac8a37ade55097f9fb22dae1e615e" name="abd4ac8a37ade55097f9fb22dae1e615e"></a>
 std::vector&lt; <a class="el" href="struct_curve_1_1_segment_data.html">SegmentData</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>orderedSegments</b> (const <a class="el" href="class_curve_1_1_model.html">Model</a> &amp;curve)</td></tr>
 <tr class="separator:abd4ac8a37ade55097f9fb22dae1e615e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fcc73f78c3ec517690492c7b324c970" id="r_a0fcc73f78c3ec517690492c7b324c970"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_curve.html#a0fcc73f78c3ec517690492c7b324c970">paintSchematic</a> (QPainter &amp;p, const <a class="el" href="class_curve_1_1_model.html">Model</a> &amp;curve, const QRectF &amp;rect, const QRectF &amp;data, QColor color)</td></tr>
+<tr class="separator:a0fcc73f78c3ec517690492c7b324c970"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a20c3ab65b88b13055068b277421d9baf" id="r_a20c3ab65b88b13055068b277421d9baf"><td class="memItemLeft" align="right" valign="top"><a id="a20c3ab65b88b13055068b277421d9baf" name="a20c3ab65b88b13055068b277421d9baf"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>checkValidity</b> (std::span&lt; const <a class="el" href="struct_curve_1_1_segment_data.html">SegmentData</a> &gt; segts)</td></tr>
 <tr class="memdesc:a20c3ab65b88b13055068b277421d9baf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Debug builds: asserts that segts is a valid curve. <br /></td></tr>
@@ -538,6 +540,53 @@ std::vector&lt; <a class="el" href="struct_curve_1_1_segment_data.html">SegmentD
 </table>
 </div><div class="memdoc">
 <p>Finite coordinates, segments that go forward in x, and previous / following links that form chains. Anything else is refused by <a class="el" href="class_curve_1_1_model.html#a7f5ea6f914489270135f59eff78a9819">Model::fromCurveData</a>. </p>
+
+</div>
+</div>
+<a id="a0fcc73f78c3ec517690492c7b324c970" name="a0fcc73f78c3ec517690492c7b324c970"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fcc73f78c3ec517690492c7b324c970">&#9670;&#160;</a></span>paintSchematic()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Curve::paintSchematic </td>
+          <td>(</td>
+          <td class="paramtype">QPainter &amp;&#160;</td>
+          <td class="paramname"><em>p</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="class_curve_1_1_model.html">Model</a> &amp;&#160;</td>
+          <td class="paramname"><em>curve</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRectF &amp;&#160;</td>
+          <td class="paramname"><em>rect</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QRectF &amp;&#160;</td>
+          <td class="paramname"><em>data</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QColor&#160;</td>
+          <td class="paramname"><em>color</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The part in <code>rect</code> of the curve drawn across <code>data</code>, as in the overview beside the timeline </p>
 
 </div>
 </div>

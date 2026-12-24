@@ -123,12 +123,24 @@ $(document).ready(function(){initNavTree('_sound_factory_8hpp_source.html',''); 
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span>Sound</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">using </span>ProcessFactory = <a class="code hl_class" href="class_process_1_1_process_factory___t.html">Process::ProcessFactory_T&lt;Sound::ProcessModel&gt;</a>;</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">using </span>LayerFactory = <a class="code hl_class" href="class_process_1_1_layer_factory___t.html">Process::LayerFactory_T</a>&lt;</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    Sound::ProcessModel, Sound::LayerPresenter, Sound::LayerView&gt;;</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>}</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>}</div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_media_1_1_sound_1_1_layer_factory.html">   14</a></span><span class="keyword">class </span><a class="code hl_class" href="class_media_1_1_sound_1_1_layer_factory.html">LayerFactory</a> final</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    : <span class="keyword">public</span> <a class="code hl_class" href="class_process_1_1_layer_factory___t.html">Process::LayerFactory_T</a>&lt;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>          Sound::ProcessModel, Sound::LayerPresenter, Sound::LayerView&gt;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>{</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  <span class="keywordtype">void</span> paintSchematic(</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>      QPainter&amp; p, <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_process_model.html">Process::ProcessModel</a>&amp; proc, <span class="keyword">const</span> QRectF&amp; rect,</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>      <span class="keyword">const</span> <a class="code hl_struct" href="struct_time_val.html">TimeVal</a>&amp; duration) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  QColor schematicColor(<span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_process_model.html">Process::ProcessModel</a>&amp;) <span class="keyword">const override</span>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>};</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>}</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
+<div class="ttc" id="aclass_media_1_1_sound_1_1_layer_factory_html"><div class="ttname"><a href="class_media_1_1_sound_1_1_layer_factory.html">Media::Sound::LayerFactory</a></div><div class="ttdef"><b>Definition</b> SoundFactory.hpp:17</div></div>
 <div class="ttc" id="aclass_process_1_1_layer_factory___t_html"><div class="ttname"><a href="class_process_1_1_layer_factory___t.html">Process::LayerFactory_T</a></div><div class="ttdef"><b>Definition</b> GenericProcessFactory.hpp:112</div></div>
 <div class="ttc" id="aclass_process_1_1_process_factory___t_html"><div class="ttname"><a href="class_process_1_1_process_factory___t.html">Process::ProcessFactory_T</a></div><div class="ttdef"><b>Definition</b> GenericProcessFactory.hpp:15</div></div>
+<div class="ttc" id="aclass_process_1_1_process_model_html"><div class="ttname"><a href="class_process_1_1_process_model.html">Process::ProcessModel</a></div><div class="ttdoc">The Process class.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Process.hpp:82</div></div>
+<div class="ttc" id="astruct_time_val_html"><div class="ttname"><a href="struct_time_val.html">TimeVal</a></div><div class="ttdef"><b>Definition</b> TimeValue.hpp:21</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

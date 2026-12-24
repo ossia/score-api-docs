@@ -121,7 +121,8 @@ Inheritance diagram for score::CentralViewStack:</div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The central area of a document. </p>
 <p>It is made of a navigation bar on top of a stack of views. The first view is the document itself (for scenarios, the timeline / nodal display of the current interval). Plug-ins can add further views that take the whole central area: a process's code editor, a process's custom UI, etc.</p>
-<p>The navigation bar is shared by every view: on the left it hosts a widget provided by the document delegate (the interval address bar for scenarios), on the right a tab bar to switch between the views.</p>
+<p>The navigation bar is shared by every view: on the left it hosts a widget provided by the document delegate (the interval address bar for scenarios), in the middle a selector of the views, and on the right the tools that apply to the view shown.</p>
+<p>The document's own view can be shown in several modes, each with its own entry in the selector, before the other views (Timeline and Nodes for a scenario). The delegate sets the modes and is asked to change mode when one is picked; while another view is shown, the selector still marks the mode the document's view would come back in.</p>
 <p>Views are not owned by the stack in the C++ sense: closing a tab calls QWidget::close() on the view; a view that wants to go away for good sets Qt::WA_DeleteOnClose. A view that gets deleted is removed automatically. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -140,6 +141,20 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setNavigationWidget</
 <tr class="memitem:ac08e51a685796bc32d122583aa9ee9cb" id="r_ac08e51a685796bc32d122583aa9ee9cb"><td class="memItemLeft" align="right" valign="top"><a id="ac08e51a685796bc32d122583aa9ee9cb" name="ac08e51a685796bc32d122583aa9ee9cb"></a>
 QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>navigationWidget</b> () const noexcept</td></tr>
 <tr class="separator:ac08e51a685796bc32d122583aa9ee9cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af23c977b069423d934c6f6ca4f556504" id="r_af23c977b069423d934c6f6ca4f556504"><td class="memItemLeft" align="right" valign="top"><a id="af23c977b069423d934c6f6ca4f556504" name="af23c977b069423d934c6f6ca4f556504"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setToolsWidget</b> (QWidget *w)</td></tr>
+<tr class="memdesc:af23c977b069423d934c6f6ca4f556504"><td class="mdescLeft">&#160;</td><td class="mdescRight">Widget shown on the right of the navigation bar. Owned by the stack. <br /></td></tr>
+<tr class="separator:af23c977b069423d934c6f6ca4f556504"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a425f6f44b9b1c33d8361a25c9161b6fe" id="r_a425f6f44b9b1c33d8361a25c9161b6fe"><td class="memItemLeft" align="right" valign="top"><a id="a425f6f44b9b1c33d8361a25c9161b6fe" name="a425f6f44b9b1c33d8361a25c9161b6fe"></a>
+QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>toolsWidget</b> () const noexcept</td></tr>
+<tr class="separator:a425f6f44b9b1c33d8361a25c9161b6fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa8e2dc049cf68f911e406e367815efc3" id="r_aa8e2dc049cf68f911e406e367815efc3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_central_view_stack.html#aa8e2dc049cf68f911e406e367815efc3">setMainViewModes</a> (const QStringList &amp;names, const QStringList &amp;help={})</td></tr>
+<tr class="separator:aa8e2dc049cf68f911e406e367815efc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee244defe84e0a8461b20d79b44c8bd7" id="r_aee244defe84e0a8461b20d79b44c8bd7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_central_view_stack.html#aee244defe84e0a8461b20d79b44c8bd7">setMainViewMode</a> (int mode)</td></tr>
+<tr class="separator:aee244defe84e0a8461b20d79b44c8bd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d35be46aaa91f53cad9adac480bfb63" id="r_a0d35be46aaa91f53cad9adac480bfb63"><td class="memItemLeft" align="right" valign="top"><a id="a0d35be46aaa91f53cad9adac480bfb63" name="a0d35be46aaa91f53cad9adac480bfb63"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>mainViewMode</b> () const noexcept</td></tr>
+<tr class="separator:a0d35be46aaa91f53cad9adac480bfb63"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a050fd25390a64ad8f95174ff89adee9d" id="r_a050fd25390a64ad8f95174ff89adee9d"><td class="memItemLeft" align="right" valign="top"><a id="a050fd25390a64ad8f95174ff89adee9d" name="a050fd25390a64ad8f95174ff89adee9d"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>addView</b> (QWidget *w, const QString &amp;title, const QIcon &amp;icon={})</td></tr>
 <tr class="separator:a050fd25390a64ad8f95174ff89adee9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -167,6 +182,8 @@ QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>viewContaining</
 <tr class="memitem:a80a678e4823d267aa2a655d0481f5db0" id="r_a80a678e4823d267aa2a655d0481f5db0"><td class="memItemLeft" align="right" valign="top"><a id="a80a678e4823d267aa2a655d0481f5db0" name="a80a678e4823d267aa2a655d0481f5db0"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>currentViewChanged</b> (QWidget *view)</td></tr>
 <tr class="separator:a80a678e4823d267aa2a655d0481f5db0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4951b64b79063a57167a91678f87433d" id="r_a4951b64b79063a57167a91678f87433d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_central_view_stack.html#a4951b64b79063a57167a91678f87433d">mainViewModeRequested</a> (int mode)</td></tr>
+<tr class="separator:a4951b64b79063a57167a91678f87433d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acaf8eafafeda941dc4c5b6e48b803989" id="r_acaf8eafafeda941dc4c5b6e48b803989"><td class="memItemLeft" align="right" valign="top"><a id="acaf8eafafeda941dc4c5b6e48b803989" name="acaf8eafafeda941dc4c5b6e48b803989"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>viewContextMenuRequested</b> (QWidget *view, QPoint globalPos)</td></tr>
 <tr class="memdesc:acaf8eafafeda941dc4c5b6e48b803989"><td class="mdescLeft">&#160;</td><td class="mdescRight">Right-click on a view's tab. Not sent for the document's own view. <br /></td></tr>
@@ -179,6 +196,25 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>eventFilter</b> (QObj
 <tr class="separator:afa4499afda60026dfb752f6837354d87"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a4951b64b79063a57167a91678f87433d" name="a4951b64b79063a57167a91678f87433d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4951b64b79063a57167a91678f87433d">&#9670;&#160;</a></span>mainViewModeRequested()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::CentralViewStack::mainViewModeRequested </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>mode</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A mode of the document's view was picked in the selector. The view is already shown; the delegate switches it to that mode. </p>
+
+</div>
+</div>
 <a id="a82c7c8fefb9898df5ed1327dceccc86c" name="a82c7c8fefb9898df5ed1327dceccc86c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a82c7c8fefb9898df5ed1327dceccc86c">&#9670;&#160;</a></span>releaseMainView()</h2>
 
@@ -194,6 +230,54 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>eventFilter</b> (QObj
       </table>
 </div><div class="memdoc">
 <p>Detaches the main view from the stack without deleting it. Used by the document view when it is torn down, as the delegate view manages the lifetime of that widget. </p>
+
+</div>
+</div>
+<a id="aee244defe84e0a8461b20d79b44c8bd7" name="aee244defe84e0a8461b20d79b44c8bd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee244defe84e0a8461b20d79b44c8bd7">&#9670;&#160;</a></span>setMainViewMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::CentralViewStack::setMainViewMode </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>mode</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The mode the document's view is shown in, as the delegate switched it: the selector follows without asking again. </p>
+
+</div>
+</div>
+<a id="aa8e2dc049cf68f911e406e367815efc3" name="aa8e2dc049cf68f911e406e367815efc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8e2dc049cf68f911e406e367815efc3">&#9670;&#160;</a></span>setMainViewModes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::CentralViewStack::setMainViewModes </td>
+          <td>(</td>
+          <td class="paramtype">const QStringList &amp;&#160;</td>
+          <td class="paramname"><em>names</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QStringList &amp;&#160;</td>
+          <td class="paramname"><em>help</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Entries of the document's own view in the selector, one per mode, in place of its title. Not closable. Each one's help: its first line as the tooltip, all of it in the help panel while the mouse is over it. </p>
 
 </div>
 </div>

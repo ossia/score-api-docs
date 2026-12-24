@@ -109,7 +109,7 @@ $(document).ready(function(){initNavTree('classscore_1_1_application_style.html'
 </div><!--header-->
 <div class="contents">
 
-<p>Corrections over the base style for skins that ask for small text.  
+<p>score's look over the base style, from the skin's palette: the fields, buttons, check boxes, scroll bars, selections, headers, tabs and tooltips, the checked tool buttons and the splitter handles; and corrections for skins that ask for small text.  
  <a href="classscore_1_1_application_style.html#details">More...</a></p>
 <div class="dynheader">
 Inheritance diagram for score::ApplicationStyle:</div>
@@ -118,7 +118,7 @@ Inheritance diagram for score::ApplicationStyle:</div>
   <img src="classscore_1_1_application_style.png" alt=""/>
  </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Corrections over the base style for skins that ask for small text. </p>
+<div class="textblock"><p>score's look over the base style, from the skin's palette: the fields, buttons, check boxes, scroll bars, selections, headers, tabs and tooltips, the checked tool buttons and the splitter handles; and corrections for skins that ask for small text. </p>
 <p>QLineEdit::sizeHint and QComboBoxPrivate::recomputeSizeHint floor their content height at 14 px whatever the font is, and floor it differently, so each needs its own correction. Everything else is the wrapped style's. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -126,7 +126,83 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af56fc395961a52a2a526dea7caf14325" id="r_af56fc395961a52a2a526dea7caf14325"><td class="memItemLeft" align="right" valign="top"><a id="af56fc395961a52a2a526dea7caf14325" name="af56fc395961a52a2a526dea7caf14325"></a>
 QSize&#160;</td><td class="memItemRight" valign="bottom"><b>sizeFromContents</b> (ContentsType type, const QStyleOption *option, const QSize &amp;size, const QWidget *widget) const override</td></tr>
 <tr class="separator:af56fc395961a52a2a526dea7caf14325"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8e0c19da005bf7e78733af45eff7c65e" id="r_a8e0c19da005bf7e78733af45eff7c65e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_application_style.html#a8e0c19da005bf7e78733af45eff7c65e">drawPrimitive</a> (PrimitiveElement element, const QStyleOption *option, QPainter *painter, const QWidget *widget) const override</td></tr>
+<tr class="separator:a8e0c19da005bf7e78733af45eff7c65e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a006bfd6cbd7ff85a706f90c8c8119fd2" id="r_a006bfd6cbd7ff85a706f90c8c8119fd2"><td class="memItemLeft" align="right" valign="top"><a id="a006bfd6cbd7ff85a706f90c8c8119fd2" name="a006bfd6cbd7ff85a706f90c8c8119fd2"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>drawControl</b> (ControlElement element, const QStyleOption *option, QPainter *painter, const QWidget *widget) const override</td></tr>
+<tr class="memdesc:a006bfd6cbd7ff85a706f90c8c8119fd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Splitter handles: a 1 px divider; the menu bar: of the chrome. <br /></td></tr>
+<tr class="separator:a006bfd6cbd7ff85a706f90c8c8119fd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1e0cef84a6bedf64c5c7078d8630addf" id="r_a1e0cef84a6bedf64c5c7078d8630addf"><td class="memItemLeft" align="right" valign="top"><a id="a1e0cef84a6bedf64c5c7078d8630addf" name="a1e0cef84a6bedf64c5c7078d8630addf"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>drawComplexControl</b> (ComplexControl control, const QStyleOptionComplex *option, QPainter *painter, const QWidget *widget=nullptr) const override</td></tr>
+<tr class="memdesc:a1e0cef84a6bedf64c5c7078d8630addf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Combo boxes, spin boxes and scroll bars. <br /></td></tr>
+<tr class="separator:a1e0cef84a6bedf64c5c7078d8630addf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4d166f121ec17ef3961f3448b4c8394" id="r_ad4d166f121ec17ef3961f3448b4c8394"><td class="memItemLeft" align="right" valign="top"><a id="ad4d166f121ec17ef3961f3448b4c8394" name="ad4d166f121ec17ef3961f3448b4c8394"></a>
+QRect&#160;</td><td class="memItemRight" valign="bottom"><b>subControlRect</b> (ComplexControl control, const QStyleOptionComplex *option, SubControl sub, const QWidget *widget=nullptr) const override</td></tr>
+<tr class="memdesc:ad4d166f121ec17ef3961f3448b4c8394"><td class="mdescLeft">&#160;</td><td class="mdescRight">Scroll bars without arrow buttons. <br /></td></tr>
+<tr class="separator:ad4d166f121ec17ef3961f3448b4c8394"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a67bf93f5ce262f50ee2a1e01b586c46e" id="r_a67bf93f5ce262f50ee2a1e01b586c46e"><td class="memItemLeft" align="right" valign="top"><a id="a67bf93f5ce262f50ee2a1e01b586c46e" name="a67bf93f5ce262f50ee2a1e01b586c46e"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>pixelMetric</b> (PixelMetric metric, const QStyleOption *option=nullptr, const QWidget *widget=nullptr) const override</td></tr>
+<tr class="memdesc:a67bf93f5ce262f50ee2a1e01b586c46e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thin splitter handles and scroll bars. <br /></td></tr>
+<tr class="separator:a67bf93f5ce262f50ee2a1e01b586c46e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11bbda6fd1780c32421b90b86c51b9dc" id="r_a11bbda6fd1780c32421b90b86c51b9dc"><td class="memItemLeft" align="right" valign="top"><a id="a11bbda6fd1780c32421b90b86c51b9dc" name="a11bbda6fd1780c32421b90b86c51b9dc"></a>
+int&#160;</td><td class="memItemRight" valign="bottom"><b>styleHint</b> (StyleHint hint, const QStyleOption *option=nullptr, const QWidget *widget=nullptr, QStyleHintReturn *returnData=nullptr) const override</td></tr>
+<tr class="memdesc:a11bbda6fd1780c32421b90b86c51b9dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">The lists of combo boxes drop below their field rather than open over it. <br /></td></tr>
+<tr class="separator:a11bbda6fd1780c32421b90b86c51b9dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39ba71765555f4ee3ef8547e64a7f87f" id="r_a39ba71765555f4ee3ef8547e64a7f87f"><td class="memItemLeft" align="right" valign="top"><a id="a39ba71765555f4ee3ef8547e64a7f87f" name="a39ba71765555f4ee3ef8547e64a7f87f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>polish</b> (QWidget *widget) override</td></tr>
+<tr class="memdesc:a39ba71765555f4ee3ef8547e64a7f87f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The rows of a combo box's list are drawn as a menu's. <br /></td></tr>
+<tr class="separator:a39ba71765555f4ee3ef8547e64a7f87f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a8e0c19da005bf7e78733af45eff7c65e" name="a8e0c19da005bf7e78733af45eff7c65e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e0c19da005bf7e78733af45eff7c65e">&#9670;&#160;</a></span>drawPrimitive()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::ApplicationStyle::drawPrimitive </td>
+          <td>(</td>
+          <td class="paramtype">PrimitiveElement&#160;</td>
+          <td class="paramname"><em>element</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QStyleOption *&#160;</td>
+          <td class="paramname"><em>option</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QPainter *&#160;</td>
+          <td class="paramname"><em>painter</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QWidget *&#160;</td>
+          <td class="paramname"><em>widget</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>A checked flat tool button that picks one of several (a tool, a panel) sits on a tile of the skin's accent, a toggle that is on on a quieter one </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_application_style_8hpp_source.html">ApplicationStyle.hpp</a></li>
 <li><b>ApplicationStyle.cpp</b></li>

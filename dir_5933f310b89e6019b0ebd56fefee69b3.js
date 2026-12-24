@@ -5,6 +5,7 @@ var dir_5933f310b89e6019b0ebd56fefee69b3 =
     [ "CentralIntervalDisplay.hpp", "_central_interval_display_8hpp_source.html", null ],
     [ "CentralNodalDisplay.hpp", "_central_nodal_display_8hpp_source.html", null ],
     [ "MusicalGrid.hpp", "_musical_grid_8hpp_source.html", null ],
+    [ "NodalOverview.hpp", "_nodal_overview_8hpp_source.html", null ],
     [ "ProcessCreation.hpp", "_process_creation_8hpp_source.html", null ],
     [ "ProcessFocusManager.hpp", "_process_focus_manager_8hpp_source.html", null ],
     [ "ScenarioDocumentFactory.hpp", "_scenario_document_factory_8hpp_source.html", null ],

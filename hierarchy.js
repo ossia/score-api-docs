@@ -195,6 +195,7 @@ var hierarchy =
     [ "score::gfx::interop::AVFrameD3D11", "structscore_1_1gfx_1_1interop_1_1_a_v_frame_d3_d11.html", null ],
     [ "Threedim::Instancer::Bake", "struct_threedim_1_1_instancer_1_1_bake.html", null ],
     [ "Threedim::Instancer::BakeSource", "struct_threedim_1_1_instancer_1_1_bake_source.html", null ],
+    [ "Scenario::VerticalMinimap::Band", "struct_scenario_1_1_vertical_minimap_1_1_band.html", null ],
     [ "Protocols::MIDIDevices::Bank", "struct_protocols_1_1_m_i_d_i_devices_1_1_bank.html", null ],
     [ "score::BarsDrag", "structscore_1_1_bars_drag.html", null ],
     [ "score::BarSpinBox", "structscore_1_1_bar_spin_box.html", null ],
@@ -1665,8 +1666,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Model >", "classid__base__t.html", null ],
+    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -2035,8 +2036,20 @@ var hierarchy =
         [ "Scenario::ChangePortsCommandFactory", "class_scenario_1_1_change_ports_command_factory.html", null ]
       ] ],
       [ "Process::LayerFactory", "class_process_1_1_layer_factory.html", [
+        [ "Process::LayerFactory_T< Gfx::Video::Model, Gfx::Video::Presenter, Gfx::Video::View >", "class_process_1_1_layer_factory___t.html", [
+          [ "Gfx::Video::LayerFactory", "class_gfx_1_1_video_1_1_layer_factory.html", null ]
+        ] ],
+        [ "Process::LayerFactory_T< Gradient::ProcessModel, Gradient::Presenter, Gradient::View >", "class_process_1_1_layer_factory___t.html", [
+          [ "Gradient::GradientLayerFactory", "class_gradient_1_1_gradient_layer_factory.html", null ]
+        ] ],
+        [ "Process::LayerFactory_T< Sound::ProcessModel, Sound::LayerPresenter, Sound::LayerView >", "class_process_1_1_layer_factory___t.html", [
+          [ "Media::Sound::LayerFactory", "class_media_1_1_sound_1_1_layer_factory.html", null ]
+        ] ],
         [ "Process::LayerFactory_T< Step::Model, Step::Presenter, Step::View >", "class_process_1_1_layer_factory___t.html", [
           [ "Media::Step::LayerFactory", "struct_media_1_1_step_1_1_layer_factory.html", null ]
+        ] ],
+        [ "Process::LayerFactory_T< Midi::ProcessModel, Midi::Presenter, Midi::View >", "class_process_1_1_layer_factory___t.html", [
+          [ "Midi::LayerFactory", "class_midi_1_1_layer_factory.html", null ]
         ] ],
         [ "Process::LayerFactory_T< Patternist::ProcessModel, Patternist::Presenter, Patternist::View >", "class_process_1_1_layer_factory___t.html", [
           [ "Patternist::LayerFactory", "struct_patternist_1_1_layer_factory.html", null ]
@@ -3180,8 +3193,8 @@ var hierarchy =
     [ "Path< Media::Sound::ProcessModel >", "class_path.html", null ],
     [ "Path< Media::Step::Model >", "class_path.html", null ],
     [ "Path< Midi::ProcessModel >", "class_path.html", null ],
-    [ "Path< Model >", "class_path.html", null ],
     [ "Path< model >", "class_path.html", null ],
+    [ "Path< Model >", "class_path.html", null ],
     [ "Path< model_t >", "class_path.html", null ],
     [ "Path< Nodal::Model >", "class_path.html", null ],
     [ "Path< Note >", "class_path.html", null ],
@@ -3993,6 +4006,7 @@ var hierarchy =
       [ "Scenario::TimeRulerGraphicsView", "class_scenario_1_1_time_ruler_graphics_view.html", [
         [ "Scenario::MinimapGraphicsView", "class_scenario_1_1_minimap_graphics_view.html", null ]
       ] ],
+      [ "Scenario::VerticalMinimap", "class_scenario_1_1_vertical_minimap.html", null ],
       [ "oscr::View", "structoscr_1_1_view.html", null ]
     ] ],
     [ "QGridLayout", null, [
@@ -4564,7 +4578,9 @@ var hierarchy =
       [ "score::FileWatch", "classscore_1_1_file_watch.html", null ],
       [ "score::FileWatch::Worker", "classscore_1_1_file_watch_1_1_worker.html", null ],
       [ "score::FirstUserInput", "classscore_1_1_first_user_input.html", null ],
+      [ "score::FlatPanelLists", "structscore_1_1_flat_panel_lists.html", null ],
       [ "score::FocusManager", "structscore_1_1_focus_manager.html", null ],
+      [ "score::FoldOnRelease", "structscore_1_1_fold_on_release.html", null ],
       [ "score::HighResolutionTimer", "classscore_1_1_high_resolution_timer.html", null ],
       [ "score::MessagesPanelDelegate", "classscore_1_1_messages_panel_delegate.html", null ],
       [ "score::MinimalApplication", "classscore_1_1_minimal_application.html", null ],
@@ -4572,6 +4588,7 @@ var hierarchy =
       [ "score::ModelMetadata", "classscore_1_1_model_metadata.html", null ],
       [ "score::ObjectLocker", "classscore_1_1_object_locker.html", null ],
       [ "score::OnlineExamples", "classscore_1_1_online_examples.html", null ],
+      [ "score::OverflowMenu", "classscore_1_1_overflow_menu.html", null ],
       [ "score::Presenter", "classscore_1_1_presenter.html", null ],
       [ "score::QGraphicsButton", "classscore_1_1_q_graphics_button.html", null ],
       [ "score::QGraphicsCheckBox", "classscore_1_1_q_graphics_check_box.html", null ],
@@ -4653,6 +4670,7 @@ var hierarchy =
       [ "score::SimpleTextItem", "classscore_1_1_simple_text_item.html", null ],
       [ "score::Skin", "classscore_1_1_skin.html", null ],
       [ "score::Timers", "classscore_1_1_timers.html", null ],
+      [ "score::TipsAbove", "classscore_1_1_tips_above.html", null ],
       [ "score::ZoomItem", "classscore_1_1_zoom_item.html", null ],
       [ "score::gfx::Node", "classscore_1_1gfx_1_1_node.html", [
         [ "score::gfx::OutputNode", "classscore_1_1gfx_1_1_output_node.html", [
@@ -4805,11 +4823,15 @@ var hierarchy =
     [ "ossia::qt_property_converter< State::AddressAccessor >", "structossia_1_1qt__property__converter_3_01_state_1_1_address_accessor_01_4.html", null ],
     [ "ossia::qt_property_converter<::TimeVal >", "structossia_1_1qt__property__converter_3_1_1_time_val_01_4.html", null ],
     [ "QTabBar", null, [
-      [ "Process::ScriptTabBar", "class_process_1_1_script_tab_bar.html", null ]
+      [ "Mixer::MixerTabBar", "class_mixer_1_1_mixer_tab_bar.html", null ],
+      [ "Process::ScriptTabBar", "class_process_1_1_script_tab_bar.html", null ],
+      [ "score::DocumentTabBar", "classscore_1_1_document_tab_bar.html", null ],
+      [ "score::ViewTabBar", "classscore_1_1_view_tab_bar.html", null ]
     ] ],
     [ "QTabWidget", null, [
       [ "Mixer::MixerPanel", "class_mixer_1_1_mixer_panel.html", null ],
-      [ "Process::ScriptTabWidget", "class_process_1_1_script_tab_widget.html", null ]
+      [ "Process::ScriptTabWidget", "class_process_1_1_script_tab_widget.html", null ],
+      [ "score::DocumentTabWidget", "classscore_1_1_document_tab_widget.html", null ]
     ] ],
     [ "QTextEdit", null, [
       [ "Scenario::CommentEdit", "class_scenario_1_1_comment_edit.html", null ]
@@ -5004,6 +5026,7 @@ var hierarchy =
       [ "Scenario::ExpressionEditorWidget", "class_scenario_1_1_expression_editor_widget.html", null ],
       [ "Scenario::IntervalSummaryWidget", "class_scenario_1_1_interval_summary_widget.html", null ],
       [ "Scenario::MetadataWidget", "class_scenario_1_1_metadata_widget.html", null ],
+      [ "Scenario::NodalOverview", "class_scenario_1_1_nodal_overview.html", null ],
       [ "Scenario::SelectionStackWidget", "class_scenario_1_1_selection_stack_widget.html", null ],
       [ "Scenario::Settings::SkinEditorWidget", "class_scenario_1_1_settings_1_1_skin_editor_widget.html", null ],
       [ "Scenario::SimpleExpressionEditorWidget", "class_scenario_1_1_simple_expression_editor_widget.html", null ],
@@ -5037,15 +5060,19 @@ var hierarchy =
         [ "score::ValueLogDoubleSlider", "structscore_1_1_value_log_double_slider.html", null ],
         [ "score::VolumeSlider", "structscore_1_1_volume_slider.html", null ]
       ] ],
+      [ "score::EdgeStrip", "classscore_1_1_edge_strip.html", null ],
       [ "score::ExampleCard", "classscore_1_1_example_card.html", null ],
       [ "score::FixedTabWidget", "classscore_1_1_fixed_tab_widget.html", null ],
       [ "score::FormWidget", "classscore_1_1_form_widget.html", null ],
       [ "score::HSeparator", "classscore_1_1_h_separator.html", null ],
+      [ "score::HeaderBar", "classscore_1_1_header_bar.html", null ],
+      [ "score::HeaderTabs", "classscore_1_1_header_tabs.html", null ],
       [ "score::IntSlider", "classscore_1_1_int_slider.html", [
         [ "score::ComboSlider", "structscore_1_1_combo_slider.html", null ],
         [ "score::ValueSlider", "structscore_1_1_value_slider.html", null ]
       ] ],
       [ "score::InteractiveLabel", "classscore_1_1_interactive_label.html", null ],
+      [ "score::NavigationBar", "classscore_1_1_navigation_bar.html", null ],
       [ "score::RangeWidget", "classscore_1_1_range_widget.html", null ],
       [ "score::RectWidget", "classscore_1_1_rect_widget.html", null ],
       [ "score::StartScreen", "classscore_1_1_start_screen.html", null ],
@@ -5236,6 +5263,7 @@ var hierarchy =
     [ "Curve::SegmentIdAllocator", "class_curve_1_1_segment_id_allocator.html", null ],
     [ "Explorer::SelectedNodes", "struct_explorer_1_1_selected_nodes.html", null ],
     [ "Scenario::SelectedNodes", "struct_scenario_1_1_selected_nodes.html", null ],
+    [ "score::SelectionColors", "structscore_1_1_selection_colors.html", null ],
     [ "score::SelectionDispatcher", "classscore_1_1_selection_dispatcher.html", null ],
     [ "score::SerializableInterface< T >", "classscore_1_1_serializable_interface.html", null ],
     [ "score::SerializableInterface< DocumentPluginFactory >", "classscore_1_1_serializable_interface.html", [
@@ -5437,6 +5465,7 @@ var hierarchy =
       [ "Curve::CurveLayerFactory_T< Model_T, LayerPresenter_T, LayerView_T, CurveColors_T, HeaderDelegate_T >", "class_curve_1_1_curve_layer_factory___t.html", null ]
     ] ],
     [ "score::SubtypeVariant< Base, Args >", "classscore_1_1_subtype_variant.html", null ],
+    [ "score::Surfaces", "structscore_1_1_surfaces.html", null ],
     [ "score::gfx::SwapChainFrameGuard", "structscore_1_1gfx_1_1_swap_chain_frame_guard.html", null ],
     [ "ao::Switch", "structao_1_1_switch.html", null ],
     [ "Nodes::Looper::switches", "struct_nodes_1_1_looper_1_1switches.html", null ],
@@ -5580,6 +5609,7 @@ var hierarchy =
     [ "Ui::MidiDisplay::Node::TimeAxis", "struct_ui_1_1_midi_display_1_1_node_1_1_time_axis.html", null ],
     [ "Scenario::Timebars", "struct_scenario_1_1_timebars.html", null ],
     [ "WidgetFactory::TimeChooserT< Normalizer >", "struct_widget_factory_1_1_time_chooser_t.html", null ],
+    [ "score::TimeColumns", "structscore_1_1_time_columns.html", null ],
     [ "avnd_tools::EntityToMidi::timed_msg", "structavnd__tools_1_1_entity_to_midi_1_1timed__msg.html", null ],
     [ "Patternist::TimeGrid", "struct_patternist_1_1_time_grid.html", null ],
     [ "mtk::midi_clock::timeline_clock", "structmtk_1_1midi__clock_1_1timeline__clock.html", null ],
@@ -5946,6 +5976,7 @@ var hierarchy =
     ] ],
     [ "Gfx::WindowCapture::WindowCaptureSettings", "struct_gfx_1_1_window_capture_1_1_window_capture_settings.html", null ],
     [ "vst3::WindowContainer", "structvst3_1_1_window_container.html", null ],
+    [ "score::WindowGrip", "classscore_1_1_window_grip.html", null ],
     [ "score::gfx::MultiWindowNode::WindowOutput", "structscore_1_1gfx_1_1_multi_window_node_1_1_window_output.html", null ],
     [ "Gfx::WindowOutputSettings", "struct_gfx_1_1_window_output_settings.html", null ],
     [ "Gfx::WindowSettings", "struct_gfx_1_1_window_settings.html", null ],

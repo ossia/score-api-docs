@@ -5,5 +5,6 @@ var searchData=
   ['amd_2',['Amd',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4abfd16f84e6b719aba6717bf2f3eb3580',1,'score::gfx::interop']]],
   ['amdpinned_3',['AmdPinned',['../_host_pinned_ring_8hpp.html#aca2bab1bfc42531f496092e2ebb22b8ea31b1ef76593a370bda5a4c6db94a4a7b',1,'score::gfx::interop']]],
   ['apple_4',['Apple',['../_gpu_capabilities_8hpp.html#ae4b701ff991e6e61d1e53cbdf24069b4a9f6290f4436e5a2351f12e03b6433c3c',1,'score::gfx::interop']]],
-  ['atstart_5',['AtStart',['../struct_recording_1_1_record_options.html#a0d09924df708682092649276f18b3789afcf908843999113ed917adfa7d3582fe',1,'Recording::RecordOptions']]]
+  ['atstart_5',['AtStart',['../struct_recording_1_1_record_options.html#a0d09924df708682092649276f18b3789afcf908843999113ed917adfa7d3582fe',1,'Recording::RecordOptions']]],
+  ['automatic_6',['Automatic',['../class_scenario_1_1_nodal_overview.html#ac368efb276d831fdcd4875fbef0871f3a38b4cf83768cb5c63663a98236c3740f',1,'Scenario::NodalOverview']]]
 ];

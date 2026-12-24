@@ -57,6 +57,7 @@ var dir_e513620bfe3b582c58bf7f90170181cb =
     [ "ProjectConsolidation.hpp", "_project_consolidation_8hpp_source.html", null ],
     [ "ProjectConsolidationDialog.hpp", "_project_consolidation_dialog_8hpp_source.html", null ],
     [ "ProjectFilesApplicationPlugin.hpp", "_project_files_application_plugin_8hpp_source.html", null ],
+    [ "Schematic.hpp", "_schematic_8hpp_source.html", null ],
     [ "TakeFiles.hpp", "_take_files_8hpp_source.html", null ],
     [ "TakeMidiFile.hpp", "_take_midi_file_8hpp_source.html", null ],
     [ "TimeValue.hpp", "_time_value_8hpp_source.html", null ],

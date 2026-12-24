@@ -129,6 +129,21 @@ QSize&#160;</td><td class="memItemRight" valign="bottom"><b>sizeHint</b> () cons
 <tr class="separator:a28dd3521e4387282f5a71519f674e091"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a39244bd7690d9f52f3d341311bf7c18b" id="r_a39244bd7690d9f52f3d341311bf7c18b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_fixed_tab_widget.html#a39244bd7690d9f52f3d341311bf7c18b">setFoldable</a> (bool foldable)</td></tr>
 <tr class="separator:a39244bd7690d9f52f3d341311bf7c18b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b9457e825094aa082e11e43720bbbf2" id="r_a7b9457e825094aa082e11e43720bbbf2"><td class="memItemLeft" align="right" valign="top">QToolBar *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_fixed_tab_widget.html#a7b9457e825094aa082e11e43720bbbf2">detachButtons</a> (Qt::Edge edge)</td></tr>
+<tr class="separator:a7b9457e825094aa082e11e43720bbbf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f6dc46d69a040b063085c5692424612" id="r_a2f6dc46d69a040b063085c5692424612"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_fixed_tab_widget.html#a2f6dc46d69a040b063085c5692424612">setSecondaryPriority</a> (int priority)</td></tr>
+<tr class="separator:a2f6dc46d69a040b063085c5692424612"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63fdb39ffcbaf79121abdd144c9fd752" id="r_a63fdb39ffcbaf79121abdd144c9fd752"><td class="memItemLeft" align="right" valign="top"><a id="a63fdb39ffcbaf79121abdd144c9fd752" name="a63fdb39ffcbaf79121abdd144c9fd752"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setShowNames</b> (bool show)</td></tr>
+<tr class="memdesc:a63fdb39ffcbaf79121abdd144c9fd752"><td class="mdescLeft">&#160;</td><td class="mdescRight">Draw each panel's name beside its icon on the buttons. <br /></td></tr>
+<tr class="separator:a63fdb39ffcbaf79121abdd144c9fd752"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acec1d29e30d57af8d9b9c5227932e35b" id="r_acec1d29e30d57af8d9b9c5227932e35b"><td class="memItemLeft" align="right" valign="top"><a id="acec1d29e30d57af8d9b9c5227932e35b" name="acec1d29e30d57af8d9b9c5227932e35b"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>showNames</b> () const noexcept</td></tr>
+<tr class="separator:acec1d29e30d57af8d9b9c5227932e35b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f4f3d610bc98ec9530db2177395ccfa" id="r_a5f4f3d610bc98ec9530db2177395ccfa"><td class="memItemLeft" align="right" valign="top"><a id="a5f4f3d610bc98ec9530db2177395ccfa" name="a5f4f3d610bc98ec9530db2177395ccfa"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setContentMargins</b> (QMargins m)</td></tr>
+<tr class="memdesc:a5f4f3d610bc98ec9530db2177395ccfa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Around the panels, inside whatever is put above them (a title...) <br /></td></tr>
+<tr class="separator:a5f4f3d610bc98ec9530db2177395ccfa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe28a19b0317e3e095e466f2702fe999" id="r_afe28a19b0317e3e095e466f2702fe999"><td class="memItemLeft" align="right" valign="top"><a id="afe28a19b0317e3e095e466f2702fe999" name="afe28a19b0317e3e095e466f2702fe999"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setTab</b> (int index)</td></tr>
 <tr class="separator:afe28a19b0317e3e095e466f2702fe999"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -177,6 +192,25 @@ QBrush&#160;</td><td class="memItemRight" valign="bottom"><b>brush</b></td></tr>
 <tr class="separator:a5302807766ac7adcee52f137bca28b0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a7b9457e825094aa082e11e43720bbbf2" name="a7b9457e825094aa082e11e43720bbbf2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b9457e825094aa082e11e43720bbbf2">&#9670;&#160;</a></span>detachButtons()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QToolBar * score::FixedTabWidget::detachButtons </td>
+          <td>(</td>
+          <td class="paramtype">Qt::Edge&#160;</td>
+          <td class="paramname"><em>edge</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The buttons in a column on a window edge, rather than in a row under the tabs. The toolbar is taken out of the widget: the caller lays it out. Names, when shown, go under the icons and read top to bottom on either edge. </p>
+
+</div>
+</div>
 <a id="a39244bd7690d9f52f3d341311bf7c18b" name="a39244bd7690d9f52f3d341311bf7c18b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a39244bd7690d9f52f3d341311bf7c18b">&#9670;&#160;</a></span>setFoldable()</h2>
 
@@ -193,6 +227,25 @@ QBrush&#160;</td><td class="memItemRight" valign="bottom"><b>brush</b></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Whether clicking the shown tab's button unchecks it, for a pane that folds away when no tab is shown. Otherwise a tab always stays checked. </p>
+
+</div>
+</div>
+<a id="a2f6dc46d69a040b063085c5692424612" name="a2f6dc46d69a040b063085c5692424612"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f6dc46d69a040b063085c5692424612">&#9670;&#160;</a></span>setSecondaryPriority()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::FixedTabWidget::setSecondaryPriority </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>priority</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Tabs whose priority is below this go to the far end of the buttons, after a gap: the panels that are opened less often. </p>
 
 </div>
 </div>

@@ -12,6 +12,8 @@ var searchData=
   ['zonecolor_9',['zoneColor',['../namespace_ui_1_1_monitor.html#abc321ea6985c0d6d560dd484f94338ac',1,'Ui::Monitor']]],
   ['zonegradient_10',['zoneGradient',['../namespace_ui_1_1_monitor.html#ab20f370c16f73ed6d5e86da30e4c9132',1,'Ui::Monitor']]],
   ['zoom_11',['zoom',['../class_scenario_1_1_nodal_interval_view.html#a89a03a292e6df9163fb54e6d4cc434ae',1,'Scenario::NodalIntervalView']]],
-  ['zoomitem_12',['ZoomItem',['../classscore_1_1_zoom_item.html',1,'score']]],
-  ['zpos_13',['ZPos',['../class_scenario_1_1_z_pos.html',1,'Scenario']]]
+  ['zoomby_12',['zoomBy',['../class_scenario_1_1_nodal_interval_view.html#a20142582901a3de0576bd2c2904ab331',1,'Scenario::NodalIntervalView']]],
+  ['zoomitem_13',['ZoomItem',['../classscore_1_1_zoom_item.html',1,'score']]],
+  ['zoomtools_14',['zoomTools',['../class_scenario_1_1_scenario_document_view.html#a866c011a6600dd7d1b29049dc6b800ca',1,'Scenario::ScenarioDocumentView']]],
+  ['zpos_15',['ZPos',['../class_scenario_1_1_z_pos.html',1,'Scenario']]]
 ];

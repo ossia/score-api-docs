@@ -1,5 +1,8 @@
 var NAVTREEINDEX4 =
 {
+"_local_protocol_factory_8hpp_source.html":[13,0,0,2,14,2,0,1],
+"_local_protocol_settings_widget_8hpp_source.html":[13,0,0,2,14,2,0,2],
+"_local_specific_settings_8hpp_source.html":[13,0,0,2,14,2,0,3],
 "_local_tree_2_interval_component_8hpp_source.html":[13,0,0,2,32,3,1],
 "_local_tree_2_process_component_8hpp_source.html":[13,0,0,2,3,2,0],
 "_local_tree_2_scenario_component_8hpp_source.html":[13,0,0,2,32,3,2],
@@ -62,8 +65,8 @@ var NAVTREEINDEX4 =
 "_media_trim_8hpp_source.html":[13,0,0,2,3,4,35],
 "_media_trim_dialog_8hpp_source.html":[13,0,0,2,3,4,36],
 "_media_trimmer_8hpp_source.html":[13,0,0,2,3,4,37],
-"_menu_8hpp_source.html":[13,0,0,1,1,0,2],
-"_menu_manager_8hpp_source.html":[13,0,0,1,1,0,3],
+"_menu_8hpp_source.html":[13,0,0,1,1,0,3],
+"_menu_manager_8hpp_source.html":[13,0,0,1,1,0,4],
 "_merge_events_8hpp_source.html":[13,0,0,2,32,4,1,5,3,0],
 "_merge_geometries_node_8hpp_source.html":[13,0,0,2,17,1,4,31],
 "_merge_time_syncs_8hpp_source.html":[13,0,0,2,32,4,1,5,3,1],
@@ -196,6 +199,7 @@ var NAVTREEINDEX4 =
 "_network_session_interface_8hpp_source.html":[13,0,0,1,1,8,0,1],
 "_newest_packet_8hpp_source.html":[13,0,0,2,24,2,11],
 "_nodal_interval_view_8hpp_source.html":[13,0,0,2,32,4,3,5,0,3],
+"_nodal_overview_8hpp_source.html":[13,0,0,2,32,4,3,7,5],
 "_node_based_item_model_8hpp_source.html":[13,0,0,2,0,0,1,0],
 "_node_display_methods_8hpp_source.html":[13,0,0,2,0,0,1,1],
 "_node_item_8hpp_source.html":[13,0,0,2,3,4,3,13],
@@ -245,9 +249,5 @@ var NAVTREEINDEX4 =
 "_overdub_notes_8hpp_source.html":[13,0,0,2,30,0,6,1],
 "_owning_vector_8hpp_source.html":[13,0,0,1,1,12,2,7],
 "_p016_8hpp_source.html":[13,0,0,2,17,1,4,0,23],
-"_p210_8hpp_source.html":[13,0,0,2,17,1,4,0,24],
-"_p216_8hpp_source.html":[13,0,0,2,17,1,4,1,8],
-"_p216_packed_8hpp_source.html":[13,0,0,2,17,1,4,1,9],
-"_p410_8hpp_source.html":[13,0,0,2,17,1,4,0,25],
-"_p_a16_8hpp_source.html":[13,0,0,2,17,1,4,0,26]
+"_p210_8hpp_source.html":[13,0,0,2,17,1,4,0,24]
 };
