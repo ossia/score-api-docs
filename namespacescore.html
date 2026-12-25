@@ -651,6 +651,22 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_network_session_interface.html">NetworkSessionInterface</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implemented by an application plug-in able to join a collaborative session hosted by another instance of score.  <a href="classscore_1_1_network_session_interface.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_notification.html">Notification</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a card in the corner of the main window says.  <a href="structscore_1_1_notification.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_notification_action.html">NotificationAction</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_notification_card.html">NotificationCard</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_notification_more.html">NotificationMore</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">"4 more", above the cards  <a href="classscore_1_1_notification_more.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_notifications.html">Notifications</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The notifications shown, and those of the session. GUI thread only.  <a href="classscore_1_1_notifications.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_notification_stack.html">NotificationStack</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The cards of the notifications, in the bottom right corner of a part of a window.  <a href="classscore_1_1_notification_stack.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_numbered_event.html">NumberedEvent</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_numbered_with_path___event.html">NumberedWithPath_Event</a></td></tr>
@@ -1257,6 +1273,12 @@ Enumerations</h2></td></tr>
  }</td></tr>
 <tr class="memdesc:a7c2305e8359e14e345fd90e3f73578fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where a platform's drag puts the pointer on a QDrag::dragCursor pixmap.  <a href="namespacescore.html#a7c2305e8359e14e345fd90e3f73578fc">More...</a><br /></td></tr>
 <tr class="separator:a7c2305e8359e14e345fd90e3f73578fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a799b16029fffaafdf9e4f2761bf528a4" id="r_a799b16029fffaafdf9e4f2761bf528a4"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a799b16029fffaafdf9e4f2761bf528a4">NotificationKind</a> : uint8_t { <b>Information</b>
+, <b>Warning</b>
+, <b>Error</b>
+, <a class="el" href="namespacescore.html#a799b16029fffaafdf9e4f2761bf528a4a46b5f8c58b679b4243cbdb5749642c86">Progress</a>
+ }</td></tr>
+<tr class="separator:a799b16029fffaafdf9e4f2761bf528a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad3834cbcd77e334a4ab6ebfd20d4e61d" id="r_ad3834cbcd77e334a4ab6ebfd20d4e61d"><td class="memItemLeft" align="right" valign="top"><a id="ad3834cbcd77e334a4ab6ebfd20d4e61d" name="ad3834cbcd77e334a4ab6ebfd20d4e61d"></a>enum &#160;</td><td class="memItemRight" valign="bottom"><b>TimeMode</b> { <b>Bars</b>
 , <b>Seconds</b>
 , <b>Flicks</b>
@@ -1881,9 +1903,16 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>question</b> (QWidget 
 <tr class="memitem:abba45c739e24c9bc593717658499308a" id="r_abba45c739e24c9bc593717658499308a"><td class="memItemLeft" align="right" valign="top"><a id="abba45c739e24c9bc593717658499308a" name="abba45c739e24c9bc593717658499308a"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>information</b> (QWidget *parent, const QString &amp;title, const QString &amp;text)</td></tr>
 <tr class="separator:abba45c739e24c9bc593717658499308a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab1f739e12686a50ff15cac58902496bb" id="r_ab1f739e12686a50ff15cac58902496bb"><td class="memItemLeft" align="right" valign="top"><a id="ab1f739e12686a50ff15cac58902496bb" name="ab1f739e12686a50ff15cac58902496bb"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>warning</b> (QWidget *parent, const QString &amp;title, const QString &amp;text)</td></tr>
+<tr class="memitem:ab1f739e12686a50ff15cac58902496bb" id="r_ab1f739e12686a50ff15cac58902496bb"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#ab1f739e12686a50ff15cac58902496bb">warning</a> (QWidget *parent, const QString &amp;title, const QString &amp;text)</td></tr>
 <tr class="separator:ab1f739e12686a50ff15cac58902496bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d9b15452458f165f3418522e904fd67" id="r_a0d9b15452458f165f3418522e904fd67"><td class="memItemLeft" align="right" valign="top"><a id="a0d9b15452458f165f3418522e904fd67" name="a0d9b15452458f165f3418522e904fd67"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>notify</b> (<a class="el" href="structscore_1_1_notification.html">Notification</a> n)</td></tr>
+<tr class="memdesc:a0d9b15452458f165f3418522e904fd67"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shows a notification, without waiting for anyone. From any thread. <br /></td></tr>
+<tr class="separator:a0d9b15452458f165f3418522e904fd67"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8691c5c9ba534528247e92bbb0180b1" id="r_ab8691c5c9ba534528247e92bbb0180b1"><td class="memItemLeft" align="right" valign="top"><a id="ab8691c5c9ba534528247e92bbb0180b1" name="ab8691c5c9ba534528247e92bbb0180b1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>dismissNotification</b> (const QString &amp;id)</td></tr>
+<tr class="memdesc:ab8691c5c9ba534528247e92bbb0180b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The problem is solved, or the work over. From any thread. <br /></td></tr>
+<tr class="separator:ab8691c5c9ba534528247e92bbb0180b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1dbaae04c9ac61505db2d8c1255ca612" id="r_a1dbaae04c9ac61505db2d8c1255ca612"><td class="memItemLeft" align="right" valign="top"><a id="a1dbaae04c9ac61505db2d8c1255ca612" name="a1dbaae04c9ac61505db2d8c1255ca612"></a>
 QImage&#160;</td><td class="memItemRight" valign="bottom"><b>get_image</b> (QString str, QString svg={})</td></tr>
 <tr class="separator:a1dbaae04c9ac61505db2d8c1255ca612"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2126,6 +2155,32 @@ TimeMode&#160;</td><td class="memItemRight" valign="bottom"><b>globalTimeMode</b
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a41d584dc2ada3da7ca1d79230b104bcfa3ac705f2acd51a4613f9188c05c91d0d" name="a41d584dc2ada3da7ca1d79230b104bcfa3ac705f2acd51a4613f9188c05c91d0d"></a>Valid&#160;</td><td class="fielddoc"><p>No tint: the widget inherits the application palette. </p>
 </td></tr>
 <tr><td class="fieldname"><a id="a41d584dc2ada3da7ca1d79230b104bcfa88183b946cc5f0e8c96b2e66e1c74a7e" name="a41d584dc2ada3da7ca1d79230b104bcfa88183b946cc5f0e8c96b2e66e1c74a7e"></a>Unknown&#160;</td><td class="fielddoc"><p>Well-formed but does not resolve to anything. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a799b16029fffaafdf9e4f2761bf528a4" name="a799b16029fffaafdf9e4f2761bf528a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a799b16029fffaafdf9e4f2761bf528a4">&#9670;&#160;</a></span>NotificationKind</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="namespacescore.html#a799b16029fffaafdf9e4f2761bf528a4">score::NotificationKind</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a799b16029fffaafdf9e4f2761bf528a4a46b5f8c58b679b4243cbdb5749642c86" name="a799b16029fffaafdf9e4f2761bf528a4a46b5f8c58b679b4243cbdb5749642c86"></a>Progress&#160;</td><td class="fielddoc"><p>Something under way, which replaces itself by one of the others when done. </p>
 </td></tr>
 </table>
 
@@ -5083,6 +5138,41 @@ template&lt;typename T &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>A std::filesystem::path from a UTF-8 string, whatever the platform: path(std::string) uses the ANSI code page on Windows </p>
+
+</div>
+</div>
+<a id="ab1f739e12686a50ff15cac58902496bb" name="ab1f739e12686a50ff15cac58902496bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1f739e12686a50ff15cac58902496bb">&#9670;&#160;</a></span>warning()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int score::warning </td>
+          <td>(</td>
+          <td class="paramtype">QWidget *&#160;</td>
+          <td class="paramname"><em>parent</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>title</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>text</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A notification of the main window (see <a class="el" href="_notifications_8hpp_source.html">score/widgets/Notifications.hpp</a>), which does not wait; a dialog, which does, when it is about one. </p>
 
 </div>
 </div>

@@ -140,41 +140,22 @@ const uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><b>value</b> 
 <tr class="memitem:a1d8a6881ab3beebb957d67eabf24b6bc" id="r_a1d8a6881ab3beebb957d67eabf24b6bc"><td class="memItemLeft" align="right" valign="top"><a id="a1d8a6881ab3beebb957d67eabf24b6bc" name="a1d8a6881ab3beebb957d67eabf24b6bc"></a>
 uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>value_size</b> () const noexcept</td></tr>
 <tr class="separator:a1d8a6881ab3beebb957d67eabf24b6bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aebb59052017bda2e80a6f27625b0643c" id="r_aebb59052017bda2e80a6f27625b0643c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_l_v2_1_1patch__message.html#aebb59052017bda2e80a6f27625b0643c">set</a> (const ossia::value &amp;v) noexcept</td></tr>
-<tr class="separator:aebb59052017bda2e80a6f27625b0643c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af83e53cf3fc05526402eb8569ee3002a" id="r_af83e53cf3fc05526402eb8569ee3002a"><td class="memItemLeft" align="right" valign="top"><a id="af83e53cf3fc05526402eb8569ee3002a" name="af83e53cf3fc05526402eb8569ee3002a"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>set</b> (const <a class="el" href="struct_l_v2_1_1_host_context.html">HostContext</a> &amp;h, const LV2_Atom &amp;atom) noexcept</td></tr>
-<tr class="memdesc:af83e53cf3fc05526402eb8569ee3002a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same from an atom of a plug-in. <br /></td></tr>
-<tr class="separator:af83e53cf3fc05526402eb8569ee3002a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac164fca8cccba1c530f3e29461906da9" id="r_ac164fca8cccba1c530f3e29461906da9"><td class="memItemLeft" align="right" valign="top"><a id="ac164fca8cccba1c530f3e29461906da9" name="ac164fca8cccba1c530f3e29461906da9"></a>
+patch_change&#160;</td><td class="memItemRight" valign="bottom"><b>set</b> (const ossia::value &amp;v) noexcept</td></tr>
+<tr class="memdesc:ac164fca8cccba1c530f3e29461906da9"><td class="mdescLeft">&#160;</td><td class="mdescRight">A text is cut at its first null character. <br /></td></tr>
+<tr class="separator:ac164fca8cccba1c530f3e29461906da9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a421275d8be328a7ee507c5df0ee9e532" id="r_a421275d8be328a7ee507c5df0ee9e532"><td class="memItemLeft" align="right" valign="top"><a id="a421275d8be328a7ee507c5df0ee9e532" name="a421275d8be328a7ee507c5df0ee9e532"></a>
+patch_change&#160;</td><td class="memItemRight" valign="bottom"><b>set</b> (const <a class="el" href="struct_l_v2_1_1_host_context.html">HostContext</a> &amp;h, const LV2_Atom &amp;atom) noexcept</td></tr>
+<tr class="memdesc:a421275d8be328a7ee507c5df0ee9e532"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same from an atom of a plug-in. <br /></td></tr>
+<tr class="separator:a421275d8be328a7ee507c5df0ee9e532"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2703ea2ae68adae9ee1ea3a428b46dea" id="r_a2703ea2ae68adae9ee1ea3a428b46dea"><td class="memItemLeft" align="right" valign="top"><a id="a2703ea2ae68adae9ee1ea3a428b46dea" name="a2703ea2ae68adae9ee1ea3a428b46dea"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>hash</b> () const noexcept</td></tr>
+<tr class="memdesc:a2703ea2ae68adae9ee1ea3a428b46dea"><td class="mdescLeft">&#160;</td><td class="mdescRight">To compare the value with what plug-ins say, 0 for none. <br /></td></tr>
+<tr class="separator:a2703ea2ae68adae9ee1ea3a428b46dea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad031272454d5eb05498ef5958bb67ef1" id="r_ad031272454d5eb05498ef5958bb67ef1"><td class="memItemLeft" align="right" valign="top"><a id="ad031272454d5eb05498ef5958bb67ef1" name="ad031272454d5eb05498ef5958bb67ef1"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>hash</b> (const <a class="el" href="struct_l_v2_1_1_host_context.html">HostContext</a> &amp;h, const LV2_Atom &amp;atom) const noexcept</td></tr>
+<tr class="separator:ad031272454d5eb05498ef5958bb67ef1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Member Function Documentation</h2>
-<a id="aebb59052017bda2e80a6f27625b0643c" name="aebb59052017bda2e80a6f27625b0643c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aebb59052017bda2e80a6f27625b0643c">&#9670;&#160;</a></span>set()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool LV2::patch_message::set </td>
-          <td>(</td>
-          <td class="paramtype">const ossia::value &amp;&#160;</td>
-          <td class="paramname"><em>v</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>False when it is the value already, is not one for this parameter, or has no room in the port. A text is cut at its first null character. </p>
-
-</div>
-</div>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><a class="el" href="_patch_message_8hpp_source.html">PatchMessage.hpp</a></li>
 </ul>

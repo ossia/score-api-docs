@@ -195,6 +195,8 @@ static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>reco
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:a157577a4c44f608ea0db2d4a9f822a8d" id="r_a157577a4c44f608ea0db2d4a9f822a8d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_layer_presenter.html#a157577a4c44f608ea0db2d4a9f822a8d">requestContextMenu</a> (const QPoint &amp;pos, const QPointF &amp;scenePos)</td></tr>
+<tr class="separator:a157577a4c44f608ea0db2d4a9f822a8d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a396616d5d037ba872128edab8e017048" id="r_a396616d5d037ba872128edab8e017048"><td class="memItemLeft" align="right" valign="top"><a id="a396616d5d037ba872128edab8e017048" name="a396616d5d037ba872128edab8e017048"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>handlePresetDrop</b> (const QPointF &amp;pt, const QMimeData &amp;mime)</td></tr>
 <tr class="separator:a396616d5d037ba872128edab8e017048"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -211,6 +213,44 @@ Protected Attributes</h2></td></tr>
 const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>m_process</b></td></tr>
 <tr class="separator:a569562954e1aeab337af9e50544d5567"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a157577a4c44f608ea0db2d4a9f822a8d" name="a157577a4c44f608ea0db2d4a9f822a8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a157577a4c44f608ea0db2d4a9f822a8d">&#9670;&#160;</a></span>requestContextMenu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Process::LayerPresenter::requestContextMenu </td>
+          <td>(</td>
+          <td class="paramtype">const QPoint &amp;&#160;</td>
+          <td class="paramname"><em>pos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QPointF &amp;&#160;</td>
+          <td class="paramname"><em>scenePos</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The menu is only shown for the layer that has the focus, which is given through the event loop: contextMenuRequested is sent after that. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_layer_presenter_8hpp_source.html">LayerPresenter.hpp</a></li>
 <li><b>LayerPresenter.cpp</b></li>

@@ -151,26 +151,27 @@ $(document).ready(function(){initNavTree('_pd_inspector_widget_8hpp_source.html'
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  <a class="code hl_class" href="class_explorer_1_1_device_explorer_model.html">Explorer::DeviceExplorerModel</a>&amp; m_explorer;</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  QLineEdit m_ledit;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <a class="code hl_class" href="classscore_1_1_margin_less.html">score::MarginLess&lt;QVBoxLayout&gt;</a> m_lay;</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  QWidget m_portwidg;</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  <a class="code hl_class" href="classscore_1_1_margin_less.html">score::MarginLess&lt;QFormLayout&gt;</a> m_sublay;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  QSpinBox m_audioIn, m_audioOut;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  QCheckBox m_midiIn, m_midiOut;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>};</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  QString m_shown;</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  <a class="code hl_class" href="classscore_1_1_margin_less.html">score::MarginLess&lt;QVBoxLayout&gt;</a> m_lay;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  QWidget m_portwidg;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <a class="code hl_class" href="classscore_1_1_margin_less.html">score::MarginLess&lt;QFormLayout&gt;</a> m_sublay;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  QSpinBox m_audioIn, m_audioOut;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  QCheckBox m_midiIn, m_midiOut;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
 </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="foldopen" id="foldopen00049" data-start="{" data-end="};">
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno"><a class="line" href="class_pd_1_1_inspector_factory.html">   49</a></span><span class="keyword">class </span><a class="code hl_class" href="class_pd_1_1_inspector_factory.html">InspectorFactory</a> final</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    : <span class="keyword">public</span> <a class="code hl_class" href="class_process_1_1_inspector_widget_delegate_factory___t.html">Process::InspectorWidgetDelegateFactory_T</a>&lt;ProcessModel, PdWidget&gt;</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>{</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  SCORE_CONCRETE(<span class="stringliteral">&quot;ac3f1317-1381-4a19-a10f-2e7ae711bf58&quot;</span>)</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="};">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="class_pd_1_1_inspector_factory.html">   50</a></span><span class="keyword">class </span><a class="code hl_class" href="class_pd_1_1_inspector_factory.html">InspectorFactory</a> final</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    : <span class="keyword">public</span> <a class="code hl_class" href="class_process_1_1_inspector_widget_delegate_factory___t.html">Process::InspectorWidgetDelegateFactory_T</a>&lt;ProcessModel, PdWidget&gt;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>{</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  SCORE_CONCRETE(<span class="stringliteral">&quot;ac3f1317-1381-4a19-a10f-2e7ae711bf58&quot;</span>)</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>};</div>
 </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>}</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>}</div>
 <div class="ttc" id="aclass_command_dispatcher_html"><div class="ttname"><a href="class_command_dispatcher.html">CommandDispatcher</a></div><div class="ttdoc">The CommandDispatcher class.</div><div class="ttdef"><b>Definition</b> CommandDispatcher.hpp:13</div></div>
 <div class="ttc" id="aclass_explorer_1_1_device_explorer_model_html"><div class="ttname"><a href="class_explorer_1_1_device_explorer_model.html">Explorer::DeviceExplorerModel</a></div><div class="ttdef"><b>Definition</b> DeviceExplorerModel.hpp:68</div></div>
-<div class="ttc" id="aclass_pd_1_1_inspector_factory_html"><div class="ttname"><a href="class_pd_1_1_inspector_factory.html">Pd::InspectorFactory</a></div><div class="ttdef"><b>Definition</b> PdInspectorWidget.hpp:51</div></div>
+<div class="ttc" id="aclass_pd_1_1_inspector_factory_html"><div class="ttname"><a href="class_pd_1_1_inspector_factory.html">Pd::InspectorFactory</a></div><div class="ttdef"><b>Definition</b> PdInspectorWidget.hpp:52</div></div>
 <div class="ttc" id="aclass_pd_1_1_pd_widget_html"><div class="ttname"><a href="class_pd_1_1_pd_widget.html">Pd::PdWidget</a></div><div class="ttdef"><b>Definition</b> PdInspectorWidget.hpp:22</div></div>
 <div class="ttc" id="aclass_pd_1_1_process_model_html"><div class="ttname"><a href="class_pd_1_1_process_model.html">Pd::ProcessModel</a></div><div class="ttdef"><b>Definition</b> PdProcess.hpp:37</div></div>
 <div class="ttc" id="aclass_process_1_1_inspector_widget_delegate___t_html"><div class="ttname"><a href="class_process_1_1_inspector_widget_delegate___t.html">Process::InspectorWidgetDelegate_T</a></div><div class="ttdef"><b>Definition</b> ProcessInspectorWidgetDelegate.hpp:13</div></div>

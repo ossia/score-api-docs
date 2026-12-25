@@ -197,6 +197,14 @@ std::vector&lt; <a class="el" href="struct_l_v2_1_1voice_1_1_time_port.html">Tim
 <tr class="memitem:aece0076d4fd494958f58748f2c51976f" id="r_aece0076d4fd494958f58748f2c51976f"><td class="memItemLeft" align="right" valign="top"><a id="aece0076d4fd494958f58748f2c51976f" name="aece0076d4fd494958f58748f2c51976f"></a>
 std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>patch_written</b></td></tr>
 <tr class="separator:aece0076d4fd494958f58748f2c51976f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a11fc71fc563954c3ee82c095d815fc2c" id="r_a11fc71fc563954c3ee82c095d815fc2c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1voice.html#a11fc71fc563954c3ee82c095d815fc2c">patch_unsure</a></td></tr>
+<tr class="separator:a11fc71fc563954c3ee82c095d815fc2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a039d3bc121343017e94c4d82da5c13a1" id="r_a039d3bc121343017e94c4d82da5c13a1"><td class="memItemLeft" align="right" valign="top"><a id="a039d3bc121343017e94c4d82da5c13a1" name="a039d3bc121343017e94c4d82da5c13a1"></a>
+std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>patch_again</b></td></tr>
+<tr class="memdesc:a039d3bc121343017e94c4d82da5c13a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The tick in which it was found to need the value again, see send_to_unsure. <br /></td></tr>
+<tr class="separator:a039d3bc121343017e94c4d82da5c13a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c12ccd926061fa51c69f9f61fd6a328" id="r_a0c12ccd926061fa51c69f9f61fd6a328"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1voice.html#a0c12ccd926061fa51c69f9f61fd6a328">patch_told</a></td></tr>
+<tr class="separator:a0c12ccd926061fa51c69f9f61fd6a328"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac8ec826b18bddd02b320220021a1d949" id="r_ac8ec826b18bddd02b320220021a1d949"><td class="memItemLeft" align="right" valign="top"><a id="ac8ec826b18bddd02b320220021a1d949" name="ac8ec826b18bddd02b320220021a1d949"></a>
 const LV2_Worker_Interface *&#160;</td><td class="memItemRight" valign="bottom"><b>worker</b> {}</td></tr>
 <tr class="memdesc:ac8ec826b18bddd02b320220021a1d949"><td class="mdescLeft">&#160;</td><td class="mdescRight">The worker interface of the instance, when it has a worker. <br /></td></tr>
@@ -320,6 +328,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>ran</b> {}</td></tr>
       </table>
 </div><div class="memdoc">
 <p>By patch:writable parameter, the version the instance has been given, and the one written for the coming run, 0 for none: it is given once that run takes place. </p>
+
+</div>
+</div>
+<a id="a0c12ccd926061fa51c69f9f61fd6a328" name="a0c12ccd926061fa51c69f9f61fd6a328"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c12ccd926061fa51c69f9f61fd6a328">&#9670;&#160;</a></span>patch_told</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint64_t&gt; LV2::voice::patch_told</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What the instance last said it has itself, as <a class="el" href="class_l_v2_1_1patch__message.html#a2703ea2ae68adae9ee1ea3a428b46dea" title="To compare the value with what plug-ins say, 0 for none.">patch_message::hash()</a>, 0 when it was given a value since. Not for the first one, whose word is the value. </p>
+
+</div>
+</div>
+<a id="a11fc71fc563954c3ee82c095d815fc2c" name="a11fc71fc563954c3ee82c095d815fc2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a11fc71fc563954c3ee82c095d815fc2c">&#9670;&#160;</a></span>patch_unsure</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint32_t&gt; LV2::voice::patch_unsure</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The version of which the instance may have another value, though it counts as given: voice 0 set it itself, or this instance set its own. It is sent when the parameter is set again, even to the same value. </p>
 
 </div>
 </div>

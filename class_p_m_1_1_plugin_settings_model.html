@@ -139,6 +139,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>installLibrary</b> (c
 <tr class="memitem:ac94679db6359afa2fbffa4b1edc5f8b5" id="r_ac94679db6359afa2fbffa4b1edc5f8b5"><td class="memItemLeft" align="right" valign="top"><a id="ac94679db6359afa2fbffa4b1edc5f8b5" name="ac94679db6359afa2fbffa4b1edc5f8b5"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>installSDK</b> ()</td></tr>
 <tr class="separator:ac94679db6359afa2fbffa4b1edc5f8b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adf2528d0e0c4744c01f1267ad4ebb926" id="r_adf2528d0e0c4744c01f1267ad4ebb926"><td class="memItemLeft" align="right" valign="top"><a id="adf2528d0e0c4744c01f1267ad4ebb926" name="adf2528d0e0c4744c01f1267ad4ebb926"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>installSDKFrom</b> (const QUrl &amp;url)</td></tr>
+<tr class="separator:adf2528d0e0c4744c01f1267ad4ebb926"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a38c311c3abc429031479efecbee11b99" id="r_a38c311c3abc429031479efecbee11b99"><td class="memItemLeft" align="right" valign="top"><a id="a38c311c3abc429031479efecbee11b99" name="a38c311c3abc429031479efecbee11b99"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>handleAddonList</b> (const QJsonObject &amp;)</td></tr>
 <tr class="separator:a38c311c3abc429031479efecbee11b99"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -179,12 +182,16 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>information</b> (QStr
 <tr class="memitem:ad309ca2d9c875579130fd189408e9eef" id="r_ad309ca2d9c875579130fd189408e9eef"><td class="memItemLeft" align="right" valign="top"><a id="ad309ca2d9c875579130fd189408e9eef" name="ad309ca2d9c875579130fd189408e9eef"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>warning</b> (QString title, QString description)</td></tr>
 <tr class="separator:ad309ca2d9c875579130fd189408e9eef"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab961cbd3e2a0d01a0d601f659545ce93" id="r_ab961cbd3e2a0d01a0d601f659545ce93"><td class="memItemLeft" align="right" valign="top"><a id="ab961cbd3e2a0d01a0d601f659545ce93" name="ab961cbd3e2a0d01a0d601f659545ce93"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>downloadPackage</b> (const <a class="el" href="struct_p_m_1_1_package.html">Package</a> &amp;addon, const QString &amp;installPath, std::function&lt; void(const QString &amp;destination)&gt; installed)</td></tr>
-<tr class="separator:ab961cbd3e2a0d01a0d601f659545ce93"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a49bc367e3f579369a07a8c130edbb58b" id="r_a49bc367e3f579369a07a8c130edbb58b"><td class="memItemLeft" align="right" valign="top"><a id="a49bc367e3f579369a07a8c130edbb58b" name="a49bc367e3f579369a07a8c130edbb58b"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>on_packageInstallSuccess</b> (const <a class="el" href="struct_p_m_1_1_package.html">Package</a> &amp;addon, const QString &amp;destination)</td></tr>
-<tr class="separator:a49bc367e3f579369a07a8c130edbb58b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae038ccc4fbbc883fe53c10a3810fefb4" id="r_ae038ccc4fbbc883fe53c10a3810fefb4"><td class="memItemLeft" align="right" valign="top"><a id="ae038ccc4fbbc883fe53c10a3810fefb4" name="ae038ccc4fbbc883fe53c10a3810fefb4"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>onSDKFailure</b> (const QUrl &amp;url, const QString &amp;err)</td></tr>
+<tr class="separator:ae038ccc4fbbc883fe53c10a3810fefb4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5af50dde40485f089a93149d082e4ca3" id="r_a5af50dde40485f089a93149d082e4ca3"><td class="memItemLeft" align="right" valign="top"><a id="a5af50dde40485f089a93149d082e4ca3" name="a5af50dde40485f089a93149d082e4ca3"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>downloadPackage</b> (const <a class="el" href="struct_p_m_1_1_package.html">Package</a> &amp;addon, const QString &amp;installPath, std::function&lt; QString(const QString &amp;destination)&gt; installed)</td></tr>
+<tr class="separator:a5af50dde40485f089a93149d082e4ca3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8de658fc36a6217a1570a9106902aab5" id="r_a8de658fc36a6217a1570a9106902aab5"><td class="memItemLeft" align="right" valign="top"><a id="a8de658fc36a6217a1570a9106902aab5" name="a8de658fc36a6217a1570a9106902aab5"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>on_packageInstallSuccess</b> (const <a class="el" href="struct_p_m_1_1_package.html">Package</a> &amp;addon, const QString &amp;destination)</td></tr>
+<tr class="memdesc:a8de658fc36a6217a1570a9106902aab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">What there is to say more than that it is installed. <br /></td></tr>
+<tr class="separator:a8de658fc36a6217a1570a9106902aab5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab3455b26ab9315f899312ea07efd19db" id="r_ab3455b26ab9315f899312ea07efd19db"><td class="memItemLeft" align="right" valign="top"><a id="ab3455b26ab9315f899312ea07efd19db" name="ab3455b26ab9315f899312ea07efd19db"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>on_packageInstallFailure</b> (const <a class="el" href="struct_p_m_1_1_package.html">Package</a> &amp;addon, const QString &amp;error)</td></tr>
 <tr class="separator:ab3455b26ab9315f899312ea07efd19db"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -210,6 +217,9 @@ QItemSelectionModel&#160;</td><td class="memItemRight" valign="bottom"><b>remote
 <tr class="memitem:ad4dec086e7b38b74fedb04a7ff8f8d31" id="r_ad4dec086e7b38b74fedb04a7ff8f8d31"><td class="memItemLeft" align="right" valign="top"><a id="ad4dec086e7b38b74fedb04a7ff8f8d31" name="ad4dec086e7b38b74fedb04a7ff8f8d31"></a>
 QNetworkAccessManager&#160;</td><td class="memItemRight" valign="bottom"><b>mgr</b></td></tr>
 <tr class="separator:ad4dec086e7b38b74fedb04a7ff8f8d31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab46c0c688e44d1aa733e7903e573c61d" id="r_ab46c0c688e44d1aa733e7903e573c61d"><td class="memItemLeft" align="right" valign="top"><a id="ab46c0c688e44d1aa733e7903e573c61d" name="ab46c0c688e44d1aa733e7903e573c61d"></a>
+<a class="el" href="class_p_m_1_1_downloads.html">Downloads</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_downloads</b></td></tr>
+<tr class="separator:ab46c0c688e44d1aa733e7903e573c61d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a769eab8feded1b86b4a9e0d9f6c2c238" id="r_a769eab8feded1b86b4a9e0d9f6c2c238"><td class="memItemLeft" align="right" valign="top"><a id="a769eab8feded1b86b4a9e0d9f6c2c238" name="a769eab8feded1b86b4a9e0d9f6c2c238"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_addonsToRetrieve</b> = 0</td></tr>
 <tr class="separator:a769eab8feded1b86b4a9e0d9f6c2c238"><td class="memSeparator" colspan="2">&#160;</td></tr>

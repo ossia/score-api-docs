@@ -14,6 +14,7 @@ var classscore_1_1_default_library =
     [ "progress", "classscore_1_1_default_library.html#a663b95cff014822c29d162d7c628341c", null ],
     [ "reportedInView", "classscore_1_1_default_library.html#a30eb9749b8c12216f0cf43dfca3f252b", null ],
     [ "setAvailable", "classscore_1_1_default_library.html#acf3f13c8002fc60dc76b05224e1d2c5f", null ],
+    [ "setCancelled", "classscore_1_1_default_library.html#ad9fff1565190b11eea10308f106dc712", null ],
     [ "setInstaller", "classscore_1_1_default_library.html#a94604d99b9c1506dfcf9dd438baa864e", null ],
     [ "setProgress", "classscore_1_1_default_library.html#a2881172805132a89cd7c93bf9ef4f0aa", null ]
 ];

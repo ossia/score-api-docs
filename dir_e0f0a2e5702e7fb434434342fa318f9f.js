@@ -20,6 +20,7 @@ var dir_e0f0a2e5702e7fb434434342fa318f9f =
     [ "MarginLess.hpp", "_margin_less_8hpp_source.html", null ],
     [ "MessageBox.hpp", "_message_box_8hpp_source.html", null ],
     [ "MimeData.hpp", "_mime_data_8hpp_source.html", null ],
+    [ "Notifications.hpp", "_notifications_8hpp_source.html", null ],
     [ "Pixmap.hpp", "_pixmap_8hpp_source.html", null ],
     [ "PluginWindow.hpp", "_plugin_window_8hpp_source.html", null ],
     [ "PromptLineEdit.hpp", "_prompt_line_edit_8hpp_source.html", null ],

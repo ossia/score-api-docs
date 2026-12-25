@@ -230,30 +230,31 @@ $(document).ready(function(){initNavTree('_execution_controller_8hpp_source.html
 <div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  <a class="code hl_class" href="class_scenario_1_1_scenario_document_model.html">Scenario::ScenarioDocumentModel</a>* currentScenarioModel();</div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  <a class="code hl_class" href="class_scenario_1_1_scenario_document_presenter.html">Scenario::ScenarioDocumentPresenter</a>* currentScenarioPresenter();</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  <a class="code hl_class" href="classscore_1_1_document.html">score::Document</a>* currentDocument() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  std::unique_ptr&lt;Execution::Clock&gt; makeClock(<span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp;);</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span> </div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a>&amp; context;</div>
-<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>  <a class="code hl_class" href="class_scenario_1_1_scenario_application_plugin.html">Scenario::ScenarioApplicationPlugin</a>&amp; m_scenario;</div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  <a class="code hl_class" href="class_scenario_1_1_transport_actions.html">Scenario::TransportActions</a>&amp; m_actions;</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  std::unique_ptr&lt;Execution::Clock&gt; m_clock;</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>  <a class="code hl_class" href="class_transport_1_1_transport_interface.html">Transport::TransportInterface</a>* m_transport{};</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span> </div>
-<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>  <span class="keyword">struct </span>IntervalToPlay</div>
-<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>  {</div>
-<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_class" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a>&amp; interval;</div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>    exec_setup_fun setup;</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <a class="code hl_struct" href="struct_time_val.html">::TimeVal</a> t;</div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>  };</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>  std::vector&lt;IntervalToPlay&gt; m_intervalsToPlay;</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>  <span class="keywordtype">bool</span> m_playing{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>  <span class="keywordtype">bool</span> m_paused{<span class="keyword">false</span>};</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  QPointer&lt;score::Document&gt; m_playingDocument;</div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  QPointer&lt;Scenario::IntervalModel&gt; m_playedInterval;</div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  <span class="keywordtype">bool</span> m_requestLocalPlay{};</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>};</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  <span class="keywordtype">bool</span> closing() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>  std::unique_ptr&lt;Execution::Clock&gt; makeClock(<span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp;);</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_g_u_i_application_context.html">score::GUIApplicationContext</a>&amp; context;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>  <a class="code hl_class" href="class_scenario_1_1_scenario_application_plugin.html">Scenario::ScenarioApplicationPlugin</a>&amp; m_scenario;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>  <a class="code hl_class" href="class_scenario_1_1_transport_actions.html">Scenario::TransportActions</a>&amp; m_actions;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>  std::unique_ptr&lt;Execution::Clock&gt; m_clock;</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>  <a class="code hl_class" href="class_transport_1_1_transport_interface.html">Transport::TransportInterface</a>* m_transport{};</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>  <span class="keyword">struct </span>IntervalToPlay</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>  {</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    QPointer&lt;Scenario::IntervalModel&gt; interval;</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    exec_setup_fun setup;</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <a class="code hl_struct" href="struct_time_val.html">::TimeVal</a> t;</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>  };</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>  std::vector&lt;IntervalToPlay&gt; m_intervalsToPlay;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  <span class="keywordtype">bool</span> m_playing{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  <span class="keywordtype">bool</span> m_paused{<span class="keyword">false</span>};</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  QPointer&lt;score::Document&gt; m_playingDocument;</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>  QPointer&lt;Scenario::IntervalModel&gt; m_playedInterval;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>  <span class="keywordtype">bool</span> m_requestLocalPlay{};</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>};</div>
 </div>
-<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>}</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>}</div>
 <div class="ttc" id="aclass_execution_1_1_execution_controller_html"><div class="ttname"><a href="class_execution_1_1_execution_controller.html">Execution::ExecutionController</a></div><div class="ttdef"><b>Definition</b> ExecutionController.hpp:34</div></div>
 <div class="ttc" id="aclass_scenario_1_1_interval_model_html"><div class="ttname"><a href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a></div><div class="ttdef"><b>Definition</b> IntervalModel.hpp:50</div></div>
 <div class="ttc" id="aclass_scenario_1_1_scenario_application_plugin_html"><div class="ttname"><a href="class_scenario_1_1_scenario_application_plugin.html">Scenario::ScenarioApplicationPlugin</a></div><div class="ttdef"><b>Definition</b> ScenarioApplicationPlugin.hpp:42</div></div>

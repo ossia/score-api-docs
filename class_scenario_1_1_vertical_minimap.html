@@ -118,7 +118,7 @@ Inheritance diagram for Scenario::VerticalMinimap:</div>
   <img src="class_scenario_1_1_vertical_minimap.png" alt=""/>
  </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Beside the timeline, in place of its vertical scroll bar: the whole score from top to bottom, as in a code editor's minimap. Each slot of the shown interval is a band at its height; a process that draws a mini layer (a scenario draws its intervals and their boxes) draws it in its band, across the whole duration. The part the timeline shows is a frame: dragging it, clicking elsewhere or turning the wheel over the strip scrolls the timeline up and down. While the timeline shows every slot whole, there is nothing to scroll to and the strip hides. </p>
+<div class="textblock"><p>Beside the timeline, in place of its vertical scroll bar: the whole score from top to bottom, as in a code editor's minimap. Each slot of the shown interval is a band at its height; a process that draws a mini layer (a scenario draws its intervals and their boxes) draws it in its band, across the whole duration. The part the timeline shows is a frame: dragging it, clicking elsewhere or turning the wheel over the strip scrolls the timeline up and down. The main interval is a line at the top, at the height it has in the timeline, and its slots fill the strip below. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -142,15 +142,21 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4166ffb987ddd289fe08382b32df8b9b" id="r_a4166ffb987ddd289fe08382b32df8b9b"><td class="memItemLeft" align="right" valign="top"><a id="a4166ffb987ddd289fe08382b32df8b9b" name="a4166ffb987ddd289fe08382b32df8b9b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr>
 <tr class="separator:a4166ffb987ddd289fe08382b32df8b9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab50ef88a00655c0cc5cbdbb6fa3352a8" id="r_ab50ef88a00655c0cc5cbdbb6fa3352a8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_vertical_minimap.html#ab50ef88a00655c0cc5cbdbb6fa3352a8">setActive</a> (bool)</td></tr>
+<tr class="memitem:ab50ef88a00655c0cc5cbdbb6fa3352a8" id="r_ab50ef88a00655c0cc5cbdbb6fa3352a8"><td class="memItemLeft" align="right" valign="top"><a id="ab50ef88a00655c0cc5cbdbb6fa3352a8" name="ab50ef88a00655c0cc5cbdbb6fa3352a8"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setActive</b> (bool)</td></tr>
+<tr class="memdesc:ab50ef88a00655c0cc5cbdbb6fa3352a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shown with the timeline, whatever the interval has. <br /></td></tr>
 <tr class="separator:ab50ef88a00655c0cc5cbdbb6fa3352a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21a5a038801bfdb60b028475ce22c1cb" id="r_a21a5a038801bfdb60b028475ce22c1cb"><td class="memItemLeft" align="right" valign="top"><a id="a21a5a038801bfdb60b028475ce22c1cb" name="a21a5a038801bfdb60b028475ce22c1cb"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setInterval</b> (double sceneY, const QColor &amp;color)</td></tr>
+<tr class="memdesc:a21a5a038801bfdb60b028475ce22c1cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the timeline's scene has the main interval, and its colour. <br /></td></tr>
+<tr class="separator:a21a5a038801bfdb60b028475ce22c1cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72fb0c72afa2cbe40db9bdf60d4da8cc" id="r_a72fb0c72afa2cbe40db9bdf60d4da8cc"><td class="memItemLeft" align="right" valign="top"><a id="a72fb0c72afa2cbe40db9bdf60d4da8cc" name="a72fb0c72afa2cbe40db9bdf60d4da8cc"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>refresh</b> ()</td></tr>
 <tr class="memdesc:a72fb0c72afa2cbe40db9bdf60d4da8cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the processes show changed: drawn again. <br /></td></tr>
 <tr class="separator:a72fb0c72afa2cbe40db9bdf60d4da8cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ade693d636822f358cb3a894edf59fecd" id="r_ade693d636822f358cb3a894edf59fecd"><td class="memItemLeft" align="right" valign="top"><a id="ade693d636822f358cb3a894edf59fecd" name="ade693d636822f358cb3a894edf59fecd"></a>
 QRectF&#160;</td><td class="memItemRight" valign="bottom"><b>contentRect</b> () const</td></tr>
-<tr class="memdesc:ade693d636822f358cb3a894edf59fecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The timeline's whole height and the part of it shown, in its scene. <br /></td></tr>
+<tr class="memdesc:ade693d636822f358cb3a894edf59fecd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The interval and its slots, and the part shown, in the timeline's scene. <br /></td></tr>
 <tr class="separator:ade693d636822f358cb3a894edf59fecd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1fe80f3f522a61ffe540e6dea229cdf9" id="r_a1fe80f3f522a61ffe540e6dea229cdf9"><td class="memItemLeft" align="right" valign="top"><a id="a1fe80f3f522a61ffe540e6dea229cdf9" name="a1fe80f3f522a61ffe540e6dea229cdf9"></a>
 QRectF&#160;</td><td class="memItemRight" valign="bottom"><b>visibleRect</b> () const</td></tr>
@@ -159,6 +165,10 @@ QRectF&#160;</td><td class="memItemRight" valign="bottom"><b>visibleRect</b> () 
 double&#160;</td><td class="memItemRight" valign="bottom"><b>verticalScale</b> () const</td></tr>
 <tr class="memdesc:a3c908d379a5e5a0a6e7e9b8675d47f2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Strip pixels per pixel of the timeline's scene, vertically. <br /></td></tr>
 <tr class="separator:a3c908d379a5e5a0a6e7e9b8675d47f2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb124c75de1be4980a178d5f6f3118aa" id="r_abb124c75de1be4980a178d5f6f3118aa"><td class="memItemLeft" align="right" valign="top"><a id="abb124c75de1be4980a178d5f6f3118aa" name="abb124c75de1be4980a178d5f6f3118aa"></a>
+double&#160;</td><td class="memItemRight" valign="bottom"><b>toStrip</b> (double sceneY) const</td></tr>
+<tr class="memdesc:abb124c75de1be4980a178d5f6f3118aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">A height of the timeline's scene in the strip. <br /></td></tr>
+<tr class="separator:abb124c75de1be4980a178d5f6f3118aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a55efd603baab75223ed5e096937726db" id="r_a55efd603baab75223ed5e096937726db"><td class="memItemLeft" align="right" valign="top"><a id="a55efd603baab75223ed5e096937726db" name="a55efd603baab75223ed5e096937726db"></a>
 QRectF&#160;</td><td class="memItemRight" valign="bottom"><b>frameRect</b> () const</td></tr>
 <tr class="memdesc:a55efd603baab75223ed5e096937726db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the frame of the visible part is, in the strip. <br /></td></tr>
@@ -175,25 +185,6 @@ static QColor&#160;</td><td class="memItemRight" valign="bottom"><b>bandColor</b
 <tr class="separator:a311d90a9e143a608ac8eadbd5d8d6f3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="ab50ef88a00655c0cc5cbdbb6fa3352a8" name="ab50ef88a00655c0cc5cbdbb6fa3352a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab50ef88a00655c0cc5cbdbb6fa3352a8">&#9670;&#160;</a></span>setActive()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void Scenario::VerticalMinimap::setActive </td>
-          <td>(</td>
-          <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>b</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Whether the timeline is there to scroll. The strip then shows by itself when the slots do not all fit in the view. </p>
-
-</div>
-</div>
 <a id="a875594070232d2d6a56b53465c73418d" name="a875594070232d2d6a56b53465c73418d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a875594070232d2d6a56b53465c73418d">&#9670;&#160;</a></span>setContent()</h2>
 

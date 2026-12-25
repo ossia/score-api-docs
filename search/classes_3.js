@@ -176,7 +176,7 @@ var searchData=
   ['computeextractionstrategy_173',['ComputeExtractionStrategy',['../class_threedim_1_1_compute_extraction_strategy.html',1,'Threedim']]],
   ['computeringdispatcher_174',['ComputeRingDispatcher',['../classscore_1_1gfx_1_1interop_1_1_compute_ring_dispatcher.html',1,'score::gfx::interop']]],
   ['computeringdispatcherconfig_175',['ComputeRingDispatcherConfig',['../structscore_1_1gfx_1_1interop_1_1_compute_ring_dispatcher_config.html',1,'score::gfx::interop']]],
-  ['con_5funvalidated_176',['con_unvalidated',['../struct_control_surface_1_1con__unvalidated.html',1,'ControlSurface::con_unvalidated'],['../structoscr_1_1con__unvalidated.html',1,'oscr::con_unvalidated&lt; Node, Field, NPred, NField &gt;'],['../struct_gfx_1_1con__unvalidated.html',1,'Gfx::con_unvalidated']]],
+  ['con_5funvalidated_176',['con_unvalidated',['../struct_gfx_1_1con__unvalidated.html',1,'Gfx::con_unvalidated'],['../structoscr_1_1con__unvalidated.html',1,'oscr::con_unvalidated&lt; Node, Field, NPred, NField &gt;'],['../struct_control_surface_1_1con__unvalidated.html',1,'ControlSurface::con_unvalidated']]],
   ['con_5funvalidated_5fdynamic_5fport_177',['con_unvalidated_dynamic_port',['../structoscr_1_1con__unvalidated__dynamic__port.html',1,'oscr']]],
   ['condition_178',['Condition',['../struct_protocols_1_1_m_i_d_i_devices_1_1_condition.html',1,'Protocols::MIDIDevices']]],
   ['conditionview_179',['ConditionView',['../class_scenario_1_1_condition_view.html',1,'Scenario']]],
@@ -238,7 +238,7 @@ var searchData=
   ['createcable_235',['CreateCable',['../class_dataflow_1_1_create_cable.html',1,'Dataflow']]],
   ['createcollection_236',['CreateCollection',['../class_threedim_1_1_create_collection.html',1,'Threedim']]],
   ['createcommentblock_237',['CreateCommentBlock',['../class_scenario_1_1_command_1_1_create_comment_block.html',1,'Scenario::Command']]],
-  ['createcontrol_238',['createcontrol',['../classvst3_1_1_create_control.html',1,'vst3::CreateControl'],['../classvst_1_1_create_control.html',1,'vst::CreateControl']]],
+  ['createcontrol_238',['createcontrol',['../classvst_1_1_create_control.html',1,'vst::CreateControl'],['../classvst3_1_1_create_control.html',1,'vst3::CreateControl']]],
   ['createdot_239',['CreateDot',['../class_scenario_1_1_command_1_1_create_dot.html',1,'Scenario::Command']]],
   ['createevent_5fstate_240',['CreateEvent_State',['../class_scenario_1_1_command_1_1_create_event___state.html',1,'Scenario::Command']]],
   ['createeventaftereventontimesynctest_241',['CreateEventAfterEventOnTimeSyncTest',['../class_create_event_after_event_on_time_sync_test.html',1,'']]],
@@ -346,6 +346,5 @@ var searchData=
   ['customnodeprocess_343',['CustomNodeProcess',['../classoscr_1_1_custom_node_process.html',1,'oscr']]],
   ['customtextgraphicsknob_344',['CustomTextGraphicsKnob',['../classoscr_1_1_custom_text_graphics_knob.html',1,'oscr']]],
   ['customtextgraphicsslider_345',['CustomTextGraphicsSlider',['../classoscr_1_1_custom_text_graphics_slider.html',1,'oscr']]],
-  ['cycledetector_346',['CycleDetector',['../struct_scenario_1_1_cycle_detector.html',1,'Scenario']]],
-  ['cylinder_347',['Cylinder',['../struct_threedim_1_1_cylinder.html',1,'Threedim']]]
+  ['cylinder_346',['Cylinder',['../struct_threedim_1_1_cylinder.html',1,'Threedim']]]
 ];

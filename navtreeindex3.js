@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5ad51c33ce106109ecd1596d83a11632a5":[13,0,0,2,17,1,4,2,30,4,3],
 "_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5aeaa57a9b4248ce3968e718895e1c2f04":[13,0,0,2,17,1,4,2,30,4,5],
 "_gpu_capabilities_8hpp.html#aa453effef4e8a7b85bf0d0a5cbd8c3d5afac777d230cd7175697748a8c5260df6":[13,0,0,2,17,1,4,2,30,4,4],
 "_gpu_capabilities_8hpp.html#ab757a58cb9cd68e5cc393fe998d3c906":[13,0,0,2,17,1,4,2,30,3],
@@ -129,7 +130,7 @@ var NAVTREEINDEX3 =
 "_inspector_widget_base_8hpp_source.html":[13,0,0,2,1,0,2],
 "_inspector_widget_factory_interface_8hpp_source.html":[13,0,0,2,1,0,3],
 "_inspector_widget_list_8hpp_source.html":[13,0,0,2,1,0,4],
-"_install_8hpp_source.html":[13,0,0,2,27,0,2],
+"_install_8hpp_source.html":[13,0,0,2,27,0,3],
 "_instancer_8hpp_source.html":[13,0,0,2,35,0,47],
 "_int_slider_8hpp_source.html":[13,0,0,1,1,13,14],
 "_interface_8hpp_source.html":[13,0,0,1,1,8,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "_listening_manager_8hpp_source.html":[13,0,0,2,13,0,3,14],
 "_live_take_8hpp_source.html":[13,0,0,2,3,4,33],
 "_load_cables_8hpp_source.html":[13,0,0,2,32,0,0,3],
-"_load_device_8hpp_source.html":[13,0,0,2,13,0,0,0,1],
-"_load_preset_8hpp_source.html":[13,0,0,2,3,4,2,1]
+"_load_device_8hpp_source.html":[13,0,0,2,13,0,0,0,1]
 };

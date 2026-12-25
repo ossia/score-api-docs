@@ -196,7 +196,7 @@ $(document).ready(function(){initNavTree('_exploration_worker_wrapper_8hpp_sourc
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  <span class="keywordtype">void</span> on_fail(<span class="keyword">const</span> QString&amp; str)</div>
 <div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  {</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    score::warning(</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <a class="code hl_function" href="namespacescore.html#ab1f739e12686a50ff15cac58902496bb">score::warning</a>(</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>        QApplication::activeWindow(), QObject::tr(<span class="stringliteral">&quot;Unable to refresh the device&quot;</span>),</div>
 <div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>        QObject::tr(<span class="stringliteral">&quot;Unable to refresh the device: &quot;</span>) + worker-&gt;dev.settings().name</div>
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>            + QObject::tr(<span class="stringliteral">&quot;.\nCause: &quot;</span>) + str);</div>
@@ -225,6 +225,7 @@ $(document).ready(function(){initNavTree('_exploration_worker_wrapper_8hpp_sourc
 <div class="ttc" id="aclass_explorer_1_1_device_explorer_widget_html"><div class="ttname"><a href="class_explorer_1_1_device_explorer_widget.html">Explorer::DeviceExplorerWidget</a></div><div class="ttdef"><b>Definition</b> DeviceExplorerWidget.hpp:47</div></div>
 <div class="ttc" id="aclass_explorer_1_1_exploration_worker_html"><div class="ttname"><a href="class_explorer_1_1_exploration_worker.html">Explorer::ExplorationWorker</a></div><div class="ttdoc">The ExplorationWorker class.</div><div class="ttdef"><b>Definition</b> ExplorationWorker.hpp:23</div></div>
 <div class="ttc" id="aclass_explorer_1_1_exploration_worker_wrapper_html"><div class="ttname"><a href="class_explorer_1_1_exploration_worker_wrapper.html">Explorer::ExplorationWorkerWrapper</a></div><div class="ttdef"><b>Definition</b> ExplorationWorkerWrapper.hpp:22</div></div>
+<div class="ttc" id="anamespacescore_html_ab1f739e12686a50ff15cac58902496bb"><div class="ttname"><a href="namespacescore.html#ab1f739e12686a50ff15cac58902496bb">score::warning</a></div><div class="ttdeci">int warning(QWidget *parent, const QString &amp;title, const QString &amp;text)</div><div class="ttdef"><b>Definition</b> MessageBox.cpp:120</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

@@ -24,10 +24,11 @@ var searchData=
   ['exact_21',['exact',['../struct_ui_1_1_buffer_view_1_1_frame.html#a7ddc23cdafdabb631842ec9285c9f75b',1,'Ui::BufferView::Frame']]],
   ['executionqueue_22',['executionQueue',['../struct_execution_1_1_context.html#a1a0fd8f494c0a427dc09b7da3e94bf36',1,'Execution::Context']]],
   ['expanded_23',['expanded',['../struct_protocols_1_1_m_i_d_i_devices_1_1_generic_channel.html#a5a3862892bf3eda310879512ad33e629',1,'Protocols::MIDIDevices::GenericChannel']]],
-  ['exposure_24',['exposure',['../structscore_1_1gfx_1_1_capture_adjust.html#ad3121e6ce60dc5c09505b35061e220d1',1,'score::gfx::CaptureAdjust']]],
-  ['extended_25',['extended',['../struct_protocols_1_1_c_a_n_1_1_message.html#a5d52f2624bf46e02d1e8eeb71bac1a7b',1,'Protocols::CAN::Message']]],
-  ['extension_26',['extension',['../struct_process_1_1_drop_question.html#a8d2f51d3b9012ea6ebde0f2058a49e00',1,'Process::DropQuestion']]],
-  ['extensions_27',['extensions',['../structoscr_1_1_sound_set_options.html#a4bbe52b7c8c08422e369b073cb85e036',1,'oscr::SoundSetOptions']]],
-  ['externalphysicalmemory_28',['externalPhysicalMemory',['../structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a8165bd326220c89f7df2fe234dcde5fb',1,'score::gfx::interop::AmdGlExtensions']]],
-  ['externalvirtualmemory_29',['externalVirtualMemory',['../structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a30bf0c827d4c05b576427298222495b8',1,'score::gfx::interop::AmdGlExtensions']]]
+  ['expected_24',['expected',['../struct_p_m_1_1_download.html#a334eeabf5176c26495e411ba5e9be676',1,'PM::Download']]],
+  ['exposure_25',['exposure',['../structscore_1_1gfx_1_1_capture_adjust.html#ad3121e6ce60dc5c09505b35061e220d1',1,'score::gfx::CaptureAdjust']]],
+  ['extended_26',['extended',['../struct_protocols_1_1_c_a_n_1_1_message.html#a5d52f2624bf46e02d1e8eeb71bac1a7b',1,'Protocols::CAN::Message']]],
+  ['extension_27',['extension',['../struct_process_1_1_drop_question.html#a8d2f51d3b9012ea6ebde0f2058a49e00',1,'Process::DropQuestion']]],
+  ['extensions_28',['extensions',['../structoscr_1_1_sound_set_options.html#a4bbe52b7c8c08422e369b073cb85e036',1,'oscr::SoundSetOptions']]],
+  ['externalphysicalmemory_29',['externalPhysicalMemory',['../structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a8165bd326220c89f7df2fe234dcde5fb',1,'score::gfx::interop::AmdGlExtensions']]],
+  ['externalvirtualmemory_30',['externalVirtualMemory',['../structscore_1_1gfx_1_1interop_1_1_amd_gl_extensions.html#a30bf0c827d4c05b576427298222495b8',1,'score::gfx::interop::AmdGlExtensions']]]
 ];

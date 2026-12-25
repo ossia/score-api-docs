@@ -15,7 +15,7 @@ var searchData=
   ['dependentrelayouts_12',['dependentRelayouts',['../structoscr_1_1_layout_builder.html#aea7140a958e8b25a98fa39b5ab578274',1,'oscr::LayoutBuilder']]],
   ['depth_13',['depth',['../structscore_1_1gfx_1_1_graphics_storage_image.html#a06f55a70ccc58aee9737c985063efdb9',1,'score::gfx::GraphicsStorageImage']]],
   ['description_14',['description',['../struct_gfx_1_1_tree_control.html#acbc9f0f14f71856381cdb320ac15369e',1,'Gfx::TreeControl']]],
-  ['destination_15',['destination',['../structscore_1_1_file_placement_1_1_placement.html#a970b019c79d6a0cf10b591550e5ba105',1,'score::FilePlacement::Placement']]],
+  ['destination_15',['destination',['../structscore_1_1_file_placement_1_1_placement.html#a970b019c79d6a0cf10b591550e5ba105',1,'score::FilePlacement::Placement::destination'],['../struct_p_m_1_1_download.html#abb76046aea4baa0748f8dac18e50484e',1,'PM::Download::destination']]],
   ['destinationpath_16',['destinationPath',['../struct_process_1_1_file_entry.html#a8e15b06cb167180d8c4d42c848a424e5',1,'Process::FileEntry']]],
   ['destinationroots_17',['destinationRoots',['../struct_process_1_1_project_target.html#af61ff588faef64ac7efd92713c664771',1,'Process::ProjectTarget']]],
   ['details_18',['details',['../struct_library_1_1_process_picker_1_1_impl.html#aec2a99ad24b441fa47168c2d8f28c977',1,'Library::ProcessPicker::Impl']]],

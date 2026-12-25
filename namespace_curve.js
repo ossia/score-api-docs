@@ -28,7 +28,7 @@ var namespace_curve =
     [ "OngoingState", "class_curve_1_1_ongoing_state.html", null ],
     [ "PenCommandObject", "class_curve_1_1_pen_command_object.html", null ],
     [ "PointId", "struct_curve_1_1_point_id.html", null ],
-    [ "PointInspectorWidget", "class_curve_1_1_point_inspector_widget.html", null ],
+    [ "PointInspectorWidget", "class_curve_1_1_point_inspector_widget.html", "class_curve_1_1_point_inspector_widget" ],
     [ "PointModel", "class_curve_1_1_point_model.html", null ],
     [ "PointView", "class_curve_1_1_point_view.html", null ],
     [ "PositionedCurveTransition", "class_curve_1_1_positioned_curve_transition.html", null ],

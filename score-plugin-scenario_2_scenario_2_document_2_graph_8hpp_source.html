@@ -186,17 +186,20 @@ $(document).ready(function(){initNavTree('score-plugin-scenario_2_scenario_2_doc
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="keyword">private</span>:</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="keywordtype">void</span> intervalsChanged(<span class="keyword">const</span> <a class="code hl_class" href="class_scenario_1_1_interval_model.html">IntervalModel</a>&amp;);</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keywordtype">void</span> timeSyncsChanged(<span class="keyword">const</span> <a class="code hl_class" href="class_scenario_1_1_time_sync_model.html">TimeSyncModel</a>&amp;);</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keywordtype">void</span> recompute();</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keyword">const</span> <a class="code hl_class" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a>&amp; m_scenario;</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  Graph m_graph;</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <span class="keywordtype">bool</span> m_cycles{};</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  score::hash_map&lt;const Scenario::TimeSyncModel*, Graph::vertex_descriptor&gt; m_vertices;</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  score::hash_map&lt;const Scenario::IntervalModel*, Graph::edge_descriptor&gt; m_edges;</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>};</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keywordtype">void</span> recomputeLater();</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="keywordtype">void</span> recompute();</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordtype">void</span> findCycles();</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <span class="keyword">const</span> <a class="code hl_class" href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a>&amp; m_scenario;</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  Graph m_graph;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  <span class="keywordtype">bool</span> m_cycles{};</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  <span class="keywordtype">bool</span> m_recomputing{};</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>  score::hash_map&lt;const Scenario::TimeSyncModel*, Graph::vertex_descriptor&gt; m_vertices;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  score::hash_map&lt;const Scenario::IntervalModel*, Graph::edge_descriptor&gt; m_edges;</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>};</div>
 </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>}</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
 <div class="ttc" id="aclass_scenario_1_1_event_model_html"><div class="ttname"><a href="class_scenario_1_1_event_model.html">Scenario::EventModel</a></div><div class="ttdef"><b>Definition</b> EventModel.hpp:36</div></div>
 <div class="ttc" id="aclass_scenario_1_1_interval_model_html"><div class="ttname"><a href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a></div><div class="ttdef"><b>Definition</b> IntervalModel.hpp:50</div></div>
 <div class="ttc" id="aclass_scenario_1_1_process_model_html"><div class="ttname"><a href="class_scenario_1_1_process_model.html">Scenario::ProcessModel</a></div><div class="ttdoc">The core hierarchical and temporal process of score.</div><div class="ttdef"><b>Definition</b> ScenarioModel.hpp:37</div></div>

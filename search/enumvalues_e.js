@@ -6,5 +6,6 @@ var searchData=
   ['playstop_3',['PlayStop',['../namespace_nodes_1_1_looper.html#aaa11436bfa22ed14d29150ab0ee16996ab2541190fc9e8d63759d20aaa5a7f206',1,'Nodes::Looper']]],
   ['polyphonyenabled_4',['PolyphonyEnabled',['../namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a7615e80e02861a5f6954e5c8ba304f31',1,'Process']]],
   ['polyphonysupported_5',['PolyphonySupported',['../namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1a7e246c0c415497975ad76b40a9689ca4',1,'Process']]],
-  ['putinnewslot_6',['PutInNewSlot',['../namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1aa76f0cafad2868e7b714583dad50cc02',1,'Process']]]
+  ['progress_6',['Progress',['../namespacescore.html#a799b16029fffaafdf9e4f2761bf528a4a46b5f8c58b679b4243cbdb5749642c86',1,'score']]],
+  ['putinnewslot_7',['PutInNewSlot',['../namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1aa76f0cafad2868e7b714583dad50cc02',1,'Process']]]
 ];

@@ -125,13 +125,16 @@ $(document).ready(function(){initNavTree('_core_actions_8hpp_source.html',''); i
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>SCORE_DECLARE_ACTION(Close, <span class="stringliteral">&quot;&amp;Close&quot;</span>, Common, QKeySequence::Close)</div>
 <div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>SCORE_DECLARE_ACTION(Quit, <span class="stringliteral">&quot;&amp;Quit&quot;</span>, Common, QKeySequence::Quit)</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>SCORE_DECLARE_ACTION(OpenSettings, <span class="stringliteral">&quot;&amp;Settings&quot;</span>, Common, QKeySequence::Preferences)</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>SCORE_DECLARE_ACTION(</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    OpenProjectSettings, <span class="stringliteral">&quot;&amp;Project Settings&quot;</span>, Common, QKeySequence::UnknownKey)</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>SCORE_DECLARE_ACTION(RestoreLayout, <span class="stringliteral">&quot;&amp;Restore Layout&quot;</span>, Common, QKeySequence::UnknownKey)</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>SCORE_DECLARE_ACTION(About, <span class="stringliteral">&quot;&amp;About&quot;</span>, Common, QKeySequence::UnknownKey)</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>SCORE_DECLARE_ACTION(Help, <span class="stringliteral">&quot;&amp;Help&quot;</span>, Common, QKeySequence::UnknownKey)</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="comment">// Written rather than QKeySequence::Preferences, which only macOS and KDE define.</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="comment">// On macOS it is the same: Cmd+,</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>SCORE_DECLARE_ACTION(</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    OpenSettings, <span class="stringliteral">&quot;&amp;Settings&quot;</span>, Common, QKeySequence(QObject::tr(<span class="stringliteral">&quot;Ctrl+,&quot;</span>)))</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>SCORE_DECLARE_ACTION(</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    OpenProjectSettings, &quot;&amp;Project Settings&quot;, Common, QKeySequence::UnknownKey)</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>SCORE_DECLARE_ACTION(RestoreLayout, &quot;&amp;Restore Layout&quot;, Common, QKeySequence::UnknownKey)</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>SCORE_DECLARE_ACTION(About, &quot;&amp;About&quot;, Common, QKeySequence::UnknownKey)</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>SCORE_DECLARE_ACTION(Help, &quot;&amp;Help&quot;, Common, QKeySequence::UnknownKey)</div>
 <div class="ttc" id="a_action_8hpp_html"><div class="ttname"><a href="_action_8hpp.html">Action.hpp</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

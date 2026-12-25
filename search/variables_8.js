@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['id_0',['id',['../structscore_1_1_cursor_theme_1_1_set.html#a7500b0f71bbad38e0cdf9adeeff76f97',1,'score::CursorTheme::Set::id'],['../struct_nodes_1_1_looper_1_1audio__layer.html#a9d5ae7eb1c862c085bf94bcd89478a81',1,'Nodes::Looper::audio_layer::id'],['../struct_nodes_1_1_looper_1_1tagged__pass.html#a304688e795746cdd3122502ae9328bef',1,'Nodes::Looper::tagged_pass::id'],['../struct_nodes_1_1_looper_1_1pass__stack_1_1action.html#a7caab1760550dd8d494798ba3276be88',1,'Nodes::Looper::pass_stack::action::id'],['../struct_protocols_1_1_c_a_n_1_1_message.html#a81a3699e927c095f4c0e16e7f11b2cd8',1,'Protocols::CAN::Message::id'],['../structscore_1_1_online_example.html#aa7c961569e434a70096c4afc0af0ae49',1,'score::OnlineExample::id']]],
+  ['id_0',['id',['../structscore_1_1_cursor_theme_1_1_set.html#a7500b0f71bbad38e0cdf9adeeff76f97',1,'score::CursorTheme::Set::id'],['../structscore_1_1_notification.html#ae14e99cd99b750eb199ae11bd739e203',1,'score::Notification::id'],['../struct_nodes_1_1_looper_1_1audio__layer.html#a9d5ae7eb1c862c085bf94bcd89478a81',1,'Nodes::Looper::audio_layer::id'],['../struct_nodes_1_1_looper_1_1tagged__pass.html#a304688e795746cdd3122502ae9328bef',1,'Nodes::Looper::tagged_pass::id'],['../struct_nodes_1_1_looper_1_1pass__stack_1_1action.html#a7caab1760550dd8d494798ba3276be88',1,'Nodes::Looper::pass_stack::action::id'],['../struct_protocols_1_1_c_a_n_1_1_message.html#a81a3699e927c095f4c0e16e7f11b2cd8',1,'Protocols::CAN::Message::id'],['../structscore_1_1_online_example.html#aa7c961569e434a70096c4afc0af0ae49',1,'score::OnlineExample::id']]],
   ['identity_1',['identity',['../struct_protocols_1_1_m_i_d_i_devices_1_1_device_entry.html#a682054edac4221de03643f4c144b7a34',1,'Protocols::MIDIDevices::DeviceEntry']]],
   ['immediate_2',['immediate',['../class_patternist_1_1pattern__node.html#a6a0e5d25ef19a6303deb0a1219c56935',1,'Patternist::pattern_node']]],
   ['impulse_3',['impulse',['../struct_nodes_1_1_looper_1_1value__event.html#a151c55a29d6b8e99d2e89344f53a01ac',1,'Nodes::Looper::value_event']]],
@@ -18,14 +18,15 @@ var searchData=
   ['input_5fhold_5fseconds_15',['input_hold_seconds',['../struct_nodes_1_1_value_looper_1_1_node.html#a47695d2653b71a47119927c65f02a1b4',1,'Nodes::ValueLooper::Node']]],
   ['inputlatencyms_16',['inputLatencyMs',['../struct_recording_1_1_record_options.html#a4ee8cff2c8e8469ae89988d005161156',1,'Recording::RecordOptions']]],
   ['inshell_17',['inShell',['../structvst_1_1_v_s_t_info.html#a6fe6a822e3808014ed514a9e3a831079',1,'vst::VSTInfo']]],
-  ['instancemultiplier_18',['instanceMultiplier',['../structscore_1_1gfx_1_1_mesh_buffers.html#aba512cb0e66465623f7b66542198d557',1,'score::gfx::MeshBuffers']]],
-  ['instantiation_5flock_19',['instantiation_lock',['../struct_l_v2_1_1_instance_handle.html#a75973d29086031ee9f5fca131c96ce34',1,'LV2::InstanceHandle']]],
-  ['interlacing_20',['interlacing',['../struct_video_1_1_image_format.html#aa77225782c6887a30b33d35e3f0f087e',1,'Video::ImageFormat']]],
-  ['interval_21',['interval',['../class_process_1_1_live_take.html#ab24ddceb9cf370d4c37cd4ce9f5f3ce3',1,'Process::LiveTake::interval'],['../struct_ui_1_1_buffer_view_1_1_buffer_monitor.html#a47e9f056047254b63a01c0532ebb8e91',1,'Ui::BufferView::BufferMonitor::interval']]],
-  ['into_22',['into',['../struct_recording_1_1_record_options.html#a1e7fc1ddc4742c33b5f96bc47d46829e',1,'Recording::RecordOptions']]],
-  ['inverted_23',['inverted',['../struct_protocols_1_1_m_i_d_i_devices_1_1_value.html#a380f68dcdd5cf627efac3028fc090060',1,'Protocols::MIDIDevices::Value']]],
-  ['is_5farray_24',['is_array',['../structscore_1_1gfx_1_1_graphics_storage_image.html#a0650e8f9aeda40c8aeb6daf739084837',1,'score::gfx::GraphicsStorageImage']]],
-  ['ismultiplexed_25',['isMultiplexed',['../struct_protocols_1_1_c_a_n_1_1_signal.html#a6208ae5ac0176014912ff935addd5189',1,'Protocols::CAN::Signal']]],
-  ['ismultiplexer_26',['isMultiplexer',['../struct_protocols_1_1_c_a_n_1_1_signal.html#a758d563921d5da60c4ce0647e67d4bbc',1,'Protocols::CAN::Signal']]],
-  ['itemfont_27',['itemFont',['../structscore_1_1_about_widget_1_1_style.html#ad5ede9968f345c7a3e89289991101b0c',1,'score::AboutWidget::Style']]]
+  ['install_18',['install',['../struct_p_m_1_1_download.html#acfc00454c38d7f956fa0fc9ee5ed6d55',1,'PM::Download']]],
+  ['instancemultiplier_19',['instanceMultiplier',['../structscore_1_1gfx_1_1_mesh_buffers.html#aba512cb0e66465623f7b66542198d557',1,'score::gfx::MeshBuffers']]],
+  ['instantiation_5flock_20',['instantiation_lock',['../struct_l_v2_1_1_instance_handle.html#a75973d29086031ee9f5fca131c96ce34',1,'LV2::InstanceHandle']]],
+  ['interlacing_21',['interlacing',['../struct_video_1_1_image_format.html#aa77225782c6887a30b33d35e3f0f087e',1,'Video::ImageFormat']]],
+  ['interval_22',['interval',['../class_process_1_1_live_take.html#ab24ddceb9cf370d4c37cd4ce9f5f3ce3',1,'Process::LiveTake::interval'],['../struct_ui_1_1_buffer_view_1_1_buffer_monitor.html#a47e9f056047254b63a01c0532ebb8e91',1,'Ui::BufferView::BufferMonitor::interval']]],
+  ['into_23',['into',['../struct_recording_1_1_record_options.html#a1e7fc1ddc4742c33b5f96bc47d46829e',1,'Recording::RecordOptions']]],
+  ['inverted_24',['inverted',['../struct_protocols_1_1_m_i_d_i_devices_1_1_value.html#a380f68dcdd5cf627efac3028fc090060',1,'Protocols::MIDIDevices::Value']]],
+  ['is_5farray_25',['is_array',['../structscore_1_1gfx_1_1_graphics_storage_image.html#a0650e8f9aeda40c8aeb6daf739084837',1,'score::gfx::GraphicsStorageImage']]],
+  ['ismultiplexed_26',['isMultiplexed',['../struct_protocols_1_1_c_a_n_1_1_signal.html#a6208ae5ac0176014912ff935addd5189',1,'Protocols::CAN::Signal']]],
+  ['ismultiplexer_27',['isMultiplexer',['../struct_protocols_1_1_c_a_n_1_1_signal.html#a758d563921d5da60c4ce0647e67d4bbc',1,'Protocols::CAN::Signal']]],
+  ['itemfont_28',['itemFont',['../structscore_1_1_about_widget_1_1_style.html#ad5ede9968f345c7a3e89289991101b0c',1,'score::AboutWidget::Style']]]
 ];

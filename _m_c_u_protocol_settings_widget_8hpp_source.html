@@ -178,7 +178,7 @@ $(document).ready(function(){initNavTree('_m_c_u_protocol_settings_widget_8hpp_s
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  <span class="keywordtype">void</span> applyAutoName(<span class="keyword">const</span> QString&amp; name);</div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span> </div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  <span class="keyword">static</span> QString defaultName();</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  <span class="keywordtype">void</span> updateValidation();</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keywordtype">void</span> refreshAutoName();</div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
@@ -190,70 +190,74 @@ $(document).ready(function(){initNavTree('_m_c_u_protocol_settings_widget_8hpp_s
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  QString genericLabel(<span class="keyword">const</span> QString&amp; identity) <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <a class="code hl_struct" href="struct_protocols_1_1_m_c_u_specific_settings_1_1_map_slot.html">MCUSpecificSettings::MapSlot</a> slotAt(<span class="keywordtype">int</span> row) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keywordtype">void</span> addChosenDevice(<span class="keyword">const</span> QString&amp; identity, <span class="keywordtype">int</span> channel, <span class="keywordtype">bool</span> level = <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="keywordtype">int</span> freeChannel() <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordtype">void</span> updateAddEnabled();</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>  <span class="keywordtype">void</span> updatePreview();</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>  <span class="keyword">static</span> QTreeWidgetItem* childNamed(QTreeWidgetItem* parent, <span class="keyword">const</span> QString&amp; name);</div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  QTreeWidgetItem* topNamed(<span class="keyword">const</span> QString&amp; name);</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>  <span class="keyword">static</span> QString uniqueChild(QTreeWidgetItem* parent, <span class="keyword">const</span> QString&amp; name);</div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="keywordtype">void</span> selectMap(<span class="keyword">const</span> QString&amp; identity);</div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>  <span class="keywordtype">void</span> updateDeviceMapSummary();</div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="keywordtype">void</span> addInput(<span class="keyword">const</span> libremidi::input_port&amp; p);</div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>  <span class="keywordtype">void</span> addOutput(<span class="keyword">const</span> libremidi::output_port&amp; p);</div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Port&gt;</div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="keywordtype">void</span></div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  removePort(QComboBox&amp; combo, <span class="keyword">const</span> std::vector&lt;Port&gt;&amp; ports, <span class="keyword">const</span> Port&amp; gone);</div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  <a class="code hl_class" href="class_state_1_1_address_fragment_line_edit.html">State::AddressFragmentLineEdit</a>* m_name{};</div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>  QComboBox* m_kind{};</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>  QComboBox* m_midiin{};</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  QComboBox* m_midiout{};</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>  QWidget* m_instrumentBox{};</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  QLineEdit* m_search{};</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  QTreeView* m_instruments{};</div>
-<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  QStandardItemModel* m_instrumentModel{};</div>
-<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  QSortFilterProxyModel* m_instrumentFilter{};</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>  QTreeWidget* m_chosen{};</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
-<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  QTreeWidget* m_preview{};</div>
-<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  QLabel* m_summary{};</div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span> </div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>  <a class="code hl_struct" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> m_current;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keyword">struct </span><a class="code hl_struct" href="struct_protocols_1_1_m_c_u_settings_widget_1_1_instrument_list.html">InstrumentList</a>;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  <span class="keywordtype">bool</span> appendInstrument(<span class="keyword">const</span> QString&amp; identity);</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  QTreeWidgetItem* addChosenDevice(</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>      <span class="keyword">const</span> QString&amp; identity, <span class="keywordtype">int</span> channel, <span class="keywordtype">bool</span> level = <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span> </div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="keywordtype">int</span> freeChannel() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  <span class="keywordtype">void</span> updateAddEnabled();</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  <span class="keywordtype">void</span> updatePreview();</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>  <span class="keyword">static</span> QTreeWidgetItem* childNamed(QTreeWidgetItem* parent, <span class="keyword">const</span> QString&amp; name);</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  QTreeWidgetItem* topNamed(<span class="keyword">const</span> QString&amp; name);</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>  <span class="keyword">static</span> QString uniqueChild(QTreeWidgetItem* parent, <span class="keyword">const</span> QString&amp; name);</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  <span class="keywordtype">void</span> selectMap(<span class="keyword">const</span> QString&amp; identity);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  <span class="keywordtype">void</span> updateDeviceMapSummary();</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="keywordtype">void</span> addInput(<span class="keyword">const</span> libremidi::input_port&amp; p);</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  <span class="keywordtype">void</span> addOutput(<span class="keyword">const</span> libremidi::output_port&amp; p);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span> </div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Port&gt;</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  removePort(QComboBox&amp; combo, <span class="keyword">const</span> std::vector&lt;Port&gt;&amp; ports, <span class="keyword">const</span> Port&amp; gone);</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span> </div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>  <a class="code hl_class" href="class_state_1_1_address_fragment_line_edit.html">State::AddressFragmentLineEdit</a>* m_name{};</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  QComboBox* m_kind{};</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>  QComboBox* m_midiin{};</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>  QComboBox* m_midiout{};</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span> </div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  QWidget* m_instrumentBox{};</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  QLineEdit* m_search{};</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  QTreeView* m_instruments{};</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>  QStandardItemModel* m_instrumentModel{};</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  QSortFilterProxyModel* m_instrumentFilter{};</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>  QTreeWidget* m_chosen{};</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span> </div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>  QTreeWidget* m_preview{};</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>  QLabel* m_summary{};</div>
 <div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span> </div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>  <span class="keywordtype">int</span> m_populated{-1};</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span> </div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>  QString m_chosenMap;</div>
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span> </div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>  <span class="keywordtype">bool</span> m_listEmptied{};</div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  QPushButton* m_add{};</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>  <a class="code hl_struct" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> m_current;</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span> </div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>  <span class="keywordtype">int</span> m_populated{-1};</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span> </div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>  QString m_chosenMap;</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  <span class="keywordtype">bool</span> m_listEmptied{};</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  QString m_autoName;</div>
-<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
-<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>  libremidi::API m_api{};</div>
-<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span> </div>
-<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>  <span class="keywordtype">bool</span> m_portsResolved{};</div>
-<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span> </div>
-<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  std::unique_ptr&lt;libremidi::observer&gt; m_observer{};</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  QPushButton* m_add{};</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>  QString m_autoName;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>  libremidi::API m_api{};</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span> </div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>  <span class="keywordtype">bool</span> m_portsResolved{};</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span> </div>
-<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  std::vector&lt;libremidi::input_port&gt; m_ins;</div>
-<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>  std::vector&lt;libremidi::output_port&gt; m_outs;</div>
-<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>};</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>  std::unique_ptr&lt;libremidi::observer&gt; m_observer{};</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span> </div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>  std::vector&lt;libremidi::input_port&gt; m_ins;</div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>  std::vector&lt;libremidi::output_port&gt; m_outs;</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>};</div>
 </div>
-<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>}</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>}</div>
 <div class="ttc" id="aclass_device_1_1_protocol_settings_widget_html"><div class="ttname"><a href="class_device_1_1_protocol_settings_widget.html">Device::ProtocolSettingsWidget</a></div><div class="ttdef"><b>Definition</b> ProtocolSettingsWidget.hpp:34</div></div>
 <div class="ttc" id="aclass_protocols_1_1_m_c_u_settings_widget_html"><div class="ttname"><a href="class_protocols_1_1_m_c_u_settings_widget.html">Protocols::MCUSettingsWidget</a></div><div class="ttdef"><b>Definition</b> MCUProtocolSettingsWidget.hpp:56</div></div>
 <div class="ttc" id="aclass_state_1_1_address_fragment_line_edit_html"><div class="ttname"><a href="class_state_1_1_address_fragment_line_edit.html">State::AddressFragmentLineEdit</a></div><div class="ttdef"><b>Definition</b> AddressFragmentLineEdit.hpp:9</div></div>
 <div class="ttc" id="anamespace_state_html"><div class="ttname"><a href="namespace_state.html">State</a></div><div class="ttdoc">Utilities for OSSIA data structures.</div><div class="ttdef"><b>Definition</b> DeviceInterface.hpp:36</div></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
 <div class="ttc" id="astruct_device_1_1_device_settings_html"><div class="ttname"><a href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a></div><div class="ttdef"><b>Definition</b> DeviceSettings.hpp:20</div></div>
+<div class="ttc" id="astruct_protocols_1_1_m_c_u_settings_widget_1_1_instrument_list_html"><div class="ttname"><a href="struct_protocols_1_1_m_c_u_settings_widget_1_1_instrument_list.html">Protocols::MCUSettingsWidget::InstrumentList</a></div><div class="ttdef"><b>Definition</b> MCUProtocolSettingsWidget.cpp:234</div></div>
 <div class="ttc" id="astruct_protocols_1_1_m_c_u_specific_settings_1_1_map_slot_html"><div class="ttname"><a href="struct_protocols_1_1_m_c_u_specific_settings_1_1_map_slot.html">Protocols::MCUSpecificSettings::MapSlot</a></div><div class="ttdef"><b>Definition</b> MCUSpecificSettings.hpp:39</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

@@ -71,7 +71,7 @@ var namespace_process =
     [ "LayerFactory_T", "class_process_1_1_layer_factory___t.html", null ],
     [ "LayerFactory_T< Model_T, default_t, default_t, default_t >", "class_process_1_1_layer_factory___t_3_01_model___t_00_01default__t_00_01default__t_00_01default__t_01_4.html", null ],
     [ "LayerFactoryList", "class_process_1_1_layer_factory_list.html", null ],
-    [ "LayerPresenter", "class_process_1_1_layer_presenter.html", null ],
+    [ "LayerPresenter", "class_process_1_1_layer_presenter.html", "class_process_1_1_layer_presenter" ],
     [ "LayerView", "class_process_1_1_layer_view.html", "class_process_1_1_layer_view" ],
     [ "LayoutBuilderBase", "struct_process_1_1_layout_builder_base.html", "struct_process_1_1_layout_builder_base" ],
     [ "LiveTake", "class_process_1_1_live_take.html", "class_process_1_1_live_take" ],

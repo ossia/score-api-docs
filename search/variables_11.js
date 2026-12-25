@@ -81,5 +81,6 @@ var searchData=
   ['rowrole_78',['RowRole',['../class_dataflow_1_1_connections_widget.html#a3e85c0791b3041b8405794717fb62ff1',1,'Dataflow::ConnectionsWidget']]],
   ['rows_79',['rows',['../struct_media_1_1_settings_1_1_plugin_tab_spec.html#a30079c6c9015368da01ee1a936ee1747',1,'Media::Settings::PluginTabSpec']]],
   ['rulerfont_80',['RulerFont',['../classscore_1_1_skin.html#af2173492bbba40f241646a9c7a8505df',1,'score::Skin']]],
-  ['running_81',['running',['../structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html#add702ec06df4d072a669dc72f3259ac3',1,'mtk::MIDISyncOut::MainThreadState']]]
+  ['run_81',['run',['../structscore_1_1_notification_action.html#ac45ea2e23f50c05e833c193f648b6017',1,'score::NotificationAction']]],
+  ['running_82',['running',['../structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html#add702ec06df4d072a669dc72f3259ac3',1,'mtk::MIDISyncOut::MainThreadState']]]
 ];

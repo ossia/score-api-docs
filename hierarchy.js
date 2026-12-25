@@ -876,7 +876,6 @@ var hierarchy =
     [ "oscr::CustomItem< Item, Control >::custom_mouse_event", "structoscr_1_1_custom_item_1_1custom__mouse__event.html", null ],
     [ "oscr::CustomControlFactory< Node, Refl >", "structoscr_1_1_custom_control_factory.html", null ],
     [ "oscr::CustomItemWaveforms", "classoscr_1_1_custom_item_waveforms.html", null ],
-    [ "Scenario::CycleDetector", "struct_scenario_1_1_cycle_detector.html", null ],
     [ "score::gfx::interop::D3D12HostImportUpload", "classscore_1_1gfx_1_1interop_1_1_d3_d12_host_import_upload.html", null ],
     [ "Protocols::CAN::Database", "struct_protocols_1_1_c_a_n_1_1_database.html", null ],
     [ "Protocols::MIDIDevices::Database", "class_protocols_1_1_m_i_d_i_devices_1_1_database.html", null ],
@@ -996,6 +995,7 @@ var hierarchy =
     [ "State::Domain", "struct_state_1_1_domain.html", null ],
     [ "Scenario::DoNotMoveInterval_StateWrapper", "class_scenario_1_1_do_not_move_interval___state_wrapper.html", null ],
     [ "Ui::Monitor::DoubleClick", "class_ui_1_1_monitor_1_1_double_click.html", null ],
+    [ "PM::Download", "struct_p_m_1_1_download.html", null ],
     [ "oscr::drain_request", "structoscr_1_1drain__request.html", [
       [ "oscr::latest_value< T >", "structoscr_1_1latest__value.html", null ],
       [ "oscr::message_ring< T, N >", "structoscr_1_1message__ring.html", null ]
@@ -1676,8 +1676,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< Model >", "classid__base__t.html", null ],
     [ "id_base_t< model >", "classid__base__t.html", null ],
+    [ "id_base_t< Model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -1727,8 +1727,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
+    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -2457,6 +2457,7 @@ var hierarchy =
     [ "score::gfx::isf_input_size_vis", "structscore_1_1gfx_1_1isf__input__size__vis.html", null ],
     [ "Gfx::ISFHelpers", "struct_gfx_1_1_i_s_f_helpers.html", null ],
     [ "Nodes::Looper::value_export::item", "struct_nodes_1_1_looper_1_1value__export_1_1item.html", null ],
+    [ "score::Notifications::Item", "structscore_1_1_notifications_1_1_item.html", null ],
     [ "Nodes::Looper::item_in_columns< F, Columns >", "struct_nodes_1_1_looper_1_1item__in__columns.html", null ],
     [ "score::ItemBounder", "classscore_1_1_item_bounder.html", null ],
     [ "Scenario::ItemType", "class_scenario_1_1_item_type.html", null ],
@@ -2934,6 +2935,8 @@ var hierarchy =
     [ "FactorOracle2MIDI::Notes", "class_factor_oracle2_m_i_d_i_1_1_notes.html", null ],
     [ "score::note_values::NoteValue", "structscore_1_1note__values_1_1_note_value.html", null ],
     [ "Curve::Element::Nothing_tag", "struct_curve_1_1_element_1_1_nothing__tag.html", null ],
+    [ "score::Notification", "structscore_1_1_notification.html", null ],
+    [ "score::NotificationAction", "structscore_1_1_notification_action.html", null ],
     [ "ao::Switch::Numbers", "structao_1_1_switch_1_1_numbers.html", null ],
     [ "Nodes::PulseToNote::detail::NumericValue", "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_numeric_value.html", null ],
     [ "NvDvpContext_t", "struct_nv_dvp_context__t.html", null ],
@@ -3210,8 +3213,8 @@ var hierarchy =
     [ "Path< Media::Sound::ProcessModel >", "class_path.html", null ],
     [ "Path< Media::Step::Model >", "class_path.html", null ],
     [ "Path< Midi::ProcessModel >", "class_path.html", null ],
-    [ "Path< model >", "class_path.html", null ],
     [ "Path< Model >", "class_path.html", null ],
+    [ "Path< model >", "class_path.html", null ],
     [ "Path< model_t >", "class_path.html", null ],
     [ "Path< Nodal::Model >", "class_path.html", null ],
     [ "Path< Note >", "class_path.html", null ],
@@ -4077,6 +4080,7 @@ var hierarchy =
       [ "score::VisibilityNotifying< QListView >", "classscore_1_1_visibility_notifying.html", null ]
     ] ],
     [ "QListWidget", null, [
+      [ "score::VisibilityNotifying< QListWidget >", "classscore_1_1_visibility_notifying.html", null ],
       [ "score::AddRemoveList", "classscore_1_1_add_remove_list.html", null ],
       [ "score::UndoListWidget", "classscore_1_1_undo_list_widget.html", null ]
     ] ],
@@ -4407,6 +4411,7 @@ var hierarchy =
       [ "MoveEventTest", "class_move_event_test.html", null ],
       [ "MoveIntervalTest", "class_move_interval_test.html", null ],
       [ "NodeTest", "class_node_test.html", null ],
+      [ "PM::Downloads", "class_p_m_1_1_downloads.html", null ],
       [ "Patternist::Controller", "class_patternist_1_1_controller.html", null ],
       [ "Patternist::LibraryHandler", "class_patternist_1_1_library_handler.html", null ],
       [ "Patternist::TimeGridWatcher", "class_patternist_1_1_time_grid_watcher.html", null ],
@@ -4605,6 +4610,8 @@ var hierarchy =
       [ "score::MinimalApplication", "classscore_1_1_minimal_application.html", null ],
       [ "score::MinimalGUIApplication", "classscore_1_1_minimal_g_u_i_application.html", null ],
       [ "score::ModelMetadata", "classscore_1_1_model_metadata.html", null ],
+      [ "score::NotificationStack", "classscore_1_1_notification_stack.html", null ],
+      [ "score::Notifications", "classscore_1_1_notifications.html", null ],
       [ "score::ObjectLocker", "classscore_1_1_object_locker.html", null ],
       [ "score::OnlineExamples", "classscore_1_1_online_examples.html", null ],
       [ "score::OverflowMenu", "classscore_1_1_overflow_menu.html", null ],
@@ -4874,7 +4881,8 @@ var hierarchy =
       [ "Scenario::ObjectWidget", "class_scenario_1_1_object_widget.html", null ]
     ] ],
     [ "QTreeWidget", null, [
-      [ "Process::FileReportView", "class_process_1_1_file_report_view.html", null ]
+      [ "Process::FileReportView", "class_process_1_1_file_report_view.html", null ],
+      [ "Protocols::MCUSettingsWidget::InstrumentList", "struct_protocols_1_1_m_c_u_settings_widget_1_1_instrument_list.html", null ]
     ] ],
     [ "QTreeWidgetItem", null, [
       [ "Explorer::SearchableItem", "class_explorer_1_1_searchable_item.html", null ]
@@ -5075,7 +5083,9 @@ var hierarchy =
         [ "Mixer::AudioSliderWidget", "class_mixer_1_1_audio_slider_widget.html", null ],
         [ "Mixer::PanSliderWidget", "class_mixer_1_1_pan_slider_widget.html", null ],
         [ "score::SpeedSlider", "structscore_1_1_speed_slider.html", null ],
-        [ "score::ValueDoubleSlider", "structscore_1_1_value_double_slider.html", null ],
+        [ "score::ValueDoubleSlider", "structscore_1_1_value_double_slider.html", [
+          [ "WidgetFactory::NormalizedSlider< Normalizer >", "struct_widget_factory_1_1_normalized_slider.html", null ]
+        ] ],
         [ "score::ValueLogDoubleSlider", "structscore_1_1_value_log_double_slider.html", null ],
         [ "score::VolumeSlider", "structscore_1_1_volume_slider.html", null ]
       ] ],
@@ -5092,6 +5102,8 @@ var hierarchy =
       ] ],
       [ "score::InteractiveLabel", "classscore_1_1_interactive_label.html", null ],
       [ "score::NavigationBar", "classscore_1_1_navigation_bar.html", null ],
+      [ "score::NotificationCard", "classscore_1_1_notification_card.html", null ],
+      [ "score::NotificationMore", "classscore_1_1_notification_more.html", null ],
       [ "score::RangeWidget", "classscore_1_1_range_widget.html", null ],
       [ "score::RectWidget", "classscore_1_1_rect_widget.html", null ],
       [ "score::StartScreen", "classscore_1_1_start_screen.html", null ],
@@ -5154,6 +5166,7 @@ var hierarchy =
     [ "Threedim::RecentParseCache< T >", "class_threedim_1_1_recent_parse_cache.html", null ],
     [ "Execution::RecomputePropagate", "struct_execution_1_1_recompute_propagate.html", null ],
     [ "Execution::ReconnectOutlets< T >", "struct_execution_1_1_reconnect_outlets.html", null ],
+    [ "score::Notifications::Record", "structscore_1_1_notifications_1_1_record.html", null ],
     [ "Recording::RecordedCurve", "struct_recording_1_1_recorded_curve.html", null ],
     [ "Recording::RecordedNote", "struct_recording_1_1_recorded_note.html", null ],
     [ "avnd_tools::AudioRecorder::recorder_thread", "structavnd__tools_1_1_audio_recorder_1_1recorder__thread.html", null ],

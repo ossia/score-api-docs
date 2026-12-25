@@ -1020,474 +1020,477 @@ $(document).ready(function(){initNavTree('_value_looper_8hpp_source.html',''); i
 <div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>      <span class="keywordflow">break</span>;</div>
 <div class="line"><a id="l00943" name="l00943"></a><span class="lineno">  943</span> </div>
 <div class="line"><a id="l00944" name="l00944"></a><span class="lineno">  944</span>    <span class="keywordflow">case</span> LoopMode::Play:</div>
-<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>      advance(start, length, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span> </div>
-<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>    <span class="keywordflow">case</span> LoopMode::Record: {</div>
-<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>      <span class="keywordflow">if</span>(!transport.is_taking())</div>
-<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span>      {</div>
-<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>        begin_recording();</div>
-<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>        m_switches.soloed.forget();</div>
-<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>        transport.playbackPos = 0;</div>
-<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>        m_export_pending = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>      }</div>
-<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>      transport.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1transport.html#a73e5954747638a0c22914d1736abce0f">taking</a>(LoopMode::Record);</div>
-<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>      <span class="keyword">const</span> int64_t pos0 = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>      handle_input(start, start + length, <span class="keywordtype">double</span>(pos0), <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>      loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> += length;</div>
-<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>      loop.pass_written = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>      loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
-<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>      loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a3bce24e77f80ff138d7dd0e33fcb9603">update_open_stretches</a>();</div>
-<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span>      transport.playbackPos = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>      m_phase = 0.;</div>
-<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>      m_expected_pos = 0;</div>
-<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>      <span class="keywordflow">return</span> length;</div>
-<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>    }</div>
-<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span> </div>
-<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>    <span class="keywordflow">case</span> LoopMode::Overdub: {</div>
-<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>      <span class="keywordflow">if</span>(loop.empty())</div>
-<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span>      {</div>
-<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>        handle_input(start, start + length, -1, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>        <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>      }</div>
-<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>      <span class="keywordflow">if</span>(!transport.is_taking())</div>
-<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>      {</div>
-<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>        <span class="comment">// Where the pass records: backwards, not where the loop is read.</span></div>
-<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>        <span class="keyword">const</span> int64_t k = int64_t(head_y(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>)) % loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>        begin_pass_carried(k);</div>
-<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>        <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>        <span class="comment">// An extending pass grows the loop by the loop it started over.</span></div>
-<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>        <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a> = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>        m_extended = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span>      }</div>
-<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>      transport.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1transport.html#a73e5954747638a0c22914d1736abce0f">taking</a>(LoopMode::Overdub);</div>
-<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>      advance(start, length, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>    }</div>
-<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>  }</div>
-<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span> </div>
-<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>  <span class="keywordflow">if</span>(!loop.empty())</div>
-<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>  {</div>
-<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span>    transport.playbackPos = int64_t(m_phase) % loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>    m_expected_pos = transport.playbackPos;</div>
-<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>  }</div>
-<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>  <span class="keywordflow">return</span> length;</div>
-<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>}</div>
-<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span> </div>
-<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span><span class="keyword">inline</span> <span class="keywordtype">double</span> Node::rate() const noexcept</div>
-<div class="line"><a id="l01002" name="l01002"></a><span class="lineno"> 1002</span>{</div>
-<div class="line"><a id="l01003" name="l01003"></a><span class="lineno"> 1003</span>  <span class="keywordflow">if</span>(!inputs.follow_tempo.value || loop.empty() || <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a> &lt;= 0.)</div>
-<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>;</div>
-<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>  <span class="keywordflow">return</span> std::clamp(m_tempo / <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a>, 0.05, 20.) * <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>;</div>
-<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>}</div>
-<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span> </div>
-<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::next_cycle_pass(int64_t start)</div>
-<div class="line"><a id="l01011" name="l01011"></a><span class="lineno"> 1011</span>{</div>
-<div class="line"><a id="l01012" name="l01012"></a><span class="lineno"> 1012</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a78c1068f669e12c41e1b290c39fb66f7">close_pass</a>(<span class="keyword">true</span>);</div>
-<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a320ce60c3a51c0c489c568bb8ddc8d8b">begin_pass</a>(start);</div>
-<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>}</div>
-<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span> </div>
-<div class="line"><a id="l01024" name="l01024"></a><span class="lineno"> 1024</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::advance(int64_t start, int64_t length, <span class="keywordtype">bool</span> overdub)</div>
-<div class="line"><a id="l01025" name="l01025"></a><span class="lineno"> 1025</span>{</div>
-<div class="line"><a id="l01026" name="l01026"></a><span class="lineno"> 1026</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> r = rate();</div>
-<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> back = m_reverse;</div>
-<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>  <span class="comment">// Backwards, the playhead reaches the loop&#39;s start, not its end.</span></div>
-<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> extend = overdub &amp;&amp; inputs.past_end.value == <a class="code hl_enumvalue" href="namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafba3bc026b815790a05493fa56fc4b8d8bd">Looper::PastEnd::Extend</a> &amp;&amp; !back;</div>
-<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> per_cycle = overdub &amp;&amp; inputs.passes.value == <a class="code hl_enumvalue" href="namespace_nodes_1_1_looper.html#aae9242fd1ac725a527ef0c0c58030791a98ce933876b8ca94d17d1f4f756b3e12">Looper::Passes::PerCycle</a>;</div>
-<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>  <span class="comment">// Undoing an extension can leave the playhead past the end of the loop.</span></div>
-<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> ph = std::fmod(std::max(0., m_phase), <span class="keywordtype">double</span>(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>));</div>
-<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span>  m_phase = ph;</div>
-<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>  <span class="keywordtype">double</span> y = back ? double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>) - ph : ph;</div>
-<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>  <span class="keywordflow">if</span>(y &gt;= <span class="keywordtype">double</span>(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>))</div>
-<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>    y -= double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
-<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>  <span class="keywordtype">double</span> out = double(start);</div>
-<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> out_end = double(start + length);</div>
-<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span> </div>
-<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>  chase(start);</div>
-<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>  <span class="keywordflow">while</span>(out &lt; out_end - 1e-9)</div>
-<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span>  {</div>
-<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> L = double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
-<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> b = std::min(L, y + (out_end - out) * r);</div>
-<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> seg_out = (b - y) / r;</div>
-<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>    <span class="keywordflow">if</span>(overdub &amp;&amp; std::exchange(<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a>, <span class="keyword">false</span>))</div>
-<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>      next_cycle_pass(int64_t(y));</div>
-<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span> </div>
-<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>    <span class="comment">// Gone round again, the pass writes over what it recorded a round</span></div>
-<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>    <span class="comment">// before.</span></div>
-<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span>    <span class="keywordflow">if</span>(overdub &amp;&amp; !<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a8d674113ce0a38769554bb2f858f743e">pass_pending</a>())</div>
-<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>      loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#afaab0bc8238ad8fa5955cb408440a5fd">write_over</a>(int64_t(std::ceil(y)), int64_t(std::ceil(b)), loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a>);</div>
-<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>    <span class="keywordflow">if</span>(back)</div>
-<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>      play_range_reverse(y, b, out, r);</div>
-<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>      play_range(y, b, out, r);</div>
-<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>    <span class="comment">// The input of the frames this part of the loop covers.</span></div>
-<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>    <span class="keyword">const</span> int64_t from = int64_t(std::ceil(out - 1e-9));</div>
-<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>    <span class="keyword">const</span> int64_t to = b &gt;= L ? int64_t(std::ceil(out + seg_out - 1e-9))</div>
-<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>                              : int64_t(<a class="code hl_namespace" href="namespacestd.html">std</a>::ceil(out_end - 1e-9));</div>
-<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>    handle_input(from, to, y + (from - out) * r, overdub, r);</div>
-<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>    send_due(std::numeric_limits&lt;int64_t&gt;::max());</div>
-<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>    <span class="keywordflow">if</span>(overdub)</div>
-<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>    {</div>
-<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>      <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#aefa8cffab5828ea10842329164062cfb">pass_advanced</a>(b - y);</div>
-<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span>      <span class="keywordflow">if</span>(!<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a8d674113ce0a38769554bb2f858f743e">pass_pending</a>())</div>
-<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span>        loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a3bce24e77f80ff138d7dd0e33fcb9603">update_open_stretches</a>();</div>
-<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span>    }</div>
-<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span> </div>
-<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span>    out += seg_out;</div>
-<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>    y = b;</div>
-<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span>    <span class="keywordflow">if</span>(y &gt;= L - 1e-9)</div>
-<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>    {</div>
-<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>      <span class="keywordflow">if</span>(extend</div>
-<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span>         &amp;&amp; loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1pass__stack.html#a8025f0cbc61ada092501e98355191430">extend</a>(<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a>, int64_t(<a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a304c6bad880a8f32c883bbf573a9700e">max_loop_seconds</a> * m_rate), !<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a8d674113ce0a38769554bb2f858f743e">pass_pending</a>()))</div>
-<div class="line"><a id="l01076" name="l01076"></a><span class="lineno"> 1076</span>      {</div>
-<div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>        <span class="comment">// A cycle is the loop&#39;s length when the overdub started: the loop</span></div>
-<div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>        <span class="comment">// growing by one is a cycle gone round as well.</span></div>
-<div class="line"><a id="l01079" name="l01079"></a><span class="lineno"> 1079</span>        m_extended = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>        loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#a7012b8e1c893019bb31496b6d5033cb8">edits</a>++;</div>
-<div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>        <span class="keywordflow">if</span>(per_cycle)</div>
-<div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>          <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span>      }</div>
-<div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>      {</div>
-<div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span>        y -= L;</div>
-<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>        <span class="keywordflow">if</span>(y &lt; 0.)</div>
-<div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>          y = 0.;</div>
-<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>        <span class="keywordflow">if</span>(per_cycle)</div>
-<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>          <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>      }</div>
-<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>    }</div>
-<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>  }</div>
-<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>  <span class="comment">// Input on the last frame, when the span ended on the loop&#39;s end.</span></div>
-<div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>  <span class="keywordflow">if</span>(!overdub)</div>
-<div class="line"><a id="l01096" name="l01096"></a><span class="lineno"> 1096</span>    handle_input(start + length, start + length, -1, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l01097" name="l01097"></a><span class="lineno"> 1097</span>  <span class="keywordflow">if</span>(back)</div>
-<div class="line"><a id="l01098" name="l01098"></a><span class="lineno"> 1098</span>  {</div>
-<div class="line"><a id="l01099" name="l01099"></a><span class="lineno"> 1099</span>    y = double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>) - y;</div>
-<div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>    <span class="keywordflow">if</span>(y &gt;= <span class="keywordtype">double</span>(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>))</div>
-<div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>      y -= double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
-<div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span>  }</div>
-<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span>  m_phase = y;</div>
-<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>}</div>
-<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span> </div>
-<div class="line"><a id="l01110" name="l01110"></a><span class="lineno"> 1110</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::play_range(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b, <span class="keywordtype">double</span> out0, <span class="keywordtype">double</span> r)</div>
-<div class="line"><a id="l01111" name="l01111"></a><span class="lineno"> 1111</span>{</div>
-<div class="line"><a id="l01112" name="l01112"></a><span class="lineno"> 1112</span>  m_due_count = 0;</div>
-<div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span>  m_due_index = 0;</div>
-<div class="line"><a id="l01114" name="l01114"></a><span class="lineno"> 1114</span>  update_timeline();</div>
-<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>  <span class="keyword">const</span> int64_t len = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>  <span class="keyword">auto</span> frame = [&amp;](int64_t q) { <span class="keywordflow">return</span> int64_t(out0 + (q - a) / r); };</div>
-<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>  <span class="keyword">const</span> int64_t lo = int64_t(std::ceil(a));</div>
-<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>  <span class="keyword">const</span> int64_t hi = std::min(len, int64_t(std::ceil(b)));</div>
-<div class="line"><a id="l01119" name="l01119"></a><span class="lineno"> 1119</span>  <span class="keywordflow">if</span>(lo &gt;= hi)</div>
-<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01121" name="l01121"></a><span class="lineno"> 1121</span> </div>
-<div class="line"><a id="l01122" name="l01122"></a><span class="lineno"> 1122</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = m_timeline.at(lo); i &gt;= 0 &amp;&amp; i &lt; m_timeline.count; i++)</div>
-<div class="line"><a id="l01123" name="l01123"></a><span class="lineno"> 1123</span>  {</div>
-<div class="line"><a id="l01124" name="l01124"></a><span class="lineno"> 1124</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; p = m_timeline.points[i];</div>
-<div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span>    <span class="keywordflow">if</span>(p.pos &lt; lo)</div>
-<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>    <span class="keywordflow">if</span>(p.pos &gt;= hi)</div>
-<div class="line"><a id="l01128" name="l01128"></a><span class="lineno"> 1128</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l01129" name="l01129"></a><span class="lineno"> 1129</span>    add_due(frame(p.pos), i, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l01130" name="l01130"></a><span class="lineno"> 1130</span>  }</div>
-<div class="line"><a id="l01131" name="l01131"></a><span class="lineno"> 1131</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop.event_count; i++)</div>
-<div class="line"><a id="l01132" name="l01132"></a><span class="lineno"> 1132</span>  {</div>
-<div class="line"><a id="l01133" name="l01133"></a><span class="lineno"> 1133</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = loop.events[i];</div>
-<div class="line"><a id="l01134" name="l01134"></a><span class="lineno"> 1134</span>    <span class="keywordflow">if</span>(!e.impulse || !loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#abf6c1160840e8bbdf9c1d291461c00da">heard</a>(e))</div>
-<div class="line"><a id="l01135" name="l01135"></a><span class="lineno"> 1135</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>    <span class="keyword">const</span> int64_t period = loop.period_for(e.pass);</div>
-<div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>    <span class="keyword">const</span> int64_t first = e.pos % period;</div>
-<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>    <span class="keywordflow">for</span>(int64_t q = first + std::max&lt;int64_t&gt;(0, (lo - first + period - 1) / period) * period;</div>
-<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>        q &lt; hi; q += period)</div>
-<div class="line"><a id="l01140" name="l01140"></a><span class="lineno"> 1140</span>      add_due(frame(q), i, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l01141" name="l01141"></a><span class="lineno"> 1141</span>  }</div>
-<div class="line"><a id="l01142" name="l01142"></a><span class="lineno"> 1142</span>  std::sort(m_due.begin(), m_due.begin() + m_due_count, [](<span class="keyword">const</span> due&amp; x, <span class="keyword">const</span> due&amp; y) {</div>
-<div class="line"><a id="l01143" name="l01143"></a><span class="lineno"> 1143</span>    return x.ts != y.ts ? x.ts &lt; y.ts : x.order &lt; y.order;</div>
-<div class="line"><a id="l01144" name="l01144"></a><span class="lineno"> 1144</span>  });</div>
-<div class="line"><a id="l01145" name="l01145"></a><span class="lineno"> 1145</span>}</div>
-<div class="line"><a id="l01146" name="l01146"></a><span class="lineno"> 1146</span> </div>
-<div class="line"><a id="l01151" name="l01151"></a><span class="lineno"> 1151</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::play_range_reverse(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b, <span class="keywordtype">double</span> out0, <span class="keywordtype">double</span> r)</div>
-<div class="line"><a id="l01152" name="l01152"></a><span class="lineno"> 1152</span>{</div>
-<div class="line"><a id="l01153" name="l01153"></a><span class="lineno"> 1153</span>  m_due_count = 0;</div>
-<div class="line"><a id="l01154" name="l01154"></a><span class="lineno"> 1154</span>  m_due_index = 0;</div>
-<div class="line"><a id="l01155" name="l01155"></a><span class="lineno"> 1155</span>  update_timeline();</div>
-<div class="line"><a id="l01156" name="l01156"></a><span class="lineno"> 1156</span>  <span class="keyword">const</span> int64_t len = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
-<div class="line"><a id="l01157" name="l01157"></a><span class="lineno"> 1157</span>  <span class="keyword">auto</span> frame = [&amp;](int64_t q) { <span class="keywordflow">return</span> int64_t(out0 + (q - a) / r); };</div>
-<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>  <span class="keyword">const</span> int64_t lo = int64_t(std::ceil(a));</div>
-<div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>  <span class="keyword">const</span> int64_t hi = std::min(len, int64_t(std::ceil(b)));</div>
-<div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span>  <span class="keywordflow">if</span>(lo &gt;= hi)</div>
-<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01162" name="l01162"></a><span class="lineno"> 1162</span>  <span class="keyword">auto</span> mirrored = [](int64_t pos, int64_t period) {</div>
-<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>    int64_t m = (-pos) % period;</div>
-<div class="line"><a id="l01164" name="l01164"></a><span class="lineno"> 1164</span>    <span class="keywordflow">if</span>(m &lt; 0)</div>
-<div class="line"><a id="l01165" name="l01165"></a><span class="lineno"> 1165</span>      m += period;</div>
-<div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>    <span class="keywordflow">return</span> m;</div>
-<div class="line"><a id="l01167" name="l01167"></a><span class="lineno"> 1167</span>  };</div>
-<div class="line"><a id="l01168" name="l01168"></a><span class="lineno"> 1168</span> </div>
-<div class="line"><a id="l01169" name="l01169"></a><span class="lineno"> 1169</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; m_timeline.count; i++)</div>
-<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"> 1170</span>  {</div>
-<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span>    <span class="keyword">const</span> int64_t q = mirrored(m_timeline.points[i].pos, len);</div>
-<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span>    <span class="keywordflow">if</span>(q &gt;= lo &amp;&amp; q &lt; hi)</div>
-<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>      add_due(frame(q), m_timeline.previous(i), <span class="keyword">false</span>);</div>
-<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span>  }</div>
-<div class="line"><a id="l01175" name="l01175"></a><span class="lineno"> 1175</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop.event_count; i++)</div>
-<div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>  {</div>
-<div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = loop.events[i];</div>
-<div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>    <span class="keywordflow">if</span>(!e.impulse || !loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#abf6c1160840e8bbdf9c1d291461c00da">heard</a>(e))</div>
-<div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>    int64_t period = loop.period_for(e.pass);</div>
-<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>    <span class="keywordflow">if</span>(len % period != 0)</div>
-<div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span>      period = len;</div>
-<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span>    <span class="keyword">const</span> int64_t first = mirrored(e.pos % period, period);</div>
-<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span>    <span class="keywordflow">for</span>(int64_t q = first + std::max&lt;int64_t&gt;(0, (lo - first + period - 1) / period) * period;</div>
-<div class="line"><a id="l01185" name="l01185"></a><span class="lineno"> 1185</span>        q &lt; hi; q += period)</div>
-<div class="line"><a id="l01186" name="l01186"></a><span class="lineno"> 1186</span>      add_due(frame(q), i, <span class="keyword">true</span>);</div>
-<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>  }</div>
-<div class="line"><a id="l01188" name="l01188"></a><span class="lineno"> 1188</span>  std::sort(m_due.begin(), m_due.begin() + m_due_count, [](<span class="keyword">const</span> due&amp; x, <span class="keyword">const</span> due&amp; y) {</div>
-<div class="line"><a id="l01189" name="l01189"></a><span class="lineno"> 1189</span>    return x.ts != y.ts ? x.ts &lt; y.ts : x.order &lt; y.order;</div>
-<div class="line"><a id="l01190" name="l01190"></a><span class="lineno"> 1190</span>  });</div>
-<div class="line"><a id="l01191" name="l01191"></a><span class="lineno"> 1191</span>}</div>
-<div class="line"><a id="l01192" name="l01192"></a><span class="lineno"> 1192</span> </div>
-<div class="line"><a id="l01195" name="l01195"></a><span class="lineno"> 1195</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::capture_into(int64_t end, int64_t n)</div>
-<div class="line"><a id="l01196" name="l01196"></a><span class="lineno"> 1196</span>{</div>
-<div class="line"><a id="l01197" name="l01197"></a><span class="lineno"> 1197</span>  <span class="keyword">const</span> int64_t from = end - n;</div>
-<div class="line"><a id="l01198" name="l01198"></a><span class="lineno"> 1198</span>  loop.begin_recording();</div>
-<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> = n;</div>
-<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>  forget_recorded();</div>
-<div class="line"><a id="l01201" name="l01201"></a><span class="lineno"> 1201</span> </div>
-<div class="line"><a id="l01202" name="l01202"></a><span class="lineno"> 1202</span>  <span class="keyword">const</span> int64_t count = std::min&lt;int64_t&gt;(m_history_count, history_size);</div>
-<div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span>  <span class="comment">// The value held before the window.</span></div>
-<div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> key = 0; key &lt; <a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a8c1c2ae59e9863523c30c5d12231de43">max_keys</a>; key++)</div>
-<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>  {</div>
-<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>    <span class="keyword">const</span> Looper::value_slot* before = m_history_floor[key].empty() ? nullptr : &amp;m_history_floor[key];</div>
-<div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>    <span class="keywordflow">for</span>(int64_t i = m_history_count - count; i &lt; m_history_count; i++)</div>
-<div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>    {</div>
-<div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; h = m_history[i % history_size];</div>
-<div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>      <span class="keywordflow">if</span>(h.key == key &amp;&amp; h.frame &lt; from &amp;&amp; !h.value.impulse())</div>
-<div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span>        before = &amp;h.value;</div>
-<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span>    }</div>
-<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>    <span class="keywordflow">if</span>(before)</div>
-<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>      record_value(0, 0, uint16_t(key), before-&gt;get());</div>
-<div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>  }</div>
-<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>  <span class="keywordflow">for</span>(int64_t i = m_history_count - count; i &lt; m_history_count; i++)</div>
-<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>  {</div>
-<div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; h = m_history[i % history_size];</div>
-<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>    <span class="keywordflow">if</span>(h.frame &lt; from || h.frame &gt;= end)</div>
-<div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>    <span class="keyword">const</span> int64_t pos = h.frame - from;</div>
-<div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; last = m_keys[h.key].recorded;</div>
-<div class="line"><a id="l01223" name="l01223"></a><span class="lineno"> 1223</span>    <span class="keywordflow">if</span>(!h.value.impulse() &amp;&amp; !last.empty() &amp;&amp; last.same(h.value))</div>
-<div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span>    record_value(pos, pos, h.key, h.value.get());</div>
-<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>  }</div>
-<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>  loop.pass_written = n;</div>
-<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(n);</div>
-<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>  loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a4fa89b503a4f134716de68d45fff943c">end_pass</a>();</div>
-<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>}</div>
-<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span> </div>
-<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> F&gt;</div>
-<div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span><span class="keywordtype">void</span> Node::for_each_captured(<span class="keyword">const</span> Looper::capture_window&amp; w, F&amp;&amp; f)<span class="keyword"> const</span></div>
-<div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span><span class="keyword"></span>{</div>
-<div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span>  <span class="keyword">const</span> int64_t count = std::min&lt;int64_t&gt;(m_history_count, history_size);</div>
-<div class="line"><a id="l01236" name="l01236"></a><span class="lineno"> 1236</span>  std::array&lt;const Looper::value_slot*, max_keys&gt; held{};</div>
-<div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> key = 0; key &lt; <a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a8c1c2ae59e9863523c30c5d12231de43">max_keys</a>; key++)</div>
-<div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>    <span class="keywordflow">if</span>(!m_history_floor[key].empty())</div>
-<div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>      held[key] = &amp;m_history_floor[key];</div>
-<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>  <span class="keywordflow">for</span>(int64_t i = m_history_count - count; i &lt; m_history_count; i++)</div>
-<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>  {</div>
-<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; h = m_history[i % history_size];</div>
-<div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>    <span class="keywordflow">if</span>(h.frame &gt;= w.end)</div>
-<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>      <span class="keywordflow">break</span>;</div>
-<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> impulse = h.value.impulse();</div>
-<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> fresh = impulse || !held[h.key] || !held[h.key]-&gt;same(h.value);</div>
-<div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span>    <span class="keywordflow">if</span>(!impulse)</div>
-<div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span>      held[h.key] = &amp;h.value;</div>
-<div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>    <span class="keywordflow">if</span>(fresh &amp;&amp; w.contains(h.frame))</div>
-<div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>      <span class="keywordflow">if</span>(!f(h))</div>
-<div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>  }</div>
-<div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>}</div>
-<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span> </div>
-<div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> Node::capture_layer_ready(<span class="keyword">const</span> Looper::capture_window&amp; w) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
-<div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>{</div>
-<div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>  <span class="keywordtype">bool</span> any = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>  for_each_captured(w, [&amp;any](<span class="keyword">const</span> played&amp;) {</div>
-<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>    any = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>  });</div>
-<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>  <span class="keywordflow">return</span> any;</div>
-<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>}</div>
-<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span> </div>
-<div class="line"><a id="l01269" name="l01269"></a><span class="lineno"> 1269</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::capture_layer_into(<span class="keyword">const</span> Looper::capture_window&amp; w)</div>
-<div class="line"><a id="l01270" name="l01270"></a><span class="lineno"> 1270</span>{</div>
-<div class="line"><a id="l01271" name="l01271"></a><span class="lineno"> 1271</span>  for_each_captured(w, [&amp;](<span class="keyword">const</span> played&amp; h) {</div>
-<div class="line"><a id="l01272" name="l01272"></a><span class="lineno"> 1272</span>    record_value(w.position(h.frame), w.progress(h.frame), h.key, h.value.get());</div>
-<div class="line"><a id="l01273" name="l01273"></a><span class="lineno"> 1273</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01274" name="l01274"></a><span class="lineno"> 1274</span>  });</div>
-<div class="line"><a id="l01275" name="l01275"></a><span class="lineno"> 1275</span>  loop.pass_written = w.positions();</div>
-<div class="line"><a id="l01276" name="l01276"></a><span class="lineno"> 1276</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(loop.pass_written);</div>
-<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>}</div>
-<div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span> </div>
-<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::trim_top_pass(int64_t end)</div>
-<div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span>{</div>
-<div class="line"><a id="l01282" name="l01282"></a><span class="lineno"> 1282</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> pass = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - 1;</div>
-<div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span>  loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a01124290cbeb2b338643b952edfd7b6d">remove_events</a>(</div>
-<div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span>      [=](<span class="keyword">const</span> Looper::value_event&amp; e) { <span class="keywordflow">return</span> e.pass == pass &amp;&amp; e.pos &gt;= end; });</div>
-<div class="line"><a id="l01285" name="l01285"></a><span class="lineno"> 1285</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#a7012b8e1c893019bb31496b6d5033cb8">edits</a>++;</div>
-<div class="line"><a id="l01286" name="l01286"></a><span class="lineno"> 1286</span>  <span class="comment">// The pass went from where it started to the old end, and no further.</span></div>
-<div class="line"><a id="l01287" name="l01287"></a><span class="lineno"> 1287</span>  loop.pass_written = std::clamp&lt;int64_t&gt;(end - loop.pass_start, 0, loop.pass_written);</div>
-<div class="line"><a id="l01288" name="l01288"></a><span class="lineno"> 1288</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(loop.pass_written);</div>
-<div class="line"><a id="l01289" name="l01289"></a><span class="lineno"> 1289</span>}</div>
-<div class="line"><a id="l01290" name="l01290"></a><span class="lineno"> 1290</span> </div>
-<div class="line"><a id="l01293" name="l01293"></a><span class="lineno"> 1293</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::start_export(<span class="keywordtype">int</span> passes, <span class="keywordtype">bool</span> open, <span class="keywordtype">bool</span>)</div>
-<div class="line"><a id="l01294" name="l01294"></a><span class="lineno"> 1294</span>{</div>
-<div class="line"><a id="l01295" name="l01295"></a><span class="lineno"> 1295</span>  m_export_loop.assign(loop);</div>
-<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span>  <span class="keywordflow">if</span>(!open &amp;&amp; passes &lt; loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>)</div>
-<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>  {</div>
-<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>    m_export_loop.count = passes;</div>
-<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>    m_export_loop.total = passes;</div>
-<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>    m_export_loop.taking = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>    m_export_loop.edits++;</div>
-<div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>  }</div>
-<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>  write_export_item(m_export_first);</div>
-<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>}</div>
-<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span> </div>
-<div class="line"><a id="l01308" name="l01308"></a><span class="lineno"> 1308</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::write_export_item(<span class="keywordtype">int</span> item)</div>
-<div class="line"><a id="l01309" name="l01309"></a><span class="lineno"> 1309</span>{</div>
-<div class="line"><a id="l01310" name="l01310"></a><span class="lineno"> 1310</span>  m_export_item = item;</div>
-<div class="line"><a id="l01311" name="l01311"></a><span class="lineno"> 1311</span>  m_writing = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01312" name="l01312"></a><span class="lineno"> 1312</span>  fill_export(m_export_loop, item, *export_data);</div>
-<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span> </div>
-<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>  Looper::value_take_job job;</div>
-<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>  job.writer = writer;</div>
-<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span>  job.data = export_data;</div>
-<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>  job.slot = m_export_slot;</div>
-<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>  job.number = m_export_number;</div>
-<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span>  job.layer = item;</div>
-<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>  worker.request(std::move(job));</div>
-<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>}</div>
-<div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span> </div>
-<div class="line"><a id="l01326" name="l01326"></a><span class="lineno"> 1326</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::write_stop_take(<span class="keywordtype">bool</span> recording, <span class="keywordtype">double</span> date, int64_t)</div>
-<div class="line"><a id="l01327" name="l01327"></a><span class="lineno"> 1327</span>{</div>
-<div class="line"><a id="l01328" name="l01328"></a><span class="lineno"> 1328</span>  <span class="keyword">auto</span>&amp; s = *<a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a105d526283c872146eb9fa31062b3b52">stop_take</a>;</div>
-<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"> 1329</span>  <span class="keywordflow">if</span>(!writer || loop.empty() || s.in_use)</div>
-<div class="line"><a id="l01330" name="l01330"></a><span class="lineno"> 1330</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>  s.loop.assign(loop);</div>
-<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>  s.rate = m_rate;</div>
-<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>  s.tempo = recording ? m_tempo : <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a>;</div>
-<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>  s.meter_numerator = m_signature.upper;</div>
-<div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>  s.meter_denominator = m_signature.lower;</div>
-<div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a88b9a2c79723feb1ce33b6963ec904fb">prepare_stop_notice</a>(s.notice, date);</div>
-<div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span> </div>
-<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>  Looper::value_take_job job;</div>
-<div class="line"><a id="l01339" name="l01339"></a><span class="lineno"> 1339</span>  job.writer = writer;</div>
-<div class="line"><a id="l01340" name="l01340"></a><span class="lineno"> 1340</span>  job.stop = <a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a105d526283c872146eb9fa31062b3b52">stop_take</a>;</div>
-<div class="line"><a id="l01341" name="l01341"></a><span class="lineno"> 1341</span>  job.slot = claim_take_slot();</div>
-<div class="line"><a id="l01342" name="l01342"></a><span class="lineno"> 1342</span>  job.alone = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01343" name="l01343"></a><span class="lineno"> 1343</span>  s.in_use = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01344" name="l01344"></a><span class="lineno"> 1344</span>  worker.request(std::move(job));</div>
-<div class="line"><a id="l01345" name="l01345"></a><span class="lineno"> 1345</span>}</div>
-<div class="line"><a id="l01346" name="l01346"></a><span class="lineno"> 1346</span> </div>
-<div class="line"><a id="l01349" name="l01349"></a><span class="lineno"> 1349</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::fill_export(</div>
-<div class="line"><a id="l01350" name="l01350"></a><span class="lineno"> 1350</span>    <span class="keyword">const</span> Looper::value_loop&amp; snap, <span class="keywordtype">int</span> item, Looper::value_export&amp; e)</div>
-<div class="line"><a id="l01351" name="l01351"></a><span class="lineno"> 1351</span>{</div>
-<div class="line"><a id="l01352" name="l01352"></a><span class="lineno"> 1352</span>  <a class="code hl_function" href="namespace_nodes_1_1_looper.html#a80b6efd0a7d6719acb10ba75cb26c546">Looper::fill_value_export</a>(snap, item, m_export_timeline, m_scratch, e);</div>
-<div class="line"><a id="l01353" name="l01353"></a><span class="lineno"> 1353</span>  e.rate = m_rate;</div>
-<div class="line"><a id="l01354" name="l01354"></a><span class="lineno"> 1354</span>  e.tempo = m_export_tempo;</div>
-<div class="line"><a id="l01355" name="l01355"></a><span class="lineno"> 1355</span>  e.meter_numerator = m_export_signature.upper;</div>
-<div class="line"><a id="l01356" name="l01356"></a><span class="lineno"> 1356</span>  e.meter_denominator = m_export_signature.lower;</div>
-<div class="line"><a id="l01357" name="l01357"></a><span class="lineno"> 1357</span>}</div>
-<div class="line"><a id="l01358" name="l01358"></a><span class="lineno"> 1358</span> </div>
-<div class="line"><a id="l01359" name="l01359"></a><span class="lineno"> 1359</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::send_view(int64_t frames)</div>
-<div class="line"><a id="l01360" name="l01360"></a><span class="lineno"> 1360</span>{</div>
-<div class="line"><a id="l01361" name="l01361"></a><span class="lineno"> 1361</span>  <span class="keywordflow">if</span>(!<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#af9c55f5e4370100d39a8ff5266408354">view_due</a>(frames))</div>
-<div class="line"><a id="l01362" name="l01362"></a><span class="lineno"> 1362</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01363" name="l01363"></a><span class="lineno"> 1363</span>  fill_message(m_view);</div>
-<div class="line"><a id="l01364" name="l01364"></a><span class="lineno"> 1364</span>  send_message(m_view);</div>
-<div class="line"><a id="l01365" name="l01365"></a><span class="lineno"> 1365</span>}</div>
-<div class="line"><a id="l01366" name="l01366"></a><span class="lineno"> 1366</span> </div>
-<div class="line"><a id="l01368" name="l01368"></a><span class="lineno"> 1368</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::fill_message(Looper::view_message&amp; v)</div>
-<div class="line"><a id="l01369" name="l01369"></a><span class="lineno"> 1369</span>{</div>
-<div class="line"><a id="l01370" name="l01370"></a><span class="lineno"> 1370</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#af8a5a75ab34e9f52eb7439f865c9eea1">fill_view</a>(v);</div>
-<div class="line"><a id="l01371" name="l01371"></a><span class="lineno"> 1371</span>  v.values = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01372" name="l01372"></a><span class="lineno"> 1372</span>  v.lanes = std::min(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>, Looper::view_message::max_lanes);</div>
-<div class="line"><a id="l01373" name="l01373"></a><span class="lineno"> 1373</span>  v.max_seconds = 0.f;</div>
-<div class="line"><a id="l01374" name="l01374"></a><span class="lineno"> 1374</span>  v.notes = 0;</div>
-<div class="line"><a id="l01375" name="l01375"></a><span class="lineno"> 1375</span> </div>
-<div class="line"><a id="l01376" name="l01376"></a><span class="lineno"> 1376</span>  <span class="keyword">constexpr</span> <span class="keywordtype">int</span> bins = Looper::view_message::bins;</div>
-<div class="line"><a id="l01377" name="l01377"></a><span class="lineno"> 1377</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> lanes = v.lanes;</div>
-<div class="line"><a id="l01378" name="l01378"></a><span class="lineno"> 1378</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> merged = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - lanes;</div>
-<div class="line"><a id="l01379" name="l01379"></a><span class="lineno"> 1379</span>  <span class="keyword">const</span> int64_t len = std::max&lt;int64_t&gt;(1, loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
-<div class="line"><a id="l01380" name="l01380"></a><span class="lineno"> 1380</span>  v.peaks.fill(-1.f);</div>
-<div class="line"><a id="l01381" name="l01381"></a><span class="lineno"> 1381</span>  v.value_flags.fill(0);</div>
-<div class="line"><a id="l01382" name="l01382"></a><span class="lineno"> 1382</span>  <span class="keywordflow">if</span>(loop.empty())</div>
-<div class="line"><a id="l01383" name="l01383"></a><span class="lineno"> 1383</span>    <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l01384" name="l01384"></a><span class="lineno"> 1384</span>  update_timeline();</div>
-<div class="line"><a id="l01385" name="l01385"></a><span class="lineno"> 1385</span> </div>
-<div class="line"><a id="l01386" name="l01386"></a><span class="lineno"> 1386</span>  <span class="comment">// What each lane holds, sampled at the start of each bin: its passes</span></div>
-<div class="line"><a id="l01387" name="l01387"></a><span class="lineno"> 1387</span>  <span class="comment">// alone, muted or not, and whether that is what is heard there.</span></div>
-<div class="line"><a id="l01388" name="l01388"></a><span class="lineno"> 1388</span>  m_scratch.prepare(loop, 0, <span class="keyword">false</span>);</div>
-<div class="line"><a id="l01389" name="l01389"></a><span class="lineno"> 1389</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> l = 0; l &lt; lanes; l++)</div>
-<div class="line"><a id="l01390" name="l01390"></a><span class="lineno"> 1390</span>  {</div>
-<div class="line"><a id="l01391" name="l01391"></a><span class="lineno"> 1391</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> first = l == 0 ? 0 : l + merged;</div>
-<div class="line"><a id="l01392" name="l01392"></a><span class="lineno"> 1392</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> last = l + merged;</div>
-<div class="line"><a id="l01393" name="l01393"></a><span class="lineno"> 1393</span>    <span class="keywordtype">float</span>* y = v.peaks.data() + l * bins;</div>
-<div class="line"><a id="l01394" name="l01394"></a><span class="lineno"> 1394</span>    uint8_t* f = v.value_flags.data() + l * bins;</div>
-<div class="line"><a id="l01395" name="l01395"></a><span class="lineno"> 1395</span>    <span class="keywordtype">double</span> lo = 0., hi = 0.;</div>
-<div class="line"><a id="l01396" name="l01396"></a><span class="lineno"> 1396</span>    <span class="keywordtype">bool</span> any = <span class="keyword">false</span>;</div>
-<div class="line"><a id="l01397" name="l01397"></a><span class="lineno"> 1397</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> b = 0; b &lt; bins; b++)</div>
-<div class="line"><a id="l01398" name="l01398"></a><span class="lineno"> 1398</span>    {</div>
-<div class="line"><a id="l01399" name="l01399"></a><span class="lineno"> 1399</span>      <span class="keyword">const</span> int64_t x = std::min&lt;int64_t&gt;(len - 1, int64_t(<span class="keywordtype">double</span>(b) * <span class="keywordtype">double</span>(len) / bins));</div>
-<div class="line"><a id="l01400" name="l01400"></a><span class="lineno"> 1400</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> e = m_scratch.value_at(loop, 0, x, first, last);</div>
-<div class="line"><a id="l01401" name="l01401"></a><span class="lineno"> 1401</span>      <span class="keywordflow">if</span>(e &lt; 0)</div>
-<div class="line"><a id="l01402" name="l01402"></a><span class="lineno"> 1402</span>        <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01403" name="l01403"></a><span class="lineno"> 1403</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; val = loop.events[e].value.get();</div>
-<div class="line"><a id="l01404" name="l01404"></a><span class="lineno"> 1404</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> at = m_timeline.at(x);</div>
-<div class="line"><a id="l01405" name="l01405"></a><span class="lineno"> 1405</span>      <span class="keywordflow">if</span>(at &gt;= 0 &amp;&amp; m_timeline.points[at].event == e)</div>
-<div class="line"><a id="l01406" name="l01406"></a><span class="lineno"> 1406</span>        f[b] |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45adb75f035be0afdb634dc5285a48f6a2a">Looper::view_message::flag_heard</a>;</div>
-<div class="line"><a id="l01407" name="l01407"></a><span class="lineno"> 1407</span>      <span class="keywordflow">if</span>(<a class="code hl_function" href="namespace_process.html#af1f3a511efb2549138d374e1a106b1ee">Process::valueTakeNumbers</a>(val) &gt; 0)</div>
-<div class="line"><a id="l01408" name="l01408"></a><span class="lineno"> 1408</span>      {</div>
-<div class="line"><a id="l01409" name="l01409"></a><span class="lineno"> 1409</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> n = <a class="code hl_function" href="namespace_process.html#a33604b3c4036babe336eea93ddb5a59a">Process::valueTakeNumber</a>(val, 0);</div>
-<div class="line"><a id="l01410" name="l01410"></a><span class="lineno"> 1410</span>        y[b] = float(n);</div>
-<div class="line"><a id="l01411" name="l01411"></a><span class="lineno"> 1411</span>        f[b] |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45a6ca700a98acef0a5eae43b83c25b4942">Looper::view_message::flag_number</a>;</div>
-<div class="line"><a id="l01412" name="l01412"></a><span class="lineno"> 1412</span>        lo = any ? std::min(lo, n) : n;</div>
-<div class="line"><a id="l01413" name="l01413"></a><span class="lineno"> 1413</span>        hi = any ? std::max(hi, n) : n;</div>
-<div class="line"><a id="l01414" name="l01414"></a><span class="lineno"> 1414</span>        any = <span class="keyword">true</span>;</div>
-<div class="line"><a id="l01415" name="l01415"></a><span class="lineno"> 1415</span>      }</div>
-<div class="line"><a id="l01416" name="l01416"></a><span class="lineno"> 1416</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l01417" name="l01417"></a><span class="lineno"> 1417</span>      {</div>
-<div class="line"><a id="l01418" name="l01418"></a><span class="lineno"> 1418</span>        f[b] |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45ae9cac799e97dfdb8b9aadae5f695dfc6">Looper::view_message::flag_other</a>;</div>
-<div class="line"><a id="l01419" name="l01419"></a><span class="lineno"> 1419</span>      }</div>
-<div class="line"><a id="l01420" name="l01420"></a><span class="lineno"> 1420</span>    }</div>
-<div class="line"><a id="l01421" name="l01421"></a><span class="lineno"> 1421</span>    <span class="comment">// Scaled to the values seen in the lane.</span></div>
-<div class="line"><a id="l01422" name="l01422"></a><span class="lineno"> 1422</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> b = 0; b &lt; bins; b++)</div>
-<div class="line"><a id="l01423" name="l01423"></a><span class="lineno"> 1423</span>      <span class="keywordflow">if</span>(f[b] &amp; <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45a6ca700a98acef0a5eae43b83c25b4942">Looper::view_message::flag_number</a>)</div>
-<div class="line"><a id="l01424" name="l01424"></a><span class="lineno"> 1424</span>        y[b] = hi &gt; lo ? float((y[b] - lo) / (hi - lo)) : 0.5f;</div>
-<div class="line"><a id="l01425" name="l01425"></a><span class="lineno"> 1425</span>  }</div>
-<div class="line"><a id="l01426" name="l01426"></a><span class="lineno"> 1426</span> </div>
-<div class="line"><a id="l01427" name="l01427"></a><span class="lineno"> 1427</span>  <span class="comment">// The impulses, and the values that are not numbers, as marks where they</span></div>
-<div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span>  <span class="comment">// are.</span></div>
-<div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop.event_count; i++)</div>
-<div class="line"><a id="l01430" name="l01430"></a><span class="lineno"> 1430</span>  {</div>
-<div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = loop.events[i];</div>
-<div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>    <span class="keywordflow">if</span>(e.pass &gt;= loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>)</div>
-<div class="line"><a id="l01433" name="l01433"></a><span class="lineno"> 1433</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> number = !e.impulse &amp;&amp; <a class="code hl_function" href="namespace_process.html#af1f3a511efb2549138d374e1a106b1ee">Process::valueTakeNumbers</a>(e.value.get()) &gt; 0;</div>
-<div class="line"><a id="l01435" name="l01435"></a><span class="lineno"> 1435</span>    <span class="keywordflow">if</span>(number)</div>
+<div class="line"><a id="l00945" name="l00945"></a><span class="lineno">  945</span>      <span class="keywordflow">if</span>(loop.empty())</div>
+<div class="line"><a id="l00946" name="l00946"></a><span class="lineno">  946</span>        handle_input(start, start + length, -1, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00947" name="l00947"></a><span class="lineno">  947</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00948" name="l00948"></a><span class="lineno">  948</span>        advance(start, length, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00949" name="l00949"></a><span class="lineno">  949</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00950" name="l00950"></a><span class="lineno">  950</span> </div>
+<div class="line"><a id="l00951" name="l00951"></a><span class="lineno">  951</span>    <span class="keywordflow">case</span> LoopMode::Record: {</div>
+<div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>      <span class="keywordflow">if</span>(!transport.is_taking())</div>
+<div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>      {</div>
+<div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>        begin_recording();</div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>        m_switches.soloed.forget();</div>
+<div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>        transport.playbackPos = 0;</div>
+<div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>        m_export_pending = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>      }</div>
+<div class="line"><a id="l00959" name="l00959"></a><span class="lineno">  959</span>      transport.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1transport.html#a73e5954747638a0c22914d1736abce0f">taking</a>(LoopMode::Record);</div>
+<div class="line"><a id="l00960" name="l00960"></a><span class="lineno">  960</span>      <span class="keyword">const</span> int64_t pos0 = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00961" name="l00961"></a><span class="lineno">  961</span>      handle_input(start, start + length, <span class="keywordtype">double</span>(pos0), <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00962" name="l00962"></a><span class="lineno">  962</span>      loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> += length;</div>
+<div class="line"><a id="l00963" name="l00963"></a><span class="lineno">  963</span>      loop.pass_written = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>      loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
+<div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>      loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a3bce24e77f80ff138d7dd0e33fcb9603">update_open_stretches</a>();</div>
+<div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>      transport.playbackPos = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>      m_phase = 0.;</div>
+<div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>      m_expected_pos = 0;</div>
+<div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>      <span class="keywordflow">return</span> length;</div>
+<div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>    }</div>
+<div class="line"><a id="l00971" name="l00971"></a><span class="lineno">  971</span> </div>
+<div class="line"><a id="l00972" name="l00972"></a><span class="lineno">  972</span>    <span class="keywordflow">case</span> LoopMode::Overdub: {</div>
+<div class="line"><a id="l00973" name="l00973"></a><span class="lineno">  973</span>      <span class="keywordflow">if</span>(loop.empty())</div>
+<div class="line"><a id="l00974" name="l00974"></a><span class="lineno">  974</span>      {</div>
+<div class="line"><a id="l00975" name="l00975"></a><span class="lineno">  975</span>        handle_input(start, start + length, -1, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l00976" name="l00976"></a><span class="lineno">  976</span>        <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00977" name="l00977"></a><span class="lineno">  977</span>      }</div>
+<div class="line"><a id="l00978" name="l00978"></a><span class="lineno">  978</span>      <span class="keywordflow">if</span>(!transport.is_taking())</div>
+<div class="line"><a id="l00979" name="l00979"></a><span class="lineno">  979</span>      {</div>
+<div class="line"><a id="l00980" name="l00980"></a><span class="lineno">  980</span>        <span class="comment">// Where the pass records: backwards, not where the loop is read.</span></div>
+<div class="line"><a id="l00981" name="l00981"></a><span class="lineno">  981</span>        <span class="keyword">const</span> int64_t k = int64_t(head_y(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>)) % loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00982" name="l00982"></a><span class="lineno">  982</span>        begin_pass_carried(k);</div>
+<div class="line"><a id="l00983" name="l00983"></a><span class="lineno">  983</span>        <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00984" name="l00984"></a><span class="lineno">  984</span>        <span class="comment">// An extending pass grows the loop by the loop it started over.</span></div>
+<div class="line"><a id="l00985" name="l00985"></a><span class="lineno">  985</span>        <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a> = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00986" name="l00986"></a><span class="lineno">  986</span>        m_extended = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00987" name="l00987"></a><span class="lineno">  987</span>      }</div>
+<div class="line"><a id="l00988" name="l00988"></a><span class="lineno">  988</span>      transport.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1transport.html#a73e5954747638a0c22914d1736abce0f">taking</a>(LoopMode::Overdub);</div>
+<div class="line"><a id="l00989" name="l00989"></a><span class="lineno">  989</span>      advance(start, length, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l00990" name="l00990"></a><span class="lineno">  990</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00991" name="l00991"></a><span class="lineno">  991</span>    }</div>
+<div class="line"><a id="l00992" name="l00992"></a><span class="lineno">  992</span>  }</div>
+<div class="line"><a id="l00993" name="l00993"></a><span class="lineno">  993</span> </div>
+<div class="line"><a id="l00994" name="l00994"></a><span class="lineno">  994</span>  <span class="keywordflow">if</span>(!loop.empty())</div>
+<div class="line"><a id="l00995" name="l00995"></a><span class="lineno">  995</span>  {</div>
+<div class="line"><a id="l00996" name="l00996"></a><span class="lineno">  996</span>    transport.playbackPos = int64_t(m_phase) % loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l00997" name="l00997"></a><span class="lineno">  997</span>    m_expected_pos = transport.playbackPos;</div>
+<div class="line"><a id="l00998" name="l00998"></a><span class="lineno">  998</span>  }</div>
+<div class="line"><a id="l00999" name="l00999"></a><span class="lineno">  999</span>  <span class="keywordflow">return</span> length;</div>
+<div class="line"><a id="l01000" name="l01000"></a><span class="lineno"> 1000</span>}</div>
+<div class="line"><a id="l01001" name="l01001"></a><span class="lineno"> 1001</span> </div>
+<div class="line"><a id="l01004" name="l01004"></a><span class="lineno"> 1004</span><span class="keyword">inline</span> <span class="keywordtype">double</span> Node::rate() const noexcept</div>
+<div class="line"><a id="l01005" name="l01005"></a><span class="lineno"> 1005</span>{</div>
+<div class="line"><a id="l01006" name="l01006"></a><span class="lineno"> 1006</span>  <span class="keywordflow">if</span>(!inputs.follow_tempo.value || loop.empty() || <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a> &lt;= 0.)</div>
+<div class="line"><a id="l01007" name="l01007"></a><span class="lineno"> 1007</span>    <span class="keywordflow">return</span> <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>;</div>
+<div class="line"><a id="l01008" name="l01008"></a><span class="lineno"> 1008</span>  <span class="keywordflow">return</span> std::clamp(m_tempo / <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a>, 0.05, 20.) * <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">m_speed</a>;</div>
+<div class="line"><a id="l01009" name="l01009"></a><span class="lineno"> 1009</span>}</div>
+<div class="line"><a id="l01010" name="l01010"></a><span class="lineno"> 1010</span> </div>
+<div class="line"><a id="l01013" name="l01013"></a><span class="lineno"> 1013</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::next_cycle_pass(int64_t start)</div>
+<div class="line"><a id="l01014" name="l01014"></a><span class="lineno"> 1014</span>{</div>
+<div class="line"><a id="l01015" name="l01015"></a><span class="lineno"> 1015</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a78c1068f669e12c41e1b290c39fb66f7">close_pass</a>(<span class="keyword">true</span>);</div>
+<div class="line"><a id="l01016" name="l01016"></a><span class="lineno"> 1016</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a320ce60c3a51c0c489c568bb8ddc8d8b">begin_pass</a>(start);</div>
+<div class="line"><a id="l01017" name="l01017"></a><span class="lineno"> 1017</span>}</div>
+<div class="line"><a id="l01018" name="l01018"></a><span class="lineno"> 1018</span> </div>
+<div class="line"><a id="l01027" name="l01027"></a><span class="lineno"> 1027</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::advance(int64_t start, int64_t length, <span class="keywordtype">bool</span> overdub)</div>
+<div class="line"><a id="l01028" name="l01028"></a><span class="lineno"> 1028</span>{</div>
+<div class="line"><a id="l01029" name="l01029"></a><span class="lineno"> 1029</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> r = rate();</div>
+<div class="line"><a id="l01030" name="l01030"></a><span class="lineno"> 1030</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> back = m_reverse;</div>
+<div class="line"><a id="l01031" name="l01031"></a><span class="lineno"> 1031</span>  <span class="comment">// Backwards, the playhead reaches the loop&#39;s start, not its end.</span></div>
+<div class="line"><a id="l01032" name="l01032"></a><span class="lineno"> 1032</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> extend = overdub &amp;&amp; inputs.past_end.value == <a class="code hl_enumvalue" href="namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafba3bc026b815790a05493fa56fc4b8d8bd">Looper::PastEnd::Extend</a> &amp;&amp; !back;</div>
+<div class="line"><a id="l01033" name="l01033"></a><span class="lineno"> 1033</span>  <span class="keyword">const</span> <span class="keywordtype">bool</span> per_cycle = overdub &amp;&amp; inputs.passes.value == <a class="code hl_enumvalue" href="namespace_nodes_1_1_looper.html#aae9242fd1ac725a527ef0c0c58030791a98ce933876b8ca94d17d1f4f756b3e12">Looper::Passes::PerCycle</a>;</div>
+<div class="line"><a id="l01034" name="l01034"></a><span class="lineno"> 1034</span>  <span class="comment">// Undoing an extension can leave the playhead past the end of the loop.</span></div>
+<div class="line"><a id="l01035" name="l01035"></a><span class="lineno"> 1035</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> ph = std::fmod(std::max(0., m_phase), <span class="keywordtype">double</span>(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>));</div>
+<div class="line"><a id="l01036" name="l01036"></a><span class="lineno"> 1036</span>  m_phase = ph;</div>
+<div class="line"><a id="l01037" name="l01037"></a><span class="lineno"> 1037</span>  <span class="keywordtype">double</span> y = back ? double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>) - ph : ph;</div>
+<div class="line"><a id="l01038" name="l01038"></a><span class="lineno"> 1038</span>  <span class="keywordflow">if</span>(y &gt;= <span class="keywordtype">double</span>(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>))</div>
+<div class="line"><a id="l01039" name="l01039"></a><span class="lineno"> 1039</span>    y -= double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
+<div class="line"><a id="l01040" name="l01040"></a><span class="lineno"> 1040</span>  <span class="keywordtype">double</span> out = double(start);</div>
+<div class="line"><a id="l01041" name="l01041"></a><span class="lineno"> 1041</span>  <span class="keyword">const</span> <span class="keywordtype">double</span> out_end = double(start + length);</div>
+<div class="line"><a id="l01042" name="l01042"></a><span class="lineno"> 1042</span> </div>
+<div class="line"><a id="l01043" name="l01043"></a><span class="lineno"> 1043</span>  chase(start);</div>
+<div class="line"><a id="l01044" name="l01044"></a><span class="lineno"> 1044</span>  <span class="keywordflow">while</span>(out &lt; out_end - 1e-9)</div>
+<div class="line"><a id="l01045" name="l01045"></a><span class="lineno"> 1045</span>  {</div>
+<div class="line"><a id="l01046" name="l01046"></a><span class="lineno"> 1046</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> L = double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
+<div class="line"><a id="l01047" name="l01047"></a><span class="lineno"> 1047</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> b = std::min(L, y + (out_end - out) * r);</div>
+<div class="line"><a id="l01048" name="l01048"></a><span class="lineno"> 1048</span>    <span class="keyword">const</span> <span class="keywordtype">double</span> seg_out = (b - y) / r;</div>
+<div class="line"><a id="l01049" name="l01049"></a><span class="lineno"> 1049</span>    <span class="keywordflow">if</span>(overdub &amp;&amp; std::exchange(<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a>, <span class="keyword">false</span>))</div>
+<div class="line"><a id="l01050" name="l01050"></a><span class="lineno"> 1050</span>      next_cycle_pass(int64_t(y));</div>
+<div class="line"><a id="l01051" name="l01051"></a><span class="lineno"> 1051</span> </div>
+<div class="line"><a id="l01052" name="l01052"></a><span class="lineno"> 1052</span>    <span class="comment">// Gone round again, the pass writes over what it recorded a round</span></div>
+<div class="line"><a id="l01053" name="l01053"></a><span class="lineno"> 1053</span>    <span class="comment">// before.</span></div>
+<div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>    <span class="keywordflow">if</span>(overdub &amp;&amp; !<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a8d674113ce0a38769554bb2f858f743e">pass_pending</a>())</div>
+<div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>      loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#afaab0bc8238ad8fa5955cb408440a5fd">write_over</a>(int64_t(std::ceil(y)), int64_t(std::ceil(b)), loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a>);</div>
+<div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>    <span class="keywordflow">if</span>(back)</div>
+<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>      play_range_reverse(y, b, out, r);</div>
+<div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>      play_range(y, b, out, r);</div>
+<div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>    <span class="comment">// The input of the frames this part of the loop covers.</span></div>
+<div class="line"><a id="l01061" name="l01061"></a><span class="lineno"> 1061</span>    <span class="keyword">const</span> int64_t from = int64_t(std::ceil(out - 1e-9));</div>
+<div class="line"><a id="l01062" name="l01062"></a><span class="lineno"> 1062</span>    <span class="keyword">const</span> int64_t to = b &gt;= L ? int64_t(std::ceil(out + seg_out - 1e-9))</div>
+<div class="line"><a id="l01063" name="l01063"></a><span class="lineno"> 1063</span>                              : int64_t(<a class="code hl_namespace" href="namespacestd.html">std</a>::ceil(out_end - 1e-9));</div>
+<div class="line"><a id="l01064" name="l01064"></a><span class="lineno"> 1064</span>    handle_input(from, to, y + (from - out) * r, overdub, r);</div>
+<div class="line"><a id="l01065" name="l01065"></a><span class="lineno"> 1065</span>    send_due(std::numeric_limits&lt;int64_t&gt;::max());</div>
+<div class="line"><a id="l01066" name="l01066"></a><span class="lineno"> 1066</span>    <span class="keywordflow">if</span>(overdub)</div>
+<div class="line"><a id="l01067" name="l01067"></a><span class="lineno"> 1067</span>    {</div>
+<div class="line"><a id="l01068" name="l01068"></a><span class="lineno"> 1068</span>      <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#aefa8cffab5828ea10842329164062cfb">pass_advanced</a>(b - y);</div>
+<div class="line"><a id="l01069" name="l01069"></a><span class="lineno"> 1069</span>      <span class="keywordflow">if</span>(!<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a8d674113ce0a38769554bb2f858f743e">pass_pending</a>())</div>
+<div class="line"><a id="l01070" name="l01070"></a><span class="lineno"> 1070</span>        loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a3bce24e77f80ff138d7dd0e33fcb9603">update_open_stretches</a>();</div>
+<div class="line"><a id="l01071" name="l01071"></a><span class="lineno"> 1071</span>    }</div>
+<div class="line"><a id="l01072" name="l01072"></a><span class="lineno"> 1072</span> </div>
+<div class="line"><a id="l01073" name="l01073"></a><span class="lineno"> 1073</span>    out += seg_out;</div>
+<div class="line"><a id="l01074" name="l01074"></a><span class="lineno"> 1074</span>    y = b;</div>
+<div class="line"><a id="l01075" name="l01075"></a><span class="lineno"> 1075</span>    <span class="keywordflow">if</span>(y &gt;= L - 1e-9)</div>
+<div class="line"><a id="l01076" name="l01076"></a><span class="lineno"> 1076</span>    {</div>
+<div class="line"><a id="l01077" name="l01077"></a><span class="lineno"> 1077</span>      <span class="keywordflow">if</span>(extend</div>
+<div class="line"><a id="l01078" name="l01078"></a><span class="lineno"> 1078</span>         &amp;&amp; loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1pass__stack.html#a8025f0cbc61ada092501e98355191430">extend</a>(<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">m_extend_unit</a>, int64_t(<a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a304c6bad880a8f32c883bbf573a9700e">max_loop_seconds</a> * m_rate), !<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a8d674113ce0a38769554bb2f858f743e">pass_pending</a>()))</div>
+<div class="line"><a id="l01079" name="l01079"></a><span class="lineno"> 1079</span>      {</div>
+<div class="line"><a id="l01080" name="l01080"></a><span class="lineno"> 1080</span>        <span class="comment">// A cycle is the loop&#39;s length when the overdub started: the loop</span></div>
+<div class="line"><a id="l01081" name="l01081"></a><span class="lineno"> 1081</span>        <span class="comment">// growing by one is a cycle gone round as well.</span></div>
+<div class="line"><a id="l01082" name="l01082"></a><span class="lineno"> 1082</span>        m_extended = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01083" name="l01083"></a><span class="lineno"> 1083</span>        loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#a7012b8e1c893019bb31496b6d5033cb8">edits</a>++;</div>
+<div class="line"><a id="l01084" name="l01084"></a><span class="lineno"> 1084</span>        <span class="keywordflow">if</span>(per_cycle)</div>
+<div class="line"><a id="l01085" name="l01085"></a><span class="lineno"> 1085</span>          <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01086" name="l01086"></a><span class="lineno"> 1086</span>      }</div>
+<div class="line"><a id="l01087" name="l01087"></a><span class="lineno"> 1087</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01088" name="l01088"></a><span class="lineno"> 1088</span>      {</div>
+<div class="line"><a id="l01089" name="l01089"></a><span class="lineno"> 1089</span>        y -= L;</div>
+<div class="line"><a id="l01090" name="l01090"></a><span class="lineno"> 1090</span>        <span class="keywordflow">if</span>(y &lt; 0.)</div>
+<div class="line"><a id="l01091" name="l01091"></a><span class="lineno"> 1091</span>          y = 0.;</div>
+<div class="line"><a id="l01092" name="l01092"></a><span class="lineno"> 1092</span>        <span class="keywordflow">if</span>(per_cycle)</div>
+<div class="line"><a id="l01093" name="l01093"></a><span class="lineno"> 1093</span>          <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#a5e770babdda02c31808925e25485c21f">m_cycle_pending</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01094" name="l01094"></a><span class="lineno"> 1094</span>      }</div>
+<div class="line"><a id="l01095" name="l01095"></a><span class="lineno"> 1095</span>    }</div>
+<div class="line"><a id="l01096" name="l01096"></a><span class="lineno"> 1096</span>  }</div>
+<div class="line"><a id="l01097" name="l01097"></a><span class="lineno"> 1097</span>  <span class="comment">// Input on the last frame, when the span ended on the loop&#39;s end.</span></div>
+<div class="line"><a id="l01098" name="l01098"></a><span class="lineno"> 1098</span>  <span class="keywordflow">if</span>(!overdub)</div>
+<div class="line"><a id="l01099" name="l01099"></a><span class="lineno"> 1099</span>    handle_input(start + length, start + length, -1, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l01100" name="l01100"></a><span class="lineno"> 1100</span>  <span class="keywordflow">if</span>(back)</div>
+<div class="line"><a id="l01101" name="l01101"></a><span class="lineno"> 1101</span>  {</div>
+<div class="line"><a id="l01102" name="l01102"></a><span class="lineno"> 1102</span>    y = double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>) - y;</div>
+<div class="line"><a id="l01103" name="l01103"></a><span class="lineno"> 1103</span>    <span class="keywordflow">if</span>(y &gt;= <span class="keywordtype">double</span>(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>))</div>
+<div class="line"><a id="l01104" name="l01104"></a><span class="lineno"> 1104</span>      y -= double(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
+<div class="line"><a id="l01105" name="l01105"></a><span class="lineno"> 1105</span>  }</div>
+<div class="line"><a id="l01106" name="l01106"></a><span class="lineno"> 1106</span>  m_phase = y;</div>
+<div class="line"><a id="l01107" name="l01107"></a><span class="lineno"> 1107</span>}</div>
+<div class="line"><a id="l01108" name="l01108"></a><span class="lineno"> 1108</span> </div>
+<div class="line"><a id="l01113" name="l01113"></a><span class="lineno"> 1113</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::play_range(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b, <span class="keywordtype">double</span> out0, <span class="keywordtype">double</span> r)</div>
+<div class="line"><a id="l01114" name="l01114"></a><span class="lineno"> 1114</span>{</div>
+<div class="line"><a id="l01115" name="l01115"></a><span class="lineno"> 1115</span>  m_due_count = 0;</div>
+<div class="line"><a id="l01116" name="l01116"></a><span class="lineno"> 1116</span>  m_due_index = 0;</div>
+<div class="line"><a id="l01117" name="l01117"></a><span class="lineno"> 1117</span>  update_timeline();</div>
+<div class="line"><a id="l01118" name="l01118"></a><span class="lineno"> 1118</span>  <span class="keyword">const</span> int64_t len = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01119" name="l01119"></a><span class="lineno"> 1119</span>  <span class="keyword">auto</span> frame = [&amp;](int64_t q) { <span class="keywordflow">return</span> int64_t(out0 + (q - a) / r); };</div>
+<div class="line"><a id="l01120" name="l01120"></a><span class="lineno"> 1120</span>  <span class="keyword">const</span> int64_t lo = int64_t(std::ceil(a));</div>
+<div class="line"><a id="l01121" name="l01121"></a><span class="lineno"> 1121</span>  <span class="keyword">const</span> int64_t hi = std::min(len, int64_t(std::ceil(b)));</div>
+<div class="line"><a id="l01122" name="l01122"></a><span class="lineno"> 1122</span>  <span class="keywordflow">if</span>(lo &gt;= hi)</div>
+<div class="line"><a id="l01123" name="l01123"></a><span class="lineno"> 1123</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01124" name="l01124"></a><span class="lineno"> 1124</span> </div>
+<div class="line"><a id="l01125" name="l01125"></a><span class="lineno"> 1125</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = m_timeline.at(lo); i &gt;= 0 &amp;&amp; i &lt; m_timeline.count; i++)</div>
+<div class="line"><a id="l01126" name="l01126"></a><span class="lineno"> 1126</span>  {</div>
+<div class="line"><a id="l01127" name="l01127"></a><span class="lineno"> 1127</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; p = m_timeline.points[i];</div>
+<div class="line"><a id="l01128" name="l01128"></a><span class="lineno"> 1128</span>    <span class="keywordflow">if</span>(p.pos &lt; lo)</div>
+<div class="line"><a id="l01129" name="l01129"></a><span class="lineno"> 1129</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01130" name="l01130"></a><span class="lineno"> 1130</span>    <span class="keywordflow">if</span>(p.pos &gt;= hi)</div>
+<div class="line"><a id="l01131" name="l01131"></a><span class="lineno"> 1131</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l01132" name="l01132"></a><span class="lineno"> 1132</span>    add_due(frame(p.pos), i, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l01133" name="l01133"></a><span class="lineno"> 1133</span>  }</div>
+<div class="line"><a id="l01134" name="l01134"></a><span class="lineno"> 1134</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop.event_count; i++)</div>
+<div class="line"><a id="l01135" name="l01135"></a><span class="lineno"> 1135</span>  {</div>
+<div class="line"><a id="l01136" name="l01136"></a><span class="lineno"> 1136</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = loop.events[i];</div>
+<div class="line"><a id="l01137" name="l01137"></a><span class="lineno"> 1137</span>    <span class="keywordflow">if</span>(!e.impulse || !loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#abf6c1160840e8bbdf9c1d291461c00da">heard</a>(e))</div>
+<div class="line"><a id="l01138" name="l01138"></a><span class="lineno"> 1138</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01139" name="l01139"></a><span class="lineno"> 1139</span>    <span class="keyword">const</span> int64_t period = loop.period_for(e.pass);</div>
+<div class="line"><a id="l01140" name="l01140"></a><span class="lineno"> 1140</span>    <span class="keyword">const</span> int64_t first = e.pos % period;</div>
+<div class="line"><a id="l01141" name="l01141"></a><span class="lineno"> 1141</span>    <span class="keywordflow">for</span>(int64_t q = first + std::max&lt;int64_t&gt;(0, (lo - first + period - 1) / period) * period;</div>
+<div class="line"><a id="l01142" name="l01142"></a><span class="lineno"> 1142</span>        q &lt; hi; q += period)</div>
+<div class="line"><a id="l01143" name="l01143"></a><span class="lineno"> 1143</span>      add_due(frame(q), i, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l01144" name="l01144"></a><span class="lineno"> 1144</span>  }</div>
+<div class="line"><a id="l01145" name="l01145"></a><span class="lineno"> 1145</span>  std::sort(m_due.begin(), m_due.begin() + m_due_count, [](<span class="keyword">const</span> due&amp; x, <span class="keyword">const</span> due&amp; y) {</div>
+<div class="line"><a id="l01146" name="l01146"></a><span class="lineno"> 1146</span>    return x.ts != y.ts ? x.ts &lt; y.ts : x.order &lt; y.order;</div>
+<div class="line"><a id="l01147" name="l01147"></a><span class="lineno"> 1147</span>  });</div>
+<div class="line"><a id="l01148" name="l01148"></a><span class="lineno"> 1148</span>}</div>
+<div class="line"><a id="l01149" name="l01149"></a><span class="lineno"> 1149</span> </div>
+<div class="line"><a id="l01154" name="l01154"></a><span class="lineno"> 1154</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::play_range_reverse(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b, <span class="keywordtype">double</span> out0, <span class="keywordtype">double</span> r)</div>
+<div class="line"><a id="l01155" name="l01155"></a><span class="lineno"> 1155</span>{</div>
+<div class="line"><a id="l01156" name="l01156"></a><span class="lineno"> 1156</span>  m_due_count = 0;</div>
+<div class="line"><a id="l01157" name="l01157"></a><span class="lineno"> 1157</span>  m_due_index = 0;</div>
+<div class="line"><a id="l01158" name="l01158"></a><span class="lineno"> 1158</span>  update_timeline();</div>
+<div class="line"><a id="l01159" name="l01159"></a><span class="lineno"> 1159</span>  <span class="keyword">const</span> int64_t len = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
+<div class="line"><a id="l01160" name="l01160"></a><span class="lineno"> 1160</span>  <span class="keyword">auto</span> frame = [&amp;](int64_t q) { <span class="keywordflow">return</span> int64_t(out0 + (q - a) / r); };</div>
+<div class="line"><a id="l01161" name="l01161"></a><span class="lineno"> 1161</span>  <span class="keyword">const</span> int64_t lo = int64_t(std::ceil(a));</div>
+<div class="line"><a id="l01162" name="l01162"></a><span class="lineno"> 1162</span>  <span class="keyword">const</span> int64_t hi = std::min(len, int64_t(std::ceil(b)));</div>
+<div class="line"><a id="l01163" name="l01163"></a><span class="lineno"> 1163</span>  <span class="keywordflow">if</span>(lo &gt;= hi)</div>
+<div class="line"><a id="l01164" name="l01164"></a><span class="lineno"> 1164</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01165" name="l01165"></a><span class="lineno"> 1165</span>  <span class="keyword">auto</span> mirrored = [](int64_t pos, int64_t period) {</div>
+<div class="line"><a id="l01166" name="l01166"></a><span class="lineno"> 1166</span>    int64_t m = (-pos) % period;</div>
+<div class="line"><a id="l01167" name="l01167"></a><span class="lineno"> 1167</span>    <span class="keywordflow">if</span>(m &lt; 0)</div>
+<div class="line"><a id="l01168" name="l01168"></a><span class="lineno"> 1168</span>      m += period;</div>
+<div class="line"><a id="l01169" name="l01169"></a><span class="lineno"> 1169</span>    <span class="keywordflow">return</span> m;</div>
+<div class="line"><a id="l01170" name="l01170"></a><span class="lineno"> 1170</span>  };</div>
+<div class="line"><a id="l01171" name="l01171"></a><span class="lineno"> 1171</span> </div>
+<div class="line"><a id="l01172" name="l01172"></a><span class="lineno"> 1172</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; m_timeline.count; i++)</div>
+<div class="line"><a id="l01173" name="l01173"></a><span class="lineno"> 1173</span>  {</div>
+<div class="line"><a id="l01174" name="l01174"></a><span class="lineno"> 1174</span>    <span class="keyword">const</span> int64_t q = mirrored(m_timeline.points[i].pos, len);</div>
+<div class="line"><a id="l01175" name="l01175"></a><span class="lineno"> 1175</span>    <span class="keywordflow">if</span>(q &gt;= lo &amp;&amp; q &lt; hi)</div>
+<div class="line"><a id="l01176" name="l01176"></a><span class="lineno"> 1176</span>      add_due(frame(q), m_timeline.previous(i), <span class="keyword">false</span>);</div>
+<div class="line"><a id="l01177" name="l01177"></a><span class="lineno"> 1177</span>  }</div>
+<div class="line"><a id="l01178" name="l01178"></a><span class="lineno"> 1178</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop.event_count; i++)</div>
+<div class="line"><a id="l01179" name="l01179"></a><span class="lineno"> 1179</span>  {</div>
+<div class="line"><a id="l01180" name="l01180"></a><span class="lineno"> 1180</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = loop.events[i];</div>
+<div class="line"><a id="l01181" name="l01181"></a><span class="lineno"> 1181</span>    <span class="keywordflow">if</span>(!e.impulse || !loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#abf6c1160840e8bbdf9c1d291461c00da">heard</a>(e))</div>
+<div class="line"><a id="l01182" name="l01182"></a><span class="lineno"> 1182</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01183" name="l01183"></a><span class="lineno"> 1183</span>    int64_t period = loop.period_for(e.pass);</div>
+<div class="line"><a id="l01184" name="l01184"></a><span class="lineno"> 1184</span>    <span class="keywordflow">if</span>(len % period != 0)</div>
+<div class="line"><a id="l01185" name="l01185"></a><span class="lineno"> 1185</span>      period = len;</div>
+<div class="line"><a id="l01186" name="l01186"></a><span class="lineno"> 1186</span>    <span class="keyword">const</span> int64_t first = mirrored(e.pos % period, period);</div>
+<div class="line"><a id="l01187" name="l01187"></a><span class="lineno"> 1187</span>    <span class="keywordflow">for</span>(int64_t q = first + std::max&lt;int64_t&gt;(0, (lo - first + period - 1) / period) * period;</div>
+<div class="line"><a id="l01188" name="l01188"></a><span class="lineno"> 1188</span>        q &lt; hi; q += period)</div>
+<div class="line"><a id="l01189" name="l01189"></a><span class="lineno"> 1189</span>      add_due(frame(q), i, <span class="keyword">true</span>);</div>
+<div class="line"><a id="l01190" name="l01190"></a><span class="lineno"> 1190</span>  }</div>
+<div class="line"><a id="l01191" name="l01191"></a><span class="lineno"> 1191</span>  std::sort(m_due.begin(), m_due.begin() + m_due_count, [](<span class="keyword">const</span> due&amp; x, <span class="keyword">const</span> due&amp; y) {</div>
+<div class="line"><a id="l01192" name="l01192"></a><span class="lineno"> 1192</span>    return x.ts != y.ts ? x.ts &lt; y.ts : x.order &lt; y.order;</div>
+<div class="line"><a id="l01193" name="l01193"></a><span class="lineno"> 1193</span>  });</div>
+<div class="line"><a id="l01194" name="l01194"></a><span class="lineno"> 1194</span>}</div>
+<div class="line"><a id="l01195" name="l01195"></a><span class="lineno"> 1195</span> </div>
+<div class="line"><a id="l01198" name="l01198"></a><span class="lineno"> 1198</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::capture_into(int64_t end, int64_t n)</div>
+<div class="line"><a id="l01199" name="l01199"></a><span class="lineno"> 1199</span>{</div>
+<div class="line"><a id="l01200" name="l01200"></a><span class="lineno"> 1200</span>  <span class="keyword">const</span> int64_t from = end - n;</div>
+<div class="line"><a id="l01201" name="l01201"></a><span class="lineno"> 1201</span>  loop.begin_recording();</div>
+<div class="line"><a id="l01202" name="l01202"></a><span class="lineno"> 1202</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a> = n;</div>
+<div class="line"><a id="l01203" name="l01203"></a><span class="lineno"> 1203</span>  forget_recorded();</div>
+<div class="line"><a id="l01204" name="l01204"></a><span class="lineno"> 1204</span> </div>
+<div class="line"><a id="l01205" name="l01205"></a><span class="lineno"> 1205</span>  <span class="keyword">const</span> int64_t count = std::min&lt;int64_t&gt;(m_history_count, history_size);</div>
+<div class="line"><a id="l01206" name="l01206"></a><span class="lineno"> 1206</span>  <span class="comment">// The value held before the window.</span></div>
+<div class="line"><a id="l01207" name="l01207"></a><span class="lineno"> 1207</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> key = 0; key &lt; <a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a8c1c2ae59e9863523c30c5d12231de43">max_keys</a>; key++)</div>
+<div class="line"><a id="l01208" name="l01208"></a><span class="lineno"> 1208</span>  {</div>
+<div class="line"><a id="l01209" name="l01209"></a><span class="lineno"> 1209</span>    <span class="keyword">const</span> Looper::value_slot* before = m_history_floor[key].empty() ? nullptr : &amp;m_history_floor[key];</div>
+<div class="line"><a id="l01210" name="l01210"></a><span class="lineno"> 1210</span>    <span class="keywordflow">for</span>(int64_t i = m_history_count - count; i &lt; m_history_count; i++)</div>
+<div class="line"><a id="l01211" name="l01211"></a><span class="lineno"> 1211</span>    {</div>
+<div class="line"><a id="l01212" name="l01212"></a><span class="lineno"> 1212</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; h = m_history[i % history_size];</div>
+<div class="line"><a id="l01213" name="l01213"></a><span class="lineno"> 1213</span>      <span class="keywordflow">if</span>(h.key == key &amp;&amp; h.frame &lt; from &amp;&amp; !h.value.impulse())</div>
+<div class="line"><a id="l01214" name="l01214"></a><span class="lineno"> 1214</span>        before = &amp;h.value;</div>
+<div class="line"><a id="l01215" name="l01215"></a><span class="lineno"> 1215</span>    }</div>
+<div class="line"><a id="l01216" name="l01216"></a><span class="lineno"> 1216</span>    <span class="keywordflow">if</span>(before)</div>
+<div class="line"><a id="l01217" name="l01217"></a><span class="lineno"> 1217</span>      record_value(0, 0, uint16_t(key), before-&gt;get());</div>
+<div class="line"><a id="l01218" name="l01218"></a><span class="lineno"> 1218</span>  }</div>
+<div class="line"><a id="l01219" name="l01219"></a><span class="lineno"> 1219</span>  <span class="keywordflow">for</span>(int64_t i = m_history_count - count; i &lt; m_history_count; i++)</div>
+<div class="line"><a id="l01220" name="l01220"></a><span class="lineno"> 1220</span>  {</div>
+<div class="line"><a id="l01221" name="l01221"></a><span class="lineno"> 1221</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; h = m_history[i % history_size];</div>
+<div class="line"><a id="l01222" name="l01222"></a><span class="lineno"> 1222</span>    <span class="keywordflow">if</span>(h.frame &lt; from || h.frame &gt;= end)</div>
+<div class="line"><a id="l01223" name="l01223"></a><span class="lineno"> 1223</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01224" name="l01224"></a><span class="lineno"> 1224</span>    <span class="keyword">const</span> int64_t pos = h.frame - from;</div>
+<div class="line"><a id="l01225" name="l01225"></a><span class="lineno"> 1225</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; last = m_keys[h.key].recorded;</div>
+<div class="line"><a id="l01226" name="l01226"></a><span class="lineno"> 1226</span>    <span class="keywordflow">if</span>(!h.value.impulse() &amp;&amp; !last.empty() &amp;&amp; last.same(h.value))</div>
+<div class="line"><a id="l01227" name="l01227"></a><span class="lineno"> 1227</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01228" name="l01228"></a><span class="lineno"> 1228</span>    record_value(pos, pos, h.key, h.value.get());</div>
+<div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>  }</div>
+<div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>  loop.pass_written = n;</div>
+<div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(n);</div>
+<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>  loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a4fa89b503a4f134716de68d45fff943c">end_pass</a>();</div>
+<div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>}</div>
+<div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span> </div>
+<div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> F&gt;</div>
+<div class="line"><a id="l01236" name="l01236"></a><span class="lineno"> 1236</span><span class="keywordtype">void</span> Node::for_each_captured(<span class="keyword">const</span> Looper::capture_window&amp; w, F&amp;&amp; f)<span class="keyword"> const</span></div>
+<div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>  <span class="keyword">const</span> int64_t count = std::min&lt;int64_t&gt;(m_history_count, history_size);</div>
+<div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>  std::array&lt;const Looper::value_slot*, max_keys&gt; held{};</div>
+<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> key = 0; key &lt; <a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a8c1c2ae59e9863523c30c5d12231de43">max_keys</a>; key++)</div>
+<div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>    <span class="keywordflow">if</span>(!m_history_floor[key].empty())</div>
+<div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>      held[key] = &amp;m_history_floor[key];</div>
+<div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>  <span class="keywordflow">for</span>(int64_t i = m_history_count - count; i &lt; m_history_count; i++)</div>
+<div class="line"><a id="l01244" name="l01244"></a><span class="lineno"> 1244</span>  {</div>
+<div class="line"><a id="l01245" name="l01245"></a><span class="lineno"> 1245</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; h = m_history[i % history_size];</div>
+<div class="line"><a id="l01246" name="l01246"></a><span class="lineno"> 1246</span>    <span class="keywordflow">if</span>(h.frame &gt;= w.end)</div>
+<div class="line"><a id="l01247" name="l01247"></a><span class="lineno"> 1247</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l01248" name="l01248"></a><span class="lineno"> 1248</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> impulse = h.value.impulse();</div>
+<div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> fresh = impulse || !held[h.key] || !held[h.key]-&gt;same(h.value);</div>
+<div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>    <span class="keywordflow">if</span>(!impulse)</div>
+<div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>      held[h.key] = &amp;h.value;</div>
+<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>    <span class="keywordflow">if</span>(fresh &amp;&amp; w.contains(h.frame))</div>
+<div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>      <span class="keywordflow">if</span>(!f(h))</div>
+<div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>  }</div>
+<div class="line"><a id="l01256" name="l01256"></a><span class="lineno"> 1256</span>}</div>
+<div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span> </div>
+<div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span><span class="keyword">inline</span> <span class="keywordtype">bool</span> Node::capture_layer_ready(<span class="keyword">const</span> Looper::capture_window&amp; w) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>{</div>
+<div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>  <span class="keywordtype">bool</span> any = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>  for_each_captured(w, [&amp;any](<span class="keyword">const</span> played&amp;) {</div>
+<div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>    any = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01264" name="l01264"></a><span class="lineno"> 1264</span>    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01265" name="l01265"></a><span class="lineno"> 1265</span>  });</div>
+<div class="line"><a id="l01266" name="l01266"></a><span class="lineno"> 1266</span>  <span class="keywordflow">return</span> any;</div>
+<div class="line"><a id="l01267" name="l01267"></a><span class="lineno"> 1267</span>}</div>
+<div class="line"><a id="l01268" name="l01268"></a><span class="lineno"> 1268</span> </div>
+<div class="line"><a id="l01272" name="l01272"></a><span class="lineno"> 1272</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::capture_layer_into(<span class="keyword">const</span> Looper::capture_window&amp; w)</div>
+<div class="line"><a id="l01273" name="l01273"></a><span class="lineno"> 1273</span>{</div>
+<div class="line"><a id="l01274" name="l01274"></a><span class="lineno"> 1274</span>  for_each_captured(w, [&amp;](<span class="keyword">const</span> played&amp; h) {</div>
+<div class="line"><a id="l01275" name="l01275"></a><span class="lineno"> 1275</span>    record_value(w.position(h.frame), w.progress(h.frame), h.key, h.value.get());</div>
+<div class="line"><a id="l01276" name="l01276"></a><span class="lineno"> 1276</span>    <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01277" name="l01277"></a><span class="lineno"> 1277</span>  });</div>
+<div class="line"><a id="l01278" name="l01278"></a><span class="lineno"> 1278</span>  loop.pass_written = w.positions();</div>
+<div class="line"><a id="l01279" name="l01279"></a><span class="lineno"> 1279</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(loop.pass_written);</div>
+<div class="line"><a id="l01280" name="l01280"></a><span class="lineno"> 1280</span>}</div>
+<div class="line"><a id="l01281" name="l01281"></a><span class="lineno"> 1281</span> </div>
+<div class="line"><a id="l01283" name="l01283"></a><span class="lineno"> 1283</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::trim_top_pass(int64_t end)</div>
+<div class="line"><a id="l01284" name="l01284"></a><span class="lineno"> 1284</span>{</div>
+<div class="line"><a id="l01285" name="l01285"></a><span class="lineno"> 1285</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> pass = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - 1;</div>
+<div class="line"><a id="l01286" name="l01286"></a><span class="lineno"> 1286</span>  loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#a01124290cbeb2b338643b952edfd7b6d">remove_events</a>(</div>
+<div class="line"><a id="l01287" name="l01287"></a><span class="lineno"> 1287</span>      [=](<span class="keyword">const</span> Looper::value_event&amp; e) { <span class="keywordflow">return</span> e.pass == pass &amp;&amp; e.pos &gt;= end; });</div>
+<div class="line"><a id="l01288" name="l01288"></a><span class="lineno"> 1288</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#a7012b8e1c893019bb31496b6d5033cb8">edits</a>++;</div>
+<div class="line"><a id="l01289" name="l01289"></a><span class="lineno"> 1289</span>  <span class="comment">// The pass went from where it started to the old end, and no further.</span></div>
+<div class="line"><a id="l01290" name="l01290"></a><span class="lineno"> 1290</span>  loop.pass_written = std::clamp&lt;int64_t&gt;(end - loop.pass_start, 0, loop.pass_written);</div>
+<div class="line"><a id="l01291" name="l01291"></a><span class="lineno"> 1291</span>  loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1tagged__pass__stack.html#aab059d057ad751df78125ca679e03897">pass_progress</a> = double(loop.pass_written);</div>
+<div class="line"><a id="l01292" name="l01292"></a><span class="lineno"> 1292</span>}</div>
+<div class="line"><a id="l01293" name="l01293"></a><span class="lineno"> 1293</span> </div>
+<div class="line"><a id="l01296" name="l01296"></a><span class="lineno"> 1296</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::start_export(<span class="keywordtype">int</span> passes, <span class="keywordtype">bool</span> open, <span class="keywordtype">bool</span>)</div>
+<div class="line"><a id="l01297" name="l01297"></a><span class="lineno"> 1297</span>{</div>
+<div class="line"><a id="l01298" name="l01298"></a><span class="lineno"> 1298</span>  m_export_loop.assign(loop);</div>
+<div class="line"><a id="l01299" name="l01299"></a><span class="lineno"> 1299</span>  <span class="keywordflow">if</span>(!open &amp;&amp; passes &lt; loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>)</div>
+<div class="line"><a id="l01300" name="l01300"></a><span class="lineno"> 1300</span>  {</div>
+<div class="line"><a id="l01301" name="l01301"></a><span class="lineno"> 1301</span>    m_export_loop.count = passes;</div>
+<div class="line"><a id="l01302" name="l01302"></a><span class="lineno"> 1302</span>    m_export_loop.total = passes;</div>
+<div class="line"><a id="l01303" name="l01303"></a><span class="lineno"> 1303</span>    m_export_loop.taking = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01304" name="l01304"></a><span class="lineno"> 1304</span>    m_export_loop.edits++;</div>
+<div class="line"><a id="l01305" name="l01305"></a><span class="lineno"> 1305</span>  }</div>
+<div class="line"><a id="l01306" name="l01306"></a><span class="lineno"> 1306</span>  write_export_item(m_export_first);</div>
+<div class="line"><a id="l01307" name="l01307"></a><span class="lineno"> 1307</span>}</div>
+<div class="line"><a id="l01308" name="l01308"></a><span class="lineno"> 1308</span> </div>
+<div class="line"><a id="l01311" name="l01311"></a><span class="lineno"> 1311</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::write_export_item(<span class="keywordtype">int</span> item)</div>
+<div class="line"><a id="l01312" name="l01312"></a><span class="lineno"> 1312</span>{</div>
+<div class="line"><a id="l01313" name="l01313"></a><span class="lineno"> 1313</span>  m_export_item = item;</div>
+<div class="line"><a id="l01314" name="l01314"></a><span class="lineno"> 1314</span>  m_writing = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01315" name="l01315"></a><span class="lineno"> 1315</span>  fill_export(m_export_loop, item, *export_data);</div>
+<div class="line"><a id="l01316" name="l01316"></a><span class="lineno"> 1316</span> </div>
+<div class="line"><a id="l01317" name="l01317"></a><span class="lineno"> 1317</span>  Looper::value_take_job job;</div>
+<div class="line"><a id="l01318" name="l01318"></a><span class="lineno"> 1318</span>  job.writer = writer;</div>
+<div class="line"><a id="l01319" name="l01319"></a><span class="lineno"> 1319</span>  job.data = export_data;</div>
+<div class="line"><a id="l01320" name="l01320"></a><span class="lineno"> 1320</span>  job.slot = m_export_slot;</div>
+<div class="line"><a id="l01321" name="l01321"></a><span class="lineno"> 1321</span>  job.number = m_export_number;</div>
+<div class="line"><a id="l01322" name="l01322"></a><span class="lineno"> 1322</span>  job.layer = item;</div>
+<div class="line"><a id="l01323" name="l01323"></a><span class="lineno"> 1323</span>  worker.request(std::move(job));</div>
+<div class="line"><a id="l01324" name="l01324"></a><span class="lineno"> 1324</span>}</div>
+<div class="line"><a id="l01325" name="l01325"></a><span class="lineno"> 1325</span> </div>
+<div class="line"><a id="l01329" name="l01329"></a><span class="lineno"> 1329</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::write_stop_take(<span class="keywordtype">bool</span> recording, <span class="keywordtype">double</span> date, int64_t)</div>
+<div class="line"><a id="l01330" name="l01330"></a><span class="lineno"> 1330</span>{</div>
+<div class="line"><a id="l01331" name="l01331"></a><span class="lineno"> 1331</span>  <span class="keyword">auto</span>&amp; s = *<a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a105d526283c872146eb9fa31062b3b52">stop_take</a>;</div>
+<div class="line"><a id="l01332" name="l01332"></a><span class="lineno"> 1332</span>  <span class="keywordflow">if</span>(!writer || loop.empty() || s.in_use)</div>
+<div class="line"><a id="l01333" name="l01333"></a><span class="lineno"> 1333</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01334" name="l01334"></a><span class="lineno"> 1334</span>  s.loop.assign(loop);</div>
+<div class="line"><a id="l01335" name="l01335"></a><span class="lineno"> 1335</span>  s.rate = m_rate;</div>
+<div class="line"><a id="l01336" name="l01336"></a><span class="lineno"> 1336</span>  s.tempo = recording ? m_tempo : <a class="code hl_variable" href="struct_nodes_1_1_looper_1_1looper__node.html#aceebf5f64b99023749e0ff926c7de94f">m_loop_tempo</a>;</div>
+<div class="line"><a id="l01337" name="l01337"></a><span class="lineno"> 1337</span>  s.meter_numerator = m_signature.upper;</div>
+<div class="line"><a id="l01338" name="l01338"></a><span class="lineno"> 1338</span>  s.meter_denominator = m_signature.lower;</div>
+<div class="line"><a id="l01339" name="l01339"></a><span class="lineno"> 1339</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#a88b9a2c79723feb1ce33b6963ec904fb">prepare_stop_notice</a>(s.notice, date);</div>
+<div class="line"><a id="l01340" name="l01340"></a><span class="lineno"> 1340</span> </div>
+<div class="line"><a id="l01341" name="l01341"></a><span class="lineno"> 1341</span>  Looper::value_take_job job;</div>
+<div class="line"><a id="l01342" name="l01342"></a><span class="lineno"> 1342</span>  job.writer = writer;</div>
+<div class="line"><a id="l01343" name="l01343"></a><span class="lineno"> 1343</span>  job.stop = <a class="code hl_variable" href="struct_nodes_1_1_value_looper_1_1_node.html#a105d526283c872146eb9fa31062b3b52">stop_take</a>;</div>
+<div class="line"><a id="l01344" name="l01344"></a><span class="lineno"> 1344</span>  job.slot = claim_take_slot();</div>
+<div class="line"><a id="l01345" name="l01345"></a><span class="lineno"> 1345</span>  job.alone = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01346" name="l01346"></a><span class="lineno"> 1346</span>  s.in_use = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01347" name="l01347"></a><span class="lineno"> 1347</span>  worker.request(std::move(job));</div>
+<div class="line"><a id="l01348" name="l01348"></a><span class="lineno"> 1348</span>}</div>
+<div class="line"><a id="l01349" name="l01349"></a><span class="lineno"> 1349</span> </div>
+<div class="line"><a id="l01352" name="l01352"></a><span class="lineno"> 1352</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::fill_export(</div>
+<div class="line"><a id="l01353" name="l01353"></a><span class="lineno"> 1353</span>    <span class="keyword">const</span> Looper::value_loop&amp; snap, <span class="keywordtype">int</span> item, Looper::value_export&amp; e)</div>
+<div class="line"><a id="l01354" name="l01354"></a><span class="lineno"> 1354</span>{</div>
+<div class="line"><a id="l01355" name="l01355"></a><span class="lineno"> 1355</span>  <a class="code hl_function" href="namespace_nodes_1_1_looper.html#a80b6efd0a7d6719acb10ba75cb26c546">Looper::fill_value_export</a>(snap, item, m_export_timeline, m_scratch, e);</div>
+<div class="line"><a id="l01356" name="l01356"></a><span class="lineno"> 1356</span>  e.rate = m_rate;</div>
+<div class="line"><a id="l01357" name="l01357"></a><span class="lineno"> 1357</span>  e.tempo = m_export_tempo;</div>
+<div class="line"><a id="l01358" name="l01358"></a><span class="lineno"> 1358</span>  e.meter_numerator = m_export_signature.upper;</div>
+<div class="line"><a id="l01359" name="l01359"></a><span class="lineno"> 1359</span>  e.meter_denominator = m_export_signature.lower;</div>
+<div class="line"><a id="l01360" name="l01360"></a><span class="lineno"> 1360</span>}</div>
+<div class="line"><a id="l01361" name="l01361"></a><span class="lineno"> 1361</span> </div>
+<div class="line"><a id="l01362" name="l01362"></a><span class="lineno"> 1362</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::send_view(int64_t frames)</div>
+<div class="line"><a id="l01363" name="l01363"></a><span class="lineno"> 1363</span>{</div>
+<div class="line"><a id="l01364" name="l01364"></a><span class="lineno"> 1364</span>  <span class="keywordflow">if</span>(!<a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#af9c55f5e4370100d39a8ff5266408354">view_due</a>(frames))</div>
+<div class="line"><a id="l01365" name="l01365"></a><span class="lineno"> 1365</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01366" name="l01366"></a><span class="lineno"> 1366</span>  fill_message(m_view);</div>
+<div class="line"><a id="l01367" name="l01367"></a><span class="lineno"> 1367</span>  send_message(m_view);</div>
+<div class="line"><a id="l01368" name="l01368"></a><span class="lineno"> 1368</span>}</div>
+<div class="line"><a id="l01369" name="l01369"></a><span class="lineno"> 1369</span> </div>
+<div class="line"><a id="l01371" name="l01371"></a><span class="lineno"> 1371</span><span class="keyword">inline</span> <span class="keywordtype">void</span> Node::fill_message(Looper::view_message&amp; v)</div>
+<div class="line"><a id="l01372" name="l01372"></a><span class="lineno"> 1372</span>{</div>
+<div class="line"><a id="l01373" name="l01373"></a><span class="lineno"> 1373</span>  <a class="code hl_function" href="struct_nodes_1_1_looper_1_1looper__node.html#af8a5a75ab34e9f52eb7439f865c9eea1">fill_view</a>(v);</div>
+<div class="line"><a id="l01374" name="l01374"></a><span class="lineno"> 1374</span>  v.values = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01375" name="l01375"></a><span class="lineno"> 1375</span>  v.lanes = std::min(loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>, Looper::view_message::max_lanes);</div>
+<div class="line"><a id="l01376" name="l01376"></a><span class="lineno"> 1376</span>  v.max_seconds = 0.f;</div>
+<div class="line"><a id="l01377" name="l01377"></a><span class="lineno"> 1377</span>  v.notes = 0;</div>
+<div class="line"><a id="l01378" name="l01378"></a><span class="lineno"> 1378</span> </div>
+<div class="line"><a id="l01379" name="l01379"></a><span class="lineno"> 1379</span>  <span class="keyword">constexpr</span> <span class="keywordtype">int</span> bins = Looper::view_message::bins;</div>
+<div class="line"><a id="l01380" name="l01380"></a><span class="lineno"> 1380</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> lanes = v.lanes;</div>
+<div class="line"><a id="l01381" name="l01381"></a><span class="lineno"> 1381</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> merged = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a> - lanes;</div>
+<div class="line"><a id="l01382" name="l01382"></a><span class="lineno"> 1382</span>  <span class="keyword">const</span> int64_t len = std::max&lt;int64_t&gt;(1, loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>);</div>
+<div class="line"><a id="l01383" name="l01383"></a><span class="lineno"> 1383</span>  v.peaks.fill(-1.f);</div>
+<div class="line"><a id="l01384" name="l01384"></a><span class="lineno"> 1384</span>  v.value_flags.fill(0);</div>
+<div class="line"><a id="l01385" name="l01385"></a><span class="lineno"> 1385</span>  <span class="keywordflow">if</span>(loop.empty())</div>
+<div class="line"><a id="l01386" name="l01386"></a><span class="lineno"> 1386</span>    <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l01387" name="l01387"></a><span class="lineno"> 1387</span>  update_timeline();</div>
+<div class="line"><a id="l01388" name="l01388"></a><span class="lineno"> 1388</span> </div>
+<div class="line"><a id="l01389" name="l01389"></a><span class="lineno"> 1389</span>  <span class="comment">// What each lane holds, sampled at the start of each bin: its passes</span></div>
+<div class="line"><a id="l01390" name="l01390"></a><span class="lineno"> 1390</span>  <span class="comment">// alone, muted or not, and whether that is what is heard there.</span></div>
+<div class="line"><a id="l01391" name="l01391"></a><span class="lineno"> 1391</span>  m_scratch.prepare(loop, 0, <span class="keyword">false</span>);</div>
+<div class="line"><a id="l01392" name="l01392"></a><span class="lineno"> 1392</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> l = 0; l &lt; lanes; l++)</div>
+<div class="line"><a id="l01393" name="l01393"></a><span class="lineno"> 1393</span>  {</div>
+<div class="line"><a id="l01394" name="l01394"></a><span class="lineno"> 1394</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> first = l == 0 ? 0 : l + merged;</div>
+<div class="line"><a id="l01395" name="l01395"></a><span class="lineno"> 1395</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> last = l + merged;</div>
+<div class="line"><a id="l01396" name="l01396"></a><span class="lineno"> 1396</span>    <span class="keywordtype">float</span>* y = v.peaks.data() + l * bins;</div>
+<div class="line"><a id="l01397" name="l01397"></a><span class="lineno"> 1397</span>    uint8_t* f = v.value_flags.data() + l * bins;</div>
+<div class="line"><a id="l01398" name="l01398"></a><span class="lineno"> 1398</span>    <span class="keywordtype">double</span> lo = 0., hi = 0.;</div>
+<div class="line"><a id="l01399" name="l01399"></a><span class="lineno"> 1399</span>    <span class="keywordtype">bool</span> any = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l01400" name="l01400"></a><span class="lineno"> 1400</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> b = 0; b &lt; bins; b++)</div>
+<div class="line"><a id="l01401" name="l01401"></a><span class="lineno"> 1401</span>    {</div>
+<div class="line"><a id="l01402" name="l01402"></a><span class="lineno"> 1402</span>      <span class="keyword">const</span> int64_t x = std::min&lt;int64_t&gt;(len - 1, int64_t(<span class="keywordtype">double</span>(b) * <span class="keywordtype">double</span>(len) / bins));</div>
+<div class="line"><a id="l01403" name="l01403"></a><span class="lineno"> 1403</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> e = m_scratch.value_at(loop, 0, x, first, last);</div>
+<div class="line"><a id="l01404" name="l01404"></a><span class="lineno"> 1404</span>      <span class="keywordflow">if</span>(e &lt; 0)</div>
+<div class="line"><a id="l01405" name="l01405"></a><span class="lineno"> 1405</span>        <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01406" name="l01406"></a><span class="lineno"> 1406</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; val = loop.events[e].value.get();</div>
+<div class="line"><a id="l01407" name="l01407"></a><span class="lineno"> 1407</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> at = m_timeline.at(x);</div>
+<div class="line"><a id="l01408" name="l01408"></a><span class="lineno"> 1408</span>      <span class="keywordflow">if</span>(at &gt;= 0 &amp;&amp; m_timeline.points[at].event == e)</div>
+<div class="line"><a id="l01409" name="l01409"></a><span class="lineno"> 1409</span>        f[b] |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45adb75f035be0afdb634dc5285a48f6a2a">Looper::view_message::flag_heard</a>;</div>
+<div class="line"><a id="l01410" name="l01410"></a><span class="lineno"> 1410</span>      <span class="keywordflow">if</span>(<a class="code hl_function" href="namespace_process.html#af1f3a511efb2549138d374e1a106b1ee">Process::valueTakeNumbers</a>(val) &gt; 0)</div>
+<div class="line"><a id="l01411" name="l01411"></a><span class="lineno"> 1411</span>      {</div>
+<div class="line"><a id="l01412" name="l01412"></a><span class="lineno"> 1412</span>        <span class="keyword">const</span> <span class="keywordtype">double</span> n = <a class="code hl_function" href="namespace_process.html#a33604b3c4036babe336eea93ddb5a59a">Process::valueTakeNumber</a>(val, 0);</div>
+<div class="line"><a id="l01413" name="l01413"></a><span class="lineno"> 1413</span>        y[b] = float(n);</div>
+<div class="line"><a id="l01414" name="l01414"></a><span class="lineno"> 1414</span>        f[b] |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45a6ca700a98acef0a5eae43b83c25b4942">Looper::view_message::flag_number</a>;</div>
+<div class="line"><a id="l01415" name="l01415"></a><span class="lineno"> 1415</span>        lo = any ? std::min(lo, n) : n;</div>
+<div class="line"><a id="l01416" name="l01416"></a><span class="lineno"> 1416</span>        hi = any ? std::max(hi, n) : n;</div>
+<div class="line"><a id="l01417" name="l01417"></a><span class="lineno"> 1417</span>        any = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l01418" name="l01418"></a><span class="lineno"> 1418</span>      }</div>
+<div class="line"><a id="l01419" name="l01419"></a><span class="lineno"> 1419</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l01420" name="l01420"></a><span class="lineno"> 1420</span>      {</div>
+<div class="line"><a id="l01421" name="l01421"></a><span class="lineno"> 1421</span>        f[b] |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45ae9cac799e97dfdb8b9aadae5f695dfc6">Looper::view_message::flag_other</a>;</div>
+<div class="line"><a id="l01422" name="l01422"></a><span class="lineno"> 1422</span>      }</div>
+<div class="line"><a id="l01423" name="l01423"></a><span class="lineno"> 1423</span>    }</div>
+<div class="line"><a id="l01424" name="l01424"></a><span class="lineno"> 1424</span>    <span class="comment">// Scaled to the values seen in the lane.</span></div>
+<div class="line"><a id="l01425" name="l01425"></a><span class="lineno"> 1425</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> b = 0; b &lt; bins; b++)</div>
+<div class="line"><a id="l01426" name="l01426"></a><span class="lineno"> 1426</span>      <span class="keywordflow">if</span>(f[b] &amp; <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45a6ca700a98acef0a5eae43b83c25b4942">Looper::view_message::flag_number</a>)</div>
+<div class="line"><a id="l01427" name="l01427"></a><span class="lineno"> 1427</span>        y[b] = hi &gt; lo ? float((y[b] - lo) / (hi - lo)) : 0.5f;</div>
+<div class="line"><a id="l01428" name="l01428"></a><span class="lineno"> 1428</span>  }</div>
+<div class="line"><a id="l01429" name="l01429"></a><span class="lineno"> 1429</span> </div>
+<div class="line"><a id="l01430" name="l01430"></a><span class="lineno"> 1430</span>  <span class="comment">// The impulses, and the values that are not numbers, as marks where they</span></div>
+<div class="line"><a id="l01431" name="l01431"></a><span class="lineno"> 1431</span>  <span class="comment">// are.</span></div>
+<div class="line"><a id="l01432" name="l01432"></a><span class="lineno"> 1432</span>  <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; loop.event_count; i++)</div>
+<div class="line"><a id="l01433" name="l01433"></a><span class="lineno"> 1433</span>  {</div>
+<div class="line"><a id="l01434" name="l01434"></a><span class="lineno"> 1434</span>    <span class="keyword">const</span> <span class="keyword">auto</span>&amp; e = loop.events[i];</div>
+<div class="line"><a id="l01435" name="l01435"></a><span class="lineno"> 1435</span>    <span class="keywordflow">if</span>(e.pass &gt;= loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a5c9134746d5ee5d5579715d55e35a4b8">count</a>)</div>
 <div class="line"><a id="l01436" name="l01436"></a><span class="lineno"> 1436</span>      <span class="keywordflow">continue</span>;</div>
-<div class="line"><a id="l01437" name="l01437"></a><span class="lineno"> 1437</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> l = std::clamp(e.pass - merged, 0, lanes - 1);</div>
-<div class="line"><a id="l01438" name="l01438"></a><span class="lineno"> 1438</span>    <span class="keyword">const</span> int64_t period = loop.period_for(e.pass);</div>
-<div class="line"><a id="l01439" name="l01439"></a><span class="lineno"> 1439</span>    <span class="keywordflow">for</span>(int64_t q = e.pos % period; q &lt; len; q += period)</div>
-<div class="line"><a id="l01440" name="l01440"></a><span class="lineno"> 1440</span>    {</div>
-<div class="line"><a id="l01441" name="l01441"></a><span class="lineno"> 1441</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> b = std::clamp(<span class="keywordtype">int</span>(q * bins / len), 0, bins - 1);</div>
-<div class="line"><a id="l01442" name="l01442"></a><span class="lineno"> 1442</span>      <span class="keyword">auto</span>&amp; f = v.value_flags[l * bins + b];</div>
-<div class="line"><a id="l01443" name="l01443"></a><span class="lineno"> 1443</span>      f |= e.impulse ? <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45a730506adfeac9a93957c20769eca47c3">Looper::view_message::flag_impulse</a> : <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45ada7f17340514750e040f62a64695e10b">Looper::view_message::flag_mark</a>;</div>
-<div class="line"><a id="l01444" name="l01444"></a><span class="lineno"> 1444</span>      <span class="keywordflow">if</span>(e.impulse &amp;&amp; loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#abf6c1160840e8bbdf9c1d291461c00da">heard</a>(e))</div>
-<div class="line"><a id="l01445" name="l01445"></a><span class="lineno"> 1445</span>        f |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45abacef494399d0a4d59bc9086e50f6bc8">Looper::view_message::flag_heard_mark</a>;</div>
-<div class="line"><a id="l01446" name="l01446"></a><span class="lineno"> 1446</span>    }</div>
-<div class="line"><a id="l01447" name="l01447"></a><span class="lineno"> 1447</span>  }</div>
-<div class="line"><a id="l01448" name="l01448"></a><span class="lineno"> 1448</span>}</div>
-<div class="line"><a id="l01449" name="l01449"></a><span class="lineno"> 1449</span>}</div>
+<div class="line"><a id="l01437" name="l01437"></a><span class="lineno"> 1437</span>    <span class="keyword">const</span> <span class="keywordtype">bool</span> number = !e.impulse &amp;&amp; <a class="code hl_function" href="namespace_process.html#af1f3a511efb2549138d374e1a106b1ee">Process::valueTakeNumbers</a>(e.value.get()) &gt; 0;</div>
+<div class="line"><a id="l01438" name="l01438"></a><span class="lineno"> 1438</span>    <span class="keywordflow">if</span>(number)</div>
+<div class="line"><a id="l01439" name="l01439"></a><span class="lineno"> 1439</span>      <span class="keywordflow">continue</span>;</div>
+<div class="line"><a id="l01440" name="l01440"></a><span class="lineno"> 1440</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> l = std::clamp(e.pass - merged, 0, lanes - 1);</div>
+<div class="line"><a id="l01441" name="l01441"></a><span class="lineno"> 1441</span>    <span class="keyword">const</span> int64_t period = loop.period_for(e.pass);</div>
+<div class="line"><a id="l01442" name="l01442"></a><span class="lineno"> 1442</span>    <span class="keywordflow">for</span>(int64_t q = e.pos % period; q &lt; len; q += period)</div>
+<div class="line"><a id="l01443" name="l01443"></a><span class="lineno"> 1443</span>    {</div>
+<div class="line"><a id="l01444" name="l01444"></a><span class="lineno"> 1444</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> b = std::clamp(<span class="keywordtype">int</span>(q * bins / len), 0, bins - 1);</div>
+<div class="line"><a id="l01445" name="l01445"></a><span class="lineno"> 1445</span>      <span class="keyword">auto</span>&amp; f = v.value_flags[l * bins + b];</div>
+<div class="line"><a id="l01446" name="l01446"></a><span class="lineno"> 1446</span>      f |= e.impulse ? <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45a730506adfeac9a93957c20769eca47c3">Looper::view_message::flag_impulse</a> : <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45ada7f17340514750e040f62a64695e10b">Looper::view_message::flag_mark</a>;</div>
+<div class="line"><a id="l01447" name="l01447"></a><span class="lineno"> 1447</span>      <span class="keywordflow">if</span>(e.impulse &amp;&amp; loop.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1value__loop.html#abf6c1160840e8bbdf9c1d291461c00da">heard</a>(e))</div>
+<div class="line"><a id="l01448" name="l01448"></a><span class="lineno"> 1448</span>        f |= <a class="code hl_enumvalue" href="struct_nodes_1_1_looper_1_1view__message.html#acc163ff8ca577e8e8230795335276a45abacef494399d0a4d59bc9086e50f6bc8">Looper::view_message::flag_heard_mark</a>;</div>
+<div class="line"><a id="l01449" name="l01449"></a><span class="lineno"> 1449</span>    }</div>
+<div class="line"><a id="l01450" name="l01450"></a><span class="lineno"> 1450</span>  }</div>
+<div class="line"><a id="l01451" name="l01451"></a><span class="lineno"> 1451</span>}</div>
+<div class="line"><a id="l01452" name="l01452"></a><span class="lineno"> 1452</span>}</div>
 <div class="ttc" id="anamespace_nodes_1_1_looper_html_a038180c5ec44840a0f80559f1db5dafb"><div class="ttname"><a href="namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafb">Nodes::Looper::PastEnd</a></div><div class="ttdeci">PastEnd</div><div class="ttdoc">What an overdub does at the end of the loop.</div><div class="ttdef"><b>Definition</b> score-plugin-fx/Fx/Looper/Transport.hpp:197</div></div>
 <div class="ttc" id="anamespace_nodes_1_1_looper_html_a038180c5ec44840a0f80559f1db5dafba3bc026b815790a05493fa56fc4b8d8bd"><div class="ttname"><a href="namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafba3bc026b815790a05493fa56fc4b8d8bd">Nodes::Looper::PastEnd::Extend</a></div><div class="ttdeci">@ Extend</div><div class="ttdoc">Makes the loop longer by the loop's length, the passes under it repeating.</div></div>
 <div class="ttc" id="anamespace_nodes_1_1_looper_html_a038180c5ec44840a0f80559f1db5dafbaa212b19ef5f2fb30acf92e6cbccc1f2d"><div class="ttname"><a href="namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafbaa212b19ef5f2fb30acf92e6cbccc1f2d">Nodes::Looper::PastEnd::Wrap</a></div><div class="ttdeci">@ Wrap</div><div class="ttdoc">Goes round the loop again.</div></div>
