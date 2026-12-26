@@ -122,6 +122,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5fa0d9f9ef6c46e268cdf59f29486282" id="r_a5fa0d9f9ef6c46e268cdf59f29486282"><td class="memItemLeft" align="right" valign="top"><a id="a5fa0d9f9ef6c46e268cdf59f29486282" name="a5fa0d9f9ef6c46e268cdf59f29486282"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>audio_record_node</b> (std::shared_ptr&lt; <a class="el" href="struct_recording_1_1_audio_take.html">AudioTake</a> &gt; take, std::shared_ptr&lt; ossia::graph_node &gt; clock)</td></tr>
 <tr class="separator:a5fa0d9f9ef6c46e268cdf59f29486282"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a680fd64ab3ce290c12457db308ff1d77" id="r_a680fd64ab3ce290c12457db308ff1d77"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_recording_1_1audio__record__node.html#a680fd64ab3ce290c12457db308ff1d77">recordAfterEnd</a> (int64_t frames, int bufferSize)</td></tr>
+<tr class="separator:a680fd64ab3ce290c12457db308ff1d77"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad24823fe265ce744bf7c8a572679576" id="r_aad24823fe265ce744bf7c8a572679576"><td class="memItemLeft" align="right" valign="top"><a id="aad24823fe265ce744bf7c8a572679576" name="aad24823fe265ce744bf7c8a572679576"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>label</b> () const noexcept override</td></tr>
 <tr class="separator:aad24823fe265ce744bf7c8a572679576"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -158,6 +160,35 @@ const std::shared_ptr&lt; <a class="el" href="struct_recording_1_1_audio_take.ht
 </table>
 </div><div class="memdoc">
 <p>Stops the node and hands the block being filled to the writer, from the GUI thread, whether the engine still runs the node or not: once a run() in progress is over, the node records nothing more, and the block is given by this thread alone. False when a run() did not end in time: the block is then not given. </p>
+
+</div>
+</div>
+<a id="a680fd64ab3ce290c12457db308ff1d77" name="a680fd64ab3ce290c12457db308ff1d77"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a680fd64ab3ce290c12457db308ff1d77">&#9670;&#160;</a></span>recordAfterEnd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Recording::audio_record_node::recordAfterEnd </td>
+          <td>(</td>
+          <td class="paramtype">int64_t&#160;</td>
+          <td class="paramname"><em>frames</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>bufferSize</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The frames recorded once the take ended by itself (its length, its box): a sound card input gives late what was played before. Its dates do not count them, and a stop that is asked for is at once. Called before it runs; <code>bufferSize</code> is the most frames of a run(). </p>
 
 </div>
 </div>

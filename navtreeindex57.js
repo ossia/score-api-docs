@@ -1,5 +1,8 @@
 var NAVTREEINDEX57 =
 {
+"struct_t_serializer_3_01_data_stream_00_01_tree_path_01_4.html":[12,0,368],
+"struct_t_serializer_3_01_data_stream_00_01_uuid_key_3_01_u_01_4_01_4.html":[12,0,369],
+"struct_t_serializer_3_01_data_stream_00_01ankerl_1_1unordered__dense_1_1detail_1_1table_3_01_key41104e411901c768d82ebf5dde8e463c.html":[12,0,312],
 "struct_t_serializer_3_01_data_stream_00_01boost_1_1container_1_1dtl_1_1pair_3_01_t_00_01_u_01_4_01_4.html":[12,0,313],
 "struct_t_serializer_3_01_data_stream_00_01boost_1_1container_1_1flat__map_3_01_t_00_01_u_01_4_01_4.html":[12,0,314],
 "struct_t_serializer_3_01_data_stream_00_01boost_1_1container_1_1small__vector_3_01_t_01_5_00_01_n_01_4_01_4.html":[12,0,315],
@@ -246,8 +249,5 @@ var NAVTREEINDEX57 =
 "struct_threedim_1_1_scene_switch_1_1outs.html":[12,0,63,79,1],
 "struct_threedim_1_1_shadow_cascade_setup_1_1ins.html":[12,0,63,80,0],
 "struct_threedim_1_1_shadow_cascade_setup_1_1outs.html":[12,0,63,80,1],
-"struct_threedim_1_1_sphere.html":[12,0,63,81],
-"struct_threedim_1_1_struc_synth_1_1ins.html":[12,0,63,85,0],
-"struct_threedim_1_1_struc_synth_1_1worker.html":[12,0,63,85,1],
-"struct_threedim_1_1_t_used_types.html":[12,0,63,98]
+"struct_threedim_1_1_sphere.html":[12,0,63,81]
 };

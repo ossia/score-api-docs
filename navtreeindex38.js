@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"functions_c.html":[12,3,0,2],
 "functions_d.html":[12,3,0,3],
 "functions_e.html":[12,3,0,4],
 "functions_enum.html":[12,3,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "namespace_dataset.html#a95cb58fcb67ddcf69e9421e4ebb7f2a7":[11,0,2,169],
 "namespace_dataset.html#a97e563081870098662862bfa72a0cfdd":[11,0,2,222],
 "namespace_dataset.html#a9ba902f171cdeba8a7fe8a627ace1000":[11,0,2,136],
-"namespace_dataset.html#a9d31b0b821c8a9be8c667a77c01fca00":[11,0,2,120],
-"namespace_dataset.html#a9d7ff56de9cf9c0adeb226e06b9a77c4":[11,0,2,115]
+"namespace_dataset.html#a9d31b0b821c8a9be8c667a77c01fca00":[11,0,2,120]
 };

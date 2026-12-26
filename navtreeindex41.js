@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"namespacemembers.html":[11,1,0],
 "namespacemembers.html":[11,1,0,0],
 "namespacemembers_b.html":[11,1,0,1],
 "namespacemembers_c.html":[11,1,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "namespacescore.html#aedaa5ff2a4964ca0a4130a98ac9f3def":[11,0,13,493],
 "namespacescore.html#aedea32c1f6600c850cde3d64d9e20551":[11,0,13,411],
 "namespacescore.html#aedea32c1f6600c850cde3d64d9e20551a42ae25231906c83927831e0ef7c317ac":[11,0,13,411,1],
-"namespacescore.html#aedea32c1f6600c850cde3d64d9e20551a880b8461cba2e295e1828be8d6eedb0a":[11,0,13,411,0],
-"namespacescore.html#aeefd62eebc9b641b99a65f9a325b1bad":[11,0,13,530]
+"namespacescore.html#aedea32c1f6600c850cde3d64d9e20551a880b8461cba2e295e1828be8d6eedb0a":[11,0,13,411,0]
 };

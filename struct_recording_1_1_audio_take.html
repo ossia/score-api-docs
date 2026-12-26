@@ -169,6 +169,10 @@ std::atomic&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>l
 std::atomic&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>droppedFrames</b> {0}</td></tr>
 <tr class="memdesc:abd8990e8acaa02deabaee1ced5c559ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frames that could not be recorded: no free block. Never silent. <br /></td></tr>
 <tr class="separator:abd8990e8acaa02deabaee1ced5c559ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b6b29d2f072179617829a1d9a23522f" id="r_a1b6b29d2f072179617829a1d9a23522f"><td class="memItemLeft" align="right" valign="top"><a id="a1b6b29d2f072179617829a1d9a23522f" name="a1b6b29d2f072179617829a1d9a23522f"></a>
+std::atomic&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>lostAtEnd</b> {0}</td></tr>
+<tr class="memdesc:a1b6b29d2f072179617829a1d9a23522f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Those after the last block, once the take is over: read by <a class="el" href="struct_recording_1_1_audio_take.html#ab0d81b0f51ebca23e6354c2c430ed296">drain()</a> <br /></td></tr>
+<tr class="separator:a1b6b29d2f072179617829a1d9a23522f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a17e0af10855780a1537b30134442279b" id="r_a17e0af10855780a1537b30134442279b"><td class="memItemLeft" align="right" valign="top"><a id="a17e0af10855780a1537b30134442279b" name="a17e0af10855780a1537b30134442279b"></a>
 ossia::spsc_queue&lt; <a class="el" href="struct_recording_1_1_audio_take_1_1_block.html">Block</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>freeBlocks</b></td></tr>
 <tr class="separator:a17e0af10855780a1537b30134442279b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -301,7 +305,7 @@ template&lt;typename F &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Called by the writer thread for every filled block, in order; the block goes back to the pool afterwards. Returns how many blocks it handled. </p>
+<p>Called by the writer thread for every filled block, in order; the block goes back to the pool afterwards. Silent ones come where frames were lost: what follows stays in time. Returns how many blocks it handled. </p>
 
 </div>
 </div>

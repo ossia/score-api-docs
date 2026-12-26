@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('class_recording_1_1_take_clock.html','
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="class_recording_1_1_take_clock-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Recording::TakeClock Class Reference</div></div>
@@ -114,18 +115,18 @@ $(document).ready(function(){initNavTree('class_recording_1_1_take_clock.html','
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a9388f0d9676cd42766a66446e6ebaf7c" id="r_a9388f0d9676cd42766a66446e6ebaf7c"><td class="memTemplParams" colspan="2">template&lt;typename FirstEvent , typename Record , typename Ended &gt; </td></tr>
-<tr class="memitem:a9388f0d9676cd42766a66446e6ebaf7c"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_recording_1_1_take_clock.html#a9388f0d9676cd42766a66446e6ebaf7c">run</a> (<a class="el" href="struct_recording_1_1_take_state.html">TakeState</a> &amp;take, const ossia::graph_node *clock, double ratio, bool startOnFirstEvent, FirstEvent &amp;&amp;firstEvent, Record &amp;&amp;record, Ended &amp;&amp;ended) noexcept</td></tr>
-<tr class="separator:a9388f0d9676cd42766a66446e6ebaf7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfac907d98a6592b4f9459293f96c83d" id="r_adfac907d98a6592b4f9459293f96c83d"><td class="memTemplParams" colspan="2">template&lt;typename FirstEvent , typename Record , typename Ended , typename GoesOn  = NothingAfter&gt; </td></tr>
+<tr class="memitem:adfac907d98a6592b4f9459293f96c83d"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="class_recording_1_1_take_clock.html#adfac907d98a6592b4f9459293f96c83d">run</a> (<a class="el" href="struct_recording_1_1_take_state.html">TakeState</a> &amp;take, const ossia::graph_node *clock, double ratio, bool startOnFirstEvent, FirstEvent &amp;&amp;firstEvent, Record &amp;&amp;record, Ended &amp;&amp;ended, GoesOn &amp;&amp;goesOn={}) noexcept</td></tr>
+<tr class="separator:adfac907d98a6592b4f9459293f96c83d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a9388f0d9676cd42766a66446e6ebaf7c" name="a9388f0d9676cd42766a66446e6ebaf7c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9388f0d9676cd42766a66446e6ebaf7c">&#9670;&#160;</a></span>run()</h2>
+<a id="adfac907d98a6592b4f9459293f96c83d" name="adfac907d98a6592b4f9459293f96c83d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfac907d98a6592b4f9459293f96c83d">&#9670;&#160;</a></span>run()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename FirstEvent , typename Record , typename Ended &gt; </div>
+template&lt;typename FirstEvent , typename Record , typename Ended , typename GoesOn  = NothingAfter&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -170,7 +171,13 @@ template&lt;typename FirstEvent , typename Record , typename Ended &gt; </div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">Ended &amp;&amp;&#160;</td>
-          <td class="paramname"><em>ended</em>&#160;</td>
+          <td class="paramname"><em>ended</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">GoesOn &amp;&amp;&#160;</td>
+          <td class="paramname"><em>goesOn</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -187,7 +194,8 @@ template&lt;typename FirstEvent , typename Record , typename Ended &gt; </div>
 <p>One tick of the recorder's node.</p><ul>
 <li><code>firstEvent(span)</code>: the sample of the span its first event is on, or <code>span.length</code> when it has none; only asked when <code>startOnFirstEvent</code>.</li>
 <li><code>record(span)</code>: records the samples [from, until) of the span.</li>
-<li><code>ended()</code>: the take is over, before it is said to be. </li>
+<li><code>ended()</code>: the take is over, before it is said to be.</li>
+<li><code>goesOn()</code>: the take ends by itself, not asked to, after what was recorded. When true, the recorder goes on alone, and says when it is over. </li>
 </ul>
 
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"struct_nodes_1_1_looper_1_1audio__snapshot.html":[12,0,43,15,6],
 "struct_nodes_1_1_looper_1_1audio__snapshot.html#ad85a67883475d5ad58f0dcef7850111e":[12,0,43,15,6,0],
 "struct_nodes_1_1_looper_1_1audio__stop__take.html":[12,0,43,15,7],
 "struct_nodes_1_1_looper_1_1capture__window.html":[12,0,43,15,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "struct_nodes_1_1_looper_1_1switches.html#a23368a9bb8df863563c488650141cd03":[12,0,43,15,57,3],
 "struct_nodes_1_1_looper_1_1switches.html#a425d1fd1253218d3fca60b1a66023b0b":[12,0,43,15,57,6],
 "struct_nodes_1_1_looper_1_1switches.html#a7c3c3a08da49c936f40da4369b33d03b":[12,0,43,15,57,9],
-"struct_nodes_1_1_looper_1_1switches.html#a935450abf181aef8bf677fcdbb56e795":[12,0,43,15,57,11],
-"struct_nodes_1_1_looper_1_1switches.html#ab05cb2feba44ab1f217fa1e527d64361":[12,0,43,15,57,2]
+"struct_nodes_1_1_looper_1_1switches.html#a935450abf181aef8bf677fcdbb56e795":[12,0,43,15,57,11]
 };
