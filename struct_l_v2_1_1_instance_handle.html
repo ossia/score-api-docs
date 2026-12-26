@@ -145,6 +145,15 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>activated</b> {false}
 <tr class="separator:a5eec44882e64bb7d1a12a28a4598f132"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a75973d29086031ee9f5fca131c96ce34" id="r_a75973d29086031ee9f5fca131c96ce34"><td class="memItemLeft" align="right" valign="top">std::mutex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_instance_handle.html#a75973d29086031ee9f5fca131c96ce34">instantiation_lock</a></td></tr>
 <tr class="separator:a75973d29086031ee9f5fca131c96ce34"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c91831159c954e22482df98392231d6" id="r_a5c91831159c954e22482df98392231d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="class_l_v2_1_1_instance_gate.html">InstanceGate</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_instance_handle.html#a5c91831159c954e22482df98392231d6">gate</a></td></tr>
+<tr class="separator:a5c91831159c954e22482df98392231d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af99c7a65ca9d07ece16964ed9b41b2e1" id="r_af99c7a65ca9d07ece16964ed9b41b2e1"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_instance_handle.html#af99c7a65ca9d07ece16964ed9b41b2e1">restores</a> {}</td></tr>
+<tr class="separator:af99c7a65ca9d07ece16964ed9b41b2e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa4bdfec81137ba0c2e37b2cb4599caf2" id="r_aa4bdfec81137ba0c2e37b2cb4599caf2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_instance_handle.html#aa4bdfec81137ba0c2e37b2cb4599caf2">missed_notes_off</a> {}</td></tr>
+<tr class="separator:aa4bdfec81137ba0c2e37b2cb4599caf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97f4184f4a5b99d1eff148b36e331c2f" id="r_a97f4184f4a5b99d1eff148b36e331c2f"><td class="memItemLeft" align="right" valign="top"><a id="a97f4184f4a5b99d1eff148b36e331c2f" name="a97f4184f4a5b99d1eff148b36e331c2f"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>missed_stop</b> {}</td></tr>
+<tr class="separator:a97f4184f4a5b99d1eff148b36e331c2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Data Documentation</h2>
 <a id="ac15a9aab0a3c329121939b0f8923b6e1" name="ac15a9aab0a3c329121939b0f8923b6e1"></a>
@@ -177,6 +186,21 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>activated</b> {false}
 
 </div>
 </div>
+<a id="a5c91831159c954e22482df98392231d6" name="a5c91831159c954e22482df98392231d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c91831159c954e22482df98392231d6">&#9670;&#160;</a></span>gate</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="class_l_v2_1_1_instance_gate.html">InstanceGate</a> LV2::InstanceHandle::gate</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Taken by the main thread, after instantiation_lock, when a node may be running the instance. </p>
+
+</div>
+</div>
 <a id="a75973d29086031ee9f5fca131c96ce34" name="a75973d29086031ee9f5fca131c96ce34"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a75973d29086031ee9f5fca131c96ce34">&#9670;&#160;</a></span>instantiation_lock</h2>
 
@@ -189,6 +213,36 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>activated</b> {false}
       </table>
 </div><div class="memdoc">
 <p>Held by the worker thread while work() runs for this instance, and by the main thread around its Instantiation functions (activate, deactivate, state restore), which may not run concurrently with any other function of the instance. Never taken by the audio thread. </p>
+
+</div>
+</div>
+<a id="aa4bdfec81137ba0c2e37b2cb4599caf2" name="aa4bdfec81137ba0c2e37b2cb4599caf2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4bdfec81137ba0c2e37b2cb4599caf2">&#9670;&#160;</a></span>missed_notes_off</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool LV2::InstanceHandle::missed_notes_off {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>[audio thread] What it was not told while it could not run, for its next run, which may be in another play </p>
+
+</div>
+</div>
+<a id="af99c7a65ca9d07ece16964ed9b41b2e1" name="af99c7a65ca9d07ece16964ed9b41b2e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af99c7a65ca9d07ece16964ed9b41b2e1">&#9670;&#160;</a></span>restores</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t LV2::InstanceHandle::restores {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>How many states were restored in it, changed with the gate held: a node runs it again once it has the controls of the last one </p>
 
 </div>
 </div>

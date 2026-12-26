@@ -112,34 +112,42 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_avnd_processes_2_u
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;score/tools/FilePath.hpp&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QByteArray&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QDateTime&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span>avnd_tools</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>{</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">static</span> QByteArray</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>filter_filename(<span class="keyword">const</span> std::string&amp; f, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx)</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>{</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>  <span class="keyword">auto</span> filename = QString::fromStdString(f);</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  filename = filename.trimmed();</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <span class="keywordflow">if</span>(filename.startsWith(<span class="charliteral">&#39;&quot;&#39;</span>) &amp;&amp; filename.endsWith(<span class="charliteral">&#39;&quot;&#39;</span>) &amp;&amp; filename.length() &gt; 2)</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    filename = filename.mid(1, filename.length() - 2);</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keyword">auto</span> t = QDateTime::currentDateTimeUtc().toString();</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  t.replace(<span class="charliteral">&#39;:&#39;</span>, <span class="charliteral">&#39;_&#39;</span>);</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  filename.replace(<span class="stringliteral">&quot;%t&quot;</span>, t);</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  <span class="comment">// The first free number where the file will actually be, not relative to</span></div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="comment">// the working directory or with a &lt;PROJECT&gt;: prefix still in it.</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  filename = <a class="code hl_function" href="namespacescore.html#a2ebb03b039cbd5cc61c5268ee3b27f1a">score::locateFilePath</a>(filename, ctx);</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="keywordflow">if</span>(filename.contains(<span class="stringliteral">&quot;%n&quot;</span>))</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    filename = score::addUniqueSuffix(filename);</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordflow">return</span> filename.toUtf8();</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>}</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;score/tools/ProjectFiles.hpp&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QByteArray&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QDateTime&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span>avnd_tools</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">inline</span> QByteArray filter_filename(<span class="keyword">const</span> std::string&amp; f, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_path_roots.html">score::PathRoots</a>&amp; roots)</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <span class="keyword">auto</span> filename = QString::fromStdString(f);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  filename = filename.trimmed();</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keywordflow">if</span>(filename.startsWith(<span class="charliteral">&#39;&quot;&#39;</span>) &amp;&amp; filename.endsWith(<span class="charliteral">&#39;&quot;&#39;</span>) &amp;&amp; filename.length() &gt; 2)</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    filename = filename.mid(1, filename.length() - 2);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  <span class="keyword">auto</span> t = QDateTime::currentDateTimeUtc().toString();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  t.replace(<span class="charliteral">&#39;:&#39;</span>, <span class="charliteral">&#39;_&#39;</span>);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  filename.replace(<span class="stringliteral">&quot;%t&quot;</span>, t);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <span class="comment">// The first free number where the file will actually be, not relative to</span></div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="comment">// the working directory or with a &lt;PROJECT&gt;: prefix still in it.</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  filename = <a class="code hl_function" href="namespacescore.html#a2ebb03b039cbd5cc61c5268ee3b27f1a">score::locateFilePath</a>(filename, roots);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordflow">if</span>(filename.contains(<span class="stringliteral">&quot;%n&quot;</span>))</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    filename = score::addUniqueSuffix(filename);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="keywordflow">return</span> filename.toUtf8();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="keyword">inline</span> QByteArray</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>filter_filename(<span class="keyword">const</span> std::string&amp; f, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx)</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>{</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keywordflow">return</span> filter_filename(f, <a class="code hl_function" href="namespacescore.html#a9a613cae5a4d20eace91101b3e672a8d">score::pathRoots</a>(ctx));</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>}</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>}</div>
 <div class="ttc" id="anamespacescore_html_a2ebb03b039cbd5cc61c5268ee3b27f1a"><div class="ttname"><a href="namespacescore.html#a2ebb03b039cbd5cc61c5268ee3b27f1a">score::locateFilePath</a></div><div class="ttdeci">QString locateFilePath(const QString &amp;filename) noexcept</div><div class="ttdef"><b>Definition</b> File.cpp:84</div></div>
+<div class="ttc" id="anamespacescore_html_a9a613cae5a4d20eace91101b3e672a8d"><div class="ttname"><a href="namespacescore.html#a9a613cae5a4d20eace91101b3e672a8d">score::pathRoots</a></div><div class="ttdeci">PathRoots pathRoots() noexcept</div><div class="ttdoc">Roots available outside of any document: the user library only.</div><div class="ttdef"><b>Definition</b> ProjectFiles.cpp:176</div></div>
 <div class="ttc" id="astructscore_1_1_document_context_html"><div class="ttname"><a href="structscore_1_1_document_context.html">score::DocumentContext</a></div><div class="ttdef"><b>Definition</b> DocumentContext.hpp:18</div></div>
+<div class="ttc" id="astructscore_1_1_path_roots_html"><div class="ttname"><a href="structscore_1_1_path_roots.html">score::PathRoots</a></div><div class="ttdef"><b>Definition</b> ProjectFiles.hpp:45</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

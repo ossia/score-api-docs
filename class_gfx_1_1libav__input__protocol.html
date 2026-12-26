@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('class_gfx_1_1libav__input__protocol.ht
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="class_gfx_1_1libav__input__protocol-members.html">List of all members</a>  </div>
@@ -116,8 +117,19 @@ Inheritance diagram for Gfx::libav_input_protocol:</div>
   <img src="class_gfx_1_1libav__input__protocol.png" alt=""/>
  </div></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1libav__input__protocol_1_1audio__excluded.html">audio_excluded</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a58f62776a04facda1652ea372ecd091d" id="r_a58f62776a04facda1652ea372ecd091d"><td class="memItemLeft" align="right" valign="top"><a id="a58f62776a04facda1652ea372ecd091d" name="a58f62776a04facda1652ea372ecd091d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>reload</b> (const std::string &amp;path)</td></tr>
+<tr class="separator:a58f62776a04facda1652ea372ecd091d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af58054d570c9f091d4a6c2661cbd8657" id="r_af58054d570c9f091d4a6c2661cbd8657"><td class="memItemLeft" align="right" valign="top"><a id="af58054d570c9f091d4a6c2661cbd8657" name="af58054d570c9f091d4a6c2661cbd8657"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>stop_if_requested</b> ()</td></tr>
+<tr class="separator:af58054d570c9f091d4a6c2661cbd8657"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9b711b83224975f1a79b8c007f3b60aa" id="r_a9b711b83224975f1a79b8c007f3b60aa"><td class="memItemLeft" align="right" valign="top"><a id="a9b711b83224975f1a79b8c007f3b60aa" name="a9b711b83224975f1a79b8c007f3b60aa"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>libav_input_protocol</b> (const std::string &amp;url, const ossia::hash_map&lt; QString, QString &gt; &amp;opts, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx)</td></tr>
 <tr class="separator:a9b711b83224975f1a79b8c007f3b60aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -160,6 +172,27 @@ std::shared_ptr&lt; <a class="el" href="class_video_1_1_libav_stream_input.html"
 <tr class="memitem:a07cb76b30e9c3c426eefc215c4538c0a" id="r_a07cb76b30e9c3c426eefc215c4538c0a"><td class="memItemLeft" align="right" valign="top"><a id="a07cb76b30e9c3c426eefc215c4538c0a" name="a07cb76b30e9c3c426eefc215c4538c0a"></a>
 ossia::net::parameter_base *&#160;</td><td class="memItemRight" valign="bottom"><b>path_param</b> {}</td></tr>
 <tr class="separator:a07cb76b30e9c3c426eefc215c4538c0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66624c7f67ffdae6a595c469248c94c6" id="r_a66624c7f67ffdae6a595c469248c94c6"><td class="memItemLeft" align="right" valign="top"><a id="a66624c7f67ffdae6a595c469248c94c6" name="a66624c7f67ffdae6a595c469248c94c6"></a>
+std::mutex&#160;</td><td class="memItemRight" valign="bottom"><b>m_stream_mutex</b></td></tr>
+<tr class="separator:a66624c7f67ffdae6a595c469248c94c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca8367e78296a83436aabb3c1192b38a" id="r_aca8367e78296a83436aabb3c1192b38a"><td class="memItemLeft" align="right" valign="top"><a id="aca8367e78296a83436aabb3c1192b38a" name="aca8367e78296a83436aabb3c1192b38a"></a>
+std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_stop_requested</b> {}</td></tr>
+<tr class="separator:aca8367e78296a83436aabb3c1192b38a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c6fb7d7662727d4c41e2444e1b66bed" id="r_a2c6fb7d7662727d4c41e2444e1b66bed"><td class="memItemLeft" align="right" valign="top"><a id="a2c6fb7d7662727d4c41e2444e1b66bed" name="a2c6fb7d7662727d4c41e2444e1b66bed"></a>
+std::atomic&lt; uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_playback</b> {}</td></tr>
+<tr class="separator:a2c6fb7d7662727d4c41e2444e1b66bed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adebe2702b69f080696894fc245866152" id="r_adebe2702b69f080696894fc245866152"><td class="memItemLeft" align="right" valign="top"><a id="adebe2702b69f080696894fc245866152" name="adebe2702b69f080696894fc245866152"></a>
+std::atomic&lt; uint64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_stop_for</b> {}</td></tr>
+<tr class="separator:adebe2702b69f080696894fc245866152"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47d2bf08d92eed99b88f4b7fc91640e8" id="r_a47d2bf08d92eed99b88f4b7fc91640e8"><td class="memItemLeft" align="right" valign="top"><a id="a47d2bf08d92eed99b88f4b7fc91640e8" name="a47d2bf08d92eed99b88f4b7fc91640e8"></a>
+std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_reloading</b> {}</td></tr>
+<tr class="separator:a47d2bf08d92eed99b88f4b7fc91640e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b40eeefef9d27507b7d662684b16cba" id="r_a9b40eeefef9d27507b7d662684b16cba"><td class="memItemLeft" align="right" valign="top"><a id="a9b40eeefef9d27507b7d662684b16cba" name="a9b40eeefef9d27507b7d662684b16cba"></a>
+std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_audio_reading</b> {}</td></tr>
+<tr class="separator:a9b40eeefef9d27507b7d662684b16cba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb92f208dbebe60c4f1f5650a12efcf4" id="r_aeb92f208dbebe60c4f1f5650a12efcf4"><td class="memItemLeft" align="right" valign="top"><a id="aeb92f208dbebe60c4f1f5650a12efcf4" name="aeb92f208dbebe60c4f1f5650a12efcf4"></a>
+std::vector&lt; ossia::float_vector &gt; *&#160;</td><td class="memItemRight" valign="bottom"><b>m_audio_out</b> {}</td></tr>
+<tr class="separator:aeb92f208dbebe60c4f1f5650a12efcf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abab076cb4f2e9e92cac29646d4dd8dff" id="r_abab076cb4f2e9e92cac29646d4dd8dff"><td class="memItemLeft" align="right" valign="top"><a id="abab076cb4f2e9e92cac29646d4dd8dff" name="abab076cb4f2e9e92cac29646d4dd8dff"></a>
 ossia::hash_map&lt; QString, QString &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_opts</b></td></tr>
 <tr class="separator:abab076cb4f2e9e92cac29646d4dd8dff"><td class="memSeparator" colspan="2">&#160;</td></tr>

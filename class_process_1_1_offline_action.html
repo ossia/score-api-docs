@@ -117,7 +117,8 @@ Inheritance diagram for Process::OfflineAction:</div>
  <div class="center">
   <img src="class_process_1_1_offline_action.png" usemap="#Process::OfflineAction_map" alt=""/>
   <map id="Process::OfflineAction_map" name="Process::OfflineAction_map">
-<area href="classscore_1_1_interface_base.html" title="Base class for plug-in interfaces." alt="score::InterfaceBase" shape="rect" coords="0,0,138,24"/>
+<area href="classscore_1_1_interface_base.html" title="Base class for plug-in interfaces." alt="score::InterfaceBase" shape="rect" coords="0,0,187,24"/>
+<area href="class_dataset_1_1_convert_to_automations.html" title="&quot;Convert to automations&quot; in the menu of a Dataset process." alt="Dataset::ConvertToAutomations" shape="rect" coords="0,112,187,136"/>
   </map>
 </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -135,8 +136,7 @@ virtual QString&#160;</td><td class="memItemRight" valign="bottom"><b>title</b> 
 <tr class="memitem:a392e126e360f206a6eec19c49c83ca4b" id="r_a392e126e360f206a6eec19c49c83ca4b"><td class="memItemLeft" align="right" valign="top"><a id="a392e126e360f206a6eec19c49c83ca4b" name="a392e126e360f206a6eec19c49c83ca4b"></a>
 virtual <a class="el" href="class_uuid_key.html">UuidKey</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>target</b> () const noexcept=0</td></tr>
 <tr class="separator:a392e126e360f206a6eec19c49c83ca4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a36e9957969fca602c339ca0c106f5f56" id="r_a36e9957969fca602c339ca0c106f5f56"><td class="memItemLeft" align="right" valign="top"><a id="a36e9957969fca602c339ca0c106f5f56" name="a36e9957969fca602c339ca0c106f5f56"></a>
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>apply</b> (<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;proc, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;)=0</td></tr>
+<tr class="memitem:a36e9957969fca602c339ca0c106f5f56" id="r_a36e9957969fca602c339ca0c106f5f56"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_offline_action.html#a36e9957969fca602c339ca0c106f5f56">apply</a> (<a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;proc, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;)=0</td></tr>
 <tr class="separator:a36e9957969fca602c339ca0c106f5f56"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_base"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_base')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_base.html">score::InterfaceBase</a></td></tr>
 <tr class="memitem:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base" id="r_a993744914ec2a9cdf05f07f6f1643d55"><td class="memItemLeft" align="right" valign="top">
@@ -144,6 +144,45 @@ virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td 
 <tr class="memdesc:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identifies an interface uniquely. <br /></td></tr>
 <tr class="separator:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a36e9957969fca602c339ca0c106f5f56" name="a36e9957969fca602c339ca0c106f5f56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36e9957969fca602c339ca0c106f5f56">&#9670;&#160;</a></span>apply()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Process::OfflineAction::apply </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>proc</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname">&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Implemented in <a class="el" href="class_dataset_1_1_convert_to_automations.html#a61ad7d18871ff61d3c5640928929861c">Dataset::ConvertToAutomations</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_offline_action_8hpp_source.html">OfflineAction.hpp</a></li>
 <li><b>OfflineAction.cpp</b></li>

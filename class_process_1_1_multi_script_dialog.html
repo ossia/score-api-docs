@@ -117,7 +117,8 @@ Inheritance diagram for Process::MultiScriptDialog:</div>
  <div class="center">
   <img src="class_process_1_1_multi_script_dialog.png" usemap="#Process::MultiScriptDialog_map" alt=""/>
   <map id="Process::MultiScriptDialog_map" name="Process::MultiScriptDialog_map">
-<area href="class_process_1_1_process_multi_script_edit_dialog.html" alt="Process::ProcessMultiScriptEditDialog&lt; Process_T, Property_T &gt;" shape="rect" coords="0,112,383,136"/>
+<area href="classscore_1_1_applied_on_save.html" title="A widget whose content reaches the score only when the user asks, such as a script,..." alt="score::AppliedOnSave" shape="rect" coords="393,0,776,24"/>
+<area href="class_process_1_1_process_multi_script_edit_dialog.html" alt="Process::ProcessMultiScriptEditDialog&lt; Process_T, Property_T &gt;" shape="rect" coords="196,112,579,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -152,12 +153,19 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clearError</b> ()</td
 <tr class="memitem:ae534fde053bf79d172a2514bbbb7a45e" id="r_ae534fde053bf79d172a2514bbbb7a45e"><td class="memItemLeft" align="right" valign="top"><a id="ae534fde053bf79d172a2514bbbb7a45e" name="ae534fde053bf79d172a2514bbbb7a45e"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>openInExternalEditor</b> (const QString &amp;editorPath)</td></tr>
 <tr class="separator:ae534fde053bf79d172a2514bbbb7a45e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc63562ca50957383aede2187026e68f" id="r_afc63562ca50957383aede2187026e68f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_multi_script_dialog.html#afc63562ca50957383aede2187026e68f">applyBeforeSave</a> (const <a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;saved) override</td></tr>
+<tr class="separator:afc63562ca50957383aede2187026e68f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:a703acc9332b6b7511dc4acb361d16d1e" id="r_a703acc9332b6b7511dc4acb361d16d1e"><td class="memItemLeft" align="right" valign="top"><a id="a703acc9332b6b7511dc4acb361d16d1e" name="a703acc9332b6b7511dc4acb361d16d1e"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>on_accepted</b> ()=0</td></tr>
 <tr class="separator:a703acc9332b6b7511dc4acb361d16d1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f2f0c62fea424dbd1b014b52b6aa384" id="r_a7f2f0c62fea424dbd1b014b52b6aa384"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_multi_script_dialog.html#a7f2f0c62fea424dbd1b014b52b6aa384">hasUncompiledText</a> () const</td></tr>
+<tr class="memdesc:a7f2f0c62fea424dbd1b014b52b6aa384"><td class="mdescLeft">&#160;</td><td class="mdescRight">The score does not have the text typed here, which on_accepted() gives it.  <br /></td></tr>
+<tr class="separator:a7f2f0c62fea424dbd1b014b52b6aa384"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d972620185e78d834f41129e6977f50" id="r_a6d972620185e78d834f41129e6977f50"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_multi_script_dialog.html#a6d972620185e78d834f41129e6977f50">wasEdited</a> () const noexcept</td></tr>
+<tr class="separator:a6d972620185e78d834f41129e6977f50"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a203296f790e9f9775cb285fd37dd4f91" id="r_a203296f790e9f9775cb285fd37dd4f91"><td class="memItemLeft" align="right" valign="top"><a id="a203296f790e9f9775cb285fd37dd4f91" name="a203296f790e9f9775cb285fd37dd4f91"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>hideEvent</b> (QHideEvent *event) override</td></tr>
 <tr class="separator:a203296f790e9f9775cb285fd37dd4f91"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -182,7 +190,100 @@ std::vector&lt; <a class="el" href="struct_process_1_1_multi_script_dialog_1_1_e
 <tr class="memitem:aec381792e94fa302684d0224b70133d2" id="r_aec381792e94fa302684d0224b70133d2"><td class="memItemLeft" align="right" valign="top"><a id="aec381792e94fa302684d0224b70133d2" name="aec381792e94fa302684d0224b70133d2"></a>
 QPlainTextEdit *&#160;</td><td class="memItemRight" valign="bottom"><b>m_error</b> {}</td></tr>
 <tr class="separator:aec381792e94fa302684d0224b70133d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classscore_1_1_applied_on_save"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classscore_1_1_applied_on_save')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classscore_1_1_applied_on_save.html">score::AppliedOnSave</a></td></tr>
+<tr class="memitem:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save" id="r_a051739050648d0646824646d5c2916c6"><td class="memItemLeft" align="right" valign="top">
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>applyFrom</b> (QWidget *widget, const <a class="el" href="classscore_1_1_document.html">Document</a> &amp;saved)</td></tr>
+<tr class="memdesc:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies the one that <code>widget</code> is, or is in, if any. <br /></td></tr>
+<tr class="separator:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="afc63562ca50957383aede2187026e68f" name="afc63562ca50957383aede2187026e68f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc63562ca50957383aede2187026e68f">&#9670;&#160;</a></span>applyBeforeSave()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Process::MultiScriptDialog::applyBeforeSave </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;&#160;</td>
+          <td class="paramname"><em>saved</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Compiles what was typed since the last time. When that fails, the text stays in the editor, whose log says that the score does not have it. </p>
+
+<p>Implements <a class="el" href="classscore_1_1_applied_on_save.html#a15fa1df07dde062690ce51b799450c26">score::AppliedOnSave</a>.</p>
+
+</div>
+</div>
+<a id="a7f2f0c62fea424dbd1b014b52b6aa384" name="a7f2f0c62fea424dbd1b014b52b6aa384"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f2f0c62fea424dbd1b014b52b6aa384">&#9670;&#160;</a></span>hasUncompiledText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool Process::MultiScriptDialog::hasUncompiledText </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The score does not have the text typed here, which on_accepted() gives it. </p>
+
+<p>Reimplemented in <a class="el" href="class_process_1_1_process_multi_script_edit_dialog.html#a80dc11a43dedffdac625401869291f2d">Process::ProcessMultiScriptEditDialog&lt; Process_T, Property_T &gt;</a>.</p>
+
+</div>
+</div>
+<a id="a6d972620185e78d834f41129e6977f50" name="a6d972620185e78d834f41129e6977f50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d972620185e78d834f41129e6977f50">&#9670;&#160;</a></span>wasEdited()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Process::MultiScriptDialog::wasEdited </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the text is another one than after setText(), which the process calls with what it took. Neither the script nor isModified() tell: an editor changes the line endings, and its formatting counts as an edit. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_multi_script_editor_8hpp_source.html">MultiScriptEditor.hpp</a></li>
 <li><b>ScriptEditor.cpp</b></li>

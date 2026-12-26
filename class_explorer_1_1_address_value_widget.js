@@ -5,6 +5,7 @@ var class_explorer_1_1_address_value_widget =
     [ "edited", "class_explorer_1_1_address_value_widget.html#a9ac1a636c80045bd9bd131e5e1533484", null ],
     [ "editingFinished", "class_explorer_1_1_address_value_widget.html#a17cfda1051f6c7abb5d0b17ebabe409d", null ],
     [ "fromText", "class_explorer_1_1_address_value_widget.html#a44b26aa9b5b1d8a562a75d51e8854ab7", null ],
+    [ "get", "class_explorer_1_1_address_value_widget.html#a9aebade433578001bede06976c3dd487", null ],
     [ "hasTextForm", "class_explorer_1_1_address_value_widget.html#ac27d4ac733c175f15a6583f55f0e60b7", null ],
     [ "installValueMenu", "class_explorer_1_1_address_value_widget.html#adc7ee6e88be118a54c047b856fe9f4e9", null ],
     [ "isTextual", "class_explorer_1_1_address_value_widget.html#a4c6a8610b43e6a5af3ff6b72b5a70c97", null ],

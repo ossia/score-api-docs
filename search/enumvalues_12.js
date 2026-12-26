@@ -1,13 +1,17 @@
 var searchData=
 [
-  ['unchanged_0',['Unchanged',['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079a5ff3c6978f87d96febfdc8ed3899a97e',1,'Process']]],
-  ['unknown_1',['unknown',['../namespacescore.html#a462d170c9a5df05d2e41fe25c1b61853a88183b946cc5f0e8c96b2e66e1c74a7e',1,'score::Unknown'],['../namespacescore.html#a41d584dc2ada3da7ca1d79230b104bcfa88183b946cc5f0e8c96b2e66e1c74a7e',1,'score::Unknown']]],
-  ['unorm8_2',['unorm8',['../classscore_1_1gfx_1_1_g_p_u_buffer_scatter.html#afe7df6ff2e647ed817203a0feb5190afad4b317e906c78227899266e920520320',1,'score::gfx::GPUBufferScatter::Unorm8'],['../namespace_ui_1_1_monitor_1_1_buffer.html#a737144f0204fb5c7c298a911350b8119a18aa88896d7c3d39929fe4bae5f73441',1,'Ui::Monitor::Buffer::UNorm8']]],
-  ['unpublished_3',['Unpublished',['../namespace_local_tree.html#a01be089041cd55557cf25c710c44214ba0774e163cd7df482edd2abd498189f8b',1,'LocalTree']]],
-  ['unsigned_4',['Unsigned',['../namespace_protocols_1_1_c_a_n.html#aaa0f7ca0d6a021782b341b707d5d30b8aa1a914735b205424ba6c40b85528d78a',1,'Protocols::CAN']]],
-  ['unsupported_5',['Unsupported',['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079ab4080bdf74febf04d578ff105cce9d3f',1,'Process']]],
-  ['unused_6',['unused',['../struct_process_1_1_address_status.html#ad4c1455b3c5143ae1a8b189423fc3b19a5030f9518fa14ca32bb4a8f9d5c42086',1,'Process::AddressStatus::Unused'],['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079a92e592d90b9548016776a6fb68dccded',1,'Process::Unused']]],
-  ['unverified_7',['Unverified',['../_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dcad5ca088299d5908ca359f17692071761',1,'score::gfx::interop']]],
-  ['updateavailable_8',['UpdateAvailable',['../classscore_1_1_default_library.html#aa3ef1551147403e4fcb0fbfb589cddaca4ca50bd5e1da4e7eb295d50a191aa4ec',1,'score::DefaultLibrary']]],
-  ['used_9',['Used',['../struct_process_1_1_address_status.html#ad4c1455b3c5143ae1a8b189423fc3b19a71ba7a7eb8c09c438a3fab772bf30858',1,'Process::AddressStatus']]]
+  ['text_0',['Text',['../struct_dataset_1_1detail_1_1_column_plan.html#a4640bc92059fa0f10bab79b084d6af0ba3d11855e2364d1f1ae44fee91a70d634',1,'Dataset::detail::ColumnPlan']]],
+  ['texture_1',['Texture',['../namespacescore_1_1gfx.html#a52de025f732e8d12f05fa746f9ffa5f2aa3e8ae43188ae76d38f414b2bdb0077b',1,'score::gfx']]],
+  ['texturetobuffer_2',['TextureToBuffer',['../_host_pinned_ring_8hpp.html#abcd4a6cef842ec8749add517b1e7a2b5a049e0c7c2e7afb0e97159cdaa6a4995f',1,'score::gfx::interop']]],
+  ['thisbox_3',['ThisBox',['../struct_recording_1_1_record_options.html#a89c4369017849fe6e9074b33f5c5729daf87fa8b006f3cc21fdba721ec88f5166',1,'Recording::RecordOptions']]],
+  ['thumbnail_4',['Thumbnail',['../_decoder_threading_8hpp.html#abb59061d13179bbe6c0c4582622c8774ab7c161bb87bb0308fb25e6f68d0a5632',1,'Video']]],
+  ['time_5',['time',['../struct_dataset_1_1_node_output.html#a056390032f19651cca468b2cc33bc859aac92384bb6eb967ffbea7b64a96a1c35',1,'Dataset::NodeOutput::Time'],['../struct_dataset_1_1detail_1_1_column_plan.html#a4640bc92059fa0f10bab79b084d6af0ba26a5b668ee3f1b3722bc3bea68416643',1,'Dataset::detail::ColumnPlan::Time']]],
+  ['timeindependent_6',['TimeIndependent',['../namespace_process.html#a592bb361ebf8fbc09c929c93208c71f1ae0631948dc54ff47c847d8ab38627cc1',1,'Process']]],
+  ['timeline_7',['Timeline',['../class_patternist_1_1_view.html#aa32088ce24a44af6ea06fc88c7be7973a3d1f92a565d3b1a61880236e33c49bf3',1,'Patternist::View']]],
+  ['told_5fby_5fplugin_8',['told_by_plugin',['../class_l_v2_1_1_ui_channel.html#a8c7d6e08916082dbca7eeb431aabffb0a8fd9390c3cc34f50bd3c8f3f6c9edbe7',1,'LV2::UiChannel']]],
+  ['topleftpixels_9',['TopLeftPixels',['../namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca91b6d4ac642086fe6575c357993d111a',1,'score']]],
+  ['topleftpoints_10',['TopLeftPoints',['../namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca66a890df0b0c6c8282f8b1a15712a201',1,'score']]],
+  ['transferfailed_11',['TransferFailed',['../_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dcadfead1190472442ff0cb2402ac3d4e49',1,'score::gfx::interop']]],
+  ['trimmed_12',['Trimmed',['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079ae1e28709ab80bb364fbc4c6c950471fa',1,'Process']]],
+  ['truncate_13',['Truncate',['../namespace_nodes_1_1_looper.html#a46037de107d8d753fc333f5d7757d4ffaa8156810bfee2bd2b44765b9e91db3bd',1,'Nodes::Looper']]]
 ];

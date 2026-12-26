@@ -112,61 +112,105 @@ $(document).ready(function(){initNavTree('structavnd__tools_1_1_device_recorder_
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a634b1fc619c59a07e85b74c321aad1fc" id="r_a634b1fc619c59a07e85b74c321aad1fc"><td class="memItemLeft" align="right" valign="top"><a id="a634b1fc619c59a07e85b74c321aad1fc" name="a634b1fc619c59a07e85b74c321aad1fc"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>recorder_thread</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;context)</td></tr>
-<tr class="separator:a634b1fc619c59a07e85b74c321aad1fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09d1eea07f6953f89d66be48d2cd61af" id="r_a09d1eea07f6953f89d66be48d2cd61af"><td class="memItemLeft" align="right" valign="top"><a id="a09d1eea07f6953f89d66be48d2cd61af" name="a09d1eea07f6953f89d66be48d2cd61af"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>recorder_thread</b> (<a class="el" href="structscore_1_1_path_roots.html">score::PathRoots</a> roots)</td></tr>
+<tr class="separator:a09d1eea07f6953f89d66be48d2cd61af"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a474060dc022d33b230587f4e5180aa6f" id="r_a474060dc022d33b230587f4e5180aa6f"><td class="memItemLeft" align="right" valign="top"><a id="a474060dc022d33b230587f4e5180aa6f" name="a474060dc022d33b230587f4e5180aa6f"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setSeparator</b> (Separator sep) noexcept</td></tr>
 <tr class="separator:a474060dc022d33b230587f4e5180aa6f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7a78f33327ddca435fca276daca40e4b" id="r_a7a78f33327ddca435fca276daca40e4b"><td class="memItemLeft" align="right" valign="top"><a id="a7a78f33327ddca435fca276daca40e4b" name="a7a78f33327ddca435fca276daca40e4b"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setActive</b> (bool b)</td></tr>
 <tr class="separator:a7a78f33327ddca435fca276daca40e4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c4a34f7939ed8cff39b659787550ab2" id="r_a8c4a34f7939ed8cff39b659787550ab2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1recorder__thread.html#a8c4a34f7939ed8cff39b659787550ab2">configure</a> (std::string path, Separator sep, bool act, std::vector&lt; std::string &gt; cols)</td></tr>
+<tr class="separator:a8c4a34f7939ed8cff39b659787550ab2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a48f066cf7a6563c8aa4591ba10e262cb" id="r_a48f066cf7a6563c8aa4591ba10e262cb"><td class="memItemLeft" align="right" valign="top"><a id="a48f066cf7a6563c8aa4591ba10e262cb" name="a48f066cf7a6563c8aa4591ba10e262cb"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>reopen</b> ()</td></tr>
 <tr class="separator:a48f066cf7a6563c8aa4591ba10e262cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a33ec7962f1e1f7a54998a1b5474135fb" id="r_a33ec7962f1e1f7a54998a1b5474135fb"><td class="memItemLeft" align="right" valign="top"><a id="a33ec7962f1e1f7a54998a1b5474135fb" name="a33ec7962f1e1f7a54998a1b5474135fb"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>write</b> ()</td></tr>
-<tr class="separator:a33ec7962f1e1f7a54998a1b5474135fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a11d83691808d712dd9cbff4304f232a6" id="r_a11d83691808d712dd9cbff4304f232a6"><td class="memItemLeft" align="right" valign="top"><a id="a11d83691808d712dd9cbff4304f232a6" name="a11d83691808d712dd9cbff4304f232a6"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>write</b> (int64_t timestamp)</td></tr>
-<tr class="separator:a11d83691808d712dd9cbff4304f232a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acbda5db0611140375c4cef83aac297da" id="r_acbda5db0611140375c4cef83aac297da"><td class="memItemLeft" align="right" valign="top"><a id="acbda5db0611140375c4cef83aac297da" name="acbda5db0611140375c4cef83aac297da"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>write</b> (int64_t time_ns, const std::vector&lt; ossia::value &gt; &amp;values)</td></tr>
+<tr class="memdesc:acbda5db0611140375c4cef83aac297da"><td class="mdescLeft">&#160;</td><td class="mdescRight">A row of the values a tick observed at <code>time_ns</code>. <br /></td></tr>
+<tr class="separator:acbda5db0611140375c4cef83aac297da"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:ab22e9c69f29130c943a8b764a77df033" id="r_ab22e9c69f29130c943a8b764a77df033"><td class="memItemLeft" align="right" valign="top"><a id="ab22e9c69f29130c943a8b764a77df033" name="ab22e9c69f29130c943a8b764a77df033"></a>
-std::shared_ptr&lt; std::mutex &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>lock</b> = std::make_shared&lt;std::mutex&gt;()</td></tr>
-<tr class="separator:ab22e9c69f29130c943a8b764a77df033"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a99d8c0a82bf70afdb33ce905afa3941b" id="r_a99d8c0a82bf70afdb33ce905afa3941b"><td class="memItemLeft" align="right" valign="top"><a id="a99d8c0a82bf70afdb33ce905afa3941b" name="a99d8c0a82bf70afdb33ce905afa3941b"></a>
-const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>context</b></td></tr>
-<tr class="separator:a99d8c0a82bf70afdb33ce905afa3941b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a65de3a96c728c73bb6097fd36946e1dd" id="r_a65de3a96c728c73bb6097fd36946e1dd"><td class="memItemLeft" align="right" valign="top"><a id="a65de3a96c728c73bb6097fd36946e1dd" name="a65de3a96c728c73bb6097fd36946e1dd"></a>
+<a class="el" href="structscore_1_1_path_roots.html">score::PathRoots</a>&#160;</td><td class="memItemRight" valign="bottom"><b>roots</b></td></tr>
+<tr class="separator:a65de3a96c728c73bb6097fd36946e1dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a320fa68d305819486883ba08928606b7" id="r_a320fa68d305819486883ba08928606b7"><td class="memItemLeft" align="right" valign="top"><a id="a320fa68d305819486883ba08928606b7" name="a320fa68d305819486883ba08928606b7"></a>
 QFile&#160;</td><td class="memItemRight" valign="bottom"><b>f</b> {}</td></tr>
 <tr class="separator:a320fa68d305819486883ba08928606b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9f4f15fd99c7827adf85fd5f0652a3af" id="r_a9f4f15fd99c7827adf85fd5f0652a3af"><td class="memItemLeft" align="right" valign="top"><a id="a9f4f15fd99c7827adf85fd5f0652a3af" name="a9f4f15fd99c7827adf85fd5f0652a3af"></a>
 std::string&#160;</td><td class="memItemRight" valign="bottom"><b>filename</b></td></tr>
 <tr class="separator:a9f4f15fd99c7827adf85fd5f0652a3af"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5f505993198ff21ec2d58bc04825bdf7" id="r_a5f505993198ff21ec2d58bc04825bdf7"><td class="memItemLeft" align="right" valign="top"><a id="a5f505993198ff21ec2d58bc04825bdf7" name="a5f505993198ff21ec2d58bc04825bdf7"></a>
-std::vector&lt; ossia::net::node_base * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>roots</b></td></tr>
-<tr class="separator:a5f505993198ff21ec2d58bc04825bdf7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0784b24ae19c20d0f512f378f1e22030" id="r_a0784b24ae19c20d0f512f378f1e22030"><td class="memItemLeft" align="right" valign="top"><a id="a0784b24ae19c20d0f512f378f1e22030" name="a0784b24ae19c20d0f512f378f1e22030"></a>
-std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><b>first_ts</b></td></tr>
-<tr class="separator:a0784b24ae19c20d0f512f378f1e22030"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace57073577b11d2d772029bdf1fd2994" id="r_ace57073577b11d2d772029bdf1fd2994"><td class="memItemLeft" align="right" valign="top"><a id="ace57073577b11d2d772029bdf1fd2994" name="ace57073577b11d2d772029bdf1fd2994"></a>
+std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>columns</b></td></tr>
+<tr class="separator:ace57073577b11d2d772029bdf1fd2994"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bff6557e156407f4aee207956319b48" id="r_a1bff6557e156407f4aee207956319b48"><td class="memItemLeft" align="right" valign="top"><a id="a1bff6557e156407f4aee207956319b48" name="a1bff6557e156407f4aee207956319b48"></a>
+std::optional&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>origin_ns</b></td></tr>
+<tr class="separator:a1bff6557e156407f4aee207956319b48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a26f1cab3335b33f686fd9e93b48d5446" id="r_a26f1cab3335b33f686fd9e93b48d5446"><td class="memItemLeft" align="right" valign="top"><a id="a26f1cab3335b33f686fd9e93b48d5446" name="a26f1cab3335b33f686fd9e93b48d5446"></a>
 fmt::memory_buffer&#160;</td><td class="memItemRight" valign="bottom"><b>buf</b></td></tr>
 <tr class="separator:a26f1cab3335b33f686fd9e93b48d5446"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a019ace759f945159caaf4de969e6c1" id="r_a8a019ace759f945159caaf4de969e6c1"><td class="memItemLeft" align="right" valign="top"><a id="a8a019ace759f945159caaf4de969e6c1" name="a8a019ace759f945159caaf4de969e6c1"></a>
+fmt::memory_buffer&#160;</td><td class="memItemRight" valign="bottom"><b>cell</b></td></tr>
+<tr class="separator:a8a019ace759f945159caaf4de969e6c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac83c2ac59408a9b41a6d4916be72102e" id="r_ac83c2ac59408a9b41a6d4916be72102e"><td class="memItemLeft" align="right" valign="top"><a id="ac83c2ac59408a9b41a6d4916be72102e" name="ac83c2ac59408a9b41a6d4916be72102e"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>active</b> {}</td></tr>
 <tr class="separator:ac83c2ac59408a9b41a6d4916be72102e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a500962d7767bf7394d0279c4399e334d" id="r_a500962d7767bf7394d0279c4399e334d"><td class="memItemLeft" align="right" valign="top"><a id="a500962d7767bf7394d0279c4399e334d" name="a500962d7767bf7394d0279c4399e334d"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>first_is_timestamp</b> = false</td></tr>
-<tr class="separator:a500962d7767bf7394d0279c4399e334d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1187d5716985834f4fbd9ee6b6e6ba3e" id="r_a1187d5716985834f4fbd9ee6b6e6ba3e"><td class="memItemLeft" align="right" valign="top"><a id="a1187d5716985834f4fbd9ee6b6e6ba3e" name="a1187d5716985834f4fbd9ee6b6e6ba3e"></a>
 char&#160;</td><td class="memItemRight" valign="bottom"><b>separator</b> {','}</td></tr>
 <tr class="separator:a1187d5716985834f4fbd9ee6b6e6ba3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9bfe28d3a9349e91606394e36c66c0e9" id="r_a9bfe28d3a9349e91606394e36c66c0e9"><td class="memItemLeft" align="right" valign="top"><a id="a9bfe28d3a9349e91606394e36c66c0e9" name="a9bfe28d3a9349e91606394e36c66c0e9"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>num_params</b> = 0</td></tr>
-<tr class="separator:a9bfe28d3a9349e91606394e36c66c0e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a8c4a34f7939ed8cff39b659787550ab2" name="a8c4a34f7939ed8cff39b659787550ab2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c4a34f7939ed8cff39b659787550ab2">&#9670;&#160;</a></span>configure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void avnd_tools::DeviceRecorder::recorder_thread::configure </td>
+          <td>(</td>
+          <td class="paramtype">std::string&#160;</td>
+          <td class="paramname"><em>path</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Separator&#160;</td>
+          <td class="paramname"><em>sep</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>act</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; std::string &gt;&#160;</td>
+          <td class="paramname"><em>cols</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The file is made again only when what it records changes: a setting of the playback does not start the recording over. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_device_recorder_8hpp_source.html">DeviceRecorder.hpp</a></li>
 </ul>

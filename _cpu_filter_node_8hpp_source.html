@@ -462,7 +462,7 @@ $(document).ready(function(){initNavTree('_cpu_filter_node_8hpp_source.html','')
 <div class="line"><a id="l00350" name="l00350"></a><span class="lineno">  350</span>      <span class="keywordflow">for</span>(std::size_t i = 0; i &lt; outs.size(); ++i)</div>
 <div class="line"><a id="l00351" name="l00351"></a><span class="lineno">  351</span>      {</div>
 <div class="line"><a id="l00352" name="l00352"></a><span class="lineno">  352</span>        <span class="keyword">auto</span>* port = outs[i];</div>
-<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>        <span class="keywordflow">if</span>(!port || port-&gt;edges.empty())</div>
+<div class="line"><a id="l00353" name="l00353"></a><span class="lineno">  353</span>        <span class="keywordflow">if</span>(!port || port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#adb11d4fb6715db432193ab623d3e679c">edges</a>.empty())</div>
 <div class="line"><a id="l00354" name="l00354"></a><span class="lineno">  354</span>          <span class="keywordflow">continue</span>;</div>
 <div class="line"><a id="l00355" name="l00355"></a><span class="lineno">  355</span>        <span class="keywordflow">for</span>(<span class="keyword">auto</span>* edge : port-&gt;edges)</div>
 <div class="line"><a id="l00356" name="l00356"></a><span class="lineno">  356</span>        {</div>
@@ -762,6 +762,7 @@ $(document).ready(function(){initNavTree('_cpu_filter_node_8hpp_source.html','')
 <div class="ttc" id="astructscore_1_1gfx_1_1_buffer_view_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_buffer_view.html">score::gfx::BufferView</a></div><div class="ttdef"><b>Definition</b> Mesh.hpp:18</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_edge_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a></div><div class="ttdoc">Connection between two score::gfx::Port.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:236</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_port_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html">score::gfx::Port</a></div><div class="ttdoc">Port of a score::gfx::Node.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:215</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_port_html_adb11d4fb6715db432193ab623d3e679c"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html#adb11d4fb6715db432193ab623d3e679c">score::gfx::Port::edges</a></div><div class="ttdeci">std::vector&lt; Edge * &gt; edges</div><div class="ttdoc">Edges connected to that port.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:229</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_texture_render_target_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_texture_render_target.html">score::gfx::TextureRenderTarget</a></div><div class="ttdoc">Useful abstraction for storing all the data related to a render target.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:307</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

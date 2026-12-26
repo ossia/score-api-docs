@@ -1,0 +1,25 @@
+var class_dataset_1_1_import_dialog =
+[
+    [ "Summary", "struct_dataset_1_1_import_dialog_1_1_summary.html", "struct_dataset_1_1_import_dialog_1_1_summary" ],
+    [ "ImportDialog", "class_dataset_1_1_import_dialog.html#a0ea5aecdded8e2f1ae308a7e762eaa2f", null ],
+    [ "automationSlots", "class_dataset_1_1_import_dialog.html#a3ecdddd5e8b120bd0dd02e840b7c8387", null ],
+    [ "busy", "class_dataset_1_1_import_dialog.html#aa1bc28b7daf33d0f9af34c82c0e89af8", null ],
+    [ "embed", "class_dataset_1_1_import_dialog.html#aedaa74b3e5f2c33f8bfb4eec5725548a", null ],
+    [ "firstTime", "class_dataset_1_1_import_dialog.html#abea476153eb1acd6a5d38e9f1dbe3d67", null ],
+    [ "groups", "class_dataset_1_1_import_dialog.html#af64993f9e693f161e8272155ec11017f", null ],
+    [ "hideImportAs", "class_dataset_1_1_import_dialog.html#ab264d1120693746e4720fc35c732b9b4", null ],
+    [ "hideRemember", "class_dataset_1_1_import_dialog.html#aa693f514a0811279c10f4f2018e9643a", null ],
+    [ "hideStorage", "class_dataset_1_1_import_dialog.html#a50cc690f5bf29859e3979736d7eb8b5d", null ],
+    [ "importAsAutomations", "class_dataset_1_1_import_dialog.html#ab3d359ba25a254ac918ee654efb44aa1", null ],
+    [ "importedSpan", "class_dataset_1_1_import_dialog.html#a1b4844c42f0f48b6ef0632194eef1fe1", null ],
+    [ "interpolation", "class_dataset_1_1_import_dialog.html#a908b59740ec5dcc95b41fe031b2c5e81", null ],
+    [ "presetProcess", "class_dataset_1_1_import_dialog.html#a283a4c8f5d2c9e2a0a16e872d055897a", null ],
+    [ "probe", "class_dataset_1_1_import_dialog.html#afae7a24666cbe9f65592e4464e1145f7", null ],
+    [ "readError", "class_dataset_1_1_import_dialog.html#a13bc55f5890a7216ce9a2587a8ccaa4b", null ],
+    [ "ready", "class_dataset_1_1_import_dialog.html#afea459b998a9f0abfeb08121ec9716d1", null ],
+    [ "recipe", "class_dataset_1_1_import_dialog.html#a05797d208fa5999584c3fa8f343dd31b", null ],
+    [ "rememberStorage", "class_dataset_1_1_import_dialog.html#a9ec4e4b914ab7cb0270edb6d588150f6", null ],
+    [ "rowRange", "class_dataset_1_1_import_dialog.html#a5b65da551884fd55a597a5444590cf61", null ],
+    [ "timeScale", "class_dataset_1_1_import_dialog.html#abc093a19087a0eb3a3be2ccfa9b086f6", null ],
+    [ "whyNotAccepted", "class_dataset_1_1_import_dialog.html#a3a0e25808adb4ea6f898466b8dc63f04", null ]
+];

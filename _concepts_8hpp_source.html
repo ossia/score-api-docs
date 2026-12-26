@@ -201,7 +201,7 @@ $(document).ready(function(){initNavTree('_concepts_8hpp_source.html',''); initR
 <div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordtype">void</span> setupExecution(ossia::inlet&amp; inl, QObject* exec_context) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span></div>
 <div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  {</div>
 <div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>    <span class="keyword">auto</span>&amp; port = **safe_cast&lt;ossia::value_inlet*&gt;(&amp;inl);</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    port.type = ossia::val_type::FLOAT;</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>    port.<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#acbb433c506834c3e711d745b4abeb288">type</a> = ossia::val_type::FLOAT;</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    port.domain = domain().get();</div>
 <div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  }</div>
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>};</div>
@@ -892,6 +892,7 @@ $(document).ready(function(){initNavTree('_concepts_8hpp_source.html',''); initR
 <div class="ttc" id="astructoscr_1_1_custom_float_control_html"><div class="ttname"><a href="structoscr_1_1_custom_float_control.html">oscr::CustomFloatControl</a></div><div class="ttdef"><b>Definition</b> Concepts.hpp:102</div></div>
 <div class="ttc" id="astructoscr_1_1_custom_generic_control_html"><div class="ttname"><a href="structoscr_1_1_custom_generic_control.html">oscr::CustomGenericControl</a></div><div class="ttdef"><b>Definition</b> Concepts.hpp:121</div></div>
 <div class="ttc" id="astructoscr_1_1xy__bounds_html"><div class="ttname"><a href="structoscr_1_1xy__bounds.html">oscr::xy_bounds</a></div><div class="ttdef"><b>Definition</b> Concepts.hpp:207</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_port_html_acbb433c506834c3e711d745b4abeb288"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html#acbb433c506834c3e711d745b4abeb288">score::gfx::Port::type</a></div><div class="ttdeci">Types type</div><div class="ttdoc">Type of the value.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:223</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

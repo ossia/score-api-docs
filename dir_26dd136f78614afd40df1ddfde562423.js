@@ -13,6 +13,7 @@ var dir_26dd136f78614afd40df1ddfde562423 =
     [ "ResizeInterval.hpp", "_resize_interval_8hpp_source.html", null ],
     [ "SetMaxDuration.hpp", "_set_max_duration_8hpp_source.html", null ],
     [ "SetMinDuration.hpp", "_set_min_duration_8hpp_source.html", null ],
+    [ "SetMuteSolo.hpp", "_set_mute_solo_8hpp_source.html", null ],
     [ "SetProcessPosition.hpp", "_set_process_position_8hpp_source.html", null ],
     [ "SetRigidity.hpp", "_set_rigidity_8hpp_source.html", null ]
 ];

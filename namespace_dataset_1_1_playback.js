@@ -1,0 +1,28 @@
+var namespace_dataset_1_1_playback =
+[
+    [ "InternalClock", "struct_dataset_1_1_playback_1_1_internal_clock.html", "struct_dataset_1_1_playback_1_1_internal_clock" ],
+    [ "Lookback", "struct_dataset_1_1_playback_1_1_lookback.html", null ],
+    [ "Span", "struct_dataset_1_1_playback_1_1_span.html", "struct_dataset_1_1_playback_1_1_span" ],
+    [ "addOverflows", "namespace_dataset_1_1_playback.html#ac53b2e50e3b80f322054f2aa17302a43", null ],
+    [ "cell", "namespace_dataset_1_1_playback.html#aee160efb16fbf815d0d0b272c10648fc", null ],
+    [ "computeSpan", "namespace_dataset_1_1_playback.html#a4288fc2a6db01066d1e2bc3f0be21b9a", null ],
+    [ "dataPerScore", "namespace_dataset_1_1_playback.html#aee938bd4630806fd148487bc33d5c1ba", null ],
+    [ "findValid", "namespace_dataset_1_1_playback.html#a8ec47c7f5a6ff3c65b0b3892a6a341f5", null ],
+    [ "followsParentFlicksPerNs", "namespace_dataset_1_1_playback.html#a3ead3aa90c7a548074741890c87c445e", null ],
+    [ "heldRow", "namespace_dataset_1_1_playback.html#a2f70d739a9ca5eceb57246e2f1ce56b4", null ],
+    [ "hermite", "namespace_dataset_1_1_playback.html#ab9548cadd74be93ab57893a1b4a3b912", null ],
+    [ "internalFlicksPerNs", "namespace_dataset_1_1_playback.html#a7fc7fa28f1dd1a3a3342342fb30dd8b0", null ],
+    [ "lowerBound", "namespace_dataset_1_1_playback.html#aa989e6b96a516d51886ef384e24ecf18", null ],
+    [ "medianInterval", "namespace_dataset_1_1_playback.html#a59cacf134e6200c77c3601a0887e0739", null ],
+    [ "missing", "namespace_dataset_1_1_playback.html#adea981a01f2d8afe2253cdcf23aafa31", null ],
+    [ "monotoneTangent", "namespace_dataset_1_1_playback.html#aea49ef2f344cde1e892b4f819c6fb52f", null ],
+    [ "rowAt", "namespace_dataset_1_1_playback.html#a3f43ea805c0adde52e2887cdb03b9655", null ],
+    [ "sample", "namespace_dataset_1_1_playback.html#afcdf3a84c9ee3d4ee6ce47113143d996", null ],
+    [ "subOverflows", "namespace_dataset_1_1_playback.html#aaecb0418c38a587875a203d2393a2531", null ],
+    [ "toData", "namespace_dataset_1_1_playback.html#a318b6bc83547c6fbf5d0c39ce34d695b", null ],
+    [ "toFlicks", "namespace_dataset_1_1_playback.html#a95258c7820034600db7187551cec4022", null ],
+    [ "upperBound", "namespace_dataset_1_1_playback.html#ad6de960529cf65af8e8cdaf8a87ab7af", null ],
+    [ "wrap", "namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5", null ],
+    [ "maxBucketScan", "namespace_dataset_1_1_playback.html#a585a89ad280c02c52efbc966c9a1f484", null ],
+    [ "maxMissingScan", "namespace_dataset_1_1_playback.html#adb637c5ed969a46d6227302ce073a049", null ]
+];

@@ -119,9 +119,9 @@ Inheritance diagram for Protocols::DNSSDWorker:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aca7dad5cbb8fa645d1451e91e2b431f9" id="r_aca7dad5cbb8fa645d1451e91e2b431f9"><td class="memItemLeft" align="right" valign="top"><a id="aca7dad5cbb8fa645d1451e91e2b431f9" name="aca7dad5cbb8fa645d1451e91e2b431f9"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>DNSSDWorker</b> (const std::string &amp;service)</td></tr>
-<tr class="separator:aca7dad5cbb8fa645d1451e91e2b431f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab07183241a4272c64bc879e40c8cc84c" id="r_ab07183241a4272c64bc879e40c8cc84c"><td class="memItemLeft" align="right" valign="top"><a id="ab07183241a4272c64bc879e40c8cc84c" name="ab07183241a4272c64bc879e40c8cc84c"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>DNSSDWorker</b> (std::string service)</td></tr>
+<tr class="separator:ab07183241a4272c64bc879e40c8cc84c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea95356cfab5dc056ac1afb2caa35363" id="r_aea95356cfab5dc056ac1afb2caa35363"><td class="memItemLeft" align="right" valign="top"><a id="aea95356cfab5dc056ac1afb2caa35363" name="aea95356cfab5dc056ac1afb2caa35363"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>instanceResolved</b> (const std::string &amp;instance, const std::string &amp;ip, const std::string &amp;port)</td></tr>
 <tr class="separator:aea95356cfab5dc056ac1afb2caa35363"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -134,6 +134,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>instanceRemoved</b> (
 <tr class="memitem:a77839881a314e52172fd00f0d5220c32" id="r_a77839881a314e52172fd00f0d5220c32"><td class="memItemLeft" align="right" valign="top"><a id="a77839881a314e52172fd00f0d5220c32" name="a77839881a314e52172fd00f0d5220c32"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>start</b> ()</td></tr>
 <tr class="separator:a77839881a314e52172fd00f0d5220c32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea7363b06d0cae788bdf799e3a9937e9" id="r_aea7363b06d0cae788bdf799e3a9937e9"><td class="memItemLeft" align="right" valign="top"><a id="aea7363b06d0cae788bdf799e3a9937e9" name="aea7363b06d0cae788bdf799e3a9937e9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>cancel</b> ()</td></tr>
+<tr class="separator:aea7363b06d0cae788bdf799e3a9937e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a59adea5cc7b4360154b29f4a6c0ea583" id="r_a59adea5cc7b4360154b29f4a6c0ea583"><td class="memItemLeft" align="right" valign="top"><a id="a59adea5cc7b4360154b29f4a6c0ea583" name="a59adea5cc7b4360154b29f4a6c0ea583"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>stop</b> ()</td></tr>
 <tr class="separator:a59adea5cc7b4360154b29f4a6c0ea583"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -155,15 +158,21 @@ static bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_num_port</b
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a9270490c7387109f5e769c685d570d37" id="r_a9270490c7387109f5e769c685d570d37"><td class="memItemLeft" align="right" valign="top"><a id="a9270490c7387109f5e769c685d570d37" name="a9270490c7387109f5e769c685d570d37"></a>
-servus::Servus&#160;</td><td class="memItemRight" valign="bottom"><b>m_serv</b></td></tr>
-<tr class="separator:a9270490c7387109f5e769c685d570d37"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0389329c1bccda2b0a956f98ae5afeb" id="r_ac0389329c1bccda2b0a956f98ae5afeb"><td class="memItemLeft" align="right" valign="top"><a id="ac0389329c1bccda2b0a956f98ae5afeb" name="ac0389329c1bccda2b0a956f98ae5afeb"></a>
+const std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_service</b></td></tr>
+<tr class="separator:ac0389329c1bccda2b0a956f98ae5afeb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a58c42102382f6b1fdaa6410bb40709b3" id="r_a58c42102382f6b1fdaa6410bb40709b3"><td class="memItemLeft" align="right" valign="top"><a id="a58c42102382f6b1fdaa6410bb40709b3" name="a58c42102382f6b1fdaa6410bb40709b3"></a>
+std::optional&lt; servus::Servus &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_serv</b></td></tr>
+<tr class="separator:a58c42102382f6b1fdaa6410bb40709b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5064e6e858ea4fc4e2fc867dd1e85305" id="r_a5064e6e858ea4fc4e2fc867dd1e85305"><td class="memItemLeft" align="right" valign="top"><a id="a5064e6e858ea4fc4e2fc867dd1e85305" name="a5064e6e858ea4fc4e2fc867dd1e85305"></a>
 ossia::flat_set&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_instances</b></td></tr>
 <tr class="separator:a5064e6e858ea4fc4e2fc867dd1e85305"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a15801add9e15a0be7bcba9a52488a009" id="r_a15801add9e15a0be7bcba9a52488a009"><td class="memItemLeft" align="right" valign="top"><a id="a15801add9e15a0be7bcba9a52488a009" name="a15801add9e15a0be7bcba9a52488a009"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_timer</b> {-1}</td></tr>
 <tr class="separator:a15801add9e15a0be7bcba9a52488a009"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1775f423a08779b0d925198a866b7f3" id="r_af1775f423a08779b0d925198a866b7f3"><td class="memItemLeft" align="right" valign="top"><a id="af1775f423a08779b0d925198a866b7f3" name="af1775f423a08779b0d925198a866b7f3"></a>
+std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_cancelled</b> {}</td></tr>
+<tr class="separator:af1775f423a08779b0d925198a866b7f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this class was generated from the following file:<ul>
 <li><b>DNSSDDeviceEnumerator.cpp</b></li>

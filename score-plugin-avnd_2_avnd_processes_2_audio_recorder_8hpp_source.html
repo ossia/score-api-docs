@@ -274,7 +274,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_avnd_processes_2_a
 <div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    work(std::shared_ptr&lt;recorder_thread&gt; t, worker_message&amp;&amp; mess)</div>
 <div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    {</div>
 <div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>      <span class="keywordtype">bool</span> reply = ossia::visit(</div>
-<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>          [&amp;]&lt;<span class="keyword">typename</span> M&gt;(M&amp;&amp; msg) { <span class="keywordflow">return</span> std::forward&lt;M&gt;(msg)(*t); },</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>          [&amp;]&lt;<span class="keyword">typename</span> <a class="code hl_namespace" href="namespace_process_1_1_monitoring.html">M</a>&gt;(<a class="code hl_namespace" href="namespace_process_1_1_monitoring.html">M</a>&amp;&amp; msg) { <span class="keywordflow">return</span> std::forward&lt;M&gt;(msg)(*t); },</div>
 <div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>          std::move(mess));</div>
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>      <span class="keywordflow">if</span>(reply)</div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>      {</div>
@@ -402,6 +402,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_avnd_processes_2_a
 </div>
 <div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span> </div>
 <div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>}</div>
+<div class="ttc" id="anamespace_process_1_1_monitoring_html"><div class="ttname"><a href="namespace_process_1_1_monitoring.html">Process::Monitoring</a></div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Monitoring/Paint.hpp:24</div></div>
 <div class="ttc" id="anamespacestd_html"><div class="ttname"><a href="namespacestd.html">std</a></div><div class="ttdoc">STL namespace.</div></div>
 <div class="ttc" id="astructavnd__tools_1_1_audio_recorder_1_1process__message_html"><div class="ttname"><a href="structavnd__tools_1_1_audio_recorder_1_1process__message.html">avnd_tools::AudioRecorder::process_message</a></div><div class="ttdef"><b>Definition</b> score-plugin-avnd/AvndProcesses/AudioRecorder.hpp:141</div></div>
 <div class="ttc" id="astructavnd__tools_1_1_audio_recorder_1_1process__message_html_a181d8dc22ab0b077af1344c7480cb878"><div class="ttname"><a href="structavnd__tools_1_1_audio_recorder_1_1process__message.html#a181d8dc22ab0b077af1344c7480cb878">avnd_tools::AudioRecorder::process_message::needed</a></div><div class="ttdeci">std::size_t needed</div><div class="ttdef"><b>Definition</b> score-plugin-avnd/AvndProcesses/AudioRecorder.hpp:146</div></div>

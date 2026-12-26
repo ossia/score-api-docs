@@ -57,5 +57,6 @@ var namespace_execution =
     [ "time_function", "namespace_execution.html#aa65c041c9e6cd2071fd9f337e843f81d", null ],
     [ "addressBelongsTo", "namespace_execution.html#a4dcb26b6d9fc9854cc88b564ce1a5f7e", null ],
     [ "clearAddresses", "namespace_execution.html#ac23f74489ea2d77333585920779bae01", null ],
-    [ "deviceAddresses", "namespace_execution.html#a1cd4932804d908e4c554a39da4e85341", null ]
+    [ "deviceAddresses", "namespace_execution.html#a1cd4932804d908e4c554a39da4e85341", null ],
+    [ "resetGainRamps", "namespace_execution.html#a1d8f52f1a15292a67b10b943ad93bab9", null ]
 ];

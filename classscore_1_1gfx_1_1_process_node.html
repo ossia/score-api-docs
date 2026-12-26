@@ -120,17 +120,18 @@ Inheritance diagram for score::gfx::ProcessNode:</div>
   <img src="classscore_1_1gfx_1_1_process_node.png" usemap="#score::gfx::ProcessNode_map" alt=""/>
   <map id="score::gfx::ProcessNode_map" name="score::gfx::ProcessNode_map">
 <area href="classscore_1_1gfx_1_1_node.html" title="Root data model for visual nodes." alt="score::gfx::Node" shape="rect" coords="0,56,251,80"/>
-<area href="struct_gfx_1_1_spout_1_1_spout_input_node.html" alt="Gfx::Spout::SpoutInputNode" shape="rect" coords="261,168,512,192"/>
-<area href="struct_gfx_1_1_window_capture_1_1_window_capture_node.html" alt="Gfx::WindowCapture::WindowCaptureNode" shape="rect" coords="261,224,512,248"/>
-<area href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html" title="ProcessNode base for DMA capture-card inputs. One Image output port; its renderer is the generic DMAC..." alt="score::gfx::DMACaptureInputNode" shape="rect" coords="261,280,512,304"/>
-<area href="classscore_1_1gfx_1_1_flattened_scene_filter_node.html" alt="score::gfx::FlattenedSceneFilterNode" shape="rect" coords="261,336,512,360"/>
-<area href="classscore_1_1gfx_1_1_geometry_filter_node.html" title="Data model for geometry filters." alt="score::gfx::GeometryFilterNode" shape="rect" coords="261,392,512,416"/>
-<area href="classscore_1_1gfx_1_1_i_s_f_node.html" alt="score::gfx::ISFNode" shape="rect" coords="261,448,512,472"/>
-<area href="classscore_1_1gfx_1_1_merge_geometries_node.html" alt="score::gfx::MergeGeometriesNode" shape="rect" coords="261,504,512,528"/>
-<area href="classscore_1_1gfx_1_1_node_model.html" title="Common base class for most single-pass, simple nodes." alt="score::gfx::NodeModel" shape="rect" coords="261,560,512,584"/>
-<area href="classscore_1_1gfx_1_1_scene_filter_node.html" title="Tree-level filter on a scene_spec." alt="score::gfx::SceneFilterNode" shape="rect" coords="261,616,512,640"/>
-<area href="classscore_1_1gfx_1_1_scene_preprocessor_node.html" title="Bridge from scene_spec (hierarchical, CPU) to geometry_spec (flat, GPU-resident)." alt="score::gfx::ScenePreprocessorNode" shape="rect" coords="261,672,512,696"/>
-<area href="classscore_1_1gfx_1_1_video_node_base.html" alt="score::gfx::VideoNodeBase" shape="rect" coords="261,728,512,752"/>
+<area href="class_dataset_1_1_gpu_node.html" title="A Dataset in the render graph: an output per GPU output of the process, a buffer or a geometry,..." alt="Dataset::GpuNode" shape="rect" coords="261,168,512,192"/>
+<area href="struct_gfx_1_1_spout_1_1_spout_input_node.html" alt="Gfx::Spout::SpoutInputNode" shape="rect" coords="261,224,512,248"/>
+<area href="struct_gfx_1_1_window_capture_1_1_window_capture_node.html" alt="Gfx::WindowCapture::WindowCaptureNode" shape="rect" coords="261,280,512,304"/>
+<area href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html" title="ProcessNode base for DMA capture-card inputs. One Image output port; its renderer is the generic DMAC..." alt="score::gfx::DMACaptureInputNode" shape="rect" coords="261,336,512,360"/>
+<area href="classscore_1_1gfx_1_1_flattened_scene_filter_node.html" alt="score::gfx::FlattenedSceneFilterNode" shape="rect" coords="261,392,512,416"/>
+<area href="classscore_1_1gfx_1_1_geometry_filter_node.html" title="Data model for geometry filters." alt="score::gfx::GeometryFilterNode" shape="rect" coords="261,448,512,472"/>
+<area href="classscore_1_1gfx_1_1_i_s_f_node.html" alt="score::gfx::ISFNode" shape="rect" coords="261,504,512,528"/>
+<area href="classscore_1_1gfx_1_1_merge_geometries_node.html" alt="score::gfx::MergeGeometriesNode" shape="rect" coords="261,560,512,584"/>
+<area href="classscore_1_1gfx_1_1_node_model.html" title="Common base class for most single-pass, simple nodes." alt="score::gfx::NodeModel" shape="rect" coords="261,616,512,640"/>
+<area href="classscore_1_1gfx_1_1_scene_filter_node.html" title="Tree-level filter on a scene_spec." alt="score::gfx::SceneFilterNode" shape="rect" coords="261,672,512,696"/>
+<area href="classscore_1_1gfx_1_1_scene_preprocessor_node.html" title="Bridge from scene_spec (hierarchical, CPU) to geometry_spec (flat, GPU-resident)." alt="score::gfx::ScenePreprocessorNode" shape="rect" coords="261,728,512,752"/>
+<area href="classscore_1_1gfx_1_1_video_node_base.html" alt="score::gfx::VideoNodeBase" shape="rect" coords="261,784,512,808"/>
   </map>
 </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -198,8 +199,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>process</b> (int32_t 
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>renderedNodesChanged</b> ()</td></tr>
 <tr class="memdesc:aefe3301b3b662a8eb8c0276a348a5fa3 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whenever render nodes are added / removed. <br /></td></tr>
 <tr class="separator:aefe3301b3b662a8eb8c0276a348a5fa3 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3545eced8ad0116ffaa0f3a1032ad955 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a3545eced8ad0116ffaa0f3a1032ad955"><td class="memItemLeft" align="right" valign="top">
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>update</b> ()</td></tr>
+<tr class="memitem:a3545eced8ad0116ffaa0f3a1032ad955 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a3545eced8ad0116ffaa0f3a1032ad955"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a3545eced8ad0116ffaa0f3a1032ad955">update</a> ()</td></tr>
 <tr class="separator:a3545eced8ad0116ffaa0f3a1032ad955 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8508b6bdb512aa868529f61d8c28a21b inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a8508b6bdb512aa868529f61d8c28a21b"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>materialChange</b> () noexcept</td></tr>

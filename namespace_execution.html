@@ -398,6 +398,8 @@ template&lt;typename... T&gt; </td></tr>
 <tr class="memitem:ac23f74489ea2d77333585920779bae01" id="r_ac23f74489ea2d77333585920779bae01"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_execution.html#ac23f74489ea2d77333585920779bae01">clearAddresses</a> (std::span&lt; ossia::graph_node *const  &gt; nodes, const ossia::hash_set&lt; const void * &gt; &amp;owned) noexcept</td></tr>
 <tr class="memdesc:ac23f74489ea2d77333585920779bae01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset every port address in <code>nodes</code> that is one of <code>owned</code>.  <br /></td></tr>
 <tr class="separator:ac23f74489ea2d77333585920779bae01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d8f52f1a15292a67b10b943ad93bab9" id="r_a1d8f52f1a15292a67b10b943ad93bab9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_execution.html#a1d8f52f1a15292a67b10b943ad93bab9">resetGainRamps</a> (const <a class="el" href="class_execution_1_1_document_plugin.html">Execution::DocumentPlugin</a> &amp;plug)</td></tr>
+<tr class="separator:a1d8f52f1a15292a67b10b943ad93bab9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a670e4e9cfe63ea513e35ae9d4d6ec953" id="r_a670e4e9cfe63ea513e35ae9d4d6ec953"><td class="memItemLeft" align="right" valign="top"><a id="a670e4e9cfe63ea513e35ae9d4d6ec953" name="a670e4e9cfe63ea513e35ae9d4d6ec953"></a>
 Audio::tick_fun&#160;</td><td class="memItemRight" valign="bottom"><b>makeExecutionTick</b> (ossia::tick_setup_options opt, <a class="el" href="class_execution_1_1_document_plugin.html">Execution::DocumentPlugin</a> &amp;plug, const std::shared_ptr&lt; Execution::BaseScenarioElement &gt; &amp;scenar)</td></tr>
 <tr class="separator:a670e4e9cfe63ea513e35ae9d4d6ec953"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -554,6 +556,25 @@ template&lt;&gt; </td></tr>
 
 <p>The node and parameter addresses a device owns. </p>
 <p>Taken while the device is alive. A node and a parameter are distinct objects, so one set holds both. </p>
+
+</div>
+</div>
+<a id="a1d8f52f1a15292a67b10b943ad93bab9" name="a1d8f52f1a15292a67b10b943ad93bab9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d8f52f1a15292a67b10b943ad93bab9">&#9670;&#160;</a></span>resetGainRamps()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SCORE_PLUGIN_ENGINE_TEST_EXPORT void Execution::resetGainRamps </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_execution_1_1_document_plugin.html">Execution::DocumentPlugin</a> &amp;&#160;</td>
+          <td class="paramname"><em>plug</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Before the ticks go on after a pause: the gains changed meanwhile apply at once. </p>
 
 </div>
 </div>

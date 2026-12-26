@@ -2,8 +2,10 @@ var dir_e0f0a2e5702e7fb434434342fa318f9f =
 [
     [ "AddRemoveList.hpp", "_add_remove_list_8hpp_source.html", null ],
     [ "ApplicationStyle.hpp", "_application_style_8hpp_source.html", null ],
+    [ "AppliedOnSave.hpp", "_applied_on_save_8hpp_source.html", null ],
     [ "ArrowButton.hpp", "_arrow_button_8hpp_source.html", null ],
     [ "ClearLayout.hpp", "_clear_layout_8hpp_source.html", null ],
+    [ "CollapsibleSection.hpp", "_collapsible_section_8hpp_source.html", null ],
     [ "ComboBox.hpp", "_combo_box_8hpp_source.html", null ],
     [ "CommandSpinBox.hpp", "_command_spin_box_8hpp_source.html", null ],
     [ "lib/score/widgets/ControlWidgets.hpp", "lib_2score_2widgets_2_control_widgets_8hpp_source.html", null ],

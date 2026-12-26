@@ -1,7 +1,7 @@
 var searchData=
 [
   ['half_5fspeed_5fbutton_0',['half_speed_button',['../struct_nodes_1_1_looper_1_1half__speed__button.html',1,'Nodes::Looper']]],
-  ['handle_1',['Handle',['../struct_media_1_1_audio_file_1_1_handle.html',1,'Media::AudioFile']]],
+  ['handle_1',['handle',['../class_dataset_1_1_worker_replies_1_1_handle.html',1,'Dataset::WorkerReplies::Handle'],['../struct_media_1_1_audio_file_1_1_handle.html',1,'Media::AudioFile::Handle']]],
   ['handle_5fdispatch_2',['handle_dispatch',['../structgpp_1_1qrhi_1_1handle__dispatch.html',1,'gpp::qrhi']]],
   ['handle_5frelease_3',['handle_release',['../structgpp_1_1qrhi_1_1handle__release.html',1,'gpp::qrhi']]],
   ['handle_5fupdate_4',['handle_update',['../structgpp_1_1qrhi_1_1handle__update.html',1,'gpp::qrhi']]],
@@ -24,7 +24,7 @@ var searchData=
   ['hash_3c_20ossia_3a_3aunit_5fvariant_20_3e_21',['hash&lt; ossia::unit_variant &gt;',['../structstd_1_1hash_3_01ossia_1_1unit__variant_01_4.html',1,'std']]],
   ['hash_3c_20path_3c_20tag_20_3e_20_3e_22',['hash&lt; Path&lt; tag &gt; &gt;',['../structstd_1_1hash_3_01_path_3_01tag_01_4_01_4.html',1,'std']]],
   ['hash_3c_20score_3a_3aloadedpluginversions_20_3e_23',['hash&lt; score::LoadedPluginVersions &gt;',['../structstd_1_1hash_3_01score_1_1_loaded_plugin_versions_01_4.html',1,'std']]],
-  ['hash_3c_20score_3a_3auuid_5ft_20_3e_24',['hash&lt; score::uuid_t &gt;',['../structstd_1_1hash_3_01score_1_1uuid__t_01_4.html',1,'std::hash&lt; score::uuid_t &gt;'],['../structossia_1_1hash_3_01score_1_1uuid__t_01_4.html',1,'ossia::hash&lt; score::uuid_t &gt;']]],
+  ['hash_3c_20score_3a_3auuid_5ft_20_3e_24',['hash&lt; score::uuid_t &gt;',['../structossia_1_1hash_3_01score_1_1uuid__t_01_4.html',1,'ossia::hash&lt; score::uuid_t &gt;'],['../structstd_1_1hash_3_01score_1_1uuid__t_01_4.html',1,'std::hash&lt; score::uuid_t &gt;']]],
   ['hash_3c_20state_3a_3aaddress_20_3e_25',['hash&lt; State::Address &gt;',['../structstd_1_1hash_3_01_state_1_1_address_01_4.html',1,'std']]],
   ['hash_3c_20state_3a_3aaddressaccessor_20_3e_26',['hash&lt; State::AddressAccessor &gt;',['../structstd_1_1hash_3_01_state_1_1_address_accessor_01_4.html',1,'std']]],
   ['hash_3c_20std_3a_3apair_3c_20int_2c_20int_20_3e_20_3e_27',['hash&lt; std::pair&lt; int, int &gt; &gt;',['../classstd_1_1hash_3_01std_1_1pair_3_01int_00_01int_01_4_01_4.html',1,'std']]],

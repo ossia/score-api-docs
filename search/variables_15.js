@@ -4,7 +4,7 @@ var searchData=
   ['valuealignmentdatakey_1',['ValueAlignmentDataKey',['../namespacescore.html#a60a94b8008a34e81093bdb4f52aaf91b',1,'score']]],
   ['valuememory_2',['valueMemory',['../struct_recording_1_1_record_options.html#a32cbcf9d805df891dad44f1f62fefa00',1,'Recording::RecordOptions']]],
   ['valueonhoverdatakey_3',['ValueOnHoverDataKey',['../namespacescore.html#ae9cf17a97b8ef7894150cec3a871b3bf',1,'score']]],
-  ['values_4',['values',['../struct_execution_1_1_tap_monitor.html#a4bc445be8a09dc16064de86cb3fcbd34',1,'Execution::TapMonitor::values'],['../struct_nodes_1_1_looper_1_1view__message.html#aadc5749475e7e3bac891cf3f6e6f29f3',1,'Nodes::Looper::view_message::values'],['../struct_recording_1_1_address_kinds.html#ac9e97248a7ca3d54b4378ad719a6f30c',1,'Recording::AddressKinds::values'],['../struct_ui_1_1_buffer_view_1_1_frame.html#a40edced88eb7f766416f8373d8b37ce2',1,'Ui::BufferView::Frame::values']]],
+  ['values_4',['values',['../struct_execution_1_1_tap_monitor.html#a4bc445be8a09dc16064de86cb3fcbd34',1,'Execution::TapMonitor::values'],['../struct_dataset_1_1_cell_range_1_1_block.html#aeb1f2d7a9eb982db49fe1528d34d5023',1,'Dataset::CellRange::Block::values'],['../struct_nodes_1_1_looper_1_1view__message.html#aadc5749475e7e3bac891cf3f6e6f29f3',1,'Nodes::Looper::view_message::values'],['../struct_recording_1_1_address_kinds.html#ac9e97248a7ca3d54b4378ad719a6f30c',1,'Recording::AddressKinds::values'],['../struct_ui_1_1_buffer_view_1_1_frame.html#a40edced88eb7f766416f8373d8b37ce2',1,'Ui::BufferView::Frame::values']]],
   ['valuetakemaxcomponents_5',['valueTakeMaxComponents',['../namespace_process.html#a4fb7f29883896e952e547c343d1400c5',1,'Process']]],
   ['vector_5fgui_6',['vector_gui',['../structscore_1_1_application_settings.html#a5a8ef894289b5b262d95be6dd55f8a33',1,'score::ApplicationSettings']]],
   ['vel_7',['vel',['../structavnd__tools_1_1_entity_to_midi_1_1synth__state.html#ada7d7986dc30c7873e8ef0e65ddbb8ed',1,'avnd_tools::EntityToMidi::synth_state']]],
@@ -17,10 +17,11 @@ var searchData=
   ['video_14',['video',['../struct_recording_1_1_record_options.html#aebb7866ae7dc5f18ad58a15b5a2ee8c0',1,'Recording::RecordOptions']]],
   ['view_15',['view',['../struct_nodes_1_1_looper_1_1stop__take__notice.html#a03b3d77feaf226e5adc01f617fbed6fc',1,'Nodes::Looper::stop_take_notice']]],
   ['viewers_16',['viewers',['../struct_process_1_1_monitor.html#a0ae5e990f469f4db25f4975cde62e339',1,'Process::Monitor']]],
-  ['visiblerows_17',['visibleRows',['../structscore_1_1gfx_1_1interop_1_1_cpu_staged_video_output_config.html#aec41a996226fea904bf58faa6c052ebf',1,'score::gfx::interop::CpuStagedVideoOutputConfig']]],
-  ['visiblewhenfolded_18',['visibleWhenFolded',['../class_process_1_1_port.html#aa51c4c0b1f2b672ae8fa7f0a26fa9133',1,'Process::Port']]],
-  ['vkexternalmemorysupported_19',['vkExternalMemorySupported',['../structscore_1_1gfx_1_1interop_1_1_gpu_capabilities.html#ac4093c8429f0e5e2f93ef4e743124b6b',1,'score::gfx::interop::GpuCapabilities']]],
-  ['vmmsupported_20',['vmmSupported',['../structscore_1_1gfx_1_1_cuda_functions.html#a1bfcb74a8b5ef1ab8f4573163a45af53',1,'score::gfx::CudaFunctions']]],
-  ['volume_21',['volume',['../struct_recording_1_1_record_options_1_1_click.html#ac13c3176cab2680db4ac4d5a8d764c39',1,'Recording::RecordOptions::Click']]],
-  ['vulkanctx_22',['vulkanCtx',['../structscore_1_1gfx_1_1interop_1_1_rdma_gpu_buffer_config.html#a118aee79bb48460f61134e781b204e05',1,'score::gfx::interop::RdmaGpuBufferConfig']]]
+  ['visible_17',['visible',['../struct_dataset_1_1_data_view_1_1_options.html#a5eeb11e2d54b705ca962e1b62c14223e',1,'Dataset::DataView::Options::visible'],['../struct_dataset_1_1_data_view_1_1_layout.html#a063c57236a2c5a621275f0babaecca8a',1,'Dataset::DataView::Layout::visible']]],
+  ['visiblerows_18',['visibleRows',['../structscore_1_1gfx_1_1interop_1_1_cpu_staged_video_output_config.html#aec41a996226fea904bf58faa6c052ebf',1,'score::gfx::interop::CpuStagedVideoOutputConfig']]],
+  ['visiblewhenfolded_19',['visibleWhenFolded',['../class_process_1_1_port.html#aa51c4c0b1f2b672ae8fa7f0a26fa9133',1,'Process::Port']]],
+  ['vkexternalmemorysupported_20',['vkExternalMemorySupported',['../structscore_1_1gfx_1_1interop_1_1_gpu_capabilities.html#ac4093c8429f0e5e2f93ef4e743124b6b',1,'score::gfx::interop::GpuCapabilities']]],
+  ['vmmsupported_21',['vmmSupported',['../structscore_1_1gfx_1_1_cuda_functions.html#a1bfcb74a8b5ef1ab8f4573163a45af53',1,'score::gfx::CudaFunctions']]],
+  ['volume_22',['volume',['../struct_recording_1_1_record_options_1_1_click.html#ac13c3176cab2680db4ac4d5a8d764c39',1,'Recording::RecordOptions::Click']]],
+  ['vulkanctx_23',['vulkanCtx',['../structscore_1_1gfx_1_1interop_1_1_rdma_gpu_buffer_config.html#a118aee79bb48460f61134e781b204e05',1,'score::gfx::interop::RdmaGpuBufferConfig']]]
 ];

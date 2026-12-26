@@ -149,7 +149,7 @@ $(document).ready(function(){initNavTree('_rendered_i_s_f_sampler_utils_8hpp_sou
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; texture : textures)</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  {</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">const</span> <span class="keyword">auto</span> filter = detail::parseAudioFilter(texture.filter);</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">const</span> <span class="keyword">auto</span> wrap = detail::parseAudioWrap(texture.wrap);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">const</span> <span class="keyword">auto</span> <a class="code hl_function" href="namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5">wrap</a> = detail::parseAudioWrap(texture.wrap);</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="keyword">auto</span> sampler = rhi.newSampler(</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>        filter, filter, QRhiSampler::None, wrap, wrap);</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    sampler-&gt;setName(<span class="stringliteral">&quot;ISFNode::initAudioTextures::sampler&quot;</span>);</div>
@@ -162,6 +162,7 @@ $(document).ready(function(){initNavTree('_rendered_i_s_f_sampler_utils_8hpp_sou
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+<div class="ttc" id="anamespace_dataset_1_1_playback_html_aa80474a29d4363d0a8aee7292a2fa7e5"><div class="ttname"><a href="namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5">Dataset::Playback::wrap</a></div><div class="ttdeci">double wrap(double ns, int64_t loopNs) noexcept</div><div class="ttdoc">Into [0, loopNs).</div><div class="ttdef"><b>Definition</b> Playback.hpp:327</div></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html"><div class="ttname"><a href="namespacescore_1_1gfx.html">score::gfx</a></div><div class="ttdoc">Graphics rendering pipeline for ossia score.</div><div class="ttdef"><b>Definition</b> Filter/PreviewWidget.hpp:11</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

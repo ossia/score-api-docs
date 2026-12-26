@@ -117,7 +117,8 @@ Inheritance diagram for Process::ProcessMultiScriptEditDialog&lt; Process_T, Pro
  <div class="center">
   <img src="class_process_1_1_process_multi_script_edit_dialog.png" usemap="#Process::ProcessMultiScriptEditDialog_3C_20Process_5FT_2C_20Property_5FT_20_3E_map" alt=""/>
   <map id="Process::ProcessMultiScriptEditDialog_3C_20Process_5FT_2C_20Property_5FT_20_3E_map" name="Process::ProcessMultiScriptEditDialog_3C_20Process_5FT_2C_20Property_5FT_20_3E_map">
-<area href="class_process_1_1_multi_script_dialog.html" alt="Process::MultiScriptDialog" shape="rect" coords="0,56,383,80"/>
+<area href="class_process_1_1_multi_script_dialog.html" alt="Process::MultiScriptDialog" shape="rect" coords="196,56,579,80"/>
+<area href="classscore_1_1_applied_on_save.html" title="A widget whose content reaches the score only when the user asks, such as a script,..." alt="score::AppliedOnSave" shape="rect" coords="393,0,776,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -159,9 +160,14 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>clearError</b> ()</td
 <tr class="memitem:ae534fde053bf79d172a2514bbbb7a45e inherit pub_methods_class_process_1_1_multi_script_dialog" id="r_ae534fde053bf79d172a2514bbbb7a45e"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>openInExternalEditor</b> (const QString &amp;editorPath)</td></tr>
 <tr class="separator:ae534fde053bf79d172a2514bbbb7a45e inherit pub_methods_class_process_1_1_multi_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc63562ca50957383aede2187026e68f inherit pub_methods_class_process_1_1_multi_script_dialog" id="r_afc63562ca50957383aede2187026e68f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_multi_script_dialog.html#afc63562ca50957383aede2187026e68f">applyBeforeSave</a> (const <a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;saved) override</td></tr>
+<tr class="separator:afc63562ca50957383aede2187026e68f inherit pub_methods_class_process_1_1_multi_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:a80dc11a43dedffdac625401869291f2d" id="r_a80dc11a43dedffdac625401869291f2d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_multi_script_edit_dialog.html#a80dc11a43dedffdac625401869291f2d">hasUncompiledText</a> () const override</td></tr>
+<tr class="memdesc:a80dc11a43dedffdac625401869291f2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The score does not have the text typed here, which on_accepted() gives it.  <br /></td></tr>
+<tr class="separator:a80dc11a43dedffdac625401869291f2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0c3c22749981bdb54afd60a1e2fb3ed3" id="r_a0c3c22749981bdb54afd60a1e2fb3ed3"><td class="memItemLeft" align="right" valign="top"><a id="a0c3c22749981bdb54afd60a1e2fb3ed3" name="a0c3c22749981bdb54afd60a1e2fb3ed3"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>reject</b> () override</td></tr>
 <tr class="separator:a0c3c22749981bdb54afd60a1e2fb3ed3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -169,6 +175,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>reject</b> () overrid
 void&#160;</td><td class="memItemRight" valign="bottom"><b>closeEvent</b> (QCloseEvent *event) override</td></tr>
 <tr class="separator:ae0cef4a2158e075eec0add5cb37372ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_process_1_1_multi_script_dialog"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_process_1_1_multi_script_dialog')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_process_1_1_multi_script_dialog.html">Process::MultiScriptDialog</a></td></tr>
+<tr class="memitem:a6d972620185e78d834f41129e6977f50 inherit pro_methods_class_process_1_1_multi_script_dialog" id="r_a6d972620185e78d834f41129e6977f50"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_multi_script_dialog.html#a6d972620185e78d834f41129e6977f50">wasEdited</a> () const noexcept</td></tr>
+<tr class="separator:a6d972620185e78d834f41129e6977f50 inherit pro_methods_class_process_1_1_multi_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a203296f790e9f9775cb285fd37dd4f91 inherit pro_methods_class_process_1_1_multi_script_dialog" id="r_a203296f790e9f9775cb285fd37dd4f91"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>hideEvent</b> (QHideEvent *event) override</td></tr>
 <tr class="separator:a203296f790e9f9775cb285fd37dd4f91 inherit pro_methods_class_process_1_1_multi_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -200,8 +208,47 @@ std::vector&lt; <a class="el" href="struct_process_1_1_multi_script_dialog_1_1_e
 <tr class="memitem:aec381792e94fa302684d0224b70133d2 inherit pro_attribs_class_process_1_1_multi_script_dialog" id="r_aec381792e94fa302684d0224b70133d2"><td class="memItemLeft" align="right" valign="top">
 QPlainTextEdit *&#160;</td><td class="memItemRight" valign="bottom"><b>m_error</b> {}</td></tr>
 <tr class="separator:aec381792e94fa302684d0224b70133d2 inherit pro_attribs_class_process_1_1_multi_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classscore_1_1_applied_on_save"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classscore_1_1_applied_on_save')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classscore_1_1_applied_on_save.html">score::AppliedOnSave</a></td></tr>
+<tr class="memitem:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save" id="r_a051739050648d0646824646d5c2916c6"><td class="memItemLeft" align="right" valign="top">
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>applyFrom</b> (QWidget *widget, const <a class="el" href="classscore_1_1_document.html">Document</a> &amp;saved)</td></tr>
+<tr class="memdesc:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies the one that <code>widget</code> is, or is in, if any. <br /></td></tr>
+<tr class="separator:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a80dc11a43dedffdac625401869291f2d" name="a80dc11a43dedffdac625401869291f2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80dc11a43dedffdac625401869291f2d">&#9670;&#160;</a></span>hasUncompiledText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Process_T , typename Property_T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="class_process_1_1_process_multi_script_edit_dialog.html">Process::ProcessMultiScriptEditDialog</a>&lt; Process_T, Property_T &gt;::hasUncompiledText </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The score does not have the text typed here, which on_accepted() gives it. </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_multi_script_dialog.html#a7f2f0c62fea424dbd1b014b52b6aa384">Process::MultiScriptDialog</a>.</p>
+
+</div>
+</div>
 <a id="a3d9f206b3c13f68dfd77582f3b199875" name="a3d9f206b3c13f68dfd77582f3b199875"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3d9f206b3c13f68dfd77582f3b199875">&#9670;&#160;</a></span>on_accepted()</h2>
 

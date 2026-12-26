@@ -125,6 +125,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:aeaccd219f0532e8f1c5684f5fc524392"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3aedbcb08e7aa8dcf5af51a7a53b312e" id="r_a3aedbcb08e7aa8dcf5af51a7a53b312e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_1_1_presenter.html#a3aedbcb08e7aa8dcf5af51a7a53b312e">setWidth</a> (qreal width, qreal defaultWidth) override</td></tr>
 <tr class="separator:a3aedbcb08e7aa8dcf5af51a7a53b312e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abea5fa0487b4ec9503764578fb5c1d12" id="r_abea5fa0487b4ec9503764578fb5c1d12"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_1_1_presenter.html#abea5fa0487b4ec9503764578fb5c1d12">goesOnAfterEnd</a> () const noexcept override</td></tr>
+<tr class="separator:abea5fa0487b4ec9503764578fb5c1d12"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a366115c48c8b4466aa2cbaa8b800e2ce" id="r_a366115c48c8b4466aa2cbaa8b800e2ce"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_1_1_presenter.html#a366115c48c8b4466aa2cbaa8b800e2ce">setHeight</a> (qreal height) override</td></tr>
 <tr class="separator:a366115c48c8b4466aa2cbaa8b800e2ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5006520d6f0e6d96423ee25caf119e26" id="r_a5006520d6f0e6d96423ee25caf119e26"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_midi_1_1_presenter.html#a5006520d6f0e6d96423ee25caf119e26">putToFront</a> () override</td></tr>
@@ -209,6 +211,9 @@ static constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>reco
 <tr class="memitem:a396616d5d037ba872128edab8e017048 inherit pro_methods_class_process_1_1_layer_presenter" id="r_a396616d5d037ba872128edab8e017048"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>handlePresetDrop</b> (const QPointF &amp;pt, const QMimeData &amp;mime)</td></tr>
 <tr class="separator:a396616d5d037ba872128edab8e017048 inherit pro_methods_class_process_1_1_layer_presenter"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a217a23aec694c89d5ca0bdb2f2834816 inherit pro_methods_class_process_1_1_layer_presenter" id="r_a217a23aec694c89d5ca0bdb2f2834816"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>handleFileDrop</b> (const QMimeData &amp;mime)</td></tr>
+<tr class="separator:a217a23aec694c89d5ca0bdb2f2834816 inherit pro_methods_class_process_1_1_layer_presenter"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0f4b05f2b537de76dcbf0af1220ce1b8 inherit pro_methods_class_process_1_1_layer_presenter" id="r_a0f4b05f2b537de76dcbf0af1220ce1b8"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>requestFocus</b> ()</td></tr>
 <tr class="separator:a0f4b05f2b537de76dcbf0af1220ce1b8 inherit pro_methods_class_process_1_1_layer_presenter"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -221,6 +226,34 @@ const <a class="el" href="class_process_1_1_process_model.html">Process::Process
 <tr class="separator:a569562954e1aeab337af9e50544d5567 inherit pro_attribs_class_process_1_1_layer_presenter"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="abea5fa0487b4ec9503764578fb5c1d12" name="abea5fa0487b4ec9503764578fb5c1d12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abea5fa0487b4ec9503764578fb5c1d12">&#9670;&#160;</a></span>goesOnAfterEnd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Midi::Presenter::goesOnAfterEnd </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>There is something to see and edit after the duration of the process: the start offset, which moves the view back, is added to its width. </p>
+
+<p>Reimplemented from <a class="el" href="class_process_1_1_layer_presenter.html#a932ad16c744a0f43501100ac0de1a670">Process::LayerPresenter</a>.</p>
+
+</div>
+</div>
 <a id="a9f9617d35a2c571544688b2c390c0dcc" name="a9f9617d35a2c571544688b2c390c0dcc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9f9617d35a2c571544688b2c390c0dcc">&#9670;&#160;</a></span>on_focusChanged()</h2>
 

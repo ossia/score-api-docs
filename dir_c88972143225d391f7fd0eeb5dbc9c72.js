@@ -8,7 +8,7 @@ var dir_c88972143225d391f7fd0eeb5dbc9c72 =
     [ "LayerHelpers.hpp", "_layer_helpers_8hpp_source.html", null ],
     [ "MidiText.hpp", "_midi_text_8hpp_source.html", null ],
     [ "score-plugin-ui/Ui/Monitor/ModeSwitch.hpp", "score-plugin-ui_2_ui_2_monitor_2_mode_switch_8hpp_source.html", null ],
-    [ "Paint.hpp", "_paint_8hpp_source.html", null ],
+    [ "score-plugin-ui/Ui/Monitor/Paint.hpp", "score-plugin-ui_2_ui_2_monitor_2_paint_8hpp_source.html", null ],
     [ "Ring.hpp", "_ring_8hpp_source.html", null ],
     [ "SpectrumAnalysis.hpp", "_spectrum_analysis_8hpp_source.html", null ],
     [ "TextureLayers.hpp", "_texture_layers_8hpp_source.html", null ],

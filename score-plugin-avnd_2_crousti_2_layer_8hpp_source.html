@@ -488,7 +488,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l00372" name="l00372"></a><span class="lineno">  372</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { <span class="keyword">sizeof</span>(Item::value); })</div>
 <div class="line"><a id="l00373" name="l00373"></a><span class="lineno">  373</span>    {</div>
 <div class="line"><a id="l00374" name="l00374"></a><span class="lineno">  374</span>      <span class="keyword">using </span>avnd_port_type = pmf_member_type_t&lt;<span class="keyword">decltype</span>(item.model)&gt;;</div>
-<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>      <a class="code hl_struct" href="structoscr_1_1_set_g_u_i_value.html">SetGUIValue&lt;avnd_port_type&gt;</a>{doc}(port-&gt;value(), item.value);</div>
+<div class="line"><a id="l00375" name="l00375"></a><span class="lineno">  375</span>      <a class="code hl_struct" href="structoscr_1_1_set_g_u_i_value.html">SetGUIValue&lt;avnd_port_type&gt;</a>{doc}(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>(), item.value);</div>
 <div class="line"><a id="l00376" name="l00376"></a><span class="lineno">  376</span>      <span class="comment">// The context outlives a UI rebuild (e.g. a preset reloading the</span></div>
 <div class="line"><a id="l00377" name="l00377"></a><span class="lineno">  377</span>      <span class="comment">// ports); the widgets the lambda updates do not.</span></div>
 <div class="line"><a id="l00378" name="l00378"></a><span class="lineno">  378</span>      QObject* <span class="keyword">const</span> lifetime = <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a> ? <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a> : &amp;context;</div>
@@ -658,7 +658,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l00542" name="l00542"></a><span class="lineno">  542</span>          lay.setOpacity(on ? 1. : 0.35);</div>
 <div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span>        }</div>
 <div class="line"><a id="l00544" name="l00544"></a><span class="lineno">  544</span>      };</div>
-<div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span>      apply(port-&gt;value());</div>
+<div class="line"><a id="l00545" name="l00545"></a><span class="lineno">  545</span>      apply(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l00546" name="l00546"></a><span class="lineno">  546</span>      <span class="comment">// Scoped to the item, rebuilt on inlet change</span></div>
 <div class="line"><a id="l00547" name="l00547"></a><span class="lineno">  547</span>      QObject::connect(port, &amp;Process::ControlInlet::valueChanged, &amp;lay, apply);</div>
 <div class="line"><a id="l00548" name="l00548"></a><span class="lineno">  548</span>      <span class="keywordflow">break</span>;</div>
@@ -1053,7 +1053,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l00936" name="l00936"></a><span class="lineno">  936</span>          <span class="keyword">auto</span> show = [bar, port](<span class="keyword">const</span> ossia::value&amp; v) {</div>
 <div class="line"><a id="l00937" name="l00937"></a><span class="lineno">  937</span>            bar-&gt;setValue(<a class="code hl_function" href="namespaceoscr.html#aacbc2f572f15f53e4c035fb076bce7d9">oscr::normalizedValue</a>(*port, v));</div>
 <div class="line"><a id="l00938" name="l00938"></a><span class="lineno">  938</span>          };</div>
-<div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span>          show(port-&gt;value());</div>
+<div class="line"><a id="l00939" name="l00939"></a><span class="lineno">  939</span>          show(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l00940" name="l00940"></a><span class="lineno">  940</span>          QObject::connect(port, &amp;Process::ControlInlet::valueChanged, bar, show);</div>
 <div class="line"><a id="l00941" name="l00941"></a><span class="lineno">  941</span>          setupItem(item, *bar);</div>
 <div class="line"><a id="l00942" name="l00942"></a><span class="lineno">  942</span>        }</div>
@@ -1069,7 +1069,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l00952" name="l00952"></a><span class="lineno">  952</span>              cell-&gt;setShownTitle(</div>
 <div class="line"><a id="l00953" name="l00953"></a><span class="lineno">  953</span>                  str &amp;&amp; !str-&gt;empty() ? <a class="code hl_function" href="structoscr_1_1_layout_builder.html#a0290b03017a46868efc75c066c5a6394">displayText</a>(*port, v, metrics, 1e6) : QString{});</div>
 <div class="line"><a id="l00954" name="l00954"></a><span class="lineno">  954</span>            };</div>
-<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>            show(port-&gt;value());</div>
+<div class="line"><a id="l00955" name="l00955"></a><span class="lineno">  955</span>            show(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l00956" name="l00956"></a><span class="lineno">  956</span>            QObject::connect(port, &amp;Process::ControlInlet::valueChanged, cell, show);</div>
 <div class="line"><a id="l00957" name="l00957"></a><span class="lineno">  957</span>          }</div>
 <div class="line"><a id="l00958" name="l00958"></a><span class="lineno">  958</span>        }</div>
@@ -1081,7 +1081,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l00964" name="l00964"></a><span class="lineno">  964</span>                          <span class="keyword">const</span> ossia::value&amp; v) {</div>
 <div class="line"><a id="l00965" name="l00965"></a><span class="lineno">  965</span>            text-&gt;setText(<a class="code hl_function" href="structoscr_1_1_layout_builder.html#a0290b03017a46868efc75c066c5a6394">displayText</a>(*port, v, metrics));</div>
 <div class="line"><a id="l00966" name="l00966"></a><span class="lineno">  966</span>          };</div>
-<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>          show(port-&gt;value());</div>
+<div class="line"><a id="l00967" name="l00967"></a><span class="lineno">  967</span>          show(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l00968" name="l00968"></a><span class="lineno">  968</span>          QObject::connect(port, &amp;Process::ControlInlet::valueChanged, text, show);</div>
 <div class="line"><a id="l00969" name="l00969"></a><span class="lineno">  969</span>          setupItem(item, *text);</div>
 <div class="line"><a id="l00970" name="l00970"></a><span class="lineno">  970</span>        }</div>
@@ -1169,7 +1169,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l01054" name="l01054"></a><span class="lineno"> 1054</span>          <a class="code hl_struct" href="structoscr_1_1_set_g_u_i_value.html">SetGUIValue&lt;field_type&gt;</a>{doc}(v, field.value);</div>
 <div class="line"><a id="l01055" name="l01055"></a><span class="lineno"> 1055</span>          item.watch(field);</div>
 <div class="line"><a id="l01056" name="l01056"></a><span class="lineno"> 1056</span>        };</div>
-<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>        show(port-&gt;value());</div>
+<div class="line"><a id="l01057" name="l01057"></a><span class="lineno"> 1057</span>        show(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l01058" name="l01058"></a><span class="lineno"> 1058</span>        QObject::connect(port, &amp;Process::ControlInlet::valueChanged, <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a>, show);</div>
 <div class="line"><a id="l01059" name="l01059"></a><span class="lineno"> 1059</span>        <span class="keywordflow">return</span>;</div>
 <div class="line"><a id="l01060" name="l01060"></a><span class="lineno"> 1060</span>      }</div>
@@ -1345,7 +1345,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l01229" name="l01229"></a><span class="lineno"> 1229</span>            <span class="keywordflow">if</span>(<span class="keyword">const</span> <span class="keywordtype">int</span> i = port-&gt;indexOfValue(value); i &gt;= 0)</div>
 <div class="line"><a id="l01230" name="l01230"></a><span class="lineno"> 1230</span>              tabs-&gt;setCurrentIndex(to_page(i));</div>
 <div class="line"><a id="l01231" name="l01231"></a><span class="lineno"> 1231</span>          };</div>
-<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>          select(port-&gt;value());</div>
+<div class="line"><a id="l01232" name="l01232"></a><span class="lineno"> 1232</span>          select(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l01233" name="l01233"></a><span class="lineno"> 1233</span>          QObject::connect(</div>
 <div class="line"><a id="l01234" name="l01234"></a><span class="lineno"> 1234</span>              port, &amp;Process::ControlInlet::valueChanged,</div>
 <div class="line"><a id="l01235" name="l01235"></a><span class="lineno"> 1235</span>              <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a> ? <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a> : static_cast&lt;QObject*&gt;(tabs), select);</div>
@@ -1353,7 +1353,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l01237" name="l01237"></a><span class="lineno"> 1237</span>            tabs-&gt;onCurrentIndexChanged</div>
 <div class="line"><a id="l01238" name="l01238"></a><span class="lineno"> 1238</span>                = [port, to_value_index, &amp;doc = this-&gt;doc](<span class="keywordtype">int</span> i) {</div>
 <div class="line"><a id="l01239" name="l01239"></a><span class="lineno"> 1239</span>              <span class="keyword">const</span> ossia::value value = port-&gt;valueAtIndex(to_value_index(i));</div>
-<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>              <span class="keywordflow">if</span>(value.valid() &amp;&amp; port-&gt;value() != value)</div>
+<div class="line"><a id="l01240" name="l01240"></a><span class="lineno"> 1240</span>              <span class="keywordflow">if</span>(value.valid() &amp;&amp; port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>() != value)</div>
 <div class="line"><a id="l01241" name="l01241"></a><span class="lineno"> 1241</span>                <a class="code hl_class" href="class_command_dispatcher.html">CommandDispatcher&lt;&gt;</a>{doc.commandStack}.submit&lt;<a class="code hl_class" href="class_process_1_1_set_control_value.html">Process::SetControlValue</a>&gt;(</div>
 <div class="line"><a id="l01242" name="l01242"></a><span class="lineno"> 1242</span>                    *port, value);</div>
 <div class="line"><a id="l01243" name="l01243"></a><span class="lineno"> 1243</span>            };</div>
@@ -1365,7 +1365,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l01249" name="l01249"></a><span class="lineno"> 1249</span>            <span class="keywordflow">if</span>(<span class="keyword">const</span> <span class="keywordtype">int</span> i = port-&gt;indexOfValue(value); i &gt;= 0)</div>
 <div class="line"><a id="l01250" name="l01250"></a><span class="lineno"> 1250</span>              tabs-&gt;setCurrentIndex(to_page(i));</div>
 <div class="line"><a id="l01251" name="l01251"></a><span class="lineno"> 1251</span>          };</div>
-<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>          select(port-&gt;value());</div>
+<div class="line"><a id="l01252" name="l01252"></a><span class="lineno"> 1252</span>          select(port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>());</div>
 <div class="line"><a id="l01253" name="l01253"></a><span class="lineno"> 1253</span>          QObject::connect(</div>
 <div class="line"><a id="l01254" name="l01254"></a><span class="lineno"> 1254</span>              port, &amp;Process::ControlInlet::valueChanged,</div>
 <div class="line"><a id="l01255" name="l01255"></a><span class="lineno"> 1255</span>              <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a> ? <a class="code hl_variable" href="structoscr_1_1_layout_builder.html#a42169ddb5054c73d5f86b6f88ab850fc">connections</a> : static_cast&lt;QObject*&gt;(tabs), select);</div>
@@ -1373,7 +1373,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="line"><a id="l01257" name="l01257"></a><span class="lineno"> 1257</span>            tabs-&gt;onCurrentIndexChanged</div>
 <div class="line"><a id="l01258" name="l01258"></a><span class="lineno"> 1258</span>                = [port, to_value_index, &amp;doc = this-&gt;doc](<span class="keywordtype">int</span> i) {</div>
 <div class="line"><a id="l01259" name="l01259"></a><span class="lineno"> 1259</span>              <span class="keyword">const</span> ossia::value value = port-&gt;valueAtIndex(to_value_index(i));</div>
-<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>              <span class="keywordflow">if</span>(value.valid() &amp;&amp; port-&gt;value() != value)</div>
+<div class="line"><a id="l01260" name="l01260"></a><span class="lineno"> 1260</span>              <span class="keywordflow">if</span>(value.valid() &amp;&amp; port-&gt;<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a>() != value)</div>
 <div class="line"><a id="l01261" name="l01261"></a><span class="lineno"> 1261</span>                <a class="code hl_class" href="class_command_dispatcher.html">CommandDispatcher&lt;&gt;</a>{doc.commandStack}.submit&lt;<a class="code hl_class" href="class_process_1_1_set_control_value.html">Process::SetControlValue</a>&gt;(</div>
 <div class="line"><a id="l01262" name="l01262"></a><span class="lineno"> 1262</span>                    *port, value);</div>
 <div class="line"><a id="l01263" name="l01263"></a><span class="lineno"> 1263</span>            };</div>
@@ -1742,8 +1742,8 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="ttc" id="aclass_command_dispatcher_html"><div class="ttname"><a href="class_command_dispatcher.html">CommandDispatcher</a></div><div class="ttdoc">The CommandDispatcher class.</div><div class="ttdef"><b>Definition</b> CommandDispatcher.hpp:13</div></div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:258</div></div>
 <div class="ttc" id="aclass_process_1_1_layer_factory_html"><div class="ttname"><a href="class_process_1_1_layer_factory.html">Process::LayerFactory</a></div><div class="ttdef"><b>Definition</b> score-lib-process/Process/ProcessFactory.hpp:62</div></div>
-<div class="ttc" id="aclass_process_1_1_layer_presenter_html"><div class="ttname"><a href="class_process_1_1_layer_presenter.html">Process::LayerPresenter</a></div><div class="ttdef"><b>Definition</b> LayerPresenter.hpp:34</div></div>
-<div class="ttc" id="aclass_process_1_1_layer_view_html"><div class="ttname"><a href="class_process_1_1_layer_view.html">Process::LayerView</a></div><div class="ttdef"><b>Definition</b> LayerView.hpp:21</div></div>
+<div class="ttc" id="aclass_process_1_1_layer_presenter_html"><div class="ttname"><a href="class_process_1_1_layer_presenter.html">Process::LayerPresenter</a></div><div class="ttdef"><b>Definition</b> score-lib-process/Process/LayerPresenter.hpp:34</div></div>
+<div class="ttc" id="aclass_process_1_1_layer_view_html"><div class="ttname"><a href="class_process_1_1_layer_view.html">Process::LayerView</a></div><div class="ttdef"><b>Definition</b> score-lib-process/Process/LayerView.hpp:22</div></div>
 <div class="ttc" id="aclass_process_1_1_port_factory_list_html"><div class="ttname"><a href="class_process_1_1_port_factory_list.html">Process::PortFactoryList</a></div><div class="ttdef"><b>Definition</b> PortFactory.hpp:121</div></div>
 <div class="ttc" id="aclass_process_1_1_process_model_html"><div class="ttname"><a href="class_process_1_1_process_model.html">Process::ProcessModel</a></div><div class="ttdoc">The Process class.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Process.hpp:82</div></div>
 <div class="ttc" id="aclass_process_1_1_set_control_value_html"><div class="ttname"><a href="class_process_1_1_set_control_value.html">Process::SetControlValue</a></div><div class="ttdef"><b>Definition</b> SetControlValue.hpp:14</div></div>
@@ -1823,6 +1823,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_layer_8h
 <div class="ttc" id="astructoscr_1_1_ui_edits_1_1_reacting_html"><div class="ttname"><a href="structoscr_1_1_ui_edits_1_1_reacting.html">oscr::UiEdits::Reacting</a></div><div class="ttdoc">While one is alive, the ui is reacting to a change and set does nothing.</div><div class="ttdef"><b>Definition</b> UiEdits.hpp:97</div></div>
 <div class="ttc" id="astructoscr_1_1pmf__member__type_html"><div class="ttname"><a href="structoscr_1_1pmf__member__type.html">oscr::pmf_member_type</a></div><div class="ttdef"><b>Definition</b> score-plugin-avnd/Crousti/Layer.hpp:208</div></div>
 <div class="ttc" id="astructscore_1_1_document_context_html"><div class="ttname"><a href="structscore_1_1_document_context.html">score::DocumentContext</a></div><div class="ttdef"><b>Definition</b> DocumentContext.hpp:18</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_port_html_a25892065d473e121291fbbad7eee6643"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">score::gfx::Port::value</a></div><div class="ttdeci">void * value</div><div class="ttdoc">Pointer to the corresponding data.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:220</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

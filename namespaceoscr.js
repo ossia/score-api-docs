@@ -70,6 +70,7 @@ var namespaceoscr =
     [ "QPainterAdapter", "structoscr_1_1_q_painter_adapter.html", "structoscr_1_1_q_painter_adapter" ],
     [ "rgba_color", "structoscr_1_1rgba__color.html", null ],
     [ "RootItem", "structoscr_1_1_root_item.html", "structoscr_1_1_root_item" ],
+    [ "run_publisher", "classoscr_1_1run__publisher.html", "classoscr_1_1run__publisher" ],
     [ "ScoreLayerFactory", "classoscr_1_1_score_layer_factory.html", null ],
     [ "Serializer", "structoscr_1_1_serializer.html", null ],
     [ "SetGUIValue", "structoscr_1_1_set_g_u_i_value.html", null ],

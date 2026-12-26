@@ -236,8 +236,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setFolded</b> (QObjec
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setComment</b> (QObject *sel, QString comment)</td></tr>
 <tr class="memdesc:a69ceccd96f5fca6e83752ed1145bc4c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set an object's comment, as an undoable command. <br /></td></tr>
 <tr class="separator:a69ceccd96f5fca6e83752ed1145bc4c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4589c3c9c07c1406eca49a3f9d88cb11" id="r_a4589c3c9c07c1406eca49a3f9d88cb11"><td class="memItemLeft" align="right" valign="top"><a id="a4589c3c9c07c1406eca49a3f9d88cb11" name="a4589c3c9c07c1406eca49a3f9d88cb11"></a>
-QObject *&#160;</td><td class="memItemRight" valign="bottom"><b>createBox</b> (QObject *obj, QString startTime, QString duration, double y)</td></tr>
+<tr class="memitem:a4589c3c9c07c1406eca49a3f9d88cb11" id="r_a4589c3c9c07c1406eca49a3f9d88cb11"><td class="memItemLeft" align="right" valign="top">QObject *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_j_s_1_1_edit_js_context.html#a4589c3c9c07c1406eca49a3f9d88cb11">createBox</a> (QObject *obj, QString startTime, QString duration, double y)</td></tr>
 <tr class="separator:a4589c3c9c07c1406eca49a3f9d88cb11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a198e6f48cb9cd61a1712862b1254c56f" id="r_a198e6f48cb9cd61a1712862b1254c56f"><td class="memItemLeft" align="right" valign="top"><a id="a198e6f48cb9cd61a1712862b1254c56f" name="a198e6f48cb9cd61a1712862b1254c56f"></a>
 QObject *&#160;</td><td class="memItemRight" valign="bottom"><b>createBox</b> (QObject *obj, double startTimeFlicks, double durationFlicks, double y)</td></tr>
@@ -844,6 +843,47 @@ constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><b>w_state</b>
       </table>
 </div><div class="memdoc">
 <p>As File &gt; Project files &gt; Consolidate: copies every file the document uses next to it, rewrites the references and saves. Returns one {path, newPath, source, action, note} entry per reference. </p>
+
+</div>
+</div>
+<a id="a4589c3c9c07c1406eca49a3f9d88cb11" name="a4589c3c9c07c1406eca49a3f9d88cb11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4589c3c9c07c1406eca49a3f9d88cb11">&#9670;&#160;</a></span>createBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QObject * JS::EditJsContext::createBox </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>obj</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QString&#160;</td>
+          <td class="paramname"><em>startTime</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QString&#160;</td>
+          <td class="paramname"><em>duration</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A box whose time sync is a start point with a trigger, as one made from a double-click in the scenario: it starts when triggered. </p>
 
 </div>
 </div>

@@ -14,6 +14,7 @@ var class_j_s_1_1_edit_js_context =
     [ "consolidate", "class_j_s_1_1_edit_js_context.html#a96e339b32baed8c7b60b1aab4f1801d1", null ],
     [ "controls", "class_j_s_1_1_edit_js_context.html#ad548dec12c78a2c8b70f76f2f45ab2cb", null ],
     [ "createAddress", "class_j_s_1_1_edit_js_context.html#add27329d3c9aa1b3fa4d782a0b10b201", null ],
+    [ "createBox", "class_j_s_1_1_edit_js_context.html#a4589c3c9c07c1406eca49a3f9d88cb11", null ],
     [ "ctx", "class_j_s_1_1_edit_js_context.html#a36fb0ef6013c686caef397ce62d86d08", null ],
     [ "device", "class_j_s_1_1_edit_js_context.html#a471aa0a93d0ea36d477b519bdd4b8c9e", null ],
     [ "deviceSettings", "class_j_s_1_1_edit_js_context.html#a8800018ee59713fe9daf886109cb6f85", null ],

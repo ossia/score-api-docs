@@ -19,6 +19,7 @@ var hierarchy =
       [ "JSONReader", "class_j_s_o_n_reader.html", null ],
       [ "JSONWriter", "class_j_s_o_n_writer.html", null ]
     ] ],
+    [ "Dataset::StreamStats::Acc", "struct_dataset_1_1_stream_stats_1_1_acc.html", null ],
     [ "halp::accurate_span", null, [
       [ "avnd_tools::MessageRate::input_port", "structavnd__tools_1_1_message_rate_1_1input__port.html", null ]
     ] ],
@@ -40,7 +41,6 @@ var hierarchy =
     ] ],
     [ "score::ActionContainer", "structscore_1_1_action_container.html", null ],
     [ "score::ActionGroup", "classscore_1_1_action_group.html", null ],
-    [ "avnd_tools::DeviceRecorder::activate_message", "structavnd__tools_1_1_device_recorder_1_1activate__message.html", null ],
     [ "Nodal::AddNode", "struct_nodal_1_1_add_node.html", null ],
     [ "score::Addon", "structscore_1_1_addon.html", null ],
     [ "Jit::AddonData", "struct_jit_1_1_addon_data.html", null ],
@@ -92,6 +92,7 @@ var hierarchy =
       [ "score_plugin_audio", "classscore__plugin__audio.html", null ],
       [ "score_plugin_clap", "classscore__plugin__clap.html", null ],
       [ "score_plugin_curve", "classscore__plugin__curve.html", null ],
+      [ "score_plugin_dataset", "classscore__plugin__dataset.html", null ],
       [ "score_plugin_deviceexplorer", "classscore__plugin__deviceexplorer.html", null ],
       [ "score_plugin_engine", "classscore__plugin__engine.html", null ],
       [ "score_plugin_gfx", "classscore__plugin__gfx.html", null ],
@@ -109,6 +110,17 @@ var hierarchy =
     ] ],
     [ "score::ApplicationServices", "structscore_1_1_application_services.html", null ],
     [ "score::ApplicationSettings", "structscore_1_1_application_settings.html", null ],
+    [ "score::AppliedOnSave", "classscore_1_1_applied_on_save.html", [
+      [ "Process::MultiScriptDialog", "class_process_1_1_multi_script_dialog.html", [
+        [ "Process::ProcessMultiScriptEditDialog< Process_T, Property_T >", "class_process_1_1_process_multi_script_edit_dialog.html", null ]
+      ] ],
+      [ "Process::ScriptDialog", "class_process_1_1_script_dialog.html", [
+        [ "Process::ProcessScriptEditDialog< Process_T, Property_T, Spec_T >", "class_process_1_1_process_script_edit_dialog.html", null ],
+        [ "Spline3D::GeneratorDialog", "class_spline3_d_1_1_generator_dialog.html", null ],
+        [ "Spline::GeneratorDialog", "class_spline_1_1_generator_dialog.html", null ],
+        [ "WidgetFactory::ProgramPortScriptDialog", "struct_widget_factory_1_1_program_port_script_dialog.html", null ]
+      ] ]
+    ] ],
     [ "Gfx::GStreamer::AppsinkInfo", "struct_gfx_1_1_g_streamer_1_1_appsink_info.html", null ],
     [ "Threedim::LiveLink::armature_pose", "struct_threedim_1_1_live_link_1_1armature__pose.html", null ],
     [ "Nodes::Arpeggiator::Arpeggios", "struct_nodes_1_1_arpeggiator_1_1_arpeggios.html", null ],
@@ -134,6 +146,7 @@ var hierarchy =
     ] ],
     [ "Threedim::ArrayToMesh", "class_threedim_1_1_array_to_mesh.html", null ],
     [ "Threedim::ArrayToTexture", "class_threedim_1_1_array_to_texture.html", null ],
+    [ "Dataset::detail::ArrowIpcSource", "class_dataset_1_1detail_1_1_arrow_ipc_source.html", null ],
     [ "Protocols::ArtnetSpecificSettings", "struct_protocols_1_1_artnet_specific_settings.html", null ],
     [ "Nodes::Looper::pass_stack< Store, Pass, MaxLayers >::aside_state", "struct_nodes_1_1_looper_1_1pass__stack_1_1aside__state.html", null ],
     [ "vst3::EditorSize::Asked", "structvst3_1_1_editor_size_1_1_asked.html", null ],
@@ -145,6 +158,7 @@ var hierarchy =
     [ "score::RecursiveWatch::AsyncCallbacks", "structscore_1_1_recursive_watch_1_1_async_callbacks.html", null ],
     [ "score::RecursiveWatch::AsyncScan", "structscore_1_1_recursive_watch_1_1_async_scan.html", null ],
     [ "AtomBuffer", "struct_atom_buffer.html", null ],
+    [ "Dataset::PackedOutput::Attribute", "struct_dataset_1_1_packed_output_1_1_attribute.html", null ],
     [ "Protocols::CAN::Attribute", "struct_protocols_1_1_c_a_n_1_1_attribute.html", null ],
     [ "Threedim::attribute_lookup", "struct_threedim_1_1attribute__lookup.html", null ],
     [ "Protocols::CAN::AttributeSet", "struct_protocols_1_1_c_a_n_1_1_attribute_set.html", null ],
@@ -152,6 +166,7 @@ var hierarchy =
     [ "Threedim::BuffersToGeometry2::AttributeState", "struct_threedim_1_1_buffers_to_geometry2_1_1_attribute_state.html", null ],
     [ "Threedim::BuffersToGeometry::AttributeState", "struct_threedim_1_1_buffers_to_geometry_1_1_attribute_state.html", null ],
     [ "audio_channels_attr", "structaudio__channels__attr.html", null ],
+    [ "Gfx::libav_input_protocol::audio_excluded", "struct_gfx_1_1libav__input__protocol_1_1audio__excluded.html", null ],
     [ "audio_kind_attr", "structaudio__kind__attr.html", null ],
     [ "Nodes::Looper::audio_layer", "struct_nodes_1_1_looper_1_1audio__layer.html", null ],
     [ "audio_mapping_attr", "structaudio__mapping__attr.html", null ],
@@ -190,6 +205,9 @@ var hierarchy =
     [ "Video::AudioRingBuffer", "struct_video_1_1_audio_ring_buffer.html", null ],
     [ "score::gfx::AudioTexture", "structscore_1_1gfx_1_1_audio_texture.html", null ],
     [ "score::gfx::AudioTextureUpload", "structscore_1_1gfx_1_1_audio_texture_upload.html", null ],
+    [ "Dataset::AutomationCurve", "struct_dataset_1_1_automation_curve.html", null ],
+    [ "Dataset::AutomationCurves", "struct_dataset_1_1_automation_curves.html", null ],
+    [ "Dataset::AutomationSource", "struct_dataset_1_1_automation_source.html", null ],
     [ "Dataflow::AutoScrollableView", "class_dataflow_1_1_auto_scrollable_view.html", [
       [ "Scenario::ProcessGraphicsView", "class_scenario_1_1_process_graphics_view.html", null ]
     ] ],
@@ -243,6 +261,7 @@ var hierarchy =
     [ "gpp::qrhi::DefaultPipeline::layout::bindings", "structgpp_1_1qrhi_1_1_default_pipeline_1_1layout_1_1bindings.html", null ],
     [ "score::gfx::BitField", "structscore_1_1gfx_1_1_bit_field.html", null ],
     [ "Protocols::BitfocusSpecificSettings", "struct_protocols_1_1_bitfocus_specific_settings.html", null ],
+    [ "Dataset::CellRange::Block", "struct_dataset_1_1_cell_range_1_1_block.html", null ],
     [ "Nodes::PulseToNote::detail::Block", "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_block.html", null ],
     [ "Recording::AudioTake::Block", "struct_recording_1_1_audio_take_1_1_block.html", null ],
     [ "std::bool_constant", null, [
@@ -251,6 +270,7 @@ var hierarchy =
     [ "score::gfx::interop::BorrowedHostBuffer", "structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer.html", null ],
     [ "score::gfx::interop::BorrowedSlotTracker", "structscore_1_1gfx_1_1interop_1_1_borrowed_slot_tracker.html", null ],
     [ "Nodes::PulseToNote::detail::Bound", "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_bound.html", null ],
+    [ "Scenario::IntervalDurations::Bounds", "struct_scenario_1_1_interval_durations_1_1_bounds.html", null ],
     [ "avnd_tools::detail::bounds_checker< Dim >", "structavnd__tools_1_1detail_1_1bounds__checker.html", null ],
     [ "Nodes::Looper::looper_view::box", "struct_nodes_1_1_looper_1_1looper__view_1_1box.html", null ],
     [ "LocalTree::ReferenceIndex::Broken", "struct_local_tree_1_1_reference_index_1_1_broken.html", null ],
@@ -313,7 +333,10 @@ var hierarchy =
     [ "Category_k", "class_category__k.html", null ],
     [ "Library::CategoryPaths", "class_library_1_1_category_paths.html", null ],
     [ "avnd_tools::value_serialization::cbor_writer", "structavnd__tools_1_1value__serialization_1_1cbor__writer.html", null ],
+    [ "Dataset::Cell", "struct_dataset_1_1_cell.html", null ],
+    [ "Dataset::DataView::Cell", "struct_dataset_1_1_data_view_1_1_cell.html", null ],
     [ "Patternist::View::Cell", "struct_patternist_1_1_view_1_1_cell.html", null ],
+    [ "Dataset::CellRange", "struct_dataset_1_1_cell_range.html", null ],
     [ "Scenario::CentralIntervalDisplay", "class_scenario_1_1_central_interval_display.html", null ],
     [ "Scenario::CentralNodalDisplay", "class_scenario_1_1_central_nodal_display.html", null ],
     [ "avnd_tools::EntityToMidi::chan_info", "structavnd__tools_1_1_entity_to_midi_1_1chan__info.html", null ],
@@ -326,6 +349,8 @@ var hierarchy =
     [ "score::PolymorphicComponentHierarchyManager< ParentComponent_T, ChildModel_T, ChildComponent_T, ChildComponentFactoryList_T, HasOwnership >::ChildPair", "structscore_1_1_polymorphic_component_hierarchy_manager_1_1_child_pair.html", null ],
     [ "bitfocus::module_data::config_field::choice", "structbitfocus_1_1module__data_1_1config__field_1_1choice.html", null ],
     [ "WidgetFactory::ChooserToggle", "struct_widget_factory_1_1_chooser_toggle.html", null ],
+    [ "Dataset::Chunk", "struct_dataset_1_1_chunk.html", null ],
+    [ "Dataset::calendar::Civil", "struct_dataset_1_1calendar_1_1_civil.html", null ],
     [ "Jit::ClangCC1Driver", "class_jit_1_1_clang_c_c1_driver.html", null ],
     [ "Gfx::clear_msg_visitor", "struct_gfx_1_1clear__msg__visitor.html", null ],
     [ "Recording::RecordOptions::Click", "struct_recording_1_1_record_options_1_1_click.html", null ],
@@ -333,6 +358,7 @@ var hierarchy =
     [ "Recording::Settings::ClickSounds", "struct_recording_1_1_settings_1_1_click_sounds.html", null ],
     [ "score::puppet::client", "structscore_1_1puppet_1_1client.html", null ],
     [ "Process::clip_file_metadata", "struct_process_1_1clip__file__metadata.html", null ],
+    [ "Dataset::ClipboardCells", "struct_dataset_1_1_clipboard_cells.html", null ],
     [ "Execution::Clock", "class_execution_1_1_clock.html", [
       [ "Dataflow::Clock", "class_dataflow_1_1_clock.html", [
         [ "Execution::ManualClock::Clock", "class_execution_1_1_manual_clock_1_1_clock.html", null ]
@@ -350,9 +376,18 @@ var hierarchy =
     [ "Interpolation::Colors", "class_interpolation_1_1_colors.html", null ],
     [ "InterpState::Colors", "class_interp_state_1_1_colors.html", null ],
     [ "Mapping::Colors", "class_mapping_1_1_colors.html", null ],
+    [ "Dataset::detail::ColumnarTable::Column", "struct_dataset_1_1detail_1_1_columnar_table_1_1_column.html", null ],
+    [ "Dataset::TableBuilder::Column", "struct_dataset_1_1_table_builder_1_1_column.html", null ],
+    [ "Dataset::detail::ColumnarTable", "class_dataset_1_1detail_1_1_columnar_table.html", null ],
     [ "score::gfx::RenderedCSFNode::GeometryBinding::AuxiliarySSBO::ColumnAttribute", "structscore_1_1gfx_1_1_rendered_c_s_f_node_1_1_geometry_binding_1_1_auxiliary_s_s_b_o_1_1_column_attribute.html", null ],
+    [ "Dataset::ColumnChange", "struct_dataset_1_1_column_change.html", null ],
     [ "Ui::SignalDisplay::ColumnEnvelope", "struct_ui_1_1_signal_display_1_1_column_envelope.html", null ],
+    [ "Dataset::ColumnGroup", "struct_dataset_1_1_column_group.html", null ],
+    [ "Dataset::ColumnInfo", "struct_dataset_1_1_column_info.html", null ],
+    [ "Dataset::ProcessModel::ColumnOutput", "struct_dataset_1_1_process_model_1_1_column_output.html", null ],
+    [ "Dataset::detail::ColumnPlan", "struct_dataset_1_1detail_1_1_column_plan.html", null ],
     [ "Ui::SignalDisplay::ColumnPolyline", "struct_ui_1_1_signal_display_1_1_column_polyline.html", null ],
+    [ "Dataset::ColumnRef", "struct_dataset_1_1_column_ref.html", null ],
     [ "score::gfx::GpuResourceRegistry::ColumnTableUploads", "structscore_1_1gfx_1_1_gpu_resource_registry_1_1_column_table_uploads.html", null ],
     [ "WidgetFactory::ComboBox", "struct_widget_factory_1_1_combo_box.html", null ],
     [ "Nodes::combobox_from_array< lit, array, init_idx >", "struct_nodes_1_1combobox__from__array.html", null ],
@@ -361,6 +396,7 @@ var hierarchy =
     [ "halp::combobox_t", null, [
       [ "Ui::Monitor::LayoutControl", "struct_ui_1_1_monitor_1_1_layout_control.html", null ]
     ] ],
+    [ "avnd_tools::DeviceRecorder::command", "structavnd__tools_1_1_device_recorder_1_1command.html", null ],
     [ "score::Command", "classscore_1_1_command.html", [
       [ "Scenario::EditScript< Model, Model::p_script >", "class_scenario_1_1_edit_script.html", [
         [ "AvndJit::EditAvndScript", "class_avnd_jit_1_1_edit_avnd_script.html", [
@@ -435,6 +471,8 @@ var hierarchy =
       [ "Explorer::Command::ReplaceDevice", "class_explorer_1_1_command_1_1_replace_device.html", null ],
       [ "Explorer::Command::UpdateAddressSettings", "class_explorer_1_1_command_1_1_update_address_settings.html", null ],
       [ "Explorer::Command::UpdateDeviceSettings", "class_explorer_1_1_command_1_1_update_device_settings.html", null ],
+      [ "Gfx::ChangeVideo", "class_gfx_1_1_change_video.html", null ],
+      [ "Gfx::RelocateVideo", "class_gfx_1_1_relocate_video.html", null ],
       [ "Gfx::SetGeometryViewerOrbit", "class_gfx_1_1_set_geometry_viewer_orbit.html", null ],
       [ "Gradient::ChangeGradient", "class_gradient_1_1_change_gradient.html", null ],
       [ "Interpolation::ChangeAddress", "class_interpolation_1_1_change_address.html", null ],
@@ -649,6 +687,7 @@ var hierarchy =
       [ "score_plugin_automation", "classscore__plugin__automation.html", null ],
       [ "score_plugin_controlsurface", "classscore__plugin__controlsurface.html", null ],
       [ "score_plugin_curve", "classscore__plugin__curve.html", null ],
+      [ "score_plugin_dataset", "classscore__plugin__dataset.html", null ],
       [ "score_plugin_deviceexplorer", "classscore__plugin__deviceexplorer.html", null ],
       [ "score_plugin_faust", "classscore__plugin__faust.html", null ],
       [ "score_plugin_gfx", "classscore__plugin__gfx.html", null ],
@@ -703,6 +742,7 @@ var hierarchy =
         [ "Process::GenericProcessComponent_T< ProcessComponent, AvndJit::Model >", "class_process_1_1_generic_process_component___t.html", null ],
         [ "Process::GenericProcessComponent_T< ProcessComponent, Clap::Model >", "class_process_1_1_generic_process_component___t.html", null ],
         [ "Process::GenericProcessComponent_T< ProcessComponent, ControlSurface::Model >", "class_process_1_1_generic_process_component___t.html", null ],
+        [ "Process::GenericProcessComponent_T< ProcessComponent, Dataset::ProcessModel >", "class_process_1_1_generic_process_component___t.html", null ],
         [ "Process::GenericProcessComponent_T< ProcessComponent, Faust::FaustEffectModel >", "class_process_1_1_generic_process_component___t.html", null ],
         [ "Process::GenericProcessComponent_T< ProcessComponent, Jit::JitEffectModel >", "class_process_1_1_generic_process_component___t.html", null ],
         [ "Process::GenericProcessComponent_T< ProcessComponent, Media::Merger::Model >", "class_process_1_1_generic_process_component___t.html", null ],
@@ -822,6 +862,7 @@ var hierarchy =
     [ "Process::ControlPresentation", "struct_process_1_1_control_presentation.html", null ],
     [ "Process::ControlSetup< CreatePort, CreateControl, GetControlSize, GetName, GetFactory >", "struct_process_1_1_control_setup.html", null ],
     [ "Protocols::convert_osc_transport_to_server", "struct_protocols_1_1convert__osc__transport__to__server.html", null ],
+    [ "Dataset::ConvertedAutomations", "struct_dataset_1_1_converted_automations.html", null ],
     [ "Scenario::CopiedCables", "struct_scenario_1_1_copied_cables.html", null ],
     [ "Scenario::CopiedPaths", "struct_scenario_1_1_copied_paths.html", null ],
     [ "score::StartScreen::LocalDocuments::Copy", "structscore_1_1_start_screen_1_1_local_documents_1_1_copy.html", null ],
@@ -834,6 +875,7 @@ var hierarchy =
     [ "Threedim::CreateCollection", "class_threedim_1_1_create_collection.html", null ],
     [ "score::gfx::drm::CrtcInfo", "structscore_1_1gfx_1_1drm_1_1_crtc_info.html", null ],
     [ "Scenario::CSPCoherencyCheckerInterface", "class_scenario_1_1_c_s_p_coherency_checker_interface.html", null ],
+    [ "Dataset::CsvTokenizer", "class_dataset_1_1_csv_tokenizer.html", null ],
     [ "Threedim::CubemapComposer", "class_threedim_1_1_cubemap_composer.html", null ],
     [ "Threedim::CubemapLoader", "class_threedim_1_1_cubemap_loader.html", null ],
     [ "CUDA_ARRAY3D_DESCRIPTOR_st", "struct_c_u_d_a___a_r_r_a_y3_d___d_e_s_c_r_i_p_t_o_r__st.html", null ],
@@ -886,7 +928,10 @@ var hierarchy =
     [ "DataType", null, [
       [ "TreeNode< DataType >", "class_tree_node.html", null ]
     ] ],
+    [ "Dataset::DataView", "class_dataset_1_1_data_view.html", null ],
+    [ "Dataset::DataViewSeries", "struct_dataset_1_1_data_view_series.html", null ],
     [ "Patternist::pattern_node::lane_state::decided", "struct_patternist_1_1pattern__node_1_1lane__state_1_1decided.html", null ],
+    [ "Dataset::detail::DecodeBudget", "class_dataset_1_1detail_1_1_decode_budget.html", null ],
     [ "Gfx::AssetTable::DecodedAsset", "struct_gfx_1_1_asset_table_1_1_decoded_asset.html", null ],
     [ "score::gfx::DecodedImage", "structscore_1_1gfx_1_1_decoded_image.html", null ],
     [ "Nodes::PulseToNote::detail::DecodedNote", "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_decoded_note.html", null ],
@@ -916,7 +961,7 @@ var hierarchy =
     [ "score::delete_later< Process::Inlets >", "structscore_1_1delete__later.html", null ],
     [ "score::delete_later< Process::Outlets >", "structscore_1_1delete__later.html", null ],
     [ "Gfx::DemuxerInfo", "struct_gfx_1_1_demuxer_info.html", null ],
-    [ "Ui::Monitor::DensityImage", "struct_ui_1_1_monitor_1_1_density_image.html", null ],
+    [ "Process::Monitoring::DensityImage", "struct_process_1_1_monitoring_1_1_density_image.html", null ],
     [ "score::detail::dereference_visitor< T >", "structscore_1_1detail_1_1dereference__visitor.html", null ],
     [ "Threedim::GltfLiveLink::derived< Ptr >", "struct_threedim_1_1_gltf_live_link_1_1derived.html", null ],
     [ "Threedim::GltfLiveLink::derived< ossia::camera_component_ptr >", "struct_threedim_1_1_gltf_live_link_1_1derived.html", null ],
@@ -1004,16 +1049,19 @@ var hierarchy =
     [ "score::gfx::DrawCall", "structscore_1_1gfx_1_1_draw_call.html", null ],
     [ "score::gfx::DrawCommandRange", "structscore_1_1gfx_1_1_draw_command_range.html", null ],
     [ "Process::PortWidgetSetup::Drawer", "struct_process_1_1_port_widget_setup_1_1_drawer.html", null ],
+    [ "Dataset::DrawRange", "struct_dataset_1_1_draw_range.html", null ],
     [ "Jit::Driver", "struct_jit_1_1_driver.html", null ],
     [ "score::gfx::drm::DrmFunctions", "structscore_1_1gfx_1_1drm_1_1_drm_functions.html", null ],
     [ "Device::DroppedAddress", "struct_device_1_1_dropped_address.html", null ],
     [ "Media::Sound::DroppedAudioFiles", "struct_media_1_1_sound_1_1_dropped_audio_files.html", null ],
+    [ "Dataset::DroppedField", "struct_dataset_1_1_dropped_field.html", null ],
     [ "Process::ProcessDropHandler::DroppedFile", "struct_process_1_1_process_drop_handler_1_1_dropped_file.html", null ],
     [ "Scenario::DropProcessInIntervalHelper", "class_scenario_1_1_drop_process_in_interval_helper.html", null ],
     [ "Scenario::DropProcessInScenarioHelper", "class_scenario_1_1_drop_process_in_scenario_helper.html", null ],
     [ "Scenario::DropProcessOnState", "class_scenario_1_1_drop_process_on_state.html", null ],
     [ "Scenario::DropProcessOnStateHelper", "class_scenario_1_1_drop_process_on_state_helper.html", null ],
     [ "Process::DropQuestion", "struct_process_1_1_drop_question.html", null ],
+    [ "Dataset::Settings::DropStorages", "struct_dataset_1_1_settings_1_1_drop_storages.html", null ],
     [ "score::gfx::drm::KmsDevice::DumbBuffer", "structscore_1_1gfx_1_1drm_1_1_kms_device_1_1_dumb_buffer.html", null ],
     [ "vst3::vst_node< UseDouble >::dummy_t", "structvst3_1_1vst__node_1_1dummy__t.html", null ],
     [ "vst::vst_node< UseDouble, IsSynth >::dummy_t", "structvst_1_1vst__node_1_1dummy__t.html", null ],
@@ -1048,7 +1096,9 @@ var hierarchy =
     [ "Scenario::ElementTraits< Scenario::ScenarioInterface, IntervalModel >", "struct_scenario_1_1_element_traits_3_01_scenario_1_1_scenario_interface_00_01_interval_model_01_4.html", null ],
     [ "Scenario::ElementTraits< Scenario::ScenarioInterface, StateModel >", "struct_scenario_1_1_element_traits_3_01_scenario_1_1_scenario_interface_00_01_state_model_01_4.html", null ],
     [ "Scenario::ElementTraits< Scenario::ScenarioInterface, TimeSyncModel >", "struct_scenario_1_1_element_traits_3_01_scenario_1_1_scenario_interface_00_01_time_sync_model_01_4.html", null ],
+    [ "Dataset::DataView::Emit", "struct_dataset_1_1_data_view_1_1_emit.html", null ],
     [ "std::enable_shared_from_this", null, [
+      [ "Dataset::StreamWindow", "class_dataset_1_1_stream_window.html", null ],
       [ "Execution::ProcessComponent", "class_execution_1_1_process_component.html", null ],
       [ "Gfx::CameraDeviceEnumerator", "struct_gfx_1_1_camera_device_enumerator.html", [
         [ "Gfx::DShowCameraDeviceEnumerator", "struct_gfx_1_1_d_show_camera_device_enumerator.html", null ],
@@ -1178,6 +1228,7 @@ var hierarchy =
       [ "score_plugin_controlsurface", "classscore__plugin__controlsurface.html", null ],
       [ "score_plugin_curve", "classscore__plugin__curve.html", null ],
       [ "score_plugin_dataflow", "classscore__plugin__dataflow.html", null ],
+      [ "score_plugin_dataset", "classscore__plugin__dataset.html", null ],
       [ "score_plugin_deviceexplorer", "classscore__plugin__deviceexplorer.html", null ],
       [ "score_plugin_engine", "classscore__plugin__engine.html", null ],
       [ "score_plugin_faust", "classscore__plugin__faust.html", null ],
@@ -1211,6 +1262,7 @@ var hierarchy =
       [ "score_lib_process", "classscore__lib__process.html", null ],
       [ "score_plugin_audio", "classscore__plugin__audio.html", null ],
       [ "score_plugin_curve", "classscore__plugin__curve.html", null ],
+      [ "score_plugin_dataset", "classscore__plugin__dataset.html", null ],
       [ "score_plugin_deviceexplorer", "classscore__plugin__deviceexplorer.html", null ],
       [ "score_plugin_engine", "classscore__plugin__engine.html", null ],
       [ "score_plugin_inspector", "classscore__plugin__inspector.html", null ],
@@ -1244,11 +1296,13 @@ var hierarchy =
       [ "Threedim::VoxelLoader::ins::vox_t", "struct_threedim_1_1_voxel_loader_1_1ins_1_1vox__t.html", null ]
     ] ],
     [ "WidgetFactory::FileChooser", "struct_widget_factory_1_1_file_chooser.html", null ],
+    [ "Process::FileDropOnProcess", "struct_process_1_1_file_drop_on_process.html", null ],
     [ "Process::FileEntry", "struct_process_1_1_file_entry.html", null ],
     [ "Process::FileIndex", "class_process_1_1_file_index.html", null ],
     [ "score::FilePath", "structscore_1_1_file_path.html", null ],
     [ "score::FilePlacement", "classscore_1_1_file_placement.html", null ],
     [ "Process::FileReport", "struct_process_1_1_file_report.html", null ],
+    [ "avnd_tools::DeviceRecorder::files", "structavnd__tools_1_1_device_recorder_1_1files.html", null ],
     [ "Process::FileScan", "class_process_1_1_file_scan.html", null ],
     [ "Recording::FileTake", "struct_recording_1_1_file_take.html", null ],
     [ "score::FillsWidth", "classscore_1_1_fills_width.html", [
@@ -1259,10 +1313,12 @@ var hierarchy =
       [ "oscr::LineEditRow", "classoscr_1_1_line_edit_row.html", null ]
     ] ],
     [ "avnd_tools::btrk::spectral_flux_odf::filter_band", "structavnd__tools_1_1btrk_1_1spectral__flux__odf_1_1filter__band.html", null ],
+    [ "Dataset::FilterClause", "struct_dataset_1_1_filter_clause.html", null ],
     [ "Patternist::FitLayout", "struct_patternist_1_1_fit_layout.html", null ],
     [ "score::FittedText", "structscore_1_1_fitted_text.html", null ],
     [ "Ui::SignalDisplay::Node::fixed_visitor", "struct_ui_1_1_signal_display_1_1_node_1_1fixed__visitor.html", null ],
     [ "WidgetFactory::FixedNormalizer< Norm_T >", "struct_widget_factory_1_1_fixed_normalizer.html", null ],
+    [ "Dataset::test::Fixture", "struct_dataset_1_1test_1_1_fixture.html", null ],
     [ "Protocols::Artnet::Fixture", "struct_protocols_1_1_artnet_1_1_fixture.html", null ],
     [ "FixtureData", null, [
       [ "TreeNode< FixtureData >", "class_tree_node.html", null ]
@@ -1279,7 +1335,6 @@ var hierarchy =
     [ "WidgetFactory::FloatRangeSlider", "struct_widget_factory_1_1_float_range_slider.html", null ],
     [ "WidgetFactory::FloatRangeSpinBox", "struct_widget_factory_1_1_float_range_spin_box.html", null ],
     [ "WidgetFactory::FloatSpinBox", "struct_widget_factory_1_1_float_spin_box.html", null ],
-    [ "avnd_tools::fmt_csv_writer", "structavnd__tools_1_1fmt__csv__writer.html", null ],
     [ "score::FocusFacade", "structscore_1_1_focus_facade.html", null ],
     [ "WidgetFactory::FolderChooser", "struct_widget_factory_1_1_folder_chooser.html", null ],
     [ "foo", "classfoo.html", null ],
@@ -1372,12 +1427,19 @@ var hierarchy =
     [ "score::gfx::RenderedMergeGeometriesNode::GpuBake", "structscore_1_1gfx_1_1_rendered_merge_geometries_node_1_1_gpu_bake.html", null ],
     [ "score::gfx::GPUBufferScatter", "classscore_1_1gfx_1_1_g_p_u_buffer_scatter.html", null ],
     [ "score::gfx::interop::GpuCapabilities", "structscore_1_1gfx_1_1interop_1_1_gpu_capabilities.html", null ],
+    [ "Dataset::GpuComponent", "struct_dataset_1_1_gpu_component.html", null ],
     [ "score::gfx::GpuDescription", "structscore_1_1gfx_1_1_gpu_description.html", null ],
+    [ "Dataset::GpuFeed", "struct_dataset_1_1_gpu_feed.html", null ],
+    [ "Dataset::GpuFeeder", "class_dataset_1_1_gpu_feeder.html", null ],
+    [ "Dataset::GpuField", "struct_dataset_1_1_gpu_field.html", null ],
     [ "score::gfx::RenderedScenePreprocessorNode::GpuIndexRules", "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_gpu_index_rules.html", null ],
     [ "score::gfx::GPUIndexWiden", "classscore_1_1gfx_1_1_g_p_u_index_widen.html", null ],
     [ "score::gfx::GpuLuid", "structscore_1_1gfx_1_1_gpu_luid.html", null ],
+    [ "Dataset::GpuOutput", "struct_dataset_1_1_gpu_output.html", null ],
+    [ "Dataset::GpuPayload", "struct_dataset_1_1_gpu_payload.html", null ],
     [ "score::gfx::GpuResourceRegistry", "classscore_1_1gfx_1_1_gpu_resource_registry.html", null ],
     [ "score::gfx::interop::GpuRingBufferSlot", "structscore_1_1gfx_1_1interop_1_1_gpu_ring_buffer_slot.html", null ],
+    [ "Dataset::GpuSource", "struct_dataset_1_1_gpu_source.html", null ],
     [ "score::gfx::GPUStridedCopy", "classscore_1_1gfx_1_1_g_p_u_strided_copy.html", null ],
     [ "score::gfx::GpuTimings", "classscore_1_1gfx_1_1_gpu_timings.html", null ],
     [ "score::gfx::GPUVideoDecoder", "classscore_1_1gfx_1_1_g_p_u_video_decoder.html", [
@@ -1543,12 +1605,14 @@ var hierarchy =
     [ "WidgetFactory::GridChooser", "struct_widget_factory_1_1_grid_chooser.html", null ],
     [ "Recording::Settings::Grids", "struct_recording_1_1_settings_1_1_grids.html", null ],
     [ "score::GridWidget< T >", "structscore_1_1_grid_widget.html", null ],
+    [ "Dataset::DataView::Source::Group", "struct_dataset_1_1_data_view_1_1_source_1_1_group.html", null ],
     [ "Gfx::GStreamer::gstreamer_pipeline", "struct_gfx_1_1_g_streamer_1_1gstreamer__pipeline.html", null ],
     [ "Gfx::GStreamer::GStreamerSettings", "struct_gfx_1_1_g_streamer_1_1_g_streamer_settings.html", null ],
     [ "score::GUIApplicationPlugin", "classscore_1_1_g_u_i_application_plugin.html", [
       [ "Audio::ApplicationPlugin", "class_audio_1_1_application_plugin.html", null ],
       [ "Clap::ApplicationPlugin", "class_clap_1_1_application_plugin.html", null ],
       [ "Curve::ApplicationPlugin", "class_curve_1_1_application_plugin.html", null ],
+      [ "Dataset::ApplicationPlugin", "class_dataset_1_1_application_plugin.html", null ],
       [ "Engine::ApplicationPlugin", "class_engine_1_1_application_plugin.html", null ],
       [ "Explorer::ApplicationPlugin", "class_explorer_1_1_application_plugin.html", null ],
       [ "Gfx::ApplicationPlugin", "class_gfx_1_1_application_plugin.html", null ],
@@ -1565,6 +1629,7 @@ var hierarchy =
     ] ],
     [ "score::gfx::ModelDisplayNode::Guides", "structscore_1_1gfx_1_1_model_display_node_1_1_guides.html", null ],
     [ "score::GUIElements", "structscore_1_1_g_u_i_elements.html", null ],
+    [ "Dataset::WorkerReplies::Handle", "class_dataset_1_1_worker_replies_1_1_handle.html", null ],
     [ "gpp::qrhi::handle_dispatch< Self, Res >", "structgpp_1_1qrhi_1_1handle__dispatch.html", null ],
     [ "gpp::qrhi::handle_release", "structgpp_1_1qrhi_1_1handle__release.html", null ],
     [ "gpp::qrhi::handle_update< Self, Ret >", "structgpp_1_1qrhi_1_1handle__update.html", null ],
@@ -1677,8 +1742,8 @@ var hierarchy =
     [ "id_base_t< EventModel >", "classid__base__t.html", null ],
     [ "id_base_t< IntervalModel >", "classid__base__t.html", null ],
     [ "id_base_t< Midi::Note >", "classid__base__t.html", null ],
-    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Model >", "classid__base__t.html", null ],
+    [ "id_base_t< model >", "classid__base__t.html", null ],
     [ "id_base_t< Note >", "classid__base__t.html", null ],
     [ "id_base_t< PointModel >", "classid__base__t.html", null ],
     [ "id_base_t< Port >", "classid__base__t.html", null ],
@@ -1728,8 +1793,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
+    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -1750,6 +1815,7 @@ var hierarchy =
     ] ],
     [ "Threedim::ImageLoader", "class_threedim_1_1_image_loader.html", null ],
     [ "Media::Sound::QImagePool::Images", "struct_media_1_1_sound_1_1_q_image_pool_1_1_images.html", null ],
+    [ "Dataset::detail::ArrowIpcSource::Impl", "struct_dataset_1_1detail_1_1_arrow_ipc_source_1_1_impl.html", null ],
     [ "Library::ProcessPicker::Impl", "struct_library_1_1_process_picker_1_1_impl.html", null ],
     [ "score::CursorTheme::Impl", "structscore_1_1_cursor_theme_1_1_impl.html", null ],
     [ "score::gfx::interop::D3D12HostImportUpload::Impl", "structscore_1_1gfx_1_1interop_1_1_d3_d12_host_import_upload_1_1_impl.html", null ],
@@ -1881,6 +1947,7 @@ var hierarchy =
     [ "Pd::Instance", "struct_pd_1_1_instance.html", null ],
     [ "LV2::InstanceDeleter", "struct_l_v2_1_1_instance_deleter.html", null ],
     [ "score::gfx::FlatScene::InstanceDraw", "structscore_1_1gfx_1_1_flat_scene_1_1_instance_draw.html", null ],
+    [ "LV2::InstanceGate", "class_l_v2_1_1_instance_gate.html", null ],
     [ "LV2::InstanceHandle", "struct_l_v2_1_1_instance_handle.html", null ],
     [ "score::gfx::InstanceKey", "structscore_1_1gfx_1_1_instance_key.html", null ],
     [ "score::gfx::InstanceKeyHash", "structscore_1_1gfx_1_1_instance_key_hash.html", null ],
@@ -1908,6 +1975,13 @@ var hierarchy =
       ] ],
       [ "Curve::SegmentFactory", "class_curve_1_1_segment_factory.html", [
         [ "Curve::SegmentFactory_T< T >", "class_curve_1_1_segment_factory___t.html", null ]
+      ] ],
+      [ "Dataset::Reader", "class_dataset_1_1_reader.html", [
+        [ "Dataset::ArrowReader", "class_dataset_1_1_arrow_reader.html", null ],
+        [ "Dataset::CSVReader", "class_dataset_1_1_c_s_v_reader.html", null ],
+        [ "Dataset::JSONDataReader", "class_dataset_1_1_j_s_o_n_data_reader.html", null ],
+        [ "Dataset::NPYReader", "class_dataset_1_1_n_p_y_reader.html", null ],
+        [ "Dataset::ParquetReader", "class_dataset_1_1_parquet_reader.html", null ]
       ] ],
       [ "Device::DeviceModelProvider", "class_device_1_1_device_model_provider.html", [
         [ "Explorer::ModelProvider", "class_explorer_1_1_model_provider.html", null ]
@@ -2046,7 +2120,14 @@ var hierarchy =
       [ "Process::ChangePortsCommandFactory", "class_process_1_1_change_ports_command_factory.html", [
         [ "Scenario::ChangePortsCommandFactory", "class_scenario_1_1_change_ports_command_factory.html", null ]
       ] ],
+      [ "Process::FileDropOnProcessHandler", "class_process_1_1_file_drop_on_process_handler.html", [
+        [ "Dataset::NodeDropHandler", "class_dataset_1_1_node_drop_handler.html", null ],
+        [ "Gfx::Video::NodeDropHandler", "class_gfx_1_1_video_1_1_node_drop_handler.html", null ]
+      ] ],
       [ "Process::LayerFactory", "class_process_1_1_layer_factory.html", [
+        [ "Process::LayerFactory_T< Dataset::ProcessModel, Dataset::LayerPresenter, Dataset::LayerView >", "class_process_1_1_layer_factory___t.html", [
+          [ "Dataset::LayerFactory", "struct_dataset_1_1_layer_factory.html", null ]
+        ] ],
         [ "Process::LayerFactory_T< Gfx::Video::Model, Gfx::Video::Presenter, Gfx::Video::View >", "class_process_1_1_layer_factory___t.html", [
           [ "Gfx::Video::LayerFactory", "class_gfx_1_1_video_1_1_layer_factory.html", null ]
         ] ],
@@ -2087,7 +2168,9 @@ var hierarchy =
       [ "Process::NodalViewMenuFactory", "class_process_1_1_nodal_view_menu_factory.html", [
         [ "Recording::RecordNodalMenu", "class_recording_1_1_record_nodal_menu.html", null ]
       ] ],
-      [ "Process::OfflineAction", "class_process_1_1_offline_action.html", null ],
+      [ "Process::OfflineAction", "class_process_1_1_offline_action.html", [
+        [ "Dataset::ConvertToAutomations", "class_dataset_1_1_convert_to_automations.html", null ]
+      ] ],
       [ "Process::PortContextMenuFactory", "class_process_1_1_port_context_menu_factory.html", [
         [ "Recording::RecordPortMenu", "class_recording_1_1_record_port_menu.html", null ]
       ] ],
@@ -2143,6 +2226,7 @@ var hierarchy =
       ] ],
       [ "Process::ProcessDropHandler", "class_process_1_1_process_drop_handler.html", [
         [ "Automation::ValueTakeDropHandler", "class_automation_1_1_value_take_drop_handler.html", null ],
+        [ "Dataset::DropHandler", "class_dataset_1_1_drop_handler.html", null ],
         [ "Faust::DropHandler", "class_faust_1_1_drop_handler.html", null ],
         [ "Gfx::CSF::DropHandler", "class_gfx_1_1_c_s_f_1_1_drop_handler.html", null ],
         [ "Gfx::Filter::DropHandler", "class_gfx_1_1_filter_1_1_drop_handler.html", null ],
@@ -2280,6 +2364,9 @@ var hierarchy =
         [ "score::InterfaceList< SegmentFactory >", "classscore_1_1_interface_list.html", [
           [ "Curve::SegmentList", "class_curve_1_1_segment_list.html", null ]
         ] ],
+        [ "score::InterfaceList< Reader >", "classscore_1_1_interface_list.html", [
+          [ "Dataset::ReaderList", "class_dataset_1_1_reader_list.html", null ]
+        ] ],
         [ "score::InterfaceList< DeviceModelProvider >", "classscore_1_1_interface_list.html", [
           [ "Device::DeviceModelProviderList", "class_device_1_1_device_model_provider_list.html", null ]
         ] ],
@@ -2314,6 +2401,9 @@ var hierarchy =
           [ "Process::AutomatableFactoryList", "struct_process_1_1_automatable_factory_list.html", null ]
         ] ],
         [ "score::InterfaceList< ChangePortsCommandFactory >", "classscore_1_1_interface_list.html", null ],
+        [ "score::InterfaceList< FileDropOnProcessHandler >", "classscore_1_1_interface_list.html", [
+          [ "Process::FileDropOnProcessHandlerList", "class_process_1_1_file_drop_on_process_handler_list.html", null ]
+        ] ],
         [ "score::InterfaceList< LayerFactory >", "classscore_1_1_interface_list.html", [
           [ "Process::LayerFactoryList", "class_process_1_1_layer_factory_list.html", null ]
         ] ],
@@ -2417,6 +2507,7 @@ var hierarchy =
         ] ]
       ] ]
     ] ],
+    [ "Dataset::Playback::InternalClock", "struct_dataset_1_1_playback_1_1_internal_clock.html", null ],
     [ "score::gfx::interop::InteropFence", "structscore_1_1gfx_1_1interop_1_1_interop_fence.html", null ],
     [ "avnd_tools::Interpolator", "structavnd__tools_1_1_interpolator.html", null ],
     [ "Execution::interval_duration_data", "struct_execution_1_1interval__duration__data.html", null ],
@@ -2485,6 +2576,7 @@ var hierarchy =
     [ "Patternist::Lane", "struct_patternist_1_1_lane.html", null ],
     [ "Ui::MidiDisplay::Node::Layer::Lane", "struct_ui_1_1_midi_display_1_1_node_1_1_layer_1_1_lane.html", null ],
     [ "Patternist::pattern_node::lane_state", "struct_patternist_1_1pattern__node_1_1lane__state.html", null ],
+    [ "Dataset::DataView::LaneBox", "struct_dataset_1_1_data_view_1_1_lane_box.html", null ],
     [ "Faust::LanguageSpec", "struct_faust_1_1_language_spec.html", null ],
     [ "Gfx::CSF::LanguageSpec", "struct_gfx_1_1_c_s_f_1_1_language_spec.html", null ],
     [ "Gfx::GeometryFilter::LanguageSpec", "struct_gfx_1_1_geometry_filter_1_1_language_spec.html", null ],
@@ -2513,6 +2605,7 @@ var hierarchy =
     [ "Nodes::Looper::layers_tab< Nodes::MidiLooper::Node::ins >", "struct_nodes_1_1_looper_1_1layers__tab.html", null ],
     [ "Nodes::Looper::layers_tab< Nodes::ValueLooper::Node::ins >", "struct_nodes_1_1_looper_1_1layers__tab.html", null ],
     [ "Scenario::LayerSlotPresenter", "struct_scenario_1_1_layer_slot_presenter.html", null ],
+    [ "Dataset::DataView::Layout", "struct_dataset_1_1_data_view_1_1_layout.html", null ],
     [ "gpp::qrhi::DefaultPipeline::layout", "structgpp_1_1qrhi_1_1_default_pipeline_1_1layout.html", null ],
     [ "Layout", null, [
       [ "score::MarginLess< Layout >", "classscore_1_1_margin_less.html", null ]
@@ -2559,7 +2652,7 @@ var hierarchy =
       [ "avnd_tools::PatternSelector", "structavnd__tools_1_1_pattern_selector.html", null ]
     ] ],
     [ "WidgetFactory::LineEdit", "struct_widget_factory_1_1_line_edit.html", null ],
-    [ "Midi::BarGrid::Lines", "struct_midi_1_1_bar_grid_1_1_lines.html", null ],
+    [ "Scenario::BarGrid::Lines", "struct_scenario_1_1_bar_grid_1_1_lines.html", null ],
     [ "Gfx::WindowCapture::LinuxBackendOrder", "struct_gfx_1_1_window_capture_1_1_linux_backend_order.html", null ],
     [ "Device::ListenerList< Args >::Listener", "struct_device_1_1_listener_list_1_1_listener.html", null ],
     [ "servus::Listener", null, [
@@ -2581,6 +2674,7 @@ var hierarchy =
     [ "oscr::Logger", "structoscr_1_1_logger.html", null ],
     [ "score::LogMessage", "structscore_1_1_log_message.html", null ],
     [ "WidgetFactory::LogNormalizer", "struct_widget_factory_1_1_log_normalizer.html", null ],
+    [ "Dataset::Playback::Lookback", "struct_dataset_1_1_playback_1_1_lookback.html", null ],
     [ "Nodes::Looper::loop_input", "struct_nodes_1_1_looper_1_1loop__input.html", null ],
     [ "Nodes::Looper::loop_period", "struct_nodes_1_1_looper_1_1loop__period.html", null ],
     [ "Nodes::Looper::looper_node< Node >", "struct_nodes_1_1_looper_1_1looper__node.html", [
@@ -2589,7 +2683,8 @@ var hierarchy =
       [ "Nodes::ValueLooper::Node", "struct_nodes_1_1_value_looper_1_1_node.html", null ]
     ] ],
     [ "Nodes::Looper::looper_view", "struct_nodes_1_1_looper_1_1looper__view.html", null ],
-    [ "looping_process", null, [
+    [ "ossia::looping_process", null, [
+      [ "Dataset::dataset_process", "class_dataset_1_1dataset__process.html", null ],
       [ "ossia::node_graph_process", "structossia_1_1node__graph__process.html", null ]
     ] ],
     [ "Media::Sound::WaveformComputerImpl::LoopWrapper", "struct_media_1_1_sound_1_1_waveform_computer_impl_1_1_loop_wrapper.html", null ],
@@ -2601,7 +2696,9 @@ var hierarchy =
     [ "Scenario::MagneticStates", "struct_scenario_1_1_magnetic_states.html", null ],
     [ "mtk::MIDISyncOut::MainThreadState", "structmtk_1_1_m_i_d_i_sync_out_1_1_main_thread_state.html", null ],
     [ "avnd_tools::detail::make_multi_array_variant< T, MaxDims >", "structavnd__tools_1_1detail_1_1make__multi__array__variant.html", null ],
+    [ "Dataset::MalformedRecords", "struct_dataset_1_1_malformed_records.html", null ],
     [ "Protocols::MIDIDevices::MappedDevice", "struct_protocols_1_1_m_i_d_i_devices_1_1_mapped_device.html", null ],
+    [ "Dataset::detail::MappedFile", "struct_dataset_1_1detail_1_1_mapped_file.html", null ],
     [ "WidgetFactory::MappedNormalizer< Mapper >", "struct_widget_factory_1_1_mapped_normalizer.html", null ],
     [ "MapSerializer", "struct_map_serializer.html", [
       [ "TSerializer< DataStream, ankerl::unordered_dense::detail::table< Key, T, Hash, KeyEqual, AllocatorOrContainer, Bucket, BC, IsSegmented > >", "struct_t_serializer_3_01_data_stream_00_01ankerl_1_1unordered__dense_1_1detail_1_1table_3_01_key41104e411901c768d82ebf5dde8e463c.html", null ],
@@ -2874,6 +2971,8 @@ var hierarchy =
       [ "oscr::CustomNodeProcess< Node >", "classoscr_1_1_custom_node_process.html", null ]
     ] ],
     [ "Scenario::NodeGeometry", "struct_scenario_1_1_node_geometry.html", null ],
+    [ "Dataset::NodeOutput", "struct_dataset_1_1_node_output.html", null ],
+    [ "Dataset::NodeParams", "struct_dataset_1_1_node_params.html", null ],
     [ "Scenario::NodePlacement", "struct_scenario_1_1_node_placement.html", null ],
     [ "score::gfx::NodeRenderer", "classscore_1_1gfx_1_1_node_renderer.html", [
       [ "Gfx::Spout::SpoutInputNode::Renderer", "class_gfx_1_1_spout_1_1_spout_input_node_1_1_renderer.html", null ],
@@ -2916,6 +3015,7 @@ var hierarchy =
       [ "Nodes::Smooth::v2::Node", "struct_nodes_1_1_smooth_1_1v2_1_1_node.html", null ]
     ] ],
     [ "ossia::nonowning_graph_node", null, [
+      [ "Dataset::dataset_node", "class_dataset_1_1dataset__node.html", null ],
       [ "Media::Metro::metronome_node", "class_media_1_1_metro_1_1metronome__node.html", null ],
       [ "Media::Step::step_node", "class_media_1_1_step_1_1step__node.html", null ],
       [ "Patternist::pattern_node", "class_patternist_1_1pattern__node.html", null ],
@@ -3067,6 +3167,7 @@ var hierarchy =
     [ "score::OpenDocumentsFile", "structscore_1_1_open_documents_file.html", null ],
     [ "Ui::MidiDisplay::Node::Layer::OpenNote", "struct_ui_1_1_midi_display_1_1_node_1_1_layer_1_1_open_note.html", null ],
     [ "OptionalSentinel", "struct_optional_sentinel.html", null ],
+    [ "Dataset::DataView::Options", "struct_dataset_1_1_data_view_1_1_options.html", null ],
     [ "Execution::Settings::OrderingPolicies", "struct_execution_1_1_settings_1_1_ordering_policies.html", null ],
     [ "Ui::MidiDisplay::Node::Layer::OrphanOff", "struct_ui_1_1_midi_display_1_1_node_1_1_layer_1_1_orphan_off.html", null ],
     [ "Protocols::osc_protocols", "struct_protocols_1_1osc__protocols.html", null ],
@@ -3088,6 +3189,7 @@ var hierarchy =
     [ "avnd_tools::EntityToMidi::out_msg", "structavnd__tools_1_1_entity_to_midi_1_1out__msg.html", null ],
     [ "AvndJit::outlet_vis", "struct_avnd_jit_1_1outlet__vis.html", null ],
     [ "Jit::outlet_vis", "struct_jit_1_1outlet__vis.html", null ],
+    [ "Dataset::ProcessModel::OutletChanges", "class_dataset_1_1_process_model_1_1_outlet_changes.html", null ],
     [ "oscr::OutletInitFunc< Node >", "structoscr_1_1_outlet_init_func.html", null ],
     [ "Scenario::OutletRouting", "struct_scenario_1_1_outlet_routing.html", null ],
     [ "Nodes::MidiHiRes::Output", "struct_nodes_1_1_midi_hi_res_1_1_output.html", null ],
@@ -3132,6 +3234,7 @@ var hierarchy =
     [ "Threedim::TextToMesh::outs", "struct_threedim_1_1_text_to_mesh_1_1outs.html", null ],
     [ "Threedim::Transform3D::outs", "struct_threedim_1_1_transform3_d_1_1outs.html", null ],
     [ "JS::OutValueMessage", "struct_j_s_1_1_out_value_message.html", null ],
+    [ "Dataset::Overview", "struct_dataset_1_1_overview.html", null ],
     [ "score::gfx::interop::PacedFramePump", "classscore_1_1gfx_1_1interop_1_1_paced_frame_pump.html", null ],
     [ "PM::Package", "struct_p_m_1_1_package.html", null ],
     [ "Threedim::packed_attribute_info", "struct_threedim_1_1packed__attribute__info.html", null ],
@@ -3139,7 +3242,9 @@ var hierarchy =
     [ "score::gfx::PackedBitfieldLayout", "structscore_1_1gfx_1_1_packed_bitfield_layout.html", null ],
     [ "score::gfx::PackedBitfieldYUVLayout", "structscore_1_1gfx_1_1_packed_bitfield_y_u_v_layout.html", null ],
     [ "Threedim::PackedExtractionStrategy", "class_threedim_1_1_packed_extraction_strategy.html", null ],
+    [ "Dataset::PackedOutput", "struct_dataset_1_1_packed_output.html", null ],
     [ "score::gfx::DXVDecoder::PacketHeader", "structscore_1_1gfx_1_1_d_x_v_decoder_1_1_packet_header.html", null ],
+    [ "Dataset::PackRows", "struct_dataset_1_1_pack_rows.html", null ],
     [ "Nodes::MidiUtil::Node::ui::Page", "struct_nodes_1_1_midi_util_1_1_node_1_1ui_1_1_page.html", null ],
     [ "score::PaintVisitor", "structscore_1_1_paint_visitor.html", null ],
     [ "score::Brush::Pair", "structscore_1_1_brush_1_1_pair.html", null ],
@@ -3168,6 +3273,7 @@ var hierarchy =
       [ "score::PolymorphicComponentHierarchyManager< ParentComponent_T, ChildModel_T, ChildComponent_T, ChildComponentFactoryList_T, HasOwnership >", "classscore_1_1_polymorphic_component_hierarchy_manager.html", null ]
     ] ],
     [ "Scenario::ParentTimeInfo", "struct_scenario_1_1_parent_time_info.html", null ],
+    [ "Dataset::ParseSettings", "struct_dataset_1_1_parse_settings.html", null ],
     [ "Recording::Pass", "struct_recording_1_1_pass.html", null ],
     [ "score::gfx::Pass", "structscore_1_1gfx_1_1_pass.html", null ],
     [ "Nodes::Looper::pass_stack< Store, Pass, MaxLayers >", "struct_nodes_1_1_looper_1_1pass__stack.html", [
@@ -3208,6 +3314,7 @@ var hierarchy =
     [ "Path< Filter::Model >", "class_path.html", null ],
     [ "Path< GeometryFilter::Model >", "class_path.html", null ],
     [ "Path< Gfx::GeometryViewer::Model >", "class_path.html", null ],
+    [ "Path< Gfx::Video::Model >", "class_path.html", null ],
     [ "Path< IntervalModel >", "class_path.html", null ],
     [ "Path< JitEffectModel >", "class_path.html", null ],
     [ "Path< JS::ProcessModel >", "class_path.html", null ],
@@ -3289,6 +3396,7 @@ var hierarchy =
     [ "score::FilePlacement::Placement", "structscore_1_1_file_placement_1_1_placement.html", null ],
     [ "Recording::Settings::Placements", "struct_recording_1_1_settings_1_1_placements.html", null ],
     [ "score::gfx::PlanarYUVLayout", "structscore_1_1gfx_1_1_planar_y_u_v_layout.html", null ],
+    [ "Dataset::PackedOutput::Plane", "struct_dataset_1_1_packed_output_1_1_plane.html", null ],
     [ "score::gfx::interop::BorrowedHostBuffer::Plane", "structscore_1_1gfx_1_1interop_1_1_borrowed_host_buffer_1_1_plane.html", null ],
     [ "Threedim::Plane", "struct_threedim_1_1_plane.html", null ],
     [ "score::gfx::drm::PlaneFormat", "structscore_1_1gfx_1_1drm_1_1_plane_format.html", null ],
@@ -3297,10 +3405,10 @@ var hierarchy =
     [ "score::gfx::YUV422P10Encoder::PlaneResources", "structscore_1_1gfx_1_1_y_u_v422_p10_encoder_1_1_plane_resources.html", null ],
     [ "score::gfx::YUVPlanarEncoder::PlaneResources", "structscore_1_1gfx_1_1_y_u_v_planar_encoder_1_1_plane_resources.html", null ],
     [ "score::gfx::GPUVideoDecoder::PlaneRows", "structscore_1_1gfx_1_1_g_p_u_video_decoder_1_1_plane_rows.html", null ],
-    [ "avnd_tools::DeviceRecorder::playback_message", "structavnd__tools_1_1_device_recorder_1_1playback__message.html", null ],
     [ "Media::Sound::PlaybackState", "struct_media_1_1_sound_1_1_playback_state.html", null ],
     [ "avnd_tools::DeviceRecorder::player_thread", "structavnd__tools_1_1_device_recorder_1_1player__thread.html", null ],
     [ "Execution::PlayFromIntervalScenarioPruner", "struct_execution_1_1_play_from_interval_scenario_pruner.html", null ],
+    [ "Dataset::DataView::Playhead", "struct_dataset_1_1_data_view_1_1_playhead.html", null ],
     [ "Scenario::PlayToolState", "class_scenario_1_1_play_tool_state.html", null ],
     [ "llvm::orc::ObjectLinkingLayer::Plugin", null, [
       [ "Jit::RuntimeInterposePlugin", "class_jit_1_1_runtime_interpose_plugin.html", null ]
@@ -3317,6 +3425,7 @@ var hierarchy =
       [ "score_plugin_controlsurface", "classscore__plugin__controlsurface.html", null ],
       [ "score_plugin_curve", "classscore__plugin__curve.html", null ],
       [ "score_plugin_dataflow", "classscore__plugin__dataflow.html", null ],
+      [ "score_plugin_dataset", "classscore__plugin__dataset.html", null ],
       [ "score_plugin_deviceexplorer", "classscore__plugin__deviceexplorer.html", null ],
       [ "score_plugin_engine", "classscore__plugin__engine.html", null ],
       [ "score_plugin_faust", "classscore__plugin__faust.html", null ],
@@ -3417,9 +3526,9 @@ var hierarchy =
     [ "Threedim::PrimitiveOutputs", "struct_threedim_1_1_primitive_outputs.html", null ],
     [ "boost::spirit::traits::print_attribute_debug< Out, QString, Enable >", "structboost_1_1spirit_1_1traits_1_1print__attribute__debug_3_01_out_00_01_q_string_00_01_enable_01_4.html", null ],
     [ "Explorer::print_node_rec", "struct_explorer_1_1print__node__rec.html", null ],
+    [ "Dataset::Probe", "struct_dataset_1_1_probe.html", null ],
     [ "Media::detail::ProbeRead", "class_media_1_1detail_1_1_probe_read.html", null ],
     [ "avnd_tools::AudioRecorder::process_message", "structavnd__tools_1_1_audio_recorder_1_1process__message.html", null ],
-    [ "avnd_tools::DeviceRecorder::process_message", "structavnd__tools_1_1_device_recorder_1_1process__message.html", null ],
     [ "ProcessComponentBase_T", null, [
       [ "Process::GenericProcessComponent_T< ProcessComponentBase_T, Process_T >", "class_process_1_1_generic_process_component___t.html", [
         [ "Execution::ProcessComponent_T< Automation::ProcessModel, ossia::node_process >", "struct_execution_1_1_process_component___t.html", [
@@ -3433,6 +3542,9 @@ var hierarchy =
         ] ],
         [ "Execution::ProcessComponent_T< ControlSurface::Model, ossia::node_process >", "struct_execution_1_1_process_component___t.html", [
           [ "ControlSurface::ProcessExecutorComponent", "class_control_surface_1_1_process_executor_component.html", null ]
+        ] ],
+        [ "Execution::ProcessComponent_T< Dataset::ProcessModel, dataset_process >", "struct_execution_1_1_process_component___t.html", [
+          [ "Dataset::Executor", "class_dataset_1_1_executor.html", null ]
         ] ],
         [ "Execution::ProcessComponent_T< Faust::FaustEffectModel, ossia::node_process >", "struct_execution_1_1_process_component___t.html", [
           [ "Execution::FaustEffectComponent", "class_execution_1_1_faust_effect_component.html", null ]
@@ -3556,6 +3668,7 @@ var hierarchy =
     [ "Gfx::ProgramCache", "struct_gfx_1_1_program_cache.html", null ],
     [ "Gfx::ProgramCacheKey", "struct_gfx_1_1_program_cache_key.html", null ],
     [ "WidgetFactory::ProgramEdit", "struct_widget_factory_1_1_program_edit.html", null ],
+    [ "Dataset::Progress", "struct_dataset_1_1_progress.html", null ],
     [ "score::ProjectSettings", "classscore_1_1_project_settings.html", null ],
     [ "Process::ProjectTarget", "struct_process_1_1_project_target.html", null ],
     [ "ossia::net::protocol_base", null, [
@@ -3613,6 +3726,9 @@ var hierarchy =
     ] ],
     [ "QAbstractProxyModel", null, [
       [ "Scenario::MessageListProxy", "class_scenario_1_1_message_list_proxy.html", null ]
+    ] ],
+    [ "QAbstractTableModel", null, [
+      [ "Dataset::TableModel", "class_dataset_1_1_table_model.html", null ]
     ] ],
     [ "QAbstractTransition", null, [
       [ "score::MatchedTransition< ClickOnEvent_Event >", "classscore_1_1_matched_transition.html", [
@@ -3701,11 +3817,13 @@ var hierarchy =
       [ "score::QuantificationWidget", "classscore_1_1_quantification_widget.html", null ]
     ] ],
     [ "QCompleter", null, [
+      [ "Dataset::FilterCompleter", "class_dataset_1_1_filter_completer.html", null ],
       [ "Device::DeviceCompleter", "class_device_1_1_device_completer.html", null ]
     ] ],
     [ "QDialog", null, [
       [ "score::SettingsView< score::ProjectSettingsModel >", "classscore_1_1_settings_view.html", null ],
       [ "score::SettingsView< score::SettingsDelegateModel >", "classscore_1_1_settings_view.html", null ],
+      [ "Dataset::ImportDialog", "class_dataset_1_1_import_dialog.html", null ],
       [ "Device::AddressDialog", "class_device_1_1_address_dialog.html", [
         [ "Dataflow::AudioAddressDialog", "class_dataflow_1_1_audio_address_dialog.html", null ],
         [ "Explorer::AddressEditDialog", "class_explorer_1_1_address_edit_dialog.html", null ]
@@ -3716,16 +3834,9 @@ var hierarchy =
       [ "LocalTree::ReferencesDialog", "class_local_tree_1_1_references_dialog.html", null ],
       [ "Process::MediaTrimDialog", "class_process_1_1_media_trim_dialog.html", null ],
       [ "Process::MissingFilesDialog", "class_process_1_1_missing_files_dialog.html", null ],
-      [ "Process::MultiScriptDialog", "class_process_1_1_multi_script_dialog.html", [
-        [ "Process::ProcessMultiScriptEditDialog< Process_T, Property_T >", "class_process_1_1_process_multi_script_edit_dialog.html", null ]
-      ] ],
+      [ "Process::MultiScriptDialog", "class_process_1_1_multi_script_dialog.html", null ],
       [ "Process::ProjectConsolidationDialog", "class_process_1_1_project_consolidation_dialog.html", null ],
-      [ "Process::ScriptDialog", "class_process_1_1_script_dialog.html", [
-        [ "Process::ProcessScriptEditDialog< Process_T, Property_T, Spec_T >", "class_process_1_1_process_script_edit_dialog.html", null ],
-        [ "Spline3D::GeneratorDialog", "class_spline3_d_1_1_generator_dialog.html", null ],
-        [ "Spline::GeneratorDialog", "class_spline_1_1_generator_dialog.html", null ],
-        [ "WidgetFactory::ProgramPortScriptDialog", "struct_widget_factory_1_1_program_port_script_dialog.html", null ]
-      ] ],
+      [ "Process::ScriptDialog", "class_process_1_1_script_dialog.html", null ],
       [ "Process::UnusedFilesDialog", "class_process_1_1_unused_files_dialog.html", null ],
       [ "Protocols::AddFixtureDialog", "class_protocols_1_1_add_fixture_dialog.html", null ],
       [ "Protocols::AddLEDStripDialog", "class_protocols_1_1_add_l_e_d_strip_dialog.html", null ],
@@ -3831,6 +3942,7 @@ var hierarchy =
       [ "Process::LayerView", "class_process_1_1_layer_view.html", [
         [ "Automation::LayerView", "class_automation_1_1_layer_view.html", null ],
         [ "ControlSurface::View", "class_control_surface_1_1_view.html", null ],
+        [ "Dataset::LayerView", "class_dataset_1_1_layer_view.html", null ],
         [ "Gfx::Video::View", "class_gfx_1_1_video_1_1_view.html", null ],
         [ "Gradient::View", "class_gradient_1_1_view.html", null ],
         [ "InterpState::View", "class_interp_state_1_1_view.html", null ],
@@ -4018,6 +4130,7 @@ var hierarchy =
       [ "Scenario::ScenarioScene", "class_scenario_1_1_scenario_scene.html", null ]
     ] ],
     [ "QGraphicsTextItem", null, [
+      [ "Dataset::CellEditor", "class_dataset_1_1_cell_editor.html", null ],
       [ "Scenario::LineTextItem", "class_scenario_1_1_line_text_item.html", null ],
       [ "score::QGraphicsLineEdit", "structscore_1_1_q_graphics_line_edit.html", null ],
       [ "score::TextItem", "classscore_1_1_text_item.html", null ]
@@ -4136,6 +4249,7 @@ var hierarchy =
       [ "Dataflow::CurveItem", "struct_dataflow_1_1_curve_item.html", null ],
       [ "Dataflow::DragMoveFilter", "struct_dataflow_1_1_drag_move_filter.html", null ],
       [ "Dataflow::PortItem", "class_dataflow_1_1_port_item.html", null ],
+      [ "Dataset::ApplicationPlugin", "class_dataset_1_1_application_plugin.html", null ],
       [ "Device::DeviceEnumerator", "class_device_1_1_device_enumerator.html", [
         [ "Gfx::DShowCameraEnumerator", "struct_gfx_1_1_d_show_camera_enumerator.html", null ],
         [ "Gfx::GPhoto2::DefaultGPhoto2Enumerator", "class_gfx_1_1_g_photo2_1_1_default_g_photo2_enumerator.html", null ],
@@ -4273,6 +4387,7 @@ var hierarchy =
                 [ "Automation::ProcessModel", "class_automation_1_1_process_model.html", null ],
                 [ "Mapping::ProcessModel", "class_mapping_1_1_process_model.html", null ]
               ] ],
+              [ "Dataset::ProcessModel", "class_dataset_1_1_process_model.html", null ],
               [ "FaustDSP::Fx< DSP >", "class_faust_d_s_p_1_1_fx.html", null ],
               [ "Gfx::CSF::Model", "class_gfx_1_1_c_s_f_1_1_model.html", null ],
               [ "Gfx::Filter::Model", "class_gfx_1_1_filter_1_1_model.html", null ],
@@ -4409,7 +4524,6 @@ var hierarchy =
       [ "Media::Sound::WaveformComputer", "struct_media_1_1_sound_1_1_waveform_computer.html", null ],
       [ "Media::Sound::WaveformRenderer", "class_media_1_1_sound_1_1_waveform_renderer.html", null ],
       [ "MergeTimeSyncsTest", "class_merge_time_syncs_test.html", null ],
-      [ "Midi::BarGrid", "class_midi_1_1_bar_grid.html", null ],
       [ "MoveEventTest", "class_move_event_test.html", null ],
       [ "MoveIntervalTest", "class_move_interval_test.html", null ],
       [ "NodeTest", "class_node_test.html", null ],
@@ -4437,6 +4551,7 @@ var hierarchy =
         ] ],
         [ "ControlSurface::Presenter", "class_control_surface_1_1_presenter.html", null ],
         [ "Curve::CurveProcessPresenter< Model_T, LayerView_T >", "class_curve_1_1_curve_process_presenter.html", null ],
+        [ "Dataset::LayerPresenter", "class_dataset_1_1_layer_presenter.html", null ],
         [ "Gfx::Video::Presenter", "class_gfx_1_1_video_1_1_presenter.html", null ],
         [ "Gradient::Presenter", "class_gradient_1_1_presenter.html", null ],
         [ "Media::Sound::LayerPresenter", "class_media_1_1_sound_1_1_layer_presenter.html", null ],
@@ -4483,6 +4598,7 @@ var hierarchy =
       [ "RemoveRackFromIntervalTest", "class_remove_rack_from_interval_test.html", null ],
       [ "RemoveSlotFromRackTest", "class_remove_slot_from_rack_test.html", null ],
       [ "ResizeSlotVerticallyTest", "class_resize_slot_vertically_test.html", null ],
+      [ "Scenario::BarGrid", "class_scenario_1_1_bar_grid.html", null ],
       [ "Scenario::CommentBlockPresenter", "class_scenario_1_1_comment_block_presenter.html", null ],
       [ "Scenario::CommentBlockView", "class_scenario_1_1_comment_block_view.html", null ],
       [ "Scenario::ConditionView", "class_scenario_1_1_condition_view.html", null ],
@@ -4657,6 +4773,7 @@ var hierarchy =
       [ "score::SettingsDelegateModel", "classscore_1_1_settings_delegate_model.html", [
         [ "Audio::Settings::Model", "class_audio_1_1_settings_1_1_model.html", null ],
         [ "Curve::Settings::Model", "class_curve_1_1_settings_1_1_model.html", null ],
+        [ "Dataset::Settings::Model", "class_dataset_1_1_settings_1_1_model.html", null ],
         [ "Execution::Settings::Model", "class_execution_1_1_settings_1_1_model.html", null ],
         [ "Explorer::Settings::Model", "class_explorer_1_1_settings_1_1_model.html", null ],
         [ "Gfx::Settings::Model", "class_gfx_1_1_settings_1_1_model.html", null ],
@@ -4670,6 +4787,7 @@ var hierarchy =
       ] ],
       [ "score::SettingsDelegatePresenter< Model >", "classscore_1_1_settings_delegate_presenter.html", [
         [ "Audio::Settings::Presenter", "class_audio_1_1_settings_1_1_presenter.html", null ],
+        [ "Dataset::Settings::Presenter", "class_dataset_1_1_settings_1_1_presenter.html", null ],
         [ "Execution::Settings::Presenter", "class_execution_1_1_settings_1_1_presenter.html", null ],
         [ "Explorer::Settings::Presenter", "class_explorer_1_1_settings_1_1_presenter.html", null ],
         [ "Gfx::Settings::Presenter", "class_gfx_1_1_settings_1_1_presenter.html", null ],
@@ -4683,6 +4801,7 @@ var hierarchy =
       ] ],
       [ "score::SettingsDelegateView< Model >", "classscore_1_1_settings_delegate_view.html", [
         [ "Audio::Settings::View", "class_audio_1_1_settings_1_1_view.html", null ],
+        [ "Dataset::Settings::View", "class_dataset_1_1_settings_1_1_view.html", null ],
         [ "Execution::Settings::View", "class_execution_1_1_settings_1_1_view.html", null ],
         [ "Explorer::Settings::View", "class_explorer_1_1_settings_1_1_view.html", null ],
         [ "Gfx::Settings::View", "class_gfx_1_1_settings_1_1_view.html", null ],
@@ -4718,6 +4837,7 @@ var hierarchy =
           [ "score::gfx::SinkNode", "classscore_1_1gfx_1_1_sink_node.html", null ]
         ] ],
         [ "score::gfx::ProcessNode", "classscore_1_1gfx_1_1_process_node.html", [
+          [ "Dataset::GpuNode", "class_dataset_1_1_gpu_node.html", null ],
           [ "Gfx::Spout::SpoutInputNode", "struct_gfx_1_1_spout_1_1_spout_input_node.html", null ],
           [ "Gfx::WindowCapture::WindowCaptureNode", "struct_gfx_1_1_window_capture_1_1_window_capture_node.html", null ],
           [ "score::gfx::DMACaptureInputNode", "structscore_1_1gfx_1_1_d_m_a_capture_input_node.html", null ],
@@ -4857,6 +4977,7 @@ var hierarchy =
       [ "score::ViewTabBar", "classscore_1_1_view_tab_bar.html", null ]
     ] ],
     [ "QTabWidget", null, [
+      [ "Dataset::SettingsTabs", "class_dataset_1_1_settings_tabs.html", null ],
       [ "Mixer::MixerPanel", "class_mixer_1_1_mixer_panel.html", null ],
       [ "Process::ScriptTabWidget", "class_process_1_1_script_tab_widget.html", null ],
       [ "score::DocumentTabWidget", "classscore_1_1_document_tab_widget.html", null ]
@@ -4868,11 +4989,12 @@ var hierarchy =
       [ "Execution::ManualClock::TimeWidget", "class_execution_1_1_manual_clock_1_1_time_widget.html", null ]
     ] ],
     [ "QToolButton", null, [
-      [ "Gfx::FlatHeaderButton", "class_gfx_1_1_flat_header_button.html", null ],
+      [ "Dataset::ChipButton", "class_dataset_1_1_chip_button.html", null ],
       [ "Inspector::MenuButton", "class_inspector_1_1_menu_button.html", null ],
       [ "SelectionButton", "class_selection_button.html", null ],
       [ "score::ArrowButton", "classscore_1_1_arrow_button.html", null ],
-      [ "score::DragOverToolButton", "structscore_1_1_drag_over_tool_button.html", null ]
+      [ "score::DragOverToolButton", "structscore_1_1_drag_over_tool_button.html", null ],
+      [ "score::FlatHeaderButton", "classscore_1_1_flat_header_button.html", null ]
     ] ],
     [ "QTreeView", null, [
       [ "Explorer::DeviceExplorerView", "class_explorer_1_1_device_explorer_view.html", null ],
@@ -4941,6 +5063,13 @@ var hierarchy =
       [ "WidgetWrapper< Explorer::AddressSettingsWidget >", "class_widget_wrapper.html", null ],
       [ "Dataflow::ConnectionsWidget", "class_dataflow_1_1_connections_widget.html", null ],
       [ "Dataflow::PortTooltip", "class_dataflow_1_1_port_tooltip.html", null ],
+      [ "Dataset::ColumnChart", "class_dataset_1_1_column_chart.html", null ],
+      [ "Dataset::DataViewWidget", "class_dataset_1_1_data_view_widget.html", null ],
+      [ "Dataset::Editor", "class_dataset_1_1_editor.html", null ],
+      [ "Dataset::GpuOutputsEditor", "class_dataset_1_1_gpu_outputs_editor.html", null ],
+      [ "Dataset::RowRangeEdit", "class_dataset_1_1_row_range_edit.html", null ],
+      [ "Dataset::Segmented", "class_dataset_1_1_segmented.html", null ],
+      [ "Dataset::TimeScaleEdit", "class_dataset_1_1_time_scale_edit.html", null ],
       [ "Device::ProtocolSettingsWidget", "class_device_1_1_protocol_settings_widget.html", [
         [ "Dataflow::AudioSettingsWidget", "class_dataflow_1_1_audio_settings_widget.html", null ],
         [ "Gfx::GPhoto2::GPhoto2SettingsWidget", "class_gfx_1_1_g_photo2_1_1_g_photo2_settings_widget.html", null ],
@@ -4997,7 +5126,6 @@ var hierarchy =
       [ "Explorer::AddressValueWidget", "class_explorer_1_1_address_value_widget.html", null ],
       [ "Explorer::DeviceExplorerWidget", "class_explorer_1_1_device_explorer_widget.html", null ],
       [ "Gfx::CameraPreviewWidget", "class_gfx_1_1_camera_preview_widget.html", null ],
-      [ "Gfx::CollapsibleSection", "class_gfx_1_1_collapsible_section.html", null ],
       [ "Gfx::GraphPreviewWidget", "class_gfx_1_1_graph_preview_widget.html", null ],
       [ "Gfx::PreviewWidget", "class_gfx_1_1_preview_widget.html", null ],
       [ "Gfx::RhiPreviewWidget", "class_gfx_1_1_rhi_preview_widget.html", null ],
@@ -5081,6 +5209,7 @@ var hierarchy =
       [ "score::BottomToolbarWidget", "classscore_1_1_bottom_toolbar_widget.html", null ],
       [ "score::CategoryDrawer", "classscore_1_1_category_drawer.html", null ],
       [ "score::CentralViewStack", "classscore_1_1_central_view_stack.html", null ],
+      [ "score::CollapsibleSection", "classscore_1_1_collapsible_section.html", null ],
       [ "score::DoubleSlider", "classscore_1_1_double_slider.html", [
         [ "Mixer::AudioSliderWidget", "class_mixer_1_1_audio_slider_widget.html", null ],
         [ "Mixer::PanSliderWidget", "class_mixer_1_1_pan_slider_widget.html", null ],
@@ -5117,6 +5246,7 @@ var hierarchy =
     [ "QWindow", null, [
       [ "score::gfx::Window", "classscore_1_1gfx_1_1_window.html", null ]
     ] ],
+    [ "Dataset::Table::RaggedColumn", "struct_dataset_1_1_table_1_1_ragged_column.html", null ],
     [ "Media::AudioFile::RAMReader", "struct_media_1_1_audio_file_1_1_r_a_m_reader.html", [
       [ "Media::AudioFile::LibavReader", "struct_media_1_1_audio_file_1_1_libav_reader.html", null ],
       [ "Media::AudioFile::SndfileReader", "struct_media_1_1_audio_file_1_1_sndfile_reader.html", null ]
@@ -5148,6 +5278,7 @@ var hierarchy =
     [ "score::gfx::RawCameraData", "structscore_1_1gfx_1_1_raw_camera_data.html", null ],
     [ "score::gfx::RawLightData", "structscore_1_1gfx_1_1_raw_light_data.html", null ],
     [ "score::gfx::RawLocalTransform", "structscore_1_1gfx_1_1_raw_local_transform.html", null ],
+    [ "Dataset::RawTime", "struct_dataset_1_1_raw_time.html", null ],
     [ "Video::RawVideoCaps", "struct_video_1_1_raw_video_caps.html", null ],
     [ "score::gfx::interop::RdmaGpuBuffer", "classscore_1_1gfx_1_1interop_1_1_rdma_gpu_buffer.html", null ],
     [ "score::gfx::interop::RdmaGpuBufferConfig", "structscore_1_1gfx_1_1interop_1_1_rdma_gpu_buffer_config.html", null ],
@@ -5163,9 +5294,12 @@ var hierarchy =
     [ "score::gfx::ReadbackTarget", "structscore_1_1gfx_1_1_readback_target.html", null ],
     [ "Reader< T >", "class_reader.html", null ],
     [ "Threedim::LiveLink::detail::reader", "struct_threedim_1_1_live_link_1_1detail_1_1reader.html", null ],
+    [ "Dataset::ReadErrorLog", "class_dataset_1_1_read_error_log.html", null ],
     [ "Video::ReadFrame", "struct_video_1_1_read_frame.html", null ],
+    [ "Dataset::Reading", "struct_dataset_1_1_reading.html", null ],
     [ "Ui::Loudness::Readings", "struct_ui_1_1_loudness_1_1_readings.html", null ],
     [ "Threedim::RecentParseCache< T >", "class_threedim_1_1_recent_parse_cache.html", null ],
+    [ "Dataset::Recipe", "struct_dataset_1_1_recipe.html", null ],
     [ "Execution::RecomputePropagate", "struct_execution_1_1_recompute_propagate.html", null ],
     [ "Execution::ReconnectOutlets< T >", "struct_execution_1_1_reconnect_outlets.html", null ],
     [ "score::Notifications::Record", "structscore_1_1_notifications_1_1_record.html", null ],
@@ -5196,11 +5330,12 @@ var hierarchy =
     [ "score::gfx::RenderState", "structscore_1_1gfx_1_1_render_state.html", null ],
     [ "score::gfx::RenderTargetSpecs", "structscore_1_1gfx_1_1_render_target_specs.html", null ],
     [ "avnd_tools::Rendezvous", "structavnd__tools_1_1_rendezvous.html", null ],
+    [ "Dataset::StreamWindow::Request", "struct_dataset_1_1_stream_window_1_1_request.html", null ],
     [ "Video::Rescale", "class_video_1_1_rescale.html", null ],
     [ "avnd_tools::AudioRecorder::reset_message", "structavnd__tools_1_1_audio_recorder_1_1reset__message.html", null ],
-    [ "avnd_tools::DeviceRecorder::reset_message", "structavnd__tools_1_1_device_recorder_1_1reset__message.html", null ],
-    [ "avnd_tools::DeviceRecorder::reset_path_message", "structavnd__tools_1_1_device_recorder_1_1reset__path__message.html", null ],
     [ "score::gfx::RenderedRawRasterPipelineNode::MipRT::ResolveCopy", "structscore_1_1gfx_1_1_rendered_raw_raster_pipeline_node_1_1_mip_r_t_1_1_resolve_copy.html", null ],
+    [ "Dataset::ResolvedField", "struct_dataset_1_1_resolved_field.html", null ],
+    [ "Dataset::ResolvedOutput", "struct_dataset_1_1_resolved_output.html", null ],
     [ "score::RestorableDocument", "structscore_1_1_restorable_document.html", null ],
     [ "Nodes::Arpeggiator::v2::Retrigger", "struct_nodes_1_1_arpeggiator_1_1v2_1_1_retrigger.html", null ],
     [ "Nodes::Looper::rgba", "struct_nodes_1_1_looper_1_1rgba.html", null ],
@@ -5219,7 +5354,18 @@ var hierarchy =
       [ "oscr::RootItem< Info, RootLayout >", "structoscr_1_1_root_item.html", null ]
     ] ],
     [ "Recording::RecordingPanelWidget::Row", "struct_recording_1_1_recording_panel_widget_1_1_row.html", null ],
+    [ "Dataset::DataView::RowColumn", "struct_dataset_1_1_data_view_1_1_row_column.html", null ],
+    [ "Dataset::RowFilter", "struct_dataset_1_1_row_filter.html", null ],
+    [ "Dataset::RowRange", "struct_dataset_1_1_row_range.html", null ],
+    [ "Dataset::Rows", "struct_dataset_1_1_rows.html", null ],
+    [ "Dataset::RowSource", "class_dataset_1_1_row_source.html", [
+      [ "Dataset::BlockRowSource", "class_dataset_1_1_block_row_source.html", null ]
+    ] ],
+    [ "Dataset::RowSpan", "struct_dataset_1_1_row_span.html", null ],
+    [ "oscr::run_publisher< Results >", "classoscr_1_1run__publisher.html", null ],
+    [ "oscr::run_publisher< std::vector< ossia::value > >", "classoscr_1_1run__publisher.html", null ],
     [ "Nodes::Quantifier::v2::Node::Running", "struct_nodes_1_1_quantifier_1_1v2_1_1_node_1_1_running.html", null ],
+    [ "Dataset::test::RunTimes", "struct_dataset_1_1test_1_1_run_times.html", null ],
     [ "score::gfx::RenderedCSFNode::GeometryBinding::RuntimeSlot", "structscore_1_1gfx_1_1_rendered_c_s_f_node_1_1_geometry_binding_1_1_runtime_slot.html", null ],
     [ "safe_node", null, [
       [ "oscr::node_with_ui_wakeups< Node >", "structoscr_1_1node__with__ui__wakeups.html", [
@@ -5235,7 +5381,9 @@ var hierarchy =
     [ "Process::SampleRing", "class_process_1_1_sample_ring.html", null ],
     [ "JS::SampleTimings", "struct_j_s_1_1_sample_timings.html", null ],
     [ "Ui::Monitor::Buffer::Sampling", "struct_ui_1_1_monitor_1_1_buffer_1_1_sampling.html", null ],
+    [ "Scenario::SavedBus", "struct_scenario_1_1_saved_bus.html", null ],
     [ "Process::SavedName", "struct_process_1_1_saved_name.html", null ],
+    [ "Dataset::SavedOutlets", "struct_dataset_1_1_saved_outlets.html", null ],
     [ "Dataflow::SavedPort", "struct_dataflow_1_1_saved_port.html", null ],
     [ "Protocols::MIDIDevices::Scale", "struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html", null ],
     [ "Ui::VUMeter::Scale", "struct_ui_1_1_v_u_meter_1_1_scale.html", null ],
@@ -5298,6 +5446,7 @@ var hierarchy =
     [ "Curve::SegmentIdAllocator", "class_curve_1_1_segment_id_allocator.html", null ],
     [ "Explorer::SelectedNodes", "struct_explorer_1_1_selected_nodes.html", null ],
     [ "Scenario::SelectedNodes", "struct_scenario_1_1_selected_nodes.html", null ],
+    [ "Dataset::DataView::Options::Selection", "struct_dataset_1_1_data_view_1_1_options_1_1_selection.html", null ],
     [ "score::SelectionColors", "structscore_1_1_selection_colors.html", null ],
     [ "score::SelectionDispatcher", "classscore_1_1_selection_dispatcher.html", null ],
     [ "score::SerializableInterface< T >", "classscore_1_1_serializable_interface.html", null ],
@@ -5318,6 +5467,7 @@ var hierarchy =
     [ "avnd_tools::Serialize", "structavnd__tools_1_1_serialize.html", null ],
     [ "oscr::Serializer", "structoscr_1_1_serializer.html", null ],
     [ "Protocols::SerialSpecificSettings", "struct_protocols_1_1_serial_specific_settings.html", null ],
+    [ "Dataset::Overview::Series", "struct_dataset_1_1_overview_1_1_series.html", null ],
     [ "Process::LiveTake::Series", "struct_process_1_1_live_take_1_1_series.html", null ],
     [ "Threedim::LiveLink::server", "class_threedim_1_1_live_link_1_1server.html", null ],
     [ "Threedim::LiveLink::server_state", "struct_threedim_1_1_live_link_1_1server__state.html", null ],
@@ -5355,10 +5505,18 @@ var hierarchy =
     ] ],
     [ "Threedim::ShadowCascadeSetup", "class_threedim_1_1_shadow_cascade_setup.html", null ],
     [ "score::gfx::ShadowCascadesUBO", "structscore_1_1gfx_1_1_shadow_cascades_u_b_o.html", null ],
+    [ "Dataset::GpuFeeder::Shared", "struct_dataset_1_1_gpu_feeder_1_1_shared.html", null ],
     [ "LocalTree::PropertyWrapper< Property >::shared_state", "struct_local_tree_1_1_property_wrapper_1_1shared__state.html", null ],
     [ "Gfx::SharedInputSettings", "struct_gfx_1_1_shared_input_settings.html", null ],
     [ "Gfx::SharedOutputSettings", "struct_gfx_1_1_shared_output_settings.html", null ],
+    [ "Dataset::SharedVector< T >", "class_dataset_1_1_shared_vector.html", null ],
+    [ "Dataset::SharedVector< float >", "class_dataset_1_1_shared_vector.html", null ],
+    [ "Dataset::SharedVector< int64_t >", "class_dataset_1_1_shared_vector.html", null ],
+    [ "Dataset::SharedVector< ossia::value >", "class_dataset_1_1_shared_vector.html", null ],
+    [ "Dataset::SharedVector< uint64_t >", "class_dataset_1_1_shared_vector.html", null ],
     [ "vst::ShellPlugin", "structvst_1_1_shell_plugin.html", null ],
+    [ "Dataset::dataset_node::Shown", "struct_dataset_1_1dataset__node_1_1_shown.html", null ],
+    [ "WidgetFactory::ShownText", "class_widget_factory_1_1_shown_text.html", null ],
     [ "score::gfx::ShownTexture", "structscore_1_1gfx_1_1_shown_texture.html", null ],
     [ "Protocols::CAN::Signal", "struct_protocols_1_1_c_a_n_1_1_signal.html", null ],
     [ "SignalUtils", "struct_signal_utils.html", null ],
@@ -5394,6 +5552,7 @@ var hierarchy =
     [ "Media::SndfileDecoder", "class_media_1_1_sndfile_decoder.html", null ],
     [ "Library::SnippetInfo", "struct_library_1_1_snippet_info.html", null ],
     [ "Nodes::Looper::solo_memory", "struct_nodes_1_1_looper_1_1solo__memory.html", null ],
+    [ "Scenario::SoloMuteScope", "class_scenario_1_1_solo_mute_scope.html", null ],
     [ "Threedim::InverseKinematics::Solution", "struct_threedim_1_1_inverse_kinematics_1_1_solution.html", null ],
     [ "Audio::AudioPreviewExecutor::sound", "struct_audio_1_1_audio_preview_executor_1_1sound.html", null ],
     [ "ossia::nodes::sound_mmap", null, [
@@ -5404,8 +5563,10 @@ var hierarchy =
     [ "oscr::SoundSetEntry", "structoscr_1_1_sound_set_entry.html", null ],
     [ "oscr::SoundSetOptions", "structoscr_1_1_sound_set_options.html", null ],
     [ "oscr::SoundSetSnapshot", "structoscr_1_1_sound_set_snapshot.html", null ],
+    [ "Dataset::DataView::Source", "struct_dataset_1_1_data_view_1_1_source.html", null ],
     [ "Protocols::MIDIDevices::Source", "struct_protocols_1_1_m_i_d_i_devices_1_1_source.html", null ],
     [ "Recording::RecordSession::Source", "struct_recording_1_1_record_session_1_1_source.html", null ],
+    [ "Dataset::Playback::Span", "struct_dataset_1_1_playback_1_1_span.html", null ],
     [ "Ui::Monitor::Speaker", "struct_ui_1_1_monitor_1_1_speaker.html", null ],
     [ "ao::Regex::Spec", "structao_1_1_regex_1_1_spec.html", null ],
     [ "avnd_tools::btrk::spectral_flux_odf", "structavnd__tools_1_1btrk_1_1spectral__flux__odf.html", null ],
@@ -5483,11 +5644,13 @@ var hierarchy =
     [ "Media::Step::StepsGesture", "class_media_1_1_step_1_1_steps_gesture.html", null ],
     [ "Patternist::StepSlot", "struct_patternist_1_1_step_slot.html", null ],
     [ "Nodes::Looper::stop_take_notice", "struct_nodes_1_1_looper_1_1stop__take__notice.html", null ],
+    [ "Dataset::Stream", "struct_dataset_1_1_stream.html", null ],
     [ "Gfx::Video::VideoProps::Stream", "struct_gfx_1_1_video_1_1_video_props_1_1_stream.html", null ],
     [ "stream_events", null, [
       [ "Gfx::PipeWire::InputStream", "class_gfx_1_1_pipe_wire_1_1_input_stream.html", null ]
     ] ],
     [ "Gfx::StreamOptions", "struct_gfx_1_1_stream_options.html", null ],
+    [ "Dataset::StreamStats", "class_dataset_1_1_stream_stats.html", null ],
     [ "Media::AudioFile::StreamView", "struct_media_1_1_audio_file_1_1_stream_view.html", null ],
     [ "score::uuids::string_generator", "structscore_1_1uuids_1_1string__generator.html", null ],
     [ "Threedim::string_list_control< Name >", "struct_threedim_1_1string__list__control.html", null ],
@@ -5503,6 +5666,7 @@ var hierarchy =
       [ "Curve::CurveLayerFactory_T< Model_T, LayerPresenter_T, LayerView_T, CurveColors_T, HeaderDelegate_T >", "class_curve_1_1_curve_layer_factory___t.html", null ]
     ] ],
     [ "score::SubtypeVariant< Base, Args >", "classscore_1_1_subtype_variant.html", null ],
+    [ "Dataset::ImportDialog::Summary", "struct_dataset_1_1_import_dialog_1_1_summary.html", null ],
     [ "score::Surfaces", "structscore_1_1_surfaces.html", null ],
     [ "score::gfx::SwapChainFrameGuard", "structscore_1_1gfx_1_1_swap_chain_frame_guard.html", null ],
     [ "ao::Switch", "structao_1_1_switch.html", null ],
@@ -5580,10 +5744,14 @@ var hierarchy =
       ] ],
       [ "score::VisibilityNotifying< T >", "classscore_1_1_visibility_notifying.html", null ]
     ] ],
+    [ "avnd_tools::DeviceRecorder::table", "structavnd__tools_1_1_device_recorder_1_1table.html", null ],
     [ "avnd_tools::Table", "structavnd__tools_1_1_table.html", null ],
+    [ "Dataset::Table", "struct_dataset_1_1_table.html", null ],
     [ "avnd_tools::Table1D", "structavnd__tools_1_1_table1_d.html", null ],
     [ "avnd_tools::Table2D", "structavnd__tools_1_1_table2_d.html", null ],
     [ "avnd_tools::detail::table_operations< T >", "structavnd__tools_1_1detail_1_1table__operations.html", null ],
+    [ "Dataset::TableBuilder", "class_dataset_1_1_table_builder.html", null ],
+    [ "Dataset::detail::TableLimit", "class_dataset_1_1detail_1_1_table_limit.html", null ],
     [ "Threedim::TagAs", "class_threedim_1_1_tag_as.html", null ],
     [ "Nodes::Looper::tagged_material< MaxPasses, MaxKept >", "struct_nodes_1_1_looper_1_1tagged__material.html", null ],
     [ "Nodes::Looper::tagged_pass", "struct_nodes_1_1_looper_1_1tagged__pass.html", null ],
@@ -5635,7 +5803,7 @@ var hierarchy =
     [ "Threedim::TextureToBuffer", "class_threedim_1_1_texture_to_buffer.html", null ],
     [ "Ui::Monitor::ThirdOctave", "struct_ui_1_1_monitor_1_1_third_octave.html", null ],
     [ "score::ThreadPool", "classscore_1_1_thread_pool.html", null ],
-    [ "Ui::Monitor::Tick", "struct_ui_1_1_monitor_1_1_tick.html", null ],
+    [ "Process::Monitoring::Tick", "struct_process_1_1_monitoring_1_1_tick.html", null ],
     [ "Execution::Settings::TickPolicies", "struct_execution_1_1_settings_1_1_tick_policies.html", null ],
     [ "ossia::time_sync_callback", null, [
       [ "Execution::FinishCallback", "struct_execution_1_1_finish_callback.html", null ],
@@ -5649,15 +5817,18 @@ var hierarchy =
     [ "WidgetFactory::TimeChooserT< Normalizer >", "struct_widget_factory_1_1_time_chooser_t.html", null ],
     [ "score::TimeColumns", "structscore_1_1_time_columns.html", null ],
     [ "avnd_tools::EntityToMidi::timed_msg", "structavnd__tools_1_1_entity_to_midi_1_1timed__msg.html", null ],
+    [ "Dataset::TimeFormat", "struct_dataset_1_1_time_format.html", null ],
     [ "Patternist::TimeGrid", "struct_patternist_1_1_time_grid.html", null ],
     [ "mtk::midi_clock::timeline_clock", "structmtk_1_1midi__clock_1_1timeline__clock.html", null ],
     [ "Nodes::Looper::transport::timeline_point", "struct_nodes_1_1_looper_1_1transport_1_1timeline__point.html", null ],
+    [ "Dataset::DataView::TimeMap", "struct_dataset_1_1_data_view_1_1_time_map.html", null ],
     [ "Scenario::TimenodeGraphComponents", "struct_scenario_1_1_timenode_graph_components.html", null ],
     [ "Scenario::TimenodeGraphConnectedComponent", "struct_scenario_1_1_timenode_graph_connected_component.html", null ],
     [ "Scenario::TimenodeProperties", "struct_scenario_1_1_timenode_properties.html", null ],
     [ "LV2::voice::TimePort", "struct_l_v2_1_1voice_1_1_time_port.html", null ],
     [ "Jit::Timer", "struct_jit_1_1_timer.html", null ],
     [ "Scenario::TimeRulerGraduations", "struct_scenario_1_1_time_ruler_graduations.html", null ],
+    [ "Dataset::TimeScale", "struct_dataset_1_1_time_scale.html", null ],
     [ "TimeSignatureFlatMap", null, [
       [ "Scenario::TimeSignatureMap::impl", "struct_scenario_1_1_time_signature_map_1_1impl.html", null ]
     ] ],
@@ -5710,6 +5881,10 @@ var hierarchy =
     [ "TSerializer< DataStream, boost::container::dtl::pair< T, U > >", "struct_t_serializer_3_01_data_stream_00_01boost_1_1container_1_1dtl_1_1pair_3_01_t_00_01_u_01_4_01_4.html", null ],
     [ "TSerializer< DataStream, boost::container::vector< T, Alloc > >", "struct_t_serializer_3_01_data_stream_00_01boost_1_1container_1_1vector_3_01_t_00_01_alloc_01_4_01_4.html", null ],
     [ "TSerializer< DataStream, Dataflow::SavedPort >", "struct_t_serializer_3_01_data_stream_00_01_dataflow_1_1_saved_port_01_4.html", null ],
+    [ "TSerializer< DataStream, Dataset::ColumnGroup >", "struct_t_serializer_3_01_data_stream_00_01_dataset_1_1_column_group_01_4.html", null ],
+    [ "TSerializer< DataStream, Dataset::ColumnInfo >", "struct_t_serializer_3_01_data_stream_00_01_dataset_1_1_column_info_01_4.html", null ],
+    [ "TSerializer< DataStream, Dataset::ColumnRef >", "struct_t_serializer_3_01_data_stream_00_01_dataset_1_1_column_ref_01_4.html", null ],
+    [ "TSerializer< DataStream, Dataset::GpuOutput >", "struct_t_serializer_3_01_data_stream_00_01_dataset_1_1_gpu_output_01_4.html", null ],
     [ "TSerializer< DataStream, FaustDSP::Fx< DSP > >", "struct_t_serializer_3_01_data_stream_00_01_faust_d_s_p_1_1_fx_3_01_d_s_p_01_4_01_4.html", null ],
     [ "TSerializer< DataStream, Id< U > >", "struct_t_serializer_3_01_data_stream_00_01_id_3_01_u_01_4_01_4.html", null ],
     [ "TSerializer< DataStream, IdentifiedObject< T > >", "struct_t_serializer_3_01_data_stream_00_01_identified_object_3_01_t_01_4_01_4.html", null ],
@@ -5736,6 +5911,7 @@ var hierarchy =
     [ "TSerializer< DataStream, QList< T > >", "struct_t_serializer_3_01_data_stream_00_01_q_list_3_01_t_01_4_01_4.html", null ],
     [ "TSerializer< DataStream, rapidjson::Document >", "struct_t_serializer_3_01_data_stream_00_01rapidjson_1_1_document_01_4.html", null ],
     [ "TSerializer< DataStream, rapidjson::Value >", "struct_t_serializer_3_01_data_stream_00_01rapidjson_1_1_value_01_4.html", null ],
+    [ "TSerializer< DataStream, Scenario::SavedBus >", "struct_t_serializer_3_01_data_stream_00_01_scenario_1_1_saved_bus_01_4.html", null ],
     [ "TSerializer< DataStream, Scenario::TimeSignatureMap >", "struct_t_serializer_3_01_data_stream_00_01_scenario_1_1_time_signature_map_01_4.html", null ],
     [ "TSerializer< DataStream, score::any_map >", "struct_t_serializer_3_01_data_stream_00_01score_1_1any__map_01_4.html", null ],
     [ "TSerializer< DataStream, score::Entity< T > >", "struct_t_serializer_3_01_data_stream_00_01score_1_1_entity_3_01_t_01_4_01_4.html", null ],
@@ -6028,6 +6204,7 @@ var hierarchy =
     [ "Nodes::ValueLooper::Node::worker_t", "struct_nodes_1_1_value_looper_1_1_node_1_1worker__t.html", null ],
     [ "Ui::Loudness::Node::worker_t", "struct_ui_1_1_loudness_1_1_node_1_1worker__t.html", null ],
     [ "LV2::WorkerPacket", "struct_l_v2_1_1_worker_packet.html", null ],
+    [ "Dataset::WorkerReplies", "class_dataset_1_1_worker_replies.html", null ],
     [ "LV2::WorkerThread", "class_l_v2_1_1_worker_thread.html", null ],
     [ "score::gfx::WorldTransformEmit", "structscore_1_1gfx_1_1_world_transform_emit.html", null ],
     [ "score::gfx::WorldTransformMat4", "structscore_1_1gfx_1_1_world_transform_mat4.html", null ],

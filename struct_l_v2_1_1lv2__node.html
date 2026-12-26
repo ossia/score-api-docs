@@ -133,6 +133,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a84a85b08da78a63fcddf9333231585f4" id="r_a84a85b08da78a63fcddf9333231585f4"><td class="memItemLeft" align="right" valign="top"><a id="a84a85b08da78a63fcddf9333231585f4" name="a84a85b08da78a63fcddf9333231585f4"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>lv2_node</b> (const <a class="el" href="struct_l_v2_1_1_l_v2_data.html">LV2Data</a> &amp;dat, int sampleRate, <a class="el" href="struct_l_v2_1_1voice__strategy.html">voice_strategy</a> strat, OnExecStart os, OnExecFinished of)</td></tr>
 <tr class="separator:a84a85b08da78a63fcddf9333231585f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7e304e2c8c7a537e58b28456b6c87d01" id="r_a7e304e2c8c7a537e58b28456b6c87d01"><td class="memItemLeft" align="right" valign="top"><a id="a7e304e2c8c7a537e58b28456b6c87d01" name="a7e304e2c8c7a537e58b28456b6c87d01"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>state_restored</b> (uint32_t restores) noexcept</td></tr>
+<tr class="memdesc:a7e304e2c8c7a537e58b28456b6c87d01"><td class="mdescLeft">&#160;</td><td class="mdescRight">[audio thread] The controls and parameters have what the state holds <br /></td></tr>
+<tr class="separator:a7e304e2c8c7a537e58b28456b6c87d01"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac57889a33db8cb2f15666628fccc7869" id="r_ac57889a33db8cb2f15666628fccc7869"><td class="memItemLeft" align="right" valign="top"><a id="ac57889a33db8cb2f15666628fccc7869" name="ac57889a33db8cb2f15666628fccc7869"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>read_state_values</b> (const LilvState *state)</td></tr>
 <tr class="separator:ac57889a33db8cb2f15666628fccc7869"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -212,8 +216,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>patches_given</b> (<a
 <tr class="memitem:a6e59af6a6207fa10788ee053bc407940" id="r_a6e59af6a6207fa10788ee053bc407940"><td class="memItemLeft" align="right" valign="top"><a id="a6e59af6a6207fa10788ee053bc407940" name="a6e59af6a6207fa10788ee053bc407940"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clear_ui_messages</b> () noexcept</td></tr>
 <tr class="separator:a6e59af6a6207fa10788ee053bc407940"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae64cf2addfdfce19ed370da313c4dd50" id="r_ae64cf2addfdfce19ed370da313c4dd50"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#ae64cf2addfdfce19ed370da313c4dd50">write_notes_off</a> (<a class="el" href="struct_iterator.html">Iterator</a> &amp;it) noexcept</td></tr>
-<tr class="separator:ae64cf2addfdfce19ed370da313c4dd50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a450f91f5f53fc61a81236d71c40f03e1" id="r_a450f91f5f53fc61a81236d71c40f03e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a450f91f5f53fc61a81236d71c40f03e1">write_notes_off</a> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, <a class="el" href="struct_iterator.html">Iterator</a> &amp;it, std::size_t input) noexcept</td></tr>
+<tr class="separator:a450f91f5f53fc61a81236d71c40f03e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adcf915615e910dd4caeb3f6a2b421cac" id="r_adcf915615e910dd4caeb3f6a2b421cac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#adcf915615e910dd4caeb3f6a2b421cac">send_ui_messages</a> () noexcept</td></tr>
 <tr class="separator:adcf915615e910dd4caeb3f6a2b421cac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a78ce180463043992774e95a9fd840978" id="r_a78ce180463043992774e95a9fd840978"><td class="memTemplParams" colspan="2">template&lt;typename F &gt; </td></tr>
@@ -241,14 +245,20 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>forgeTime</b> (uint8_
 <tr class="memitem:a10c6fedbccd61543ec8cf0498d7dba05" id="r_a10c6fedbccd61543ec8cf0498d7dba05"><td class="memItemLeft" align="right" valign="top"><a id="a10c6fedbccd61543ec8cf0498d7dba05" name="a10c6fedbccd61543ec8cf0498d7dba05"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>preProcessVoice</b> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, std::size_t voice_idx)</td></tr>
 <tr class="separator:a10c6fedbccd61543ec8cf0498d7dba05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab58bc68618f22354a96733f324263008" id="r_ab58bc68618f22354a96733f324263008"><td class="memItemLeft" align="right" valign="top"><a id="ab58bc68618f22354a96733f324263008" name="ab58bc68618f22354a96733f324263008"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>read_controls</b> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, std::size_t voice_idx) noexcept</td></tr>
+<tr class="separator:ab58bc68618f22354a96733f324263008"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a644c05a76aaccfeae7354ffb566a73f4" id="r_a644c05a76aaccfeae7354ffb566a73f4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a644c05a76aaccfeae7354ffb566a73f4">feedCVInputs</a> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, std::size_t voice_idx) noexcept</td></tr>
 <tr class="separator:a644c05a76aaccfeae7354ffb566a73f4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d866e20f45aaf99066feb2a3a3d88b8" id="r_a7d866e20f45aaf99066feb2a3a3d88b8"><td class="memItemLeft" align="right" valign="top"><a id="a7d866e20f45aaf99066feb2a3a3d88b8" name="a7d866e20f45aaf99066feb2a3a3d88b8"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>first_cv_outlet</b> () const noexcept</td></tr>
+<tr class="memdesc:a7d866e20f45aaf99066feb2a3a3d88b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The CV outputs of voice 0, after the control outlets. <br /></td></tr>
+<tr class="separator:a7d866e20f45aaf99066feb2a3a3d88b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a49eb102655030a7f580366133acf2554" id="r_a49eb102655030a7f580366133acf2554"><td class="memItemLeft" align="right" valign="top"><a id="a49eb102655030a7f580366133acf2554" name="a49eb102655030a7f580366133acf2554"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>writeCVOutputs</b> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v) noexcept</td></tr>
-<tr class="memdesc:a49eb102655030a7f580366133acf2554"><td class="mdescLeft">&#160;</td><td class="mdescRight">The CV outputs of voice 0, after the control outlets. <br /></td></tr>
 <tr class="separator:a49eb102655030a7f580366133acf2554"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6e19709747c81b209688d9fe6aaf7efa" id="r_a6e19709747c81b209688d9fe6aaf7efa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a6e19709747c81b209688d9fe6aaf7efa">writeTime</a> (<a class="el" href="struct_iterator.html">Iterator</a> &amp;it) noexcept</td></tr>
-<tr class="separator:a6e19709747c81b209688d9fe6aaf7efa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3da05ccb31408f700cfacd15b29bce2e" id="r_a3da05ccb31408f700cfacd15b29bce2e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a3da05ccb31408f700cfacd15b29bce2e">writeTime</a> (const <a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v, <a class="el" href="struct_iterator.html">Iterator</a> &amp;it) noexcept</td></tr>
+<tr class="separator:a3da05ccb31408f700cfacd15b29bce2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af577dd03abf61ef5e4832eebf82f6552" id="r_af577dd03abf61ef5e4832eebf82f6552"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#af577dd03abf61ef5e4832eebf82f6552">writeAtomIns</a> (<a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v) noexcept</td></tr>
 <tr class="separator:af577dd03abf61ef5e4832eebf82f6552"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a43ab24e41d6c00dbfec316539b0d1843" id="r_a43ab24e41d6c00dbfec316539b0d1843"><td class="memItemLeft" align="right" valign="top"><a id="a43ab24e41d6c00dbfec316539b0d1843" name="a43ab24e41d6c00dbfec316539b0d1843"></a>
@@ -264,6 +274,21 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>surfaceVoiceZeroOutpu
 <tr class="memitem:a914f016ceee9633cd3588ee6dc249b17" id="r_a914f016ceee9633cd3588ee6dc249b17"><td class="memItemLeft" align="right" valign="top"><a id="a914f016ceee9633cd3588ee6dc249b17" name="a914f016ceee9633cd3588ee6dc249b17"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>run</b> (const ossia::token_request &amp;tk, ossia::exec_state_facade st) noexcept override</td></tr>
 <tr class="separator:a914f016ceee9633cd3588ee6dc249b17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa5a7ab178daf0589930cd3dc26004ba" id="r_aaa5a7ab178daf0589930cd3dc26004ba"><td class="memItemLeft" align="right" valign="top"><a id="aaa5a7ab178daf0589930cd3dc26004ba" name="aaa5a7ab178daf0589930cd3dc26004ba"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>has_midi_input</b> () const noexcept</td></tr>
+<tr class="separator:aaa5a7ab178daf0589930cd3dc26004ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45571e70d9f6fff1bcfc0c396ccaff74" id="r_a45571e70d9f6fff1bcfc0c396ccaff74"><td class="memItemLeft" align="right" valign="top"><a id="a45571e70d9f6fff1bcfc0c396ccaff74" name="a45571e70d9f6fff1bcfc0c396ccaff74"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>can_run</b> (const <a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;v) const noexcept</td></tr>
+<tr class="memdesc:a45571e70d9f6fff1bcfc0c396ccaff74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether this instance can run in this tick. <br /></td></tr>
+<tr class="separator:a45571e70d9f6fff1bcfc0c396ccaff74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae845194e7e87fccd3b7d4c9ecfb5ed59" id="r_ae845194e7e87fccd3b7d4c9ecfb5ed59"><td class="memItemLeft" align="right" valign="top"><a id="ae845194e7e87fccd3b7d4c9ecfb5ed59" name="ae845194e7e87fccd3b7d4c9ecfb5ed59"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>run_tick</b> (const ossia::token_request &amp;tk, ossia::exec_state_facade st) noexcept</td></tr>
+<tr class="separator:ae845194e7e87fccd3b7d4c9ecfb5ed59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a37f828cb3238d908587cb5f60735bdee" id="r_a37f828cb3238d908587cb5f60735bdee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a37f828cb3238d908587cb5f60735bdee">write_silence</a> (ossia::audio_channel &amp;ch) const noexcept</td></tr>
+<tr class="separator:a37f828cb3238d908587cb5f60735bdee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0019ab1c04d4d822ad59024f7d4ea1c1" id="r_a0019ab1c04d4d822ad59024f7d4ea1c1"><td class="memItemLeft" align="right" valign="top"><a id="a0019ab1c04d4d822ad59024f7d4ea1c1" name="a0019ab1c04d4d822ad59024f7d4ea1c1"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>silence_cv_outputs</b> () noexcept</td></tr>
+<tr class="separator:a0019ab1c04d4d822ad59024f7d4ea1c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8875417fe5e24d569a7ddc26e843e4ae" id="r_a8875417fe5e24d569a7ddc26e843e4ae"><td class="memItemLeft" align="right" valign="top"><a id="a8875417fe5e24d569a7ddc26e843e4ae" name="a8875417fe5e24d569a7ddc26e843e4ae"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>runSingle</b> (int samples) noexcept</td></tr>
 <tr class="separator:a8875417fe5e24d569a7ddc26e843e4ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -376,6 +401,14 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_renewed</b> {}</td>
 <tr class="separator:a272077b15535152bccfa574b85e2f231"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac5c52defc2b55f83b37ecc26993c709a" id="r_ac5c52defc2b55f83b37ecc26993c709a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#ac5c52defc2b55f83b37ecc26993c709a">m_notesOff</a> {}</td></tr>
 <tr class="separator:ac5c52defc2b55f83b37ecc26993c709a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec8dc7e949d5a9ecf44394c831b555de" id="r_aec8dc7e949d5a9ecf44394c831b555de"><td class="memItemLeft" align="right" valign="top"><a id="aec8dc7e949d5a9ecf44394c831b555de" name="aec8dc7e949d5a9ecf44394c831b555de"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_primaryFree</b> {true}</td></tr>
+<tr class="memdesc:aec8dc7e949d5a9ecf44394c831b555de"><td class="mdescLeft">&#160;</td><td class="mdescRight">In this tick, voice 0 can run its instance. <br /></td></tr>
+<tr class="separator:aec8dc7e949d5a9ecf44394c831b555de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1b52f2cd894291ce45c3196837646d1" id="r_ae1b52f2cd894291ce45c3196837646d1"><td class="memItemLeft" align="right" valign="top"><a id="ae1b52f2cd894291ce45c3196837646d1" name="ae1b52f2cd894291ce45c3196837646d1"></a>
+uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_restores</b> {}</td></tr>
+<tr class="memdesc:ae1b52f2cd894291ce45c3196837646d1"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_l_v2_1_1_instance_handle.html#af99c7a65ca9d07ece16964ed9b41b2e1">InstanceHandle::restores</a> of that instance, when its controls came. <br /></td></tr>
+<tr class="separator:ae1b52f2cd894291ce45c3196837646d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad05020e763c4ab9ad39c88ac5824c5ac" id="r_ad05020e763c4ab9ad39c88ac5824c5ac"><td class="memItemLeft" align="right" valign="top"><a id="ad05020e763c4ab9ad39c88ac5824c5ac" name="ad05020e763c4ab9ad39c88ac5824c5ac"></a>
 struct <a class="el" href="struct_l_v2_1_1lv2__node_1_1buffer__span.html">LV2::lv2_node::buffer_span</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_span</b></td></tr>
 <tr class="separator:ad05020e763c4ab9ad39c88ac5824c5ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -975,8 +1008,8 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
 
 </div>
 </div>
-<a id="ae64cf2addfdfce19ed370da313c4dd50" name="ae64cf2addfdfce19ed370da313c4dd50"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae64cf2addfdfce19ed370da313c4dd50">&#9670;&#160;</a></span>write_notes_off()</h2>
+<a id="a450f91f5f53fc61a81236d71c40f03e1" name="a450f91f5f53fc61a81236d71c40f03e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a450f91f5f53fc61a81236d71c40f03e1">&#9670;&#160;</a></span>write_notes_off()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -989,9 +1022,25 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
         <tr>
           <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::write_notes_off </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_iterator.html">Iterator</a> &amp;&#160;</td>
-          <td class="paramname"><em>it</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;&#160;</td>
+          <td class="paramname"><em>v</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="struct_iterator.html">Iterator</a> &amp;&#160;</td>
+          <td class="paramname"><em>it</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::size_t&#160;</td>
+          <td class="paramname"><em>input</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
   </td>
@@ -1000,7 +1049,7 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>CC#120 (All Sound Off) and CC#123 (All Notes Off) on every channel, when all_notes_off() asked for them </p>
+<p>CC#120 (All Sound Off) and CC#123 (All Notes Off) on every channel, when all_notes_off() asked for them, on the first MIDI input, or on all of an instance that did not get some messages </p>
 
 </div>
 </div>
@@ -1061,6 +1110,35 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
 
 </div>
 </div>
+<a id="a37f828cb3238d908587cb5f60735bdee" name="a37f828cb3238d908587cb5f60735bdee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37f828cb3238d908587cb5f60735bdee">&#9670;&#160;</a></span>write_silence()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::write_silence </td>
+          <td>(</td>
+          <td class="paramtype">ossia::audio_channel &amp;&#160;</td>
+          <td class="paramname"><em>ch</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The outputs of an instance that does not run: silence, not nothing, which a virtual audio address takes for "as before" </p>
+
+</div>
+</div>
 <a id="af577dd03abf61ef5e4832eebf82f6552" name="af577dd03abf61ef5e4832eebf82f6552"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af577dd03abf61ef5e4832eebf82f6552">&#9670;&#160;</a></span>writeAtomIns()</h2>
 
@@ -1090,8 +1168,8 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
 
 </div>
 </div>
-<a id="a6e19709747c81b209688d9fe6aaf7efa" name="a6e19709747c81b209688d9fe6aaf7efa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e19709747c81b209688d9fe6aaf7efa">&#9670;&#160;</a></span>writeTime()</h2>
+<a id="a3da05ccb31408f700cfacd15b29bce2e" name="a3da05ccb31408f700cfacd15b29bce2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3da05ccb31408f700cfacd15b29bce2e">&#9670;&#160;</a></span>writeTime()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1104,9 +1182,19 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
         <tr>
           <td class="memname">void <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::writeTime </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="struct_iterator.html">Iterator</a> &amp;&#160;</td>
-          <td class="paramname"><em>it</em></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="struct_l_v2_1_1voice.html">voice</a> &amp;&#160;</td>
+          <td class="paramname"><em>v</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="struct_iterator.html">Iterator</a> &amp;&#160;</td>
+          <td class="paramname"><em>it</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
   </td>

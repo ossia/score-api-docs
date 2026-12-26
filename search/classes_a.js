@@ -16,11 +16,12 @@ var searchData=
   ['json_5fk_13',['Json_k',['../class_json__k.html',1,'']]],
   ['json_5foutput_14',['json_output',['../structavnd__tools_1_1value__serialization_1_1json__output.html',1,'avnd_tools::value_serialization']]],
   ['json_5freader_15',['json_reader',['../structavnd__tools_1_1value__serialization_1_1json__reader.html',1,'avnd_tools::value_serialization']]],
-  ['jsonobject_16',['JSONObject',['../class_j_s_o_n_object.html',1,'']]],
-  ['jsonreader_17',['JSONReader',['../class_j_s_o_n_reader.html',1,'']]],
-  ['jsonvalue_18',['JsonValue',['../struct_json_value.html',1,'']]],
-  ['jsonwriter_19',['JSONWriter',['../class_j_s_o_n_writer.html',1,'']]],
-  ['jssystem_20',['JsSystem',['../class_j_s_1_1_js_system.html',1,'JS']]],
-  ['jsutils_21',['JsUtils',['../class_j_s_1_1_js_utils.html',1,'JS']]],
-  ['jsviewcontext_22',['JsViewContext',['../class_j_s_1_1_js_view_context.html',1,'JS']]]
+  ['jsondatareader_16',['JSONDataReader',['../class_dataset_1_1_j_s_o_n_data_reader.html',1,'Dataset']]],
+  ['jsonobject_17',['JSONObject',['../class_j_s_o_n_object.html',1,'']]],
+  ['jsonreader_18',['JSONReader',['../class_j_s_o_n_reader.html',1,'']]],
+  ['jsonvalue_19',['JsonValue',['../struct_json_value.html',1,'']]],
+  ['jsonwriter_20',['JSONWriter',['../class_j_s_o_n_writer.html',1,'']]],
+  ['jssystem_21',['JsSystem',['../class_j_s_1_1_js_system.html',1,'JS']]],
+  ['jsutils_22',['JsUtils',['../class_j_s_1_1_js_utils.html',1,'JS']]],
+  ['jsviewcontext_23',['JsViewContext',['../class_j_s_1_1_js_view_context.html',1,'JS']]]
 ];

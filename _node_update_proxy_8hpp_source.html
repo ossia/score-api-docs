@@ -186,13 +186,14 @@ $(document).ready(function(){initNavTree('_node_update_proxy_8hpp_source.html','
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  ossia::value refreshRemoteValue(<span class="keyword">const</span> <a class="code hl_struct" href="struct_state_1_1_address.html">State::Address</a>&amp;) <span class="keyword">const</span>;</div>
 <div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  std::optional&lt;ossia::value&gt; try_refreshRemoteValue(<span class="keyword">const</span> <a class="code hl_struct" href="struct_state_1_1_address.html">State::Address</a>&amp;) <span class="keyword">const</span>;</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="keywordtype">void</span> refreshRemoteValues(<span class="keyword">const</span> Device::NodeList&amp;);</div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span> </div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordtype">void</span> rec_addNode(<a class="code hl_class" href="class_tree_path.html">Device::NodePath</a> parentPath, <span class="keyword">const</span> <a class="code hl_class" href="class_tree_node.html">Device::Node</a>&amp; node, <span class="keywordtype">int</span> row);</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>};</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  std::optional&lt;ossia::value&gt; try_refreshRemotePart(<span class="keyword">const</span> <a class="code hl_struct" href="struct_state_1_1_address_accessor.html">State::AddressAccessor</a>&amp;) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordtype">void</span> refreshRemoteValues(<span class="keyword">const</span> Device::NodeList&amp;);</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span> </div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span>  <span class="keywordtype">void</span> rec_addNode(<a class="code hl_class" href="class_tree_path.html">Device::NodePath</a> parentPath, <span class="keyword">const</span> <a class="code hl_class" href="class_tree_node.html">Device::Node</a>&amp; node, <span class="keywordtype">int</span> row);</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>};</div>
 </div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>}</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>}</div>
 <div class="ttc" id="aclass_device_1_1_device_interface_html"><div class="ttname"><a href="class_device_1_1_device_interface.html">Device::DeviceInterface</a></div><div class="ttdef"><b>Definition</b> DeviceInterface.hpp:112</div></div>
 <div class="ttc" id="aclass_explorer_1_1_node_update_proxy_html"><div class="ttname"><a href="class_explorer_1_1_node_update_proxy.html">Explorer::NodeUpdateProxy</a></div><div class="ttdoc">The NodeUpdateProxy class.</div><div class="ttdef"><b>Definition</b> NodeUpdateProxy.hpp:40</div></div>
 <div class="ttc" id="aclass_tree_node_html"><div class="ttname"><a href="class_tree_node.html">TreeNode&lt; DeviceExplorerNode &gt;</a></div></div>

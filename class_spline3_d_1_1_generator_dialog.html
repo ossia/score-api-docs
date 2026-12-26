@@ -115,7 +115,8 @@ Inheritance diagram for Spline3D::GeneratorDialog:</div>
  <div class="center">
   <img src="class_spline3_d_1_1_generator_dialog.png" usemap="#Spline3D::GeneratorDialog_map" alt=""/>
   <map id="Spline3D::GeneratorDialog_map" name="Spline3D::GeneratorDialog_map">
-<area href="class_process_1_1_script_dialog.html" alt="Process::ScriptDialog" shape="rect" coords="0,56,162,80"/>
+<area href="class_process_1_1_script_dialog.html" alt="Process::ScriptDialog" shape="rect" coords="86,56,248,80"/>
+<area href="classscore_1_1_applied_on_save.html" title="A widget whose content reaches the score only when the user asks, such as a script,..." alt="score::AppliedOnSave" shape="rect" coords="172,0,334,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -148,6 +149,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>openInExternalEditor<
 <tr class="memitem:ac5b9bcd05e5e0f31aa112ad43e3ac159 inherit pub_methods_class_process_1_1_script_dialog" id="r_ac5b9bcd05e5e0f31aa112ad43e3ac159"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>stopWatchingFile</b> ()</td></tr>
 <tr class="separator:ac5b9bcd05e5e0f31aa112ad43e3ac159 inherit pub_methods_class_process_1_1_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66e5b30473305e4dfcbbb7ff126c66bf inherit pub_methods_class_process_1_1_script_dialog" id="r_a66e5b30473305e4dfcbbb7ff126c66bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_script_dialog.html#a66e5b30473305e4dfcbbb7ff126c66bf">applyBeforeSave</a> (const <a class="el" href="classscore_1_1_document.html">score::Document</a> &amp;saved) override</td></tr>
+<tr class="separator:a66e5b30473305e4dfcbbb7ff126c66bf inherit pub_methods_class_process_1_1_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -175,7 +178,17 @@ const <a class="el" href="class_spline3_d_1_1_process_model.html">ProcessModel</
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
+<tr class="inherit_header pub_static_methods_classscore_1_1_applied_on_save"><td colspan="2" onclick="javascript:toggleInherit('pub_static_methods_classscore_1_1_applied_on_save')"><img src="closed.png" alt="-"/>&#160;Static Public Member Functions inherited from <a class="el" href="classscore_1_1_applied_on_save.html">score::AppliedOnSave</a></td></tr>
+<tr class="memitem:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save" id="r_a051739050648d0646824646d5c2916c6"><td class="memItemLeft" align="right" valign="top">
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>applyFrom</b> (QWidget *widget, const <a class="el" href="classscore_1_1_document.html">Document</a> &amp;saved)</td></tr>
+<tr class="memdesc:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save"><td class="mdescLeft">&#160;</td><td class="mdescRight">Applies the one that <code>widget</code> is, or is in, if any. <br /></td></tr>
+<tr class="separator:a051739050648d0646824646d5c2916c6 inherit pub_static_methods_classscore_1_1_applied_on_save"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_methods_class_process_1_1_script_dialog"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_class_process_1_1_script_dialog')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="class_process_1_1_script_dialog.html">Process::ScriptDialog</a></td></tr>
+<tr class="memitem:a51f3bb4e808b7990acd6ee449a5c4aa4 inherit pro_methods_class_process_1_1_script_dialog" id="r_a51f3bb4e808b7990acd6ee449a5c4aa4"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_script_dialog.html#a51f3bb4e808b7990acd6ee449a5c4aa4">hasUncompiledText</a> () const</td></tr>
+<tr class="memdesc:a51f3bb4e808b7990acd6ee449a5c4aa4 inherit pro_methods_class_process_1_1_script_dialog"><td class="mdescLeft">&#160;</td><td class="mdescRight">The score does not have the text typed here, which on_accepted() gives it.  <br /></td></tr>
+<tr class="separator:a51f3bb4e808b7990acd6ee449a5c4aa4 inherit pro_methods_class_process_1_1_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab85fb2fe7763e413c565d4792ba8e76b inherit pro_methods_class_process_1_1_script_dialog" id="r_ab85fb2fe7763e413c565d4792ba8e76b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_script_dialog.html#ab85fb2fe7763e413c565d4792ba8e76b">wasEdited</a> () const noexcept</td></tr>
+<tr class="separator:ab85fb2fe7763e413c565d4792ba8e76b inherit pro_methods_class_process_1_1_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a67709b332f4dd76d2e50f8703acb0438 inherit pro_methods_class_process_1_1_script_dialog" id="r_a67709b332f4dd76d2e50f8703acb0438"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>hideEvent</b> (QHideEvent *event) override</td></tr>
 <tr class="separator:a67709b332f4dd76d2e50f8703acb0438 inherit pro_methods_class_process_1_1_script_dialog"><td class="memSeparator" colspan="2">&#160;</td></tr>

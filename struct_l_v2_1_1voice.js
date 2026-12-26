@@ -7,6 +7,7 @@ var struct_l_v2_1_1voice =
     [ "atom_timePosition_shared", "struct_l_v2_1_1voice.html#abe1a6bb392e8b61a63e3a2789ba2c511", null ],
     [ "midi_1to2", "struct_l_v2_1_1voice.html#a0e31f3efecaaba9dd8eb1cf7a0ecc62a", null ],
     [ "midi_2to1", "struct_l_v2_1_1voice.html#abe649d5daf74510bbc02f0c0e19369b6", null ],
+    [ "notes_off_left", "struct_l_v2_1_1voice.html#a3be35333a32300eebe82eb3a048ea0aa", null ],
     [ "patch_again", "struct_l_v2_1_1voice.html#a039d3bc121343017e94c4d82da5c13a1", null ],
     [ "patch_given", "struct_l_v2_1_1voice.html#a44e1054807532611d4eceb707cffeb13", null ],
     [ "patch_told", "struct_l_v2_1_1voice.html#a0c12ccd926061fa51c69f9f61fd6a328", null ],

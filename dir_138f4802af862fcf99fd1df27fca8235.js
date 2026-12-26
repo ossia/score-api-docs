@@ -1,7 +1,6 @@
 var dir_138f4802af862fcf99fd1df27fca8235 =
 [
     [ "BackgroundDevice.hpp", "_background_device_8hpp_source.html", null ],
-    [ "CollapsibleSection.hpp", "_collapsible_section_8hpp_source.html", null ],
     [ "DesktopLayout.hpp", "_desktop_layout_8hpp_source.html", null ],
     [ "MultiWindowDevice.hpp", "_multi_window_device_8hpp_source.html", null ],
     [ "OffscreenDevice.hpp", "_offscreen_device_8hpp_source.html", null ],

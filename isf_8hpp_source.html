@@ -239,7 +239,7 @@ $(document).ready(function(){initNavTree('isf_8hpp_source.html',''); initResizab
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span><span class="comment">//                       &quot;greater_equal&quot; (not &quot;less_equal&quot;).</span></div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="keyword">struct </span>sampler_config</div>
 <div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>{</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  std::string wrap;       <span class="comment">// Applied to all 3 axes if individual WRAP_S/T/R unset</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  std::string <a class="code hl_function" href="namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5">wrap</a>;       <span class="comment">// Applied to all 3 axes if individual WRAP_S/T/R unset</span></div>
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  std::string wrap_s;</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  std::string wrap_t;</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  std::string wrap_r;</div>
@@ -316,7 +316,7 @@ $(document).ready(function(){initNavTree('isf_8hpp_source.html',''); initResizab
 <div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span><span class="keyword">struct </span>audio_sampler_config</div>
 <div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>{</div>
 <div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  std::string filter; <span class="comment">// &quot;nearest&quot; or &quot;linear&quot; (default)</span></div>
-<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>  std::string wrap;   <span class="comment">// &quot;repeat&quot;, &quot;clamp_to_edge&quot;/&quot;clamp&quot;, &quot;mirror&quot;/&quot;mirrored_repeat&quot;</span></div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>  std::string <a class="code hl_function" href="namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5">wrap</a>;   <span class="comment">// &quot;repeat&quot;, &quot;clamp_to_edge&quot;/&quot;clamp&quot;, &quot;mirror&quot;/&quot;mirrored_repeat&quot;</span></div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>};</div>
 <div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span> </div>
 <div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span><span class="keyword">struct </span>audio_input</div>
@@ -1447,6 +1447,7 @@ $(document).ready(function(){initNavTree('isf_8hpp_source.html',''); initResizab
 <div class="line"><a id="l01345" name="l01345"></a><span class="lineno"> 1345</span>  <span class="keywordtype">void</span> parse_csf();</div>
 <div class="line"><a id="l01346" name="l01346"></a><span class="lineno"> 1346</span>};</div>
 <div class="line"><a id="l01347" name="l01347"></a><span class="lineno"> 1347</span>}</div>
+<div class="ttc" id="anamespace_dataset_1_1_playback_html_aa80474a29d4363d0a8aee7292a2fa7e5"><div class="ttname"><a href="namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5">Dataset::Playback::wrap</a></div><div class="ttdeci">double wrap(double ns, int64_t loopNs) noexcept</div><div class="ttdoc">Into [0, loopNs).</div><div class="ttdef"><b>Definition</b> Playback.hpp:327</div></div>
 <div class="ttc" id="anamespace_ui_1_1_monitor_html_a4de9f5d0749dd4845d4752960f06a898"><div class="ttname"><a href="namespace_ui_1_1_monitor.html#a4de9f5d0749dd4845d4752960f06a898">Ui::Monitor::resolve</a></div><div class="ttdeci">ChannelLayout resolve(ChannelLayout l, int channels) noexcept</div><div class="ttdef"><b>Definition</b> ChannelLayout.hpp:56</div></div>
 <div class="ttc" id="anamespacescore_html_a462d170c9a5df05d2e41fe25c1b61853a88183b946cc5f0e8c96b2e66e1c74a7e"><div class="ttname"><a href="namespacescore.html#a462d170c9a5df05d2e41fe25c1b61853a88183b946cc5f0e8c96b2e66e1c74a7e">score::NvidiaGlxVendorState::Unknown</a></div><div class="ttdeci">@ Unknown</div><div class="ttdoc">Versions unreadable; treated as usable.</div></div>
 </div><!-- fragment --></div><!-- contents -->

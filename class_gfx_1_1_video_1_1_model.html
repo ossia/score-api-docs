@@ -140,9 +140,12 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>absolutePath</b> (
 <tr class="memitem:ae648c5932cd616c90bfb8c8a563a9034" id="r_ae648c5932cd616c90bfb8c8a563a9034"><td class="memItemLeft" align="right" valign="top"><a id="ae648c5932cd616c90bfb8c8a563a9034" name="ae648c5932cd616c90bfb8c8a563a9034"></a>
 QString&#160;</td><td class="memItemRight" valign="bottom"><b>path</b> () const noexcept</td></tr>
 <tr class="separator:ae648c5932cd616c90bfb8c8a563a9034"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a668bd78838d8c1481bc207812ea5f27e" id="r_a668bd78838d8c1481bc207812ea5f27e"><td class="memItemLeft" align="right" valign="top"><a id="a668bd78838d8c1481bc207812ea5f27e" name="a668bd78838d8c1481bc207812ea5f27e"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>setPath</b> (const QString &amp;f)</td></tr>
+<tr class="memitem:a668bd78838d8c1481bc207812ea5f27e" id="r_a668bd78838d8c1481bc207812ea5f27e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_video_1_1_model.html#a668bd78838d8c1481bc207812ea5f27e">setPath</a> (const QString &amp;f)</td></tr>
 <tr class="separator:a668bd78838d8c1481bc207812ea5f27e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d81d9647de40fdee3dcbb7cbdba8a34" id="r_a3d81d9647de40fdee3dcbb7cbdba8a34"><td class="memItemLeft" align="right" valign="top"><a id="a3d81d9647de40fdee3dcbb7cbdba8a34" name="a3d81d9647de40fdee3dcbb7cbdba8a34"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setFile</b> (const QString &amp;f, <a class="el" href="struct_time_val.html">TimeVal</a> loop)</td></tr>
+<tr class="memdesc:a3d81d9647de40fdee3dcbb7cbdba8a34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the file with a loop length known already: nothing is read. <br /></td></tr>
+<tr class="separator:a3d81d9647de40fdee3dcbb7cbdba8a34"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a41e1f2737145bdd5212d18ed0b4a5446" id="r_a41e1f2737145bdd5212d18ed0b4a5446"><td class="memItemLeft" align="right" valign="top"><a id="a41e1f2737145bdd5212d18ed0b4a5446" name="a41e1f2737145bdd5212d18ed0b4a5446"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>pathChanged</b> (const QString &amp;f)</td></tr>
 <tr class="separator:a41e1f2737145bdd5212d18ed0b4a5446"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -633,6 +636,25 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setDurationAn
 <p>The default implementation covers file- and folder-valued control ports, so only a process that stores a path outside of a port needs to override it; such an override must still call this base implementation. </p>
 
 <p>Reimplemented from <a class="el" href="class_process_1_1_process_model.html#a449468f1c8afa5aa82ef3b5e4aa20618">Process::ProcessModel</a>.</p>
+
+</div>
+</div>
+<a id="a668bd78838d8c1481bc207812ea5f27e" name="a668bd78838d8c1481bc207812ea5f27e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a668bd78838d8c1481bc207812ea5f27e">&#9670;&#160;</a></span>setPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::Video::Model::setPath </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>f</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The loop becomes as long as the file, which is read for it. A stream is not read and leaves the loop as it is. </p>
 
 </div>
 </div>

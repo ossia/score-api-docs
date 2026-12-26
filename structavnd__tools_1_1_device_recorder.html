@@ -106,7 +106,9 @@ $(document).ready(function(){initNavTree('structavnd__tools_1_1_device_recorder.
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="structavnd__tools_1_1_device_recorder-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">avnd_tools::DeviceRecorder Struct Reference</div></div>
 </div><!--header-->
@@ -122,32 +124,30 @@ Inheritance diagram for avnd_tools::DeviceRecorder:</div>
 </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Records the input into a CSV. To record an entire device: can be a pattern expression such as foo://</p>
-<p>Writing to the disk is done in a worker thread as is tradition. </p>
+<p>The execution thread reads the device: it takes the values of a row at its tick, and plays the rows of a file at the time of the tick. The files are read and written on score's task pool, by one job at a time, which never touches the device nor the document: the execution thread queues it commands, rows of values included, without lock nor allocation on a tick. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1activate__message.html">activate_message</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1command.html">command</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the object asks of its files, run in order by <a class="el" href="structavnd__tools_1_1_device_recorder_1_1files.html#a9edc9496720b04cd25e7fdca76907056" title="On a pool thread.">files::drain</a>.  <a href="structavnd__tools_1_1_device_recorder_1_1command.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1files.html">files</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1inputs__t.html">inputs_t</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1playback__message.html">playback_message</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1player__thread.html">player_thread</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1process__message.html">process_message</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1recorder__thread.html">recorder_thread</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1reset__message.html">reset_message</a></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1reset__path__message.html">reset_path_message</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder_1_1table.html">table</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">What a file holds, read on the pool for the execution thread to play.  <a href="structavnd__tools_1_1_device_recorder_1_1table.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:a6f1f7591af573da224db866e781d0412" id="r_a6f1f7591af573da224db866e781d0412"><td class="memItemLeft" align="right" valign="top"><a id="a6f1f7591af573da224db866e781d0412" name="a6f1f7591af573da224db866e781d0412"></a>
-using&#160;</td><td class="memItemRight" valign="bottom"><b>worker_message</b> = ossia::variant&lt; std::unique_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1reset__message.html">reset_message</a> &gt;, <a class="el" href="structavnd__tools_1_1_device_recorder_1_1reset__path__message.html">reset_path_message</a>, <a class="el" href="structavnd__tools_1_1_device_recorder_1_1process__message.html">process_message</a>, <a class="el" href="structavnd__tools_1_1_device_recorder_1_1playback__message.html">playback_message</a>, <a class="el" href="structavnd__tools_1_1_device_recorder_1_1activate__message.html">activate_message</a> &gt;</td></tr>
-<tr class="separator:a6f1f7591af573da224db866e781d0412"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdff315219c22569dc4996323d1f9d04" id="r_abdff315219c22569dc4996323d1f9d04"><td class="memItemLeft" align="right" valign="top"><a id="abdff315219c22569dc4996323d1f9d04" name="abdff315219c22569dc4996323d1f9d04"></a>
+using&#160;</td><td class="memItemRight" valign="bottom"><b>mode_type</b> = decltype(std::declval&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1inputs__t.html">inputs_t</a> &amp; &gt;().mode.value)</td></tr>
+<tr class="separator:abdff315219c22569dc4996323d1f9d04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8fd03d05d034b509e8f4a9e57cd128f6" id="r_a8fd03d05d034b509e8f4a9e57cd128f6"><td class="memItemLeft" align="right" valign="top"><a id="a8fd03d05d034b509e8f4a9e57cd128f6" name="a8fd03d05d034b509e8f4a9e57cd128f6"></a>
 using&#160;</td><td class="memItemRight" valign="bottom"><b>tick</b> = halp::tick_musical</td></tr>
 <tr class="separator:a8fd03d05d034b509e8f4a9e57cd128f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -166,6 +166,10 @@ ossia team Record the messages of a device at regular interval&#160;</td><td cla
 <tr class="memitem:abeae78a6e8a1dcb4561671e9d9765a15" id="r_abeae78a6e8a1dcb4561671e9d9765a15"><td class="memItemLeft" align="right" valign="top"><a id="abeae78a6e8a1dcb4561671e9d9765a15" name="abeae78a6e8a1dcb4561671e9d9765a15"></a>
 ossia team Record the messages of a device at regular interval bde7&#160;</td><td class="memItemRight" valign="bottom"><b>halp_meta</b> (manual_url, &quot;https://ossia.io/score-docs/processes/csv-recorder.html#csv-recorder&quot;) enum Separator</td></tr>
 <tr class="separator:abeae78a6e8a1dcb4561671e9d9765a15"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20d0481b5f694ba9990a6eb6a08aa64e" id="r_a20d0481b5f694ba9990a6eb6a08aa64e"><td class="memItemLeft" align="right" valign="top"><a id="a20d0481b5f694ba9990a6eb6a08aa64e" name="a20d0481b5f694ba9990a6eb6a08aa64e"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>send</b> (<a class="el" href="structavnd__tools_1_1_device_recorder_1_1command.html">command</a> &amp;c)</td></tr>
+<tr class="memdesc:a20d0481b5f694ba9990a6eb6a08aa64e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the command was queued. <br /></td></tr>
+<tr class="separator:a20d0481b5f694ba9990a6eb6a08aa64e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab7b8bc4ca1a8523a1287902a3ff6d2bd" id="r_ab7b8bc4ca1a8523a1287902a3ff6d2bd"><td class="memItemLeft" align="right" valign="top"><a id="ab7b8bc4ca1a8523a1287902a3ff6d2bd" name="ab7b8bc4ca1a8523a1287902a3ff6d2bd"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setMode</b> ()</td></tr>
 <tr class="separator:ab7b8bc4ca1a8523a1287902a3ff6d2bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -175,9 +179,35 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>prepare</b> ()</td></
 <tr class="memitem:ae35a5efd00825ed91827ca6396bc836e" id="r_ae35a5efd00825ed91827ca6396bc836e"><td class="memItemLeft" align="right" valign="top"><a id="ae35a5efd00825ed91827ca6396bc836e" name="ae35a5efd00825ed91827ca6396bc836e"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>update</b> ()</td></tr>
 <tr class="separator:ae35a5efd00825ed91827ca6396bc836e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1aa2e0d6ad61b73e706bec68ccd84eaf" id="r_a1aa2e0d6ad61b73e706bec68ccd84eaf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder.html#a1aa2e0d6ad61b73e706bec68ccd84eaf">configure</a> ()</td></tr>
+<tr class="separator:a1aa2e0d6ad61b73e706bec68ccd84eaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55a10b196ae6f89d6bf966cb2a61624c" id="r_a55a10b196ae6f89d6bf966cb2a61624c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder.html#a55a10b196ae6f89d6bf966cb2a61624c">flush</a> ()</td></tr>
+<tr class="separator:a55a10b196ae6f89d6bf966cb2a61624c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea382da848083275c3a59b29aa35cd29" id="r_aea382da848083275c3a59b29aa35cd29"><td class="memItemLeft" align="right" valign="top"><a id="aea382da848083275c3a59b29aa35cd29" name="aea382da848083275c3a59b29aa35cd29"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>retire</b> (std::unique_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1table.html">table</a> &gt; t)</td></tr>
+<tr class="separator:aea382da848083275c3a59b29aa35cd29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a540e766de4ffc3c3eb2f5c2069ba4e89" id="r_a540e766de4ffc3c3eb2f5c2069ba4e89"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder.html#a540e766de4ffc3c3eb2f5c2069ba4e89">remap</a> ()</td></tr>
+<tr class="separator:a540e766de4ffc3c3eb2f5c2069ba4e89"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2adf7d0ba1feb66af8bfbca11185335c" id="r_a2adf7d0ba1feb66af8bfbca11185335c"><td class="memItemLeft" align="right" valign="top"><a id="a2adf7d0ba1feb66af8bfbca11185335c" name="a2adf7d0ba1feb66af8bfbca11185335c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>record</b> (int64_t time_ns)</td></tr>
+<tr class="separator:a2adf7d0ba1feb66af8bfbca11185335c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af496e3c7387bf0c6f8742ee78fe34206" id="r_af496e3c7387bf0c6f8742ee78fe34206"><td class="memItemLeft" align="right" valign="top"><a id="af496e3c7387bf0c6f8742ee78fe34206" name="af496e3c7387bf0c6f8742ee78fe34206"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>push_row</b> (const std::vector&lt; ossia::value &gt; &amp;row)</td></tr>
+<tr class="separator:af496e3c7387bf0c6f8742ee78fe34206"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8698330dbec103d595fda3a2a1da6951" id="r_a8698330dbec103d595fda3a2a1da6951"><td class="memItemLeft" align="right" valign="top"><a id="a8698330dbec103d595fda3a2a1da6951" name="a8698330dbec103d595fda3a2a1da6951"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>play</b> (int64_t time_ns, bool loops)</td></tr>
+<tr class="separator:a8698330dbec103d595fda3a2a1da6951"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b28732645c78f305c0936796b296ad3" id="r_a7b28732645c78f305c0936796b296ad3"><td class="memItemLeft" align="right" valign="top"><a id="a7b28732645c78f305c0936796b296ad3" name="a7b28732645c78f305c0936796b296ad3"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>operator()</b> (const halp::tick_musical &amp;tk)</td></tr>
 <tr class="separator:a7b28732645c78f305c0936796b296ad3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:afeae9296238d321920458d96f12b4402" id="r_afeae9296238d321920458d96f12b4402"><td class="memItemLeft" align="right" valign="top"><a id="afeae9296238d321920458d96f12b4402" name="afeae9296238d321920458d96f12b4402"></a>
+static constexpr char&#160;</td><td class="memItemRight" valign="bottom"><b>separator_char</b> (Separator sep) noexcept</td></tr>
+<tr class="separator:afeae9296238d321920458d96f12b4402"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6d48fc8b405ecf3c0a2fb94a8e716292" id="r_a6d48fc8b405ecf3c0a2fb94a8e716292"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder.html#a6d48fc8b405ecf3c0a2fb94a8e716292">map_addresses</a> (const std::vector&lt; std::string &gt; &amp;addresses, const std::vector&lt; ossia::net::node_base * &gt; &amp;roots, std::vector&lt; ossia::net::node_base * &gt; &amp;nodes)</td></tr>
+<tr class="separator:a6d48fc8b405ecf3c0a2fb94a8e716292"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -192,20 +222,17 @@ struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="memitem:af5dbcd2b1c8e8d3789944bf91e0588d3" id="r_af5dbcd2b1c8e8d3789944bf91e0588d3"><td class="memItemLeft" ><a id="af5dbcd2b1c8e8d3789944bf91e0588d3" name="af5dbcd2b1c8e8d3789944bf91e0588d3"></a>
 struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a29fa2a3972b54bf023c61e7f39b7160b" id="r_a29fa2a3972b54bf023c61e7f39b7160b"><td class="memItemLeft" >
-&#160;&#160;&#160;std::function&lt; void(worker_message)&gt;&#160;&#160;&#160;<b>request</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a29fa2a3972b54bf023c61e7f39b7160b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46e60d692768aad01c681381394ce056" id="r_a46e60d692768aad01c681381394ce056"><td class="memItemLeft" >
+&#160;&#160;&#160;std::function&lt; void(std::shared_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1files.html">files</a> &gt;)&gt;&#160;&#160;&#160;<b>request</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a46e60d692768aad01c681381394ce056"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af5dbcd2b1c8e8d3789944bf91e0588d3" id="r_af5dbcd2b1c8e8d3789944bf91e0588d3"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>worker</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:af5dbcd2b1c8e8d3789944bf91e0588d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d95ff15d3066a9a2930d829388ccf32" id="r_a6d95ff15d3066a9a2930d829388ccf32"><td class="memItemLeft" align="right" valign="top"><a id="a6d95ff15d3066a9a2930d829388ccf32" name="a6d95ff15d3066a9a2930d829388ccf32"></a>
 const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>ossia_document_context</b> {}</td></tr>
 <tr class="separator:a6d95ff15d3066a9a2930d829388ccf32"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5d9cf2af8d12765511c2cfa9b2ebc443" id="r_a5d9cf2af8d12765511c2cfa9b2ebc443"><td class="memItemLeft" align="right" valign="top"><a id="a5d9cf2af8d12765511c2cfa9b2ebc443" name="a5d9cf2af8d12765511c2cfa9b2ebc443"></a>
-std::shared_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1recorder__thread.html">recorder_thread</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>record_impl</b></td></tr>
-<tr class="separator:a5d9cf2af8d12765511c2cfa9b2ebc443"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a71fc90b100034d0fc9922a90b1af5f1d" id="r_a71fc90b100034d0fc9922a90b1af5f1d"><td class="memItemLeft" align="right" valign="top"><a id="a71fc90b100034d0fc9922a90b1af5f1d" name="a71fc90b100034d0fc9922a90b1af5f1d"></a>
-std::shared_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1player__thread.html">player_thread</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>play_impl</b></td></tr>
-<tr class="separator:a71fc90b100034d0fc9922a90b1af5f1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0b542913effacefc91d501f116f7b4e4" id="r_a0b542913effacefc91d501f116f7b4e4"><td class="memItemLeft" align="right" valign="top"><a id="a0b542913effacefc91d501f116f7b4e4" name="a0b542913effacefc91d501f116f7b4e4"></a>
+std::shared_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1files.html">files</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_files</b></td></tr>
+<tr class="separator:a0b542913effacefc91d501f116f7b4e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad6b6f543a8a8388397d7e3bfe70d3eb8" id="r_ad6b6f543a8a8388397d7e3bfe70d3eb8"><td class="memItemLeft" align="right" valign="top"><a id="ad6b6f543a8a8388397d7e3bfe70d3eb8" name="ad6b6f543a8a8388397d7e3bfe70d3eb8"></a>
 std::optional&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>first_message_sent_pos</b></td></tr>
 <tr class="separator:ad6b6f543a8a8388397d7e3bfe70d3eb8"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -215,6 +242,58 @@ std::optional&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom
 <tr class="memitem:a117e4fee28e2e58e8b83af0401a19a88" id="r_a117e4fee28e2e58e8b83af0401a19a88"><td class="memItemLeft" align="right" valign="top"><a id="a117e4fee28e2e58e8b83af0401a19a88" name="a117e4fee28e2e58e8b83af0401a19a88"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>started</b> {}</td></tr>
 <tr class="separator:a117e4fee28e2e58e8b83af0401a19a88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27dd06537a2660d10745dc2103062b17" id="r_a27dd06537a2660d10745dc2103062b17"><td class="memItemLeft" align="right" valign="top"><a id="a27dd06537a2660d10745dc2103062b17" name="a27dd06537a2660d10745dc2103062b17"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>roots_changed</b> {}</td></tr>
+<tr class="separator:a27dd06537a2660d10745dc2103062b17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb5a15bce7c0eb5d22c81b2332f09b80" id="r_afb5a15bce7c0eb5d22c81b2332f09b80"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder.html#afb5a15bce7c0eb5d22c81b2332f09b80">m_generation</a> {}</td></tr>
+<tr class="separator:afb5a15bce7c0eb5d22c81b2332f09b80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4823b0c22c61a57edbe439c265529e5" id="r_ae4823b0c22c61a57edbe439c265529e5"><td class="memItemLeft" align="right" valign="top"><a id="ae4823b0c22c61a57edbe439c265529e5" name="ae4823b0c22c61a57edbe439c265529e5"></a>
+std::optional&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1command.html">command</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_pending_config</b></td></tr>
+<tr class="separator:ae4823b0c22c61a57edbe439c265529e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1142192168d60f4224d68f11e9ec9faa" id="r_a1142192168d60f4224d68f11e9ec9faa"><td class="memItemLeft" align="right" valign="top"><a id="a1142192168d60f4224d68f11e9ec9faa" name="a1142192168d60f4224d68f11e9ec9faa"></a>
+std::vector&lt; std::unique_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1table.html">table</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_to_retire</b></td></tr>
+<tr class="separator:a1142192168d60f4224d68f11e9ec9faa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a874ee9b93d6dc8bb32548a31da521b75" id="r_a874ee9b93d6dc8bb32548a31da521b75"><td class="memItemLeft" align="right" valign="top"><a id="a874ee9b93d6dc8bb32548a31da521b75" name="a874ee9b93d6dc8bb32548a31da521b75"></a>
+std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_rec_columns</b></td></tr>
+<tr class="memdesc:a874ee9b93d6dc8bb32548a31da521b75"><td class="mdescLeft">&#160;</td><td class="mdescRight">The header of the file recorded, and the node of each column now. <br /></td></tr>
+<tr class="separator:a874ee9b93d6dc8bb32548a31da521b75"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad637b683640e0c5266ada0bef6afd7be" id="r_ad637b683640e0c5266ada0bef6afd7be"><td class="memItemLeft" align="right" valign="top"><a id="ad637b683640e0c5266ada0bef6afd7be" name="ad637b683640e0c5266ada0bef6afd7be"></a>
+std::vector&lt; ossia::net::node_base * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_rec_nodes</b></td></tr>
+<tr class="separator:ad637b683640e0c5266ada0bef6afd7be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22c16d270e5418ef445321c37a63d917" id="r_a22c16d270e5418ef445321c37a63d917"><td class="memItemLeft" align="right" valign="top"><a id="a22c16d270e5418ef445321c37a63d917" name="a22c16d270e5418ef445321c37a63d917"></a>
+std::vector&lt; ossia::value &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_spare_row</b></td></tr>
+<tr class="memdesc:a22c16d270e5418ef445321c37a63d917"><td class="mdescLeft">&#160;</td><td class="mdescRight">A row that found no room in the queue, filled again next time. <br /></td></tr>
+<tr class="separator:a22c16d270e5418ef445321c37a63d917"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f3cb1da692ad102e1d5e55d4536ac08" id="r_a6f3cb1da692ad102e1d5e55d4536ac08"><td class="memItemLeft" align="right" valign="top"><a id="a6f3cb1da692ad102e1d5e55d4536ac08" name="a6f3cb1da692ad102e1d5e55d4536ac08"></a>
+int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_dropped_rows</b> {}</td></tr>
+<tr class="memdesc:a6f3cb1da692ad102e1d5e55d4536ac08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rows not recorded as the queue was full. <br /></td></tr>
+<tr class="separator:a6f3cb1da692ad102e1d5e55d4536ac08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0489c027cc5dd25199decd3b4597e83" id="r_ae0489c027cc5dd25199decd3b4597e83"><td class="memItemLeft" align="right" valign="top"><a id="ae0489c027cc5dd25199decd3b4597e83" name="ae0489c027cc5dd25199decd3b4597e83"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_playing</b> {}</td></tr>
+<tr class="memdesc:ae0489c027cc5dd25199decd3b4597e83"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the file played was read for. <br /></td></tr>
+<tr class="separator:ae0489c027cc5dd25199decd3b4597e83"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a95ada3e94560c032b24b915d9b74b3e6" id="r_a95ada3e94560c032b24b915d9b74b3e6"><td class="memItemLeft" align="right" valign="top"><a id="a95ada3e94560c032b24b915d9b74b3e6" name="a95ada3e94560c032b24b915d9b74b3e6"></a>
+Separator&#160;</td><td class="memItemRight" valign="bottom"><b>m_play_separator</b> {}</td></tr>
+<tr class="separator:a95ada3e94560c032b24b915d9b74b3e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a93f7c77b4940410666a06fa0853fead3" id="r_a93f7c77b4940410666a06fa0853fead3"><td class="memItemLeft" align="right" valign="top"><a id="a93f7c77b4940410666a06fa0853fead3" name="a93f7c77b4940410666a06fa0853fead3"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_play_timestamped</b> {}</td></tr>
+<tr class="separator:a93f7c77b4940410666a06fa0853fead3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3cbb29daf266c6da619805a412ce56eb" id="r_a3cbb29daf266c6da619805a412ce56eb"><td class="memItemLeft" align="right" valign="top"><a id="a3cbb29daf266c6da619805a412ce56eb" name="a3cbb29daf266c6da619805a412ce56eb"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_play_path</b></td></tr>
+<tr class="separator:a3cbb29daf266c6da619805a412ce56eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a086bf3e85fdc382bc5afce25e49e2622" id="r_a086bf3e85fdc382bc5afce25e49e2622"><td class="memItemLeft" align="right" valign="top"><a id="a086bf3e85fdc382bc5afce25e49e2622" name="a086bf3e85fdc382bc5afce25e49e2622"></a>
+std::unique_ptr&lt; <a class="el" href="structavnd__tools_1_1_device_recorder_1_1table.html">table</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_table</b></td></tr>
+<tr class="memdesc:a086bf3e85fdc382bc5afce25e49e2622"><td class="mdescLeft">&#160;</td><td class="mdescRight">The file played, and the node of each of its columns now. <br /></td></tr>
+<tr class="separator:a086bf3e85fdc382bc5afce25e49e2622"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a319ab4bc372a97020224843f5dd50e43" id="r_a319ab4bc372a97020224843f5dd50e43"><td class="memItemLeft" align="right" valign="top"><a id="a319ab4bc372a97020224843f5dd50e43" name="a319ab4bc372a97020224843f5dd50e43"></a>
+std::vector&lt; ossia::net::node_base * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_play_nodes</b></td></tr>
+<tr class="separator:a319ab4bc372a97020224843f5dd50e43"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aadbfd7e5996ed2328930e82c01ec14c2" id="r_aadbfd7e5996ed2328930e82c01ec14c2"><td class="memItemLeft" align="right" valign="top"><a id="aadbfd7e5996ed2328930e82c01ec14c2" name="aadbfd7e5996ed2328930e82c01ec14c2"></a>
+int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_play_index</b> {}</td></tr>
+<tr class="separator:aadbfd7e5996ed2328930e82c01ec14c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a016ddd1588920027bfc11675ac9a2537" id="r_a016ddd1588920027bfc11675ac9a2537"><td class="memItemLeft" align="right" valign="top"><a id="a016ddd1588920027bfc11675ac9a2537" name="a016ddd1588920027bfc11675ac9a2537"></a>
+int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_play_origin_ns</b> {}</td></tr>
+<tr class="separator:a016ddd1588920027bfc11675ac9a2537"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_attribs_structavnd__tools_1_1_pattern_object"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_structavnd__tools_1_1_pattern_object')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="structavnd__tools_1_1_pattern_object.html">avnd_tools::PatternObject</a></td></tr>
 <tr class="memitem:aaa1456c02e368e57f97a4a1d4abafc2d inherit pub_attribs_structavnd__tools_1_1_pattern_object" id="r_aaa1456c02e368e57f97a4a1d4abafc2d"><td class="memItemLeft" align="right" valign="top">
 ossia::exec_state_facade&#160;</td><td class="memItemRight" valign="bottom"><b>ossia_state</b></td></tr>
@@ -225,7 +304,173 @@ std::vector&lt; ossia::traversal::path &gt;&#160;</td><td class="memItemRight" v
 <tr class="memitem:a748a69574da625b8791b253d1b42239c inherit pub_attribs_structavnd__tools_1_1_pattern_object" id="r_a748a69574da625b8791b253d1b42239c"><td class="memItemLeft" align="right" valign="top">
 std::vector&lt; ossia::net::node_base * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>roots</b></td></tr>
 <tr class="separator:a748a69574da625b8791b253d1b42239c inherit pub_attribs_structavnd__tools_1_1_pattern_object"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Static Public Attributes</h2></td></tr>
+<tr class="memitem:a113b1eb5a0fdd114542361157401ff63" id="r_a113b1eb5a0fdd114542361157401ff63"><td class="memItemLeft" align="right" valign="top">static constexpr int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structavnd__tools_1_1_device_recorder.html#a113b1eb5a0fdd114542361157401ff63">max_pending_commands</a> = 256</td></tr>
+<tr class="separator:a113b1eb5a0fdd114542361157401ff63"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a1aa2e0d6ad61b73e706bec68ccd84eaf" name="a1aa2e0d6ad61b73e706bec68ccd84eaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1aa2e0d6ad61b73e706bec68ccd84eaf">&#9670;&#160;</a></span>configure()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void avnd_tools::DeviceRecorder::configure </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>On the execution thread: the files open again with the current controls, and record the parameters of the current nodes. </p>
+
+</div>
+</div>
+<a id="a55a10b196ae6f89d6bf966cb2a61624c" name="a55a10b196ae6f89d6bf966cb2a61624c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55a10b196ae6f89d6bf966cb2a61624c">&#9670;&#160;</a></span>flush()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void avnd_tools::DeviceRecorder::flush </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What waits for room in the queue: the configuration first, as the rows after it are of its file. </p>
+
+</div>
+</div>
+<a id="a6d48fc8b405ecf3c0a2fb94a8e716292" name="a6d48fc8b405ecf3c0a2fb94a8e716292"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d48fc8b405ecf3c0a2fb94a8e716292">&#9670;&#160;</a></span>map_addresses()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void avnd_tools::DeviceRecorder::map_addresses </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; std::string &gt; &amp;&#160;</td>
+          <td class="paramname"><em>addresses</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; ossia::net::node_base * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>roots</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::vector&lt; ossia::net::node_base * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>nodes</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The node of each address among the nodes that have a parameter, none where there is none. </p>
+
+</div>
+</div>
+<a id="a540e766de4ffc3c3eb2f5c2069ba4e89" name="a540e766de4ffc3c3eb2f5c2069ba4e89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a540e766de4ffc3c3eb2f5c2069ba4e89">&#9670;&#160;</a></span>remap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void avnd_tools::DeviceRecorder::remap </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The nodes changed: the file recorded keeps its columns, and the columns played go to the nodes of their addresses now. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="afb5a15bce7c0eb5d22c81b2332f09b80" name="afb5a15bce7c0eb5d22c81b2332f09b80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb5a15bce7c0eb5d22c81b2332f09b80">&#9670;&#160;</a></span>m_generation</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t avnd_tools::DeviceRecorder::m_generation {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p><a class="el" href="namespace_execution.html" title="Components used for the execution of a score.">Execution</a> thread. Each configuration has a new generation: a file read for a former one is not played. </p>
+
+</div>
+</div>
+<a id="a113b1eb5a0fdd114542361157401ff63" name="a113b1eb5a0fdd114542361157401ff63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a113b1eb5a0fdd114542361157401ff63">&#9670;&#160;</a></span>max_pending_commands</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr int avnd_tools::DeviceRecorder::max_pending_commands = 256</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The commands the queue holds at least between two jobs. Beyond, a row is dropped: the files are then that many ticks behind already. A configuration or a table to free waits for the next tick instead. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_device_recorder_8hpp_source.html">DeviceRecorder.hpp</a></li>
 </ul>

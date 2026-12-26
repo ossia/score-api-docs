@@ -120,6 +120,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_deferred&#160;:&#160;<a class="el" href="classvst3_1_1vst__node__base.html#a390036fda4567d5ec4299635535a5934">vst3::vst_node_base</a>, <a class="el" href="classvst_1_1vst__node.html#a81cd2b08f631d711a487c653f673f2ee">vst::vst_node&lt; UseDouble, IsSynth &gt;</a></li>
 <li>m_deferred_midi&#160;:&#160;<a class="el" href="class_clap_1_1clap__node__base.html#a65c3ee586078a26448d3807af35d3165">Clap::clap_node_base</a>, <a class="el" href="class_y_s_f_x_1_1_executor_1_1ysfx__node.html#abe534c6827d30ec91e9828e28f56efde">YSFX::Executor::ysfx_node</a></li>
 <li>m_desc&#160;:&#160;<a class="el" href="structavnd__tools_1_1_entity_to_midi.html#a87c1fe659d7a378eb070931d61e83533">avnd_tools::EntityToMidi</a></li>
+<li>m_dropped_rows&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#a6f3cb1da692ad102e1d5e55d4536ac08">avnd_tools::DeviceRecorder</a></li>
 <li>m_edit&#160;:&#160;<a class="el" href="class_clap_1_1clap__node__base.html#a91f2ed4ec3b2869265c425c5aac0093e">Clap::clap_node_base</a></li>
 <li>m_erase_requests&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1looper__node.html#a055871cf3065cb0c734e6e84c433b86a">Nodes::Looper::looper_node&lt; Node &gt;</a></li>
 <li>m_event_ports&#160;:&#160;<a class="el" href="classscore_1_1gfx_1_1_process_node.html#a98d1d10132d8cb758f61901c02c1bd1a">score::gfx::ProcessNode</a></li>
@@ -128,6 +129,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_extend_unit&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1looper__node.html#a03753c2913843e25c4ec6e7036dbc9cb">Nodes::Looper::looper_node&lt; Node &gt;</a></li>
 <li>m_finished&#160;:&#160;<a class="el" href="struct_video_1_1_lib_a_v_decoder.html#a13afbdf213067ad9b390aa68e44bb176">Video::LibAVDecoder</a></li>
 <li>m_forge&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#ae17857ef6261a07bbca875819e80d192">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
+<li>m_generation&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#afb5a15bce7c0eb5d22c81b2332f09b80">avnd_tools::DeviceRecorder</a></li>
 <li>m_grab&#160;:&#160;<a class="el" href="classscore_1_1_double_slider.html#af7b7cff71f99defeb6932531912db7be">score::DoubleSlider</a>, <a class="el" href="classscore_1_1_int_slider.html#a288996b08baaaea7f91daecdab3e7d76">score::IntSlider</a></li>
 <li>m_hardwareDecode&#160;:&#160;<a class="el" href="classscore_1_1gfx_1_1_video_node_base.html#a85e59f4f44f497d8f9f00cb215eb1a72">score::gfx::VideoNodeBase</a></li>
 <li>m_hostImport&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1interop_1_1_cpu_staged_capture.html#a6d5d9bd2a811685455f840587876af22">score::gfx::interop::CpuStagedCapture&lt; Policy &gt;</a></li>
@@ -163,13 +165,19 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_paths&#160;:&#160;<a class="el" href="struct_ui_1_1_midi_display_1_1_node_1_1_layer.html#adb8957dd700fa3323f8876db281a0a1d">Ui::MidiDisplay::Node::Layer</a></li>
 <li>m_pending&#160;:&#160;<a class="el" href="struct_ui_1_1_signal_display_1_1_node_1_1_layer.html#aa836c870dd398ca87181d5f851508c9b">Ui::SignalDisplay::Node::Layer</a></li>
 <li>m_pendingNotesOff&#160;:&#160;<a class="el" href="class_y_s_f_x_1_1_executor_1_1ysfx__node.html#a9e2cd37f4530935ff924fd164481bda0">YSFX::Executor::ysfx_node</a></li>
+<li>m_playing&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#ae0489c027cc5dd25199decd3b4597e83">avnd_tools::DeviceRecorder</a></li>
 <li>m_polyline&#160;:&#160;<a class="el" href="struct_ui_1_1_midi_display_1_1_node_1_1_layer.html#abcdcde0b8b8040d8bdbc6b229fb8ca7e">Ui::MidiDisplay::Node::Layer</a></li>
 <li>m_portScenes&#160;:&#160;<a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a4cb0d5384dd88c926e446bbaa8e8350c">score::gfx::NodeRenderer</a></li>
+<li>m_previousBackup&#160;:&#160;<a class="el" href="class_scenario_1_1_command_1_1_replace_state_base.html#ad4b1376f73729a3b33b90db8442cd9fc">Scenario::Command::ReplaceStateBase</a></li>
+<li>m_primaryFree&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#aec8dc7e949d5a9ecf44394c831b555de">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
+<li>m_process&#160;:&#160;<a class="el" href="class_execution_1_1_state_component_base.html#a4c9b8defc991b2c23625aaaaaefefbda">Execution::StateComponentBase</a></li>
 <li>m_processing&#160;:&#160;<a class="el" href="class_clap_1_1clap__node.html#a14672a6c4bfd98f8085f0d4825c782dd">Clap::clap_node</a></li>
 <li>m_ptsLead&#160;:&#160;<a class="el" href="struct_video_1_1_lib_a_v_decoder.html#ad790cee501b4e490d19e0bead99cc860">Video::LibAVDecoder</a></li>
+<li>m_rec_columns&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#a874ee9b93d6dc8bb32548a31da521b75">avnd_tools::DeviceRecorder</a></li>
 <li>m_renewed&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#a272077b15535152bccfa574b85e2f231">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
 <li>m_repack&#160;:&#160;<a class="el" href="struct_gfx_1_1_pipe_wire_1_1_pipewire_output_node.html#a6e16171a037a8a0cdfa3eab6380b7ff1">Gfx::PipeWire::PipewireOutputNode</a></li>
 <li>m_requests&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1looper__view.html#a16c31d143bd1195cd10787ce24da8fa7">Nodes::Looper::looper_view</a></li>
+<li>m_restores&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#ae1b52f2cd894291ce45c3196837646d1">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
 <li>m_rowPitch&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1interop_1_1_cpu_staged_capture.html#aac713740f49de2f39be144e724df5e7b">score::gfx::interop::CpuStagedCapture&lt; Policy &gt;</a></li>
 <li>m_segments&#160;:&#160;<a class="el" href="class_curve_1_1_command_object_base.html#a11cac483416e03113f04e2a3e9fc52f3">Curve::CommandObjectBase</a></li>
 <li>m_sendStopped&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#aa9115c7b265f9812112fa3e9fe0fc7a8">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
@@ -178,6 +186,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_skipLandingPts&#160;:&#160;<a class="el" href="struct_video_1_1_lib_a_v_decoder.html#aab1e255e902f7ef5dfd16938f52656ff">Video::LibAVDecoder</a></li>
 <li>m_slots&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1interop_1_1_cpu_staged_capture.html#a62bd36279eba40a5ca6f5ecc7ae220c4">score::gfx::interop::CpuStagedCapture&lt; Policy &gt;</a></li>
 <li>m_slotsImportable&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1interop_1_1_cpu_staged_capture.html#ac9b1d0123e8291e8a485a572497f4ebf">score::gfx::interop::CpuStagedCapture&lt; Policy &gt;</a></li>
+<li>m_spare_row&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#a22c16d270e5418ef445321c37a63d917">avnd_tools::DeviceRecorder</a></li>
 <li>m_speed&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1looper__node.html#ab68a411fd4d9eabe99463f3f0e3a2be3">Nodes::Looper::looper_node&lt; Node &gt;</a></li>
 <li>m_start_scripts&#160;:&#160;<a class="el" href="class_j_s_1_1_application_plugin.html#a7ba85de850800a38059fea53dbba4c60">JS::ApplicationPlugin</a></li>
 <li>m_stateValues&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#a60877474a019ef5c52cfe6d66f0fa30a">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
@@ -186,6 +195,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_syncing&#160;:&#160;<a class="el" href="struct_dataflow_1_1_curve_inlet.html#a90bfd7e88c5c6cf1d7bfd0847e59c299">Dataflow::CurveInlet</a></li>
 <li>m_sysexArena&#160;:&#160;<a class="el" href="classvst3_1_1vst__node__base.html#ac243678ea44902143b22cb3b09495eeb">vst3::vst_node_base</a></li>
 <li>m_sysexStream&#160;:&#160;<a class="el" href="classvst_1_1vst__node.html#a68dae22d151d0b93e8cb33b3fac27c9e">vst::vst_node&lt; UseDouble, IsSynth &gt;</a></li>
+<li>m_table&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#a086bf3e85fdc382bc5afce25e49e2622">avnd_tools::DeviceRecorder</a></li>
 <li>m_tag&#160;:&#160;<a class="el" href="struct_gfx_1_1_pipe_wire_1_1_pipewire_output_node.html#aac2fd1dde31be1dff265f7b9dec2e624">Gfx::PipeWire::PipewireOutputNode</a></li>
 <li>m_take_request&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1looper__node.html#a0b01203856ca09d32501f6135c9091a8">Nodes::Looper::looper_node&lt; Node &gt;</a></li>
 <li>m_timeForged&#160;:&#160;<a class="el" href="struct_l_v2_1_1lv2__node.html#a74241ef1698e40b205c63ff423417303">LV2::lv2_node&lt; OnExecStart, OnExecFinished &gt;</a></li>
@@ -195,6 +205,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>m_wrapCache&#160;:&#160;<a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a6afb0a9380b9f227ba66e167c059a92e">score::gfx::NodeRenderer</a></li>
 <li>main&#160;:&#160;<a class="el" href="struct_patternist_1_1pattern__node_1_1grid__point.html#a4b9716a3b1378dfc3311cd212dc9edf2">Patternist::pattern_node::grid_point</a></li>
 <li>main_played&#160;:&#160;<a class="el" href="class_patternist_1_1pattern__node.html#aa92ac39f6713e390a9a97f987db65d15">Patternist::pattern_node</a></li>
+<li>malformed&#160;:&#160;<a class="el" href="struct_dataset_1_1_probe.html#a3c9a4686bcf42ee066ea49315447723f">Dataset::Probe</a>, <a class="el" href="struct_dataset_1_1_table.html#aaa8688881c4eae50c960aed8eb0ce9a3">Dataset::Table</a></li>
 <li>map&#160;:&#160;<a class="el" href="struct_nodes_1_1_midi_util_1_1_node.html#ae6ea8150eacb38388e6a3f71402e7ce8">Nodes::MidiUtil::Node</a></li>
 <li>maps&#160;:&#160;<a class="el" href="struct_protocols_1_1_m_c_u_specific_settings.html#a7a97ff73839908c3e0e7b6d7d2a0e6ca">Protocols::MCUSpecificSettings</a></li>
 <li>margin&#160;:&#160;<a class="el" href="class_dataflow_1_1_cable_drag_auto_scroller.html#aeaede619cfb7c4f75f6cab46efba0315">Dataflow::CableDragAutoScroller</a></li>
@@ -217,6 +228,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>max_memory_text&#160;:&#160;<a class="el" href="struct_nodes_1_1_chord_1_1_node.html#a698731b352df697212fc9ba01b716e39">Nodes::Chord::Node</a></li>
 <li>max_message_size&#160;:&#160;<a class="el" href="structbitfocus_1_1module__handler__base.html#ac852b69cc8cc46de61f504104a086d01">bitfocus::module_handler_base</a></li>
 <li>max_passes&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1pass__stack.html#aee0663d8b037c9b83385044dfa003653">Nodes::Looper::pass_stack&lt; Store, Pass, MaxLayers &gt;</a></li>
+<li>max_pending_commands&#160;:&#160;<a class="el" href="structavnd__tools_1_1_device_recorder.html#a113b1eb5a0fdd114542361157401ff63">avnd_tools::DeviceRecorder</a></li>
 <li>max_preview_size&#160;:&#160;<a class="el" href="class_gfx_1_1_gfx_context.html#a026f5995af4178ddc585af2f4dae9186">Gfx::GfxContext</a></li>
 <li>max_queued&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1view__message.html#aba32101634658db4a0259c82ed32cfd5">Nodes::Looper::view_message</a></li>
 <li>max_ratchet&#160;:&#160;<a class="el" href="class_patternist_1_1pattern__node.html#aea5a89a2cce789e2556a234fe45e01f5">Patternist::pattern_node</a></li>
@@ -226,15 +238,20 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>max_values_as_buttons&#160;:&#160;<a class="el" href="struct_widget_factory_1_1_enum.html#ae567c61547ef575e5e6651f0d8675b03">WidgetFactory::Enum</a></li>
 <li>max_voices&#160;:&#160;<a class="el" href="struct_nodes_1_1_chord_1_1_node.html#aaccb58c95b5c2ca7c7c1f2a5115f5712">Nodes::Chord::Node</a></li>
 <li>maxChannels&#160;:&#160;<a class="el" href="struct_recording_1_1_audio_take.html#a8ab1ef173765ec1547b6674292244f70">Recording::AudioTake</a>, <a class="el" href="struct_recording_1_1_record_options.html#ab4964a2429199872d259aab2aaf508af">Recording::RecordOptions</a></li>
+<li>maxColumnRows&#160;:&#160;<a class="el" href="class_dataset_1_1_settings_tabs.html#a66fba9158f8f4f65e4fe21322c6bcdde">Dataset::SettingsTabs</a></li>
 <li>maxDivision&#160;:&#160;<a class="el" href="struct_patternist_1_1_pattern.html#ab297adf0fd724940b9c125fa2e2cfc6b">Patternist::Pattern</a></li>
 <li>maxFileSeconds&#160;:&#160;<a class="el" href="class_media_1_1_metro_1_1_model.html#a797532d724ccdb69d48432fc213d1b43">Media::Metro::Model</a></li>
+<li>maxGap&#160;:&#160;<a class="el" href="struct_dataset_1_1_node_params.html#a77a357212f241ea24b0efd2b30c477e2">Dataset::NodeParams</a></li>
 <li>maximumUsedFraction&#160;:&#160;<a class="el" href="struct_process_1_1_trim_options.html#a41a01e9b4098dc56e009752d9ad77172">Process::TrimOptions</a></li>
 <li>maxInlineElements&#160;:&#160;<a class="el" href="struct_state_1_1_pretty_print_options.html#a19ad57d0565b5af60ef6c573b8543c1f">State::PrettyPrintOptions</a></li>
 <li>maxOnSizeDepth&#160;:&#160;<a class="el" href="structvst3_1_1_window_container.html#a65daab255347c276636521c5ccd5fbe8">vst3::WindowContainer</a></li>
 <li>maxPatterns&#160;:&#160;<a class="el" href="class_patternist_1_1_process_model.html#a407536512917ac52a2d16fe2e9806bf3">Patternist::ProcessModel</a></li>
+<li>maxRowsPerTextCell&#160;:&#160;<a class="el" href="class_dataset_1_1_data_view.html#a398cf5fd3d821e2d2e18efca3543eb9b">Dataset::DataView</a></li>
 <li>maxStep&#160;:&#160;<a class="el" href="class_dataflow_1_1_cable_drag_auto_scroller.html#afabd71eedb131706c46f6d6aa4e24dac">Dataflow::CableDragAutoScroller</a></li>
+<li>maxZoom&#160;:&#160;<a class="el" href="class_dataset_1_1_data_view_widget.html#af083eb1edce0449e9109215c9e9d274b">Dataset::DataViewWidget</a></li>
 <li>measured&#160;:&#160;<a class="el" href="struct_ui_1_1_buffer_view_1_1_node_1_1_readback.html#a014390a6d9f55871ceea1be477305b37">Ui::BufferView::Node::Readback</a></li>
 <li>meet&#160;:&#160;<a class="el" href="struct_nodes_1_1_looper_1_1audio__seam__end.html#a52eb7e5bb8dd6edb1d2d3bf7c58bf253">Nodes::Looper::audio_seam_end</a></li>
+<li>members&#160;:&#160;<a class="el" href="struct_dataset_1_1_column_group.html#a3544a7a6e235f7e098258342ed8c87d3">Dataset::ColumnGroup</a>, <a class="el" href="struct_dataset_1_1_node_output.html#adb7db5d76785372a79c5d6522cfe2594">Dataset::NodeOutput</a></li>
 <li>memExportToShareableHandle&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1_cuda_functions.html#a18873d12be7847f4d380c27f029c7c9f">score::gfx::CudaFunctions</a></li>
 <li>memory_row_id&#160;:&#160;<a class="el" href="struct_nodes_1_1_chord_1_1_node.html#a3e7ff99a9897e609552922aed075cd7f">Nodes::Chord::Node</a></li>
 <li>merged&#160;:&#160;<a class="el" href="struct_patternist_1_1_midi_match.html#a0aa994991561fe4d9031d7c0b20a7f6f">Patternist::MidiMatch</a></li>
@@ -248,7 +265,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>midi_2to1&#160;:&#160;<a class="el" href="struct_l_v2_1_1voice.html#abe649d5daf74510bbc02f0c0e19369b6">LV2::voice</a></li>
 <li>midi_out&#160;:&#160;<a class="el" href="structmtk_1_1_m_i_d_i_sync_out.html#a71db950f7c888c70732a4efe860dfbb2">mtk::MIDISyncOut</a>, <a class="el" href="classvst_1_1vst__node__base.html#a832b5ac3ecb541cb3fa113d83e78eb9d">vst::vst_node_base</a></li>
 <li>midiQuantize&#160;:&#160;<a class="el" href="struct_recording_1_1_record_options.html#a65b758356f032b6753d3e1658172fa4a">Recording::RecordOptions</a></li>
-<li>min&#160;:&#160;<a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html#a226c450107c04ff185a8ddba63e71b09">Protocols::MIDIDevices::Scale</a>, <a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1_1_value.html#a04ae6f786f04b056ba341d85c1c5ca72">Protocols::MIDIDevices::Value</a>, <a class="el" href="classscore_1_1_q_graphics_grid_chooser.html#a7680259d837356f6a4c45369ce106099">score::QGraphicsGridChooser</a></li>
+<li>min&#160;:&#160;<a class="el" href="struct_dataset_1_1_gpu_component.html#a99eccf7fe77f45ead31f4a736384016a">Dataset::GpuComponent</a>, <a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html#a226c450107c04ff185a8ddba63e71b09">Protocols::MIDIDevices::Scale</a>, <a class="el" href="struct_protocols_1_1_m_i_d_i_devices_1_1_value.html#a04ae6f786f04b056ba341d85c1c5ca72">Protocols::MIDIDevices::Value</a>, <a class="el" href="classscore_1_1_q_graphics_grid_chooser.html#a7680259d837356f6a4c45369ce106099">score::QGraphicsGridChooser</a></li>
 <li>min_size&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1_graphics_u_b_o.html#a0ee05fc7572768a8f90d7008d2140136">score::gfx::GraphicsUBO</a>, <a class="el" href="struct_ui_1_1_video_scope_1_1_node.html#abe663f6df47bf88a8d3b50dbd7db0a4a">Ui::VideoScope::Node</a></li>
 <li>min_stacked_height&#160;:&#160;<a class="el" href="structscore_1_1_stepper.html#a90abeac62576407ef7ba360bbab2d727">score::Stepper</a></li>
 <li>min_view_height&#160;:&#160;<a class="el" href="struct_process_1_1_mode_switch.html#ad70ba118e6d40274fb717048e106b86c">Process::ModeSwitch</a></li>
@@ -258,6 +275,7 @@ $(document).ready(function(){initNavTree('functions_vars_m.html',''); initResiza
 <li>mipmap_set&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1_sampler.html#ada828da74563969018645ec1971c5e3b">score::gfx::Sampler</a></li>
 <li>mips_follow_texture&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1_sampler.html#aace2c9e8b9b90960fe15df3aa9d304c0">score::gfx::Sampler</a></li>
 <li>mirrored&#160;:&#160;<a class="el" href="structscore_1_1_cursor_artwork_info.html#a377d0b564edb8d8c3a60bd43111da81a">score::CursorArtworkInfo</a></li>
+<li>missed_notes_off&#160;:&#160;<a class="el" href="struct_l_v2_1_1_instance_handle.html#aa4bdfec81137ba0c2e37b2cb4599caf2">LV2::InstanceHandle</a></li>
 <li>mode&#160;:&#160;<a class="el" href="struct_dataflow_1_1_connection_row.html#a1803cd32093abb39d517c70fc0add3c3">Dataflow::ConnectionRow</a>, <a class="el" href="struct_nodes_1_1_looper_1_1view__message.html#ad239bac6e9cbd263ce6bd27964bc3bae">Nodes::Looper::view_message</a>, <a class="el" href="classscore_1_1_view_tab_bar.html#acf484c3e94d9d12360b0d3d1e149c1bb">score::ViewTabBar</a></li>
 <li>modeCount&#160;:&#160;<a class="el" href="classscore_1_1_view_tab_bar.html#a584ae8b010e550ba80caa009d990bc08">score::ViewTabBar</a></li>
 <li>model&#160;:&#160;<a class="el" href="structscore_1_1gfx_1_1_model_scene_view.html#ad588089651c362758ce131d299ab8c2f">score::gfx::ModelSceneView</a></li>

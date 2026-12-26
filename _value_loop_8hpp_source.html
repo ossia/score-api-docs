@@ -608,7 +608,7 @@ $(document).ready(function(){initNavTree('_value_loop_8hpp_source.html',''); ini
 <div class="line"><a id="l00537" name="l00537"></a><span class="lineno">  537</span>    <span class="keyword">const</span> int64_t len = loop.<a class="code hl_variable" href="struct_nodes_1_1_looper_1_1pass__stack.html#a450863526b7018b3f543a7563c7598c9">length</a>;</div>
 <div class="line"><a id="l00538" name="l00538"></a><span class="lineno">  538</span>    <span class="keywordflow">if</span>(len &lt;= 0)</div>
 <div class="line"><a id="l00539" name="l00539"></a><span class="lineno">  539</span>      <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span>    scratch.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1held__scratch.html#aa1fcac9d35e9a24f24c09b2713366c1e">prepare</a>(loop, key, own_mute);</div>
+<div class="line"><a id="l00540" name="l00540"></a><span class="lineno">  540</span>    scratch.prepare(loop, key, own_mute);</div>
 <div class="line"><a id="l00541" name="l00541"></a><span class="lineno">  541</span> </div>
 <div class="line"><a id="l00542" name="l00542"></a><span class="lineno">  542</span>    <span class="comment">// Where the held value may change: on a value, and where a stretch</span></div>
 <div class="line"><a id="l00543" name="l00543"></a><span class="lineno">  543</span>    <span class="comment">// starts or ends.</span></div>
@@ -640,7 +640,7 @@ $(document).ready(function(){initNavTree('_value_loop_8hpp_source.html',''); ini
 <div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span> </div>
 <div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>    <span class="keywordflow">for</span>(<span class="keywordtype">int</span> i = 0; i &lt; c; i++)</div>
 <div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>    {</div>
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> e = scratch.<a class="code hl_function" href="struct_nodes_1_1_looper_1_1held__scratch.html#a5446585e75ec629cf1df4d1ccd81b624">value_at</a>(loop, key, cuts[i], first, last);</div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>      <span class="keyword">const</span> <span class="keywordtype">int</span> e = scratch.value_at(loop, key, cuts[i], first, last);</div>
 <div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>      <span class="keywordflow">if</span>(count &gt; 0)</div>
 <div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>      {</div>
 <div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>        <span class="keyword">const</span> <span class="keywordtype">int</span> prev = points[count - 1].event;</div>

@@ -226,7 +226,7 @@ $(document).ready(function(){initNavTree('_inverse_kinematics_8hpp_source.html',
 <div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>      chain.push_back(i);</div>
 <div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>    std::reverse(chain.begin(), chain.end());</div>
 <div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    QMatrix4x4 M;</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    QMatrix4x4 <a class="code hl_namespace" href="namespace_process_1_1_monitoring.html">M</a>;</div>
 <div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>    <span class="keywordflow">for</span>(int32_t i : chain)</div>
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    {</div>
 <div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>      <span class="keyword">const</span> <span class="keyword">auto</span>&amp; j = skel.joints[i];</div>
@@ -235,9 +235,9 @@ $(document).ready(function(){initNavTree('_inverse_kinematics_8hpp_source.html',
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>      T.rotate(QQuaternion(</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>          j.rotation[3], j.rotation[0], j.rotation[1], j.rotation[2]));</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>      T.scale(j.scale[0], j.scale[1], j.scale[2]);</div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      M = M * T;</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      <a class="code hl_namespace" href="namespace_process_1_1_monitoring.html">M</a> = <a class="code hl_namespace" href="namespace_process_1_1_monitoring.html">M</a> * T;</div>
 <div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>    }</div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keywordflow">return</span> M.map(QVector3D());</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>    <span class="keywordflow">return</span> <a class="code hl_namespace" href="namespace_process_1_1_monitoring.html">M</a>.map(QVector3D());</div>
 <div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  }</div>
 <div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
 <div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>  <span class="comment">// 2-bone IK core: given three world positions + target + pole, compute</span></div>
@@ -432,6 +432,7 @@ $(document).ready(function(){initNavTree('_inverse_kinematics_8hpp_source.html',
 <div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span> </div>
 <div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>}</div>
 <div class="ttc" id="aclass_threedim_1_1_inverse_kinematics_html"><div class="ttname"><a href="class_threedim_1_1_inverse_kinematics.html">Threedim::InverseKinematics</a></div><div class="ttdef"><b>Definition</b> InverseKinematics.hpp:42</div></div>
+<div class="ttc" id="anamespace_process_1_1_monitoring_html"><div class="ttname"><a href="namespace_process_1_1_monitoring.html">Process::Monitoring</a></div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Monitoring/Paint.hpp:24</div></div>
 <div class="ttc" id="astruct_threedim_1_1_inverse_kinematics_1_1_solution_html"><div class="ttname"><a href="struct_threedim_1_1_inverse_kinematics_1_1_solution.html">Threedim::InverseKinematics::Solution</a></div><div class="ttdef"><b>Definition</b> InverseKinematics.hpp:132</div></div>
 <div class="ttc" id="astruct_threedim_1_1_inverse_kinematics_1_1outs_html"><div class="ttname"><a href="struct_threedim_1_1_inverse_kinematics_1_1outs.html">Threedim::InverseKinematics::outs</a></div><div class="ttdef"><b>Definition</b> InverseKinematics.hpp:78</div></div>
 </div><!-- fragment --></div><!-- contents -->

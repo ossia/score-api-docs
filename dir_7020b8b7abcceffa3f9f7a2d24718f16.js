@@ -13,6 +13,7 @@ var dir_7020b8b7abcceffa3f9f7a2d24718f16 =
     [ "score-plugin-controlsurface", "dir_b115bdef57e8b530ea33e0929aadfd97.html", "dir_b115bdef57e8b530ea33e0929aadfd97" ],
     [ "score-plugin-curve", "dir_2a7414ab05aedefb6a6d75d1f71c72d4.html", "dir_2a7414ab05aedefb6a6d75d1f71c72d4" ],
     [ "score-plugin-dataflow", "dir_8926c7d91bde3f11016c686dc222e59c.html", "dir_8926c7d91bde3f11016c686dc222e59c" ],
+    [ "score-plugin-dataset", "dir_eb4433d6f297f4f34552421ee550b649.html", "dir_eb4433d6f297f4f34552421ee550b649" ],
     [ "score-plugin-deviceexplorer", "dir_b8f4bf90a3246cac404bcbf75ce99b3b.html", "dir_b8f4bf90a3246cac404bcbf75ce99b3b" ],
     [ "score-plugin-engine", "dir_835cf42a86498cf9221abdcc14014e00.html", "dir_835cf42a86498cf9221abdcc14014e00" ],
     [ "score-plugin-faust", "dir_732692d7f2ff6fb699416889ed5b398c.html", "dir_732692d7f2ff6fb699416889ed5b398c" ],

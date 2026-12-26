@@ -2,6 +2,7 @@ var namespaces_dup =
 [
     [ "Automation", "namespace_automation.html", "namespace_automation" ],
     [ "Curve", "namespace_curve.html", "namespace_curve" ],
+    [ "Dataset", "namespace_dataset.html", "namespace_dataset" ],
     [ "Device", "namespace_device.html", "namespace_device" ],
     [ "Engine", "namespace_engine.html", "namespace_engine" ],
     [ "Execution", "namespace_execution.html", "namespace_execution" ],

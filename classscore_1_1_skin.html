@@ -138,6 +138,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8b09f47a7745596d25eb6a34a5b07bdf" id="r_a8b09f47a7745596d25eb6a34a5b07bdf"><td class="memItemLeft" align="right" valign="top"><a id="a8b09f47a7745596d25eb6a34a5b07bdf" name="a8b09f47a7745596d25eb6a34a5b07bdf"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>load</b> (const QJsonObject &amp;style, int parts=Everything)</td></tr>
 <tr class="separator:a8b09f47a7745596d25eb6a34a5b07bdf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89ff2c1ed09ade5c2ec311aba0c766e0" id="r_a89ff2c1ed09ade5c2ec311aba0c766e0"><td class="memItemLeft" align="right" valign="top"><a id="a89ff2c1ed09ade5c2ec311aba0c766e0" name="a89ff2c1ed09ade5c2ec311aba0c766e0"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>isLight</b> () const noexcept</td></tr>
+<tr class="memdesc:a89ff2c1ed09ade5c2ec311aba0c766e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether what is drawn on the background has to be darker than it. <br /></td></tr>
+<tr class="separator:a89ff2c1ed09ade5c2ec311aba0c766e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adbaacf293040a5b048d90c9064804710" id="r_adbaacf293040a5b048d90c9064804710"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_skin.html#adbaacf293040a5b048d90c9064804710">setColor</a> (<a class="el" href="structscore_1_1_brush.html">Brush</a> &amp;brush, const QColor &amp;color)</td></tr>
+<tr class="separator:adbaacf293040a5b048d90c9064804710"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a170ec65734e65e5b53235e1313011052" id="r_a170ec65734e65e5b53235e1313011052"><td class="memItemLeft" align="right" valign="top">QJsonObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_skin.html#a170ec65734e65e5b53235e1313011052">toJson</a> () const</td></tr>
 <tr class="separator:a170ec65734e65e5b53235e1313011052"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a528db68c4967caec0f69718716d12e24" id="r_a528db68c4967caec0f69718716d12e24"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::pair&lt; const char *, QFont * &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_skin.html#a528db68c4967caec0f69718716d12e24">fonts</a> () noexcept</td></tr>
@@ -400,6 +406,10 @@ QBrush&#160;</td><td class="memItemRight" valign="bottom"><b>TextBrush</b></td><
 <tr class="memitem:a9de78c3b0ec234ec3cf181eec97fbe58" id="r_a9de78c3b0ec234ec3cf181eec97fbe58"><td class="memItemLeft" align="right" valign="top"><a id="a9de78c3b0ec234ec3cf181eec97fbe58" name="a9de78c3b0ec234ec3cf181eec97fbe58"></a>
 QPen&#160;</td><td class="memItemRight" valign="bottom"><b>TextItemPen</b></td></tr>
 <tr class="separator:a9de78c3b0ec234ec3cf181eec97fbe58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8defb34a0990dcff5946dcb478daf30" id="r_af8defb34a0990dcff5946dcb478daf30"><td class="memItemLeft" align="right" valign="top"><a id="af8defb34a0990dcff5946dcb478daf30" name="af8defb34a0990dcff5946dcb478daf30"></a>
+QPen&#160;</td><td class="memItemRight" valign="bottom"><b>BeatPen</b></td></tr>
+<tr class="memdesc:af8defb34a0990dcff5946dcb478daf30"><td class="mdescLeft">&#160;</td><td class="mdescRight">The lines of the beats, less visible than DarkGray, that of the bars. <br /></td></tr>
+<tr class="separator:af8defb34a0990dcff5946dcb478daf30"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac765e28a31b3481d41eebc629024a4d2" id="r_ac765e28a31b3481d41eebc629024a4d2"><td class="memItemLeft" align="right" valign="top"><a id="ac765e28a31b3481d41eebc629024a4d2" name="ac765e28a31b3481d41eebc629024a4d2"></a>
 QBrush&#160;</td><td class="memItemRight" valign="bottom"><b>SliderBrush</b></td></tr>
 <tr class="separator:ac765e28a31b3481d41eebc629024a4d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -574,6 +584,35 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>LoadIndex</b> {}</td><
 </table>
 </div><div class="memdoc">
 <p>Every QPalette role a skin may name, keyed as in the file. Same shape as <a class="el" href="classscore_1_1_skin.html#a528db68c4967caec0f69718716d12e24">fonts()</a>: one list for load, save and the editor. </p>
+
+</div>
+</div>
+<a id="adbaacf293040a5b048d90c9064804710" name="adbaacf293040a5b048d90c9064804710"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adbaacf293040a5b048d90c9064804710">&#9670;&#160;</a></span>setColor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::Skin::setColor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structscore_1_1_brush.html">Brush</a> &amp;&#160;</td>
+          <td class="paramname"><em>brush</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QColor &amp;&#160;</td>
+          <td class="paramname"><em>color</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The color of one brush, as if the skin was loaded with it: what is derived from it follows. The caller emits changed(). </p>
 
 </div>
 </div>
