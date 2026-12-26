@@ -7,11 +7,11 @@ var searchData=
   ['xv30decoder_4',['XV30Decoder',['../structscore_1_1gfx_1_1_x_v30_decoder.html',1,'score::gfx']]],
   ['xy_5',['XY',['../namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a74c53bcd3dcb2bb79993b2fec37d362a',1,'Ui::BufferView']]],
   ['xy_5fbounds_6',['xy_bounds',['../structoscr_1_1xy__bounds.html',1,'oscr']]],
-  ['xyslider_7',['XYSlider',['../struct_widget_factory_1_1_x_y_slider.html',1,'WidgetFactory']]],
-  ['xyspinboxes_8',['XYSpinboxes',['../struct_widget_factory_1_1_x_y_spinboxes.html',1,'WidgetFactory']]],
+  ['xyslider_7',['xyslider',['../struct_process_1_1_x_y_slider.html',1,'Process::XYSlider'],['../struct_widget_factory_1_1_x_y_slider.html',1,'WidgetFactory::XYSlider']]],
+  ['xyspinboxes_8',['xyspinboxes',['../struct_process_1_1_x_y_spinboxes.html',1,'Process::XYSpinboxes'],['../struct_widget_factory_1_1_x_y_spinboxes.html',1,'WidgetFactory::XYSpinboxes']]],
   ['xyz_9',['XYZ',['../namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85ae65075d550f9b5bf9992fa1d71a131be',1,'Ui::BufferView']]],
   ['xyz12decoder_10',['XYZ12Decoder',['../structscore_1_1gfx_1_1_x_y_z12_decoder.html',1,'score::gfx']]],
   ['xyzrgb_11',['XYZRGB',['../namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a20cbfbba971f4c78fbb727f0a4673217',1,'Ui::BufferView']]],
-  ['xyzslider_12',['XYZSlider',['../struct_widget_factory_1_1_x_y_z_slider.html',1,'WidgetFactory']]],
-  ['xyzspinboxes_13',['XYZSpinboxes',['../struct_widget_factory_1_1_x_y_z_spinboxes.html',1,'WidgetFactory']]]
+  ['xyzslider_12',['xyzslider',['../struct_widget_factory_1_1_x_y_z_slider.html',1,'WidgetFactory::XYZSlider'],['../struct_process_1_1_x_y_z_slider.html',1,'Process::XYZSlider']]],
+  ['xyzspinboxes_13',['xyzspinboxes',['../struct_widget_factory_1_1_x_y_z_spinboxes.html',1,'WidgetFactory::XYZSpinboxes'],['../struct_process_1_1_x_y_z_spinboxes.html',1,'Process::XYZSpinboxes']]]
 ];

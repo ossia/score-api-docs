@@ -7,7 +7,7 @@ var searchData=
   ['uieventrate_4',['uiEventRate',['../structscore_1_1_application_settings.html#a6ccaa699bec50370335dd173c0d8c55a',1,'score::ApplicationSettings']]],
   ['undoable_5',['undoable',['../struct_nodes_1_1_looper_1_1audio__layers_1_1merge__state.html#ab43336d27254f1dd8bd696fc848e90c0',1,'Nodes::Looper::audio_layers::merge_state']]],
   ['unit_6',['unit',['../struct_execution_1_1_tap_monitor.html#a13849847177fa3f408755d025e87ae78',1,'Execution::TapMonitor::unit'],['../struct_dataset_1_1_data_view_1_1_source_1_1_group.html#a8c32c4109d888f4044fe1dc1688b5cbd',1,'Dataset::DataView::Source::Group::unit'],['../struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html#a928cf5450f4d0ecc73de1856b3b7f763',1,'Protocols::MIDIDevices::Scale::unit']]],
-  ['units_7',['units',['../struct_dataset_1_1_probe.html#a7ff9ddec82e095fc0afc73e58d2ad91b',1,'Dataset::Probe']]],
+  ['units_7',['units',['../struct_dataset_1_1_probe.html#a7ff9ddec82e095fc0afc73e58d2ad91b',1,'Dataset::Probe::units'],['../struct_process_1_1_grid_chooser.html#ac618c12f1635cd1d7eb99d505eda264f',1,'Process::GridChooser::units']]],
   ['universalplanes_8',['universalPlanes',['../structscore_1_1gfx_1_1drm_1_1_device_info.html#acd5d5094e6aac76534dd84cc422cd82a',1,'score::gfx::drm::DeviceInfo']]],
   ['unmuted_5fgain_9',['unmuted_gain',['../struct_nodes_1_1_looper_1_1audio__layer.html#ad549bdde4168cc065fb7c23b1556bd65',1,'Nodes::Looper::audio_layer']]],
   ['unseen_10',['unseen',['../struct_nodes_1_1_looper_1_1looper__view_1_1pending__action.html#abb70e6b22ae47254b693e53f44b710d4',1,'Nodes::Looper::looper_view::pending_action']]],

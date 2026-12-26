@@ -1,5 +1,17 @@
 var NAVTREEINDEX52 =
 {
+"struct_nodes_1_1_looper_1_1switches.html#ab93094efa5dbe4d18f936c7226ee72c6":[12,0,43,15,57,7],
+"struct_nodes_1_1_looper_1_1switches.html#acf4ab29a98824f6c84cea585e5083a07":[12,0,43,15,57,8],
+"struct_nodes_1_1_looper_1_1switches.html#adf4fbf0b6b712a4b67f8e5f0134e89b0":[12,0,43,15,57,0],
+"struct_nodes_1_1_looper_1_1switches.html#af713b7951c132341f95ae40f44e17efc":[12,0,43,15,57,4],
+"struct_nodes_1_1_looper_1_1switches__tab.html":[12,0,43,15,58],
+"struct_nodes_1_1_looper_1_1tagged__material.html":[12,0,43,15,59],
+"struct_nodes_1_1_looper_1_1tagged__pass.html":[12,0,43,15,60],
+"struct_nodes_1_1_looper_1_1tagged__pass.html#a304688e795746cdd3122502ae9328bef":[12,0,43,15,60,0],
+"struct_nodes_1_1_looper_1_1tagged__pass.html#a381cf8fe88734bc5900200350b52d7ed":[12,0,43,15,60,2],
+"struct_nodes_1_1_looper_1_1tagged__pass.html#a3b73c36998dc5c613d28fccb493a354a":[12,0,43,15,60,3],
+"struct_nodes_1_1_looper_1_1tagged__pass.html#a7900d77e152e46d28a3617862e84f6fa":[12,0,43,15,60,4],
+"struct_nodes_1_1_looper_1_1tagged__pass.html#ab8fdb320f31c4c2716ada5e9e78b3ef3":[12,0,43,15,60,1],
 "struct_nodes_1_1_looper_1_1tagged__pass__stack.html":[12,0,43,15,61],
 "struct_nodes_1_1_looper_1_1tagged__pass__stack.html#a0d746a292bc46e436c40a4cf54f233d0":[12,0,43,15,61,6],
 "struct_nodes_1_1_looper_1_1tagged__pass__stack.html#a4823ebe463008380aa3334e2ac4d300e":[12,0,43,15,61,1],
@@ -237,17 +249,5 @@ var NAVTREEINDEX52 =
 "struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fa1034283d2a89b87819387151e4452aba":[12,0,46,8,0,1],
 "struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fa5e33747df6724520961a9ef7a42ed8df":[12,0,46,8,0,0],
 "struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fa9c3fb03c365573d9ab99a727e10d46c9":[12,0,46,8,0,2],
-"struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fad80346dd1dcdca1d77d9865d8ec6e5ff":[12,0,46,8,0,3],
-"struct_patternist_1_1_lane.html#ad43e184dce25de1bc26d4bc83cb0626c":[12,0,46,8,1],
-"struct_patternist_1_1_lane.html#adf28be8af79dc579a542123fbe310b75":[12,0,46,8,2],
-"struct_patternist_1_1_lane.html#adff9eeb51062264c379d16d183f31c96":[12,0,46,8,5],
-"struct_patternist_1_1_layer_factory.html":[12,0,46,9],
-"struct_patternist_1_1_midi_clip.html":[12,0,46,11],
-"struct_patternist_1_1_midi_clip.html#ae7ce132a4601974d015a650a024cd827":[12,0,46,11,0],
-"struct_patternist_1_1_midi_match.html":[12,0,46,12],
-"struct_patternist_1_1_midi_match.html#a0aa994991561fe4d9031d7c0b20a7f6f":[12,0,46,12,1],
-"struct_patternist_1_1_midi_match.html#a322af9379f4bd151c58ccef70f290827":[12,0,46,12,2],
-"struct_patternist_1_1_midi_match.html#a9e363a7338f9daea507abca70dba0d42":[12,0,46,12,0],
-"struct_patternist_1_1_midi_note.html":[12,0,46,13],
-"struct_patternist_1_1_midi_note.html#a2bec899cefaf20183cafba90442046f1":[12,0,46,13,0]
+"struct_patternist_1_1_lane.html#acf1d224bae1d50ad63390f5367eac39fad80346dd1dcdca1d77d9865d8ec6e5ff":[12,0,46,8,0,3]
 };

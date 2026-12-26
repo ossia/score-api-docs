@@ -37,7 +37,7 @@ var searchData=
   ['to_5fplugin_34',['to_plugin',['../class_l_v2_1_1_ui_channel.html#afd228a606fdc404a70013a8298258c05',1,'LV2::UiChannel']]],
   ['to_5fui_35',['to_ui',['../class_l_v2_1_1_ui_channel.html#a5e9134f48662237278714cbee8f99ba6',1,'LV2::UiChannel']]],
   ['to_5fui_5flisteners_36',['to_ui_listeners',['../structoscr_1_1_message_bus_wrapper_to_ui_3_01_info_01_4.html#a803552aa9869dbd0c59063173ae17674',1,'oscr::MessageBusWrapperToUi&lt; Info &gt;']]],
-  ['told_37',['told',['../struct_l_v2_1_1lv2__node_1_1patch.html#a9b156333338d27485243f8e8fdeeda26',1,'LV2::lv2_node::patch']]],
+  ['told_37',['told',['../struct_l_v2_1_1lv2__node_1_1patch.html#a9b156333338d27485243f8e8fdeeda26',1,'LV2::lv2_node::patch::told'],['../struct_l_v2_1_1lv2__node_1_1report.html#a752cec9fa1e0ef88ddf3d332c1f5cd1b',1,'LV2::lv2_node::report::told']]],
   ['top_38',['top',['../structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a464ed0898c5b0167b566239019d233ff',1,'score::gfx::ModelDisplayNode::Guides']]],
   ['topology_39',['topology',['../struct_threedim_1_1_gltf_parser_1_1_scene_part.html#aa523886d8963a3a9450969f0d6eea8d0',1,'Threedim::GltfParser::ScenePart']]],
   ['total_40',['total',['../struct_nodes_1_1_looper_1_1pass__stack.html#a1dfb1f1a733d7f720d25ae9bcddeba42',1,'Nodes::Looper::pass_stack']]],

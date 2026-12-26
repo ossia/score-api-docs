@@ -187,6 +187,8 @@ ossia::small_vector&lt; int, 2 &gt;&#160;</td><td class="memItemRight" valign="b
 <tr class="memitem:a497fb145dc128e9a60409dbb8fc529ce" id="r_a497fb145dc128e9a60409dbb8fc529ce"><td class="memItemLeft" align="right" valign="top"><a id="a497fb145dc128e9a60409dbb8fc529ce" name="a497fb145dc128e9a60409dbb8fc529ce"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>patch_port</b> {-1}</td></tr>
 <tr class="separator:a497fb145dc128e9a60409dbb8fc529ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd8095d1c414d6869abf8bf26f819539" id="r_afd8095d1c414d6869abf8bf26f819539"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="struct_l_v2_1_1_patch_parameter.html">PatchParameter</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1_l_v2_data.html#afd8095d1c414d6869abf8bf26f819539">patch_reports</a></td></tr>
+<tr class="separator:afd8095d1c414d6869abf8bf26f819539"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac3350eb31d4f95783181e81c1a301ac4" id="r_ac3350eb31d4f95783181e81c1a301ac4"><td class="memItemLeft" align="right" valign="top"><a id="ac3350eb31d4f95783181e81c1a301ac4" name="ac3350eb31d4f95783181e81c1a301ac4"></a>
 std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>atom_minimum_sizes</b></td></tr>
 <tr class="memdesc:ac3350eb31d4f95783181e81c1a301ac4"><td class="mdescLeft">&#160;</td><td class="mdescRight">rsz:minimumSize of each port, by port index; 0 when not given. <br /></td></tr>
@@ -306,6 +308,21 @@ std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"
       </table>
 </div><div class="memdoc">
 <p>The parameters the plug-in takes in patch:Set messages, in the order of their URIs, and the input port these go to. None without such a port. </p>
+
+</div>
+</div>
+<a id="afd8095d1c414d6869abf8bf26f819539" name="afd8095d1c414d6869abf8bf26f819539"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd8095d1c414d6869abf8bf26f819539">&#9670;&#160;</a></span>patch_reports</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;<a class="el" href="struct_l_v2_1_1_patch_parameter.html">PatchParameter</a>&gt; LV2::LV2Data::patch_reports</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Those it only tells: patch:readable and not patch:writable, in the order of their URIs. None without an atom output. </p>
 
 </div>
 </div>

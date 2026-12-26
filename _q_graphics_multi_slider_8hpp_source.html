@@ -160,28 +160,30 @@ $(document).ready(function(){initNavTree('_q_graphics_multi_slider_8hpp_source.h
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="keywordtype">void</span> setRange(<span class="keyword">const</span> ossia::value&amp; min, <span class="keyword">const</span> ossia::value&amp; max);</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordtype">void</span> setRange(<span class="keyword">const</span> ossia::domain&amp; dom);</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span> </div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  <span class="keywordtype">void</span> sliderMoved() E_SIGNAL(SCORE_LIB_BASE_EXPORT, sliderMoved)</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  <span class="keywordtype">void</span> sliderReleased() E_SIGNAL(SCORE_LIB_BASE_EXPORT, sliderReleased)</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  <span class="keywordtype">void</span> mousePressEvent(QGraphicsSceneMouseEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  <span class="keywordtype">void</span> mouseMoveEvent(QGraphicsSceneMouseEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  <span class="keywordtype">void</span> mouseReleaseEvent(QGraphicsSceneMouseEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <span class="keywordtype">bool</span> sceneEvent(QEvent* event) <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordtype">void</span> showTypeIn(QPointF scenePos);</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  QPointer&lt;QGraphicsProxyWidget&gt; m_typeIn;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  QRectF boundingRect() <span class="keyword">const override</span>;</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  <span class="keywordtype">void</span> paint(QPainter* painter, <span class="keyword">const</span> QStyleOptionGraphicsItem* option, QWidget* widget)</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>      <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>};</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="classscore_1_1_q_graphics_multi_slider.html#ab9c757506164832577c84b7f565d029b">   51</a></span>  <span class="keywordtype">double</span> <a class="code hl_function" href="classscore_1_1_q_graphics_multi_slider.html#ab9c757506164832577c84b7f565d029b">range</a>() const noexcept { <span class="keywordflow">return</span> max == min ? 1. : max - min; }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <span class="keywordtype">void</span> sliderMoved() E_SIGNAL(SCORE_LIB_BASE_EXPORT, sliderMoved)</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  <span class="keywordtype">void</span> sliderReleased() E_SIGNAL(SCORE_LIB_BASE_EXPORT, sliderReleased)</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>private:</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  <span class="keywordtype">void</span> mousePressEvent(QGraphicsSceneMouseEvent* event) override;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  <span class="keywordtype">void</span> mouseMoveEvent(QGraphicsSceneMouseEvent* event) override;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  <span class="keywordtype">void</span> mouseReleaseEvent(QGraphicsSceneMouseEvent* event) override;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  <span class="keywordtype">bool</span> sceneEvent(QEvent* event) override;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  <span class="keywordtype">void</span> showTypeIn(QPointF scenePos);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  QPointer&lt;QGraphicsProxyWidget&gt; m_typeIn;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  QRectF boundingRect() const override;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  <span class="keywordtype">void</span> paint(QPainter* painter, const QStyleOptionGraphicsItem* option, QWidget* widget)</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>      override;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>};</div>
 </div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>}</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
 <div class="ttc" id="aclassscore_1_1_q_graphics_multi_slider_html"><div class="ttname"><a href="classscore_1_1_q_graphics_multi_slider.html">score::QGraphicsMultiSlider</a></div><div class="ttdef"><b>Definition</b> QGraphicsMultiSlider.hpp:25</div></div>
+<div class="ttc" id="aclassscore_1_1_q_graphics_multi_slider_html_ab9c757506164832577c84b7f565d029b"><div class="ttname"><a href="classscore_1_1_q_graphics_multi_slider.html#ab9c757506164832577c84b7f565d029b">score::QGraphicsMultiSlider::range</a></div><div class="ttdeci">double range() const noexcept</div><div class="ttdoc">Never 0: a range of a single value has that value at its start.</div><div class="ttdef"><b>Definition</b> QGraphicsMultiSlider.hpp:51</div></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
 <div class="ttc" id="astructscore_1_1_right_click_impl_html"><div class="ttname"><a href="structscore_1_1_right_click_impl.html">score::RightClickImpl</a></div><div class="ttdef"><b>Definition</b> DefaultGraphicsSliderImpl.hpp:27</div></div>
-<div class="ttc" id="astructscore_1_1_slider_wrapper_html"><div class="ttname"><a href="structscore_1_1_slider_wrapper.html">score::SliderWrapper</a></div><div class="ttdef"><b>Definition</b> QGraphicsMultiSlider.cpp:56</div></div>
+<div class="ttc" id="astructscore_1_1_slider_wrapper_html"><div class="ttname"><a href="structscore_1_1_slider_wrapper.html">score::SliderWrapper</a></div><div class="ttdef"><b>Definition</b> QGraphicsMultiSlider.cpp:67</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

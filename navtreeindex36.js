@@ -1,5 +1,9 @@
 var NAVTREEINDEX36 =
 {
+"classvst3_1_1_control_inlet.html":[12,0,68,3],
+"classvst3_1_1_create_control.html":[12,0,68,4],
+"classvst3_1_1_executor.html":[12,0,68,6],
+"classvst3_1_1_library_handler.html":[12,0,68,8],
 "classvst3_1_1_model.html":[12,0,68,9],
 "classvst3_1_1_model.html#aac5bf3f7ebe9285cdc5e2413a90bd75c":[12,0,68,9,0],
 "classvst3_1_1_plug_frame.html":[12,0,68,13],
@@ -245,9 +249,5 @@ var NAVTREEINDEX36 =
 "dir_6c85067c6affffd16ec94ddb3b9e9512.html":[13,0,0,2,18,1,8],
 "dir_6df993632e767ad69104c9d282798c50.html":[13,0,0,2,35,0],
 "dir_6ea753a7f62ee594e4b6f10e4775fd30.html":[13,0,0,2,26,1,0],
-"dir_6f14969f27df952eb6844cc4a9cf4793.html":[13,0,0,2,41,0,0],
-"dir_6faf9e86e19050fdbcdd44d6c9446b2e.html":[13,0,0,2,33,4,6,0,0],
-"dir_7020b8b7abcceffa3f9f7a2d24718f16.html":[13,0,0,2],
-"dir_70b77531b7675c1c570d9aec910315d4.html":[13,0,0,2,30,0,6],
-"dir_71f2db9d82f9b28ab1d354a7f61b9ae7.html":[13,0,0,2,18,0,0]
+"dir_6f14969f27df952eb6844cc4a9cf4793.html":[13,0,0,2,41,0,0]
 };

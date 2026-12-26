@@ -1,5 +1,17 @@
 var NAVTREEINDEX51 =
 {
+"struct_nodes_1_1_looper_1_1audio__snapshot.html#ad85a67883475d5ad58f0dcef7850111e":[12,0,43,15,6,0],
+"struct_nodes_1_1_looper_1_1audio__stop__take.html":[12,0,43,15,7],
+"struct_nodes_1_1_looper_1_1capture__window.html":[12,0,43,15,8],
+"struct_nodes_1_1_looper_1_1capture__window.html#a8e014e46cfb4a35b05e82df681f2b957":[12,0,43,15,8,3],
+"struct_nodes_1_1_looper_1_1capture__window.html#a969a5f21d5ce0cb666e55165b643f9a2":[12,0,43,15,8,1],
+"struct_nodes_1_1_looper_1_1capture__window.html#abc5e73593085c8b229d26288e4496018":[12,0,43,15,8,2],
+"struct_nodes_1_1_looper_1_1capture__window.html#aefd24eb7742d3a2a475281d986384f67":[12,0,43,15,8,0],
+"struct_nodes_1_1_looper_1_1double__speed__button.html":[12,0,43,15,9],
+"struct_nodes_1_1_looper_1_1enum__combobox.html":[12,0,43,15,10],
+"struct_nodes_1_1_looper_1_1enum__combobox_1_1range.html":[12,0,43,15,10,0],
+"struct_nodes_1_1_looper_1_1erase__layer__button.html":[12,0,43,15,11],
+"struct_nodes_1_1_looper_1_1erase__request.html":[12,0,43,15,12],
 "struct_nodes_1_1_looper_1_1export__buffer.html":[12,0,43,15,13],
 "struct_nodes_1_1_looper_1_1export__buffer.html#ae2c8463fe5a02273aece346141412865":[12,0,43,15,13,0],
 "struct_nodes_1_1_looper_1_1half__speed__button.html":[12,0,43,15,14],
@@ -237,17 +249,5 @@ var NAVTREEINDEX51 =
 "struct_nodes_1_1_looper_1_1switches.html#a425d1fd1253218d3fca60b1a66023b0b":[12,0,43,15,57,6],
 "struct_nodes_1_1_looper_1_1switches.html#a7c3c3a08da49c936f40da4369b33d03b":[12,0,43,15,57,9],
 "struct_nodes_1_1_looper_1_1switches.html#a935450abf181aef8bf677fcdbb56e795":[12,0,43,15,57,11],
-"struct_nodes_1_1_looper_1_1switches.html#ab05cb2feba44ab1f217fa1e527d64361":[12,0,43,15,57,2],
-"struct_nodes_1_1_looper_1_1switches.html#ab93094efa5dbe4d18f936c7226ee72c6":[12,0,43,15,57,7],
-"struct_nodes_1_1_looper_1_1switches.html#acf4ab29a98824f6c84cea585e5083a07":[12,0,43,15,57,8],
-"struct_nodes_1_1_looper_1_1switches.html#adf4fbf0b6b712a4b67f8e5f0134e89b0":[12,0,43,15,57,0],
-"struct_nodes_1_1_looper_1_1switches.html#af713b7951c132341f95ae40f44e17efc":[12,0,43,15,57,4],
-"struct_nodes_1_1_looper_1_1switches__tab.html":[12,0,43,15,58],
-"struct_nodes_1_1_looper_1_1tagged__material.html":[12,0,43,15,59],
-"struct_nodes_1_1_looper_1_1tagged__pass.html":[12,0,43,15,60],
-"struct_nodes_1_1_looper_1_1tagged__pass.html#a304688e795746cdd3122502ae9328bef":[12,0,43,15,60,0],
-"struct_nodes_1_1_looper_1_1tagged__pass.html#a381cf8fe88734bc5900200350b52d7ed":[12,0,43,15,60,2],
-"struct_nodes_1_1_looper_1_1tagged__pass.html#a3b73c36998dc5c613d28fccb493a354a":[12,0,43,15,60,3],
-"struct_nodes_1_1_looper_1_1tagged__pass.html#a7900d77e152e46d28a3617862e84f6fa":[12,0,43,15,60,4],
-"struct_nodes_1_1_looper_1_1tagged__pass.html#ab8fdb320f31c4c2716ada5e9e78b3ef3":[12,0,43,15,60,1]
+"struct_nodes_1_1_looper_1_1switches.html#ab05cb2feba44ab1f217fa1e527d64361":[12,0,43,15,57,2]
 };

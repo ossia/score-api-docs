@@ -159,14 +159,15 @@ $(document).ready(function(){initNavTree('_patch_parameter_8hpp_source.html','')
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>std::optional&lt;ossia::value&gt; patchValue(patch_type t, <span class="keyword">const</span> ossia::value&amp; v);</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>std::optional&lt;ossia::value&gt; patchValue(patch_type t, <span class="keyword">const</span> <span class="keywordtype">void</span>* body, uint32_t size);</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>SCORE_PLUGIN_LV2_TEST_EXPORT</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span><span class="keywordtype">void</span> readStateParameters(</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">const</span> LilvState* state, <span class="keyword">const</span> HostContext&amp; host,</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">const</span> std::vector&lt;PatchParameter&gt;&amp; params,</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keyword">const</span> std::function&lt;<span class="keywordtype">void</span>(std::size_t, ossia::value)&gt;&amp; f);</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>}</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>SCORE_PLUGIN_LV2_TEST_EXPORT</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>std::optional&lt;ossia::value&gt; patchValue(patch_type t, <span class="keyword">const</span> <span class="keywordtype">void</span>* body, uint32_t size);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>SCORE_PLUGIN_LV2_TEST_EXPORT</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span><span class="keywordtype">void</span> readStateParameters(</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">const</span> LilvState* state, <span class="keyword">const</span> HostContext&amp; host,</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    <span class="keyword">const</span> std::vector&lt;PatchParameter&gt;&amp; params,</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keyword">const</span> std::function&lt;<span class="keywordtype">void</span>(std::size_t, ossia::value)&gt;&amp; f);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>}</div>
 <div class="ttc" id="aclass_path_html"><div class="ttname"><a href="class_path.html">Path</a></div><div class="ttdoc">The Path class is a typesafe wrapper around ObjectPath.</div><div class="ttdef"><b>Definition</b> Path.hpp:52</div></div>
 <div class="ttc" id="astruct_l_v2_1_1_patch_parameter_html"><div class="ttname"><a href="struct_l_v2_1_1_patch_parameter.html">LV2::PatchParameter</a></div><div class="ttdef"><b>Definition</b> PatchParameter.hpp:37</div></div>
 <div class="ttc" id="astruct_l_v2_1_1_patch_parameter_html_a9b10bb8b9072a797480dfd56c6d97d5f"><div class="ttname"><a href="struct_l_v2_1_1_patch_parameter.html#a9b10bb8b9072a797480dfd56c6d97d5f">LV2::PatchParameter::file_types</a></div><div class="ttdeci">QString file_types</div><div class="ttdoc">mod:fileTypes: &quot;nam,json&quot;, &quot;audioloop,audiotrack&quot;</div><div class="ttdef"><b>Definition</b> PatchParameter.hpp:41</div></div>

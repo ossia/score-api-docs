@@ -302,6 +302,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>singleCable</b> {}</t
 <tr class="separator:a367bae7d3c90298485b8dff401cdae55"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4dba2375a11d1223f45d7e6410b0361" id="r_aa4dba2375a11d1223f45d7e6410b0361"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_port.html#aa4dba2375a11d1223f45d7e6410b0361">hiddenInBody</a> {}</td></tr>
 <tr class="separator:aa4dba2375a11d1223f45d7e6410b0361"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4e6365ff8353dd75f8fc01d7a838f47" id="r_af4e6365ff8353dd75f8fc01d7a838f47"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_port.html#af4e6365ff8353dd75f8fc01d7a838f47">valueNotSaved</a> {}</td></tr>
+<tr class="separator:af4e6365ff8353dd75f8fc01d7a838f47"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_attribs_class_identified_object"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_class_identified_object')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="class_identified_object.html">IdentifiedObject&lt; Port &gt;</a></td></tr>
 <tr class="memitem:a5d9e43c3174e926131af32e331e1f1f3 inherit pub_attribs_class_identified_object" id="r_a5d9e43c3174e926131af32e331e1f1f3"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="class_path.html">Path</a>&lt; Port &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_path_cache</b></td></tr>
@@ -414,6 +416,8 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
 </div><div class="memdoc">
 <p>The unit the process expects on this port, overridden by the @[unit] of its address. Not serialized: the process declares it again when its ports are built, which is why a port with a fixed unit overrides this rather than calling setUnit(). </p>
 
+<p>Reimplemented in <a class="el" href="struct_process_1_1_h_s_v_slider.html#a55d05b3d2828c0ae42ad5f18c467664c">Process::HSVSlider</a>.</p>
+
 </div>
 </div>
 <a id="a21d4f873e0c2b1a90546b0d877367276" name="a21d4f873e0c2b1a90546b0d877367276"></a>
@@ -455,6 +459,21 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
       </table>
 </div><div class="memdoc">
 <p>A control its process asks to keep out of the node body: only the inspector shows it, until it has a cable or an address. Declared by the process when constructing/loading its ports; not saved. </p>
+
+</div>
+</div>
+<a id="af4e6365ff8353dd75f8fc01d7a838f47" name="af4e6365ff8353dd75f8fc01d7a838f47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4e6365ff8353dd75f8fc01d7a838f47">&#9670;&#160;</a></span>valueNotSaved</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Process::Port::valueNotSaved {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What a control outlet shows is only what the execution told it: a document is saved without it. Declared by the process when constructing/loading its ports; not saved. </p>
 
 </div>
 </div>

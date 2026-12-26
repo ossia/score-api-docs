@@ -208,7 +208,7 @@ var searchData=
   ['graphwidget_205',['GraphWidget',['../structoscr_1_1_graph_widget.html',1,'oscr']]],
   ['grid_206',['grid',['../class_nodes_1_1_pulse_to_note_1_1detail_1_1_grid.html',1,'Nodes::PulseToNote::detail::Grid'],['../struct_ui_1_1_signal_display_1_1_node_1_1_layer_1_1_grid.html',1,'Ui::SignalDisplay::Node::Layer::Grid']]],
   ['grid_5fpoint_207',['grid_point',['../struct_patternist_1_1pattern__node_1_1grid__point.html',1,'Patternist::pattern_node']]],
-  ['gridchooser_208',['GridChooser',['../struct_widget_factory_1_1_grid_chooser.html',1,'WidgetFactory']]],
+  ['gridchooser_208',['gridchooser',['../struct_process_1_1_grid_chooser.html',1,'Process::GridChooser'],['../struct_widget_factory_1_1_grid_chooser.html',1,'WidgetFactory::GridChooser']]],
   ['grids_209',['Grids',['../struct_recording_1_1_settings_1_1_grids.html',1,'Recording::Settings']]],
   ['gridwidget_210',['GridWidget',['../structscore_1_1_grid_widget.html',1,'score']]],
   ['group_211',['Group',['../struct_dataset_1_1_data_view_1_1_source_1_1_group.html',1,'Dataset::DataView::Source']]],

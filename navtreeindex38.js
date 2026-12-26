@@ -1,8 +1,12 @@
 var NAVTREEINDEX38 =
 {
+"functions_d.html":[12,3,0,3],
+"functions_e.html":[12,3,0,4],
+"functions_enum.html":[12,3,4],
+"functions_eval.html":[12,3,5],
 "functions_f.html":[12,3,0,5],
-"functions_func.html":[12,3,1],
 "functions_func.html":[12,3,1,0],
+"functions_func.html":[12,3,1],
 "functions_func_b.html":[12,3,1,1],
 "functions_func_c.html":[12,3,1,2],
 "functions_func_d.html":[12,3,1,3],
@@ -46,8 +50,8 @@ var NAVTREEINDEX38 =
 "functions_type.html":[12,3,3],
 "functions_u.html":[12,3,0,20],
 "functions_v.html":[12,3,0,21],
-"functions_vars.html":[12,3,2,0],
 "functions_vars.html":[12,3,2],
+"functions_vars.html":[12,3,2,0],
 "functions_vars_b.html":[12,3,2,1],
 "functions_vars_c.html":[12,3,2,2],
 "functions_vars_d.html":[12,3,2,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "namespace_dataset.html#a97e563081870098662862bfa72a0cfdd":[11,0,2,222],
 "namespace_dataset.html#a9ba902f171cdeba8a7fe8a627ace1000":[11,0,2,136],
 "namespace_dataset.html#a9d31b0b821c8a9be8c667a77c01fca00":[11,0,2,120],
-"namespace_dataset.html#a9d7ff56de9cf9c0adeb226e06b9a77c4":[11,0,2,115],
-"namespace_dataset.html#aa21fcc32e5d2d74bf050e305ebd1c17b":[11,0,2,229],
-"namespace_dataset.html#aa3afe109812c06d82d436004dd29df53":[11,0,2,147],
-"namespace_dataset.html#aa4c5d08a12657a5721572f45b250abc6":[11,0,2,219],
-"namespace_dataset.html#aa4fb65436812632cca2bafc73702571f":[11,0,2,100]
+"namespace_dataset.html#a9d7ff56de9cf9c0adeb226e06b9a77c4":[11,0,2,115]
 };

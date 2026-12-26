@@ -1,5 +1,17 @@
 var NAVTREEINDEX50 =
 {
+"struct_media_1_1_audio_file_1_1_r_a_m_reader.html":[12,0,38,8,5],
+"struct_media_1_1_audio_file_1_1_r_a_m_view.html":[12,0,38,8,6],
+"struct_media_1_1_audio_file_1_1_sndfile_reader.html":[12,0,38,8,7],
+"struct_media_1_1_audio_file_1_1_stream_view.html":[12,0,38,8,8],
+"struct_media_1_1_audio_file_1_1_view_handle.html":[12,0,38,8,9],
+"struct_media_1_1_audio_file_1_1_view_handle.html#a817c17225c1a009c6f7215eafd67833f":[12,0,38,8,9,0],
+"struct_media_1_1_audio_file_1_1_view_handle.html#aaf5d46e675b066148e5f1d39f4e9ced7":[12,0,38,8,9,2],
+"struct_media_1_1_audio_file_1_1_view_handle.html#aee6e4d02752cc8e9af582c028b6c432f":[12,0,38,8,9,1],
+"struct_media_1_1_audio_info.html":[12,0,38,10],
+"struct_media_1_1_audio_loop_metadata.html":[12,0,38,11],
+"struct_media_1_1_audio_probe.html":[12,0,38,12],
+"struct_media_1_1_decoding_setup.html":[12,0,38,19],
 "struct_media_1_1_float_pair.html":[12,0,38,20],
 "struct_media_1_1_metro_1_1click__sound.html":[12,0,38,2,0],
 "struct_media_1_1_metro_1_1sound__set.html":[12,0,38,2,3],
@@ -237,17 +249,5 @@ var NAVTREEINDEX50 =
 "struct_nodes_1_1_looper_1_1audio__seam__end.html#a2917e14032d9f16cdc2e39d92b97a06f":[12,0,43,15,5,4],
 "struct_nodes_1_1_looper_1_1audio__seam__end.html#a52eb7e5bb8dd6edb1d2d3bf7c58bf253":[12,0,43,15,5,1],
 "struct_nodes_1_1_looper_1_1audio__seam__end.html#a8080230c59ad062ab16ab508949871e1":[12,0,43,15,5,2],
-"struct_nodes_1_1_looper_1_1audio__snapshot.html":[12,0,43,15,6],
-"struct_nodes_1_1_looper_1_1audio__snapshot.html#ad85a67883475d5ad58f0dcef7850111e":[12,0,43,15,6,0],
-"struct_nodes_1_1_looper_1_1audio__stop__take.html":[12,0,43,15,7],
-"struct_nodes_1_1_looper_1_1capture__window.html":[12,0,43,15,8],
-"struct_nodes_1_1_looper_1_1capture__window.html#a8e014e46cfb4a35b05e82df681f2b957":[12,0,43,15,8,3],
-"struct_nodes_1_1_looper_1_1capture__window.html#a969a5f21d5ce0cb666e55165b643f9a2":[12,0,43,15,8,1],
-"struct_nodes_1_1_looper_1_1capture__window.html#abc5e73593085c8b229d26288e4496018":[12,0,43,15,8,2],
-"struct_nodes_1_1_looper_1_1capture__window.html#aefd24eb7742d3a2a475281d986384f67":[12,0,43,15,8,0],
-"struct_nodes_1_1_looper_1_1double__speed__button.html":[12,0,43,15,9],
-"struct_nodes_1_1_looper_1_1enum__combobox.html":[12,0,43,15,10],
-"struct_nodes_1_1_looper_1_1enum__combobox_1_1range.html":[12,0,43,15,10,0],
-"struct_nodes_1_1_looper_1_1erase__layer__button.html":[12,0,43,15,11],
-"struct_nodes_1_1_looper_1_1erase__request.html":[12,0,43,15,12]
+"struct_nodes_1_1_looper_1_1audio__snapshot.html":[12,0,43,15,6]
 };

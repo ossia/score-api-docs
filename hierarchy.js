@@ -1793,8 +1793,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
+    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -4334,6 +4334,40 @@ var hierarchy =
                   [ "Dataflow::WavetableInlet", "struct_dataflow_1_1_wavetable_inlet.html", null ]
                 ] ],
                 [ "Gfx::Images::ImageListChooser", "struct_gfx_1_1_images_1_1_image_list_chooser.html", null ],
+                [ "Process::Button", "struct_process_1_1_button.html", null ],
+                [ "Process::ChooserToggle", "struct_process_1_1_chooser_toggle.html", null ],
+                [ "Process::ComboBox", "struct_process_1_1_combo_box.html", null ],
+                [ "Process::Enum", "struct_process_1_1_enum.html", null ],
+                [ "Process::FileChooserBase", "struct_process_1_1_file_chooser_base.html", [
+                  [ "Process::AudioFileChooser", "struct_process_1_1_audio_file_chooser.html", null ],
+                  [ "Process::FileChooser", "struct_process_1_1_file_chooser.html", null ],
+                  [ "Process::VideoFileChooser", "struct_process_1_1_video_file_chooser.html", null ]
+                ] ],
+                [ "Process::FloatKnob", "struct_process_1_1_float_knob.html", null ],
+                [ "Process::FloatRangeSlider", "struct_process_1_1_float_range_slider.html", null ],
+                [ "Process::FloatRangeSpinBox", "struct_process_1_1_float_range_spin_box.html", null ],
+                [ "Process::FloatSlider", "struct_process_1_1_float_slider.html", null ],
+                [ "Process::FloatSpinBox", "struct_process_1_1_float_spin_box.html", null ],
+                [ "Process::FolderChooser", "struct_process_1_1_folder_chooser.html", null ],
+                [ "Process::GridChooser", "struct_process_1_1_grid_chooser.html", null ],
+                [ "Process::HSVSlider", "struct_process_1_1_h_s_v_slider.html", null ],
+                [ "Process::ImpulseButton", "struct_process_1_1_impulse_button.html", null ],
+                [ "Process::IntRangeSlider", "struct_process_1_1_int_range_slider.html", null ],
+                [ "Process::IntRangeSpinBox", "struct_process_1_1_int_range_spin_box.html", null ],
+                [ "Process::IntSlider", "struct_process_1_1_int_slider.html", null ],
+                [ "Process::IntSpinBox", "struct_process_1_1_int_spin_box.html", null ],
+                [ "Process::LineEdit", "struct_process_1_1_line_edit.html", null ],
+                [ "Process::LogFloatSlider", "struct_process_1_1_log_float_slider.html", null ],
+                [ "Process::MultiSlider", "struct_process_1_1_multi_slider.html", null ],
+                [ "Process::MultiSliderXY", "struct_process_1_1_multi_slider_x_y.html", null ],
+                [ "Process::PathGeneratorXY", "struct_process_1_1_path_generator_x_y.html", null ],
+                [ "Process::ProgramEdit", "struct_process_1_1_program_edit.html", null ],
+                [ "Process::TimeChooser", "struct_process_1_1_time_chooser.html", null ],
+                [ "Process::Toggle", "struct_process_1_1_toggle.html", null ],
+                [ "Process::XYSlider", "struct_process_1_1_x_y_slider.html", null ],
+                [ "Process::XYSpinboxes", "struct_process_1_1_x_y_spinboxes.html", null ],
+                [ "Process::XYZSlider", "struct_process_1_1_x_y_z_slider.html", null ],
+                [ "Process::XYZSpinboxes", "struct_process_1_1_x_y_z_spinboxes.html", null ],
                 [ "oscr::CustomFloatControlBase", "structoscr_1_1_custom_float_control_base.html", [
                   [ "oscr::CustomFloatControl< Node, FieldIndex >", "structoscr_1_1_custom_float_control.html", null ]
                 ] ],
@@ -4346,7 +4380,10 @@ var hierarchy =
             [ "Process::Outlet", "class_process_1_1_outlet.html", [
               [ "Gfx::GeometryOutlet", "class_gfx_1_1_geometry_outlet.html", null ],
               [ "Process::AudioOutlet", "class_process_1_1_audio_outlet.html", null ],
-              [ "Process::ControlOutlet", "class_process_1_1_control_outlet.html", null ],
+              [ "Process::ControlOutlet", "class_process_1_1_control_outlet.html", [
+                [ "Process::Bargraph", "struct_process_1_1_bargraph.html", null ],
+                [ "Process::ValueDisplay", "struct_process_1_1_value_display.html", null ]
+              ] ],
               [ "Process::MidiOutlet", "class_process_1_1_midi_outlet.html", null ],
               [ "Process::ValueOutlet", "class_process_1_1_value_outlet.html", null ]
             ] ]
@@ -5330,6 +5367,7 @@ var hierarchy =
     [ "score::gfx::RenderState", "structscore_1_1gfx_1_1_render_state.html", null ],
     [ "score::gfx::RenderTargetSpecs", "structscore_1_1gfx_1_1_render_target_specs.html", null ],
     [ "avnd_tools::Rendezvous", "structavnd__tools_1_1_rendezvous.html", null ],
+    [ "LV2::lv2_node< OnExecStart, OnExecFinished >::report", "struct_l_v2_1_1lv2__node_1_1report.html", null ],
     [ "Dataset::StreamWindow::Request", "struct_dataset_1_1_stream_window_1_1_request.html", null ],
     [ "Video::Rescale", "class_video_1_1_rescale.html", null ],
     [ "avnd_tools::AudioRecorder::reset_message", "structavnd__tools_1_1_audio_recorder_1_1reset__message.html", null ],
@@ -6070,6 +6108,7 @@ var hierarchy =
     [ "score::ValueAssigner< ossia::value >", "structscore_1_1_value_assigner_3_01ossia_1_1value_01_4.html", null ],
     [ "Nodes::PulseToNote::detail::ValueDecoder", "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_value_decoder.html", null ],
     [ "Protocols::CAN::ValueDescription", "struct_protocols_1_1_c_a_n_1_1_value_description.html", null ],
+    [ "WidgetFactory::ValueDisplay", "struct_widget_factory_1_1_value_display.html", null ],
     [ "WidgetFactory::ValueList< Config >", "struct_widget_factory_1_1_value_list.html", null ],
     [ "score::ValueListColumn", "structscore_1_1_value_list_column.html", null ],
     [ "oscr::ValueListConfig< Field >", "structoscr_1_1_value_list_config.html", null ],

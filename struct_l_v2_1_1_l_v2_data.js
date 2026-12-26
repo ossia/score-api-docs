@@ -7,5 +7,6 @@ var struct_l_v2_1_1_l_v2_data =
     [ "atom_minimum_sizes", "struct_l_v2_1_1_l_v2_data.html#ac3350eb31d4f95783181e81c1a301ac4", null ],
     [ "atom_other_ports", "struct_l_v2_1_1_l_v2_data.html#a7dc9686476ad2494d72a5a15bc417b56", null ],
     [ "cv_ports", "struct_l_v2_1_1_l_v2_data.html#a86dddee0ed803cf9c391704621ca876e", null ],
-    [ "patch_parameters", "struct_l_v2_1_1_l_v2_data.html#a28bcde7804f28f3299c6910508fe0850", null ]
+    [ "patch_parameters", "struct_l_v2_1_1_l_v2_data.html#a28bcde7804f28f3299c6910508fe0850", null ],
+    [ "patch_reports", "struct_l_v2_1_1_l_v2_data.html#afd8095d1c414d6869abf8bf26f819539", null ]
 ];

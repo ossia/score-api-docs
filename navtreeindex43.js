@@ -1,5 +1,10 @@
 var NAVTREEINDEX43 =
 {
+"namespacescore_1_1note__values.html#a64addd2c75fcd773adc8ae901735b3f4":[11,0,13,1,4],
+"namespacescore_1_1note__values.html#a81230ee953d82084e7f04b5d9c9939d1":[11,0,13,1,6],
+"namespacescore_1_1note__values.html#a8d3ec733145a2bf4c65368049eacd6fd":[11,0,13,1,2],
+"namespacescore_1_1note__values.html#ab5b35724c7ccf296f93489fbe5103bf8":[11,0,13,1,3],
+"namespacescore_1_1win32__hit.html":[11,0,13,3],
 "namespacestd.html":[11,0,15],
 "nv__dvp__bridge_8cpp.html":[13,0,0,2,18,0,1,0],
 "pages.html":[],
@@ -104,7 +109,7 @@ var NAVTREEINDEX43 =
 "score-plugin-avnd_2_avnd_processes_2_utils_8hpp_source.html":[13,0,0,2,8,2,24],
 "score-plugin-avnd_2_avnd_processes_2_value_serialization_8hpp_source.html":[13,0,0,2,8,2,25],
 "score-plugin-avnd_2_crousti_2_executor_8hpp_source.html":[13,0,0,2,8,3,5],
-"score-plugin-avnd_2_crousti_2_gpu_node_8hpp_source.html":[13,0,0,2,8,3,14],
+"score-plugin-avnd_2_crousti_2_g_p_u_node_8hpp_source.html":[13,0,0,2,8,3,14],
 "score-plugin-avnd_2_crousti_2_layer_8hpp_source.html":[13,0,0,2,8,3,17],
 "score-plugin-avnd_2_crousti_2_process_model_8hpp_source.html":[13,0,0,2,8,3,23],
 "score-plugin-clap_2_clap_2_application_plugin_8hpp_source.html":[13,0,0,2,9,0,0],
@@ -126,7 +131,7 @@ var NAVTREEINDEX43 =
 "score-plugin-dataset_2_dataset_2_commands_2_command_factory_8hpp_source.html":[13,0,0,2,13,0,0,0],
 "score-plugin-dataset_2_dataset_2_drop_handler_8hpp_source.html":[13,0,0,2,13,0,7],
 "score-plugin-dataset_2_dataset_2_executor_8hpp_source.html":[13,0,0,2,13,0,9],
-"score-plugin-dataset_2_dataset_2_gpu_node_8hpp_source.html":[13,0,0,2,13,0,11],
+"score-plugin-dataset_2_dataset_2_g_p_u_node_8hpp_source.html":[13,0,0,2,13,0,11],
 "score-plugin-dataset_2_dataset_2_layer_presenter_8hpp_source.html":[13,0,0,2,13,0,17],
 "score-plugin-dataset_2_dataset_2_layer_view_8hpp_source.html":[13,0,0,2,13,0,18],
 "score-plugin-dataset_2_dataset_2_model_8hpp_source.html":[13,0,0,2,13,0,20],
@@ -182,7 +187,7 @@ var NAVTREEINDEX43 =
 "score-plugin-js_2_j_s_2_commands_2_edit_script_8hpp_source.html":[13,0,0,2,21,0,0,0],
 "score-plugin-js_2_j_s_2_commands_2_script_macro_8hpp_source.html":[13,0,0,2,21,0,0,3],
 "score-plugin-js_2_j_s_2_drop_handler_8hpp_source.html":[13,0,0,2,21,0,6],
-"score-plugin-js_2_j_s_2_executor_2_gpu_node_8hpp_source.html":[13,0,0,2,21,0,1,3],
+"score-plugin-js_2_j_s_2_executor_2_g_p_u_node_8hpp_source.html":[13,0,0,2,21,0,1,3],
 "score-plugin-js_2_j_s_2_qml_2_metatypes_8hpp_source.html":[13,0,0,2,21,0,2,5],
 "score-plugin-js_2_j_s_2_qml_2_utils_8hpp_source.html":[13,0,0,2,21,0,2,15],
 "score-plugin-lv2_2_l_v2_2_application_plugin_8hpp_source.html":[13,0,0,2,23,0,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX43 =
 "score-plugin-threedim_2_threedim_2_model_display_2_executor_8hpp_source.html":[13,0,0,2,36,0,4,0],
 "score-plugin-threedim_2_threedim_2_model_display_2_layer_8hpp_source.html":[13,0,0,2,36,0,4,1],
 "score-plugin-threedim_2_threedim_2_model_display_2_process_8hpp_source.html":[13,0,0,2,36,0,4,5],
-"score-plugin-threedim_2_threedim_2_render_pipeline_2_executor_8hpp_source.html":[13,0,0,2,36,0,6,0],
-"score-plugin-threedim_2_threedim_2_render_pipeline_2_layer_8hpp_source.html":[13,0,0,2,36,0,6,1],
-"score-plugin-threedim_2_threedim_2_render_pipeline_2_process_8hpp_source.html":[13,0,0,2,36,0,6,3],
-"score-plugin-threedim_2_threedim_2_scene_filter_2_executor_8hpp_source.html":[13,0,0,2,36,0,7,0],
-"score-plugin-threedim_2_threedim_2_scene_filter_2_process_8hpp_source.html":[13,0,0,2,36,0,7,2],
-"score-plugin-threedim_2_threedim_2_scene_preprocessor_2_executor_8hpp_source.html":[13,0,0,2,36,0,8,0]
+"score-plugin-threedim_2_threedim_2_render_pipeline_2_executor_8hpp_source.html":[13,0,0,2,36,0,6,0]
 };

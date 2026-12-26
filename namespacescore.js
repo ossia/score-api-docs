@@ -277,7 +277,7 @@ var namespacescore =
     [ "QGraphicsLineEdit", "structscore_1_1_q_graphics_line_edit.html", "structscore_1_1_q_graphics_line_edit" ],
     [ "QGraphicsLogKnob", "classscore_1_1_q_graphics_log_knob.html", null ],
     [ "QGraphicsLogSlider", "classscore_1_1_q_graphics_log_slider.html", null ],
-    [ "QGraphicsMultiSlider", "classscore_1_1_q_graphics_multi_slider.html", null ],
+    [ "QGraphicsMultiSlider", "classscore_1_1_q_graphics_multi_slider.html", "classscore_1_1_q_graphics_multi_slider" ],
     [ "QGraphicsMultiSliderXY", "classscore_1_1_q_graphics_multi_slider_x_y.html", "classscore_1_1_q_graphics_multi_slider_x_y" ],
     [ "QGraphicsNoteChooser", "classscore_1_1_q_graphics_note_chooser.html", "classscore_1_1_q_graphics_note_chooser" ],
     [ "QGraphicsNoteMatrix", "classscore_1_1_q_graphics_note_matrix.html", null ],

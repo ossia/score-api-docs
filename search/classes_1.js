@@ -165,7 +165,7 @@ var searchData=
   ['audiofactory_162',['AudioFactory',['../class_audio_1_1_audio_factory.html',1,'Audio']]],
   ['audiofactorylist_163',['AudioFactoryList',['../class_audio_1_1_audio_factory_list.html',1,'Audio']]],
   ['audiofile_164',['AudioFile',['../struct_media_1_1_audio_file.html',1,'Media']]],
-  ['audiofilechooser_165',['AudioFileChooser',['../struct_j_s_1_1_audio_file_chooser.html',1,'JS']]],
+  ['audiofilechooser_165',['audiofilechooser',['../struct_j_s_1_1_audio_file_chooser.html',1,'JS::AudioFileChooser'],['../struct_process_1_1_audio_file_chooser.html',1,'Process::AudioFileChooser']]],
   ['audiofilegeneration_166',['AudioFileGeneration',['../struct_media_1_1detail_1_1_audio_file_generation.html',1,'Media::detail']]],
   ['audiofilemanager_167',['AudioFileManager',['../class_media_1_1_audio_file_manager.html',1,'Media']]],
   ['audioformats_168',['AudioFormats',['../struct_recording_1_1_settings_1_1_audio_formats.html',1,'Recording::Settings']]],
