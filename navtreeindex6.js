@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"_rate_limiter__v2_8hpp_source.html":[13,0,0,2,16,0,36],
 "_rate_widget_8hpp_source.html":[13,0,0,2,29,0,31],
 "_rdma_gpu_buffer_8hpp.html":[13,0,0,2,17,1,4,2,37],
 "_rdma_gpu_buffer_8hpp.html#a4fd5995e708352db065278769194307c":[13,0,0,2,17,1,4,2,37,3],
@@ -172,7 +173,7 @@ var NAVTREEINDEX6 =
 "_scene_selector_8hpp_source.html":[13,0,0,2,35,0,66],
 "_scene_summary_8hpp_source.html":[13,0,0,2,35,0,1,9],
 "_scene_switch_8hpp_source.html":[13,0,0,2,35,0,67],
-"_schematic_8hpp_source.html":[13,0,0,2,3,4,57],
+"_schematic_8hpp_source.html":[13,0,0,2,3,4,58],
 "_score_device_loader_8hpp_source.html":[13,0,0,2,0,0,2,1],
 "_score_interfaces.html":[7],
 "_score_layer_8hpp_source.html":[13,0,0,2,8,3,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "_shader_cache_8hpp_source.html":[13,0,0,2,17,1,4,64],
 "_shader_program_8hpp_source.html":[13,0,0,2,17,1,43],
 "_shader_sampler_source_8hpp_source.html":[13,0,0,2,17,1,44],
-"_shadow_cascade_setup_8hpp_source.html":[13,0,0,2,35,0,68],
-"_shared_input_settings_8hpp_source.html":[13,0,0,2,17,1,45]
+"_shadow_cascade_setup_8hpp_source.html":[13,0,0,2,35,0,68]
 };

@@ -34,6 +34,7 @@ var dir_e513620bfe3b582c58bf7f90170181cb =
     [ "LayerPresenter.hpp", "_layer_presenter_8hpp_source.html", null ],
     [ "LayerView.hpp", "_layer_view_8hpp_source.html", null ],
     [ "LiveTake.hpp", "_live_take_8hpp_source.html", null ],
+    [ "LoadedName.hpp", "_loaded_name_8hpp_source.html", null ],
     [ "MediaRange.hpp", "_media_range_8hpp_source.html", null ],
     [ "MediaTrim.hpp", "_media_trim_8hpp_source.html", null ],
     [ "MediaTrimDialog.hpp", "_media_trim_dialog_8hpp_source.html", null ],

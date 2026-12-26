@@ -280,6 +280,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_components.html">Components</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_components_visitor.html">ComponentsVisitor</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_consolidate_options.html">ConsolidateOptions</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_core_application_plugin.html">CoreApplicationPlugin</a></td></tr>
@@ -1417,6 +1419,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>closeRightClickWidget
 <tr class="memitem:aa035328c34d69d642498dd0c41fb2e99" id="r_aa035328c34d69d642498dd0c41fb2e99"><td class="memItemLeft" align="right" valign="top">QGraphicsProxyWidget *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#aa035328c34d69d642498dd0c41fb2e99">showTypeInBox</a> (QGraphicsScene &amp;scene, QPointF scenePos, const std::vector&lt; <a class="el" href="structscore_1_1_type_in_field.html">TypeInField</a> &gt; &amp;fields, std::function&lt; void(int, double)&gt; onChanged, std::function&lt; void()&gt; onFinished)</td></tr>
 <tr class="memdesc:aa035328c34d69d642498dd0c41fb2e99"><td class="mdescLeft">&#160;</td><td class="mdescRight">The type-in box a right-click raises over a control with more than one number in it.  <br /></td></tr>
 <tr class="separator:aa035328c34d69d642498dd0c41fb2e99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf6a9ecf3e37ff612cf0f774906571c8" id="r_abf6a9ecf3e37ff612cf0f774906571c8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#abf6a9ecf3e37ff612cf0f774906571c8">closeTypeInBox</a> (QGraphicsProxyWidget *box)</td></tr>
+<tr class="separator:abf6a9ecf3e37ff612cf0f774906571c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad53e9c8c1defe2ec77f903fe3749d49b" id="r_ad53e9c8c1defe2ec77f903fe3749d49b"><td class="memItemLeft" align="right" valign="top"><a id="ad53e9c8c1defe2ec77f903fe3749d49b" name="ad53e9c8c1defe2ec77f903fe3749d49b"></a>
 <a class="el" href="structscore_1_1_fitted_text.html">FittedText</a>&#160;</td><td class="memItemRight" valign="bottom"><b>fitValueText</b> (const QFont &amp;font, const QString &amp;text, qreal width)</td></tr>
 <tr class="separator:ad53e9c8c1defe2ec77f903fe3749d49b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2520,6 +2524,25 @@ TimeMode&#160;</td><td class="memItemRight" valign="bottom"><b>globalTimeMode</b
 <p>Return, Enter and Escape go to the single-line editor that has the focus, never to a shortcut. </p>
 <p>A line edit, a spin box or an editable combo box that has the focus claims these keys (QEvent::ShortcutOverride) for the whole application: Return in a name field finishes the edit instead of stopping the transport. What the editor does not use goes on to its parents as a key press, as a dialog's default button and Escape expect.</p>
 <p>One event filter on the application, for as long as <code>owner</code> lives. </p>
+
+</div>
+</div>
+<a id="abf6a9ecf3e37ff612cf0f774906571c8" name="abf6a9ecf3e37ff612cf0f774906571c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf6a9ecf3e37ff612cf0f774906571c8">&#9670;&#160;</a></span>closeTypeInBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::closeTypeInBox </td>
+          <td>(</td>
+          <td class="paramtype">QGraphicsProxyWidget *&#160;</td>
+          <td class="paramname"><em>box</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>For the destructor of the control that raised the box: what was typed is released, then the box goes and calls nothing anymore. Does nothing if it is already closed. </p>
 
 </div>
 </div>

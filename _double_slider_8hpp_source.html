@@ -183,22 +183,24 @@ $(document).ready(function(){initNavTree('_double_slider_8hpp_source.html',''); 
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  <span class="keywordtype">void</span> paint(QPainter&amp; p);</div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <span class="keywordtype">void</span> paintWithText(<span class="keyword">const</span> QString&amp; s);</div>
 <div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  <span class="keywordtype">void</span> updateValue(QPointF mousePos);</div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="classscore_1_1_double_slider.html#af7b7cff71f99defeb6932531912db7be">   89</a></span>  <span class="keywordtype">bool</span> m_grab{};</div>
 <div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>  <span class="keywordtype">double</span> m_value{};</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  Qt::Orientation m_orientation{};</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  <span class="keywordtype">double</span> m_borderWidth{};</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  QSize m_skinMinimum;</div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <span class="keywordtype">bool</span> m_borderOverridden{};</div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>};</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordtype">void</span> updateValue(QPointF mousePos);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>  <span class="keywordtype">double</span> m_value{};</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  Qt::Orientation m_orientation{};</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  <span class="keywordtype">double</span> m_borderWidth{};</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  QSize m_skinMinimum;</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>  <span class="keywordtype">bool</span> m_borderOverridden{};</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>};</div>
 </div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>}</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>}</div>
 <div class="ttc" id="aclassscore_1_1_double_slider_html"><div class="ttname"><a href="classscore_1_1_double_slider.html">score::DoubleSlider</a></div><div class="ttdoc">The DoubleSlider class.</div><div class="ttdef"><b>Definition</b> DoubleSlider.hpp:38</div></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
-<div class="ttc" id="anamespacescore_html_aa88f6d240ca2d7a768282c9baf6cd60f"><div class="ttname"><a href="namespacescore.html#aa88f6d240ca2d7a768282c9baf6cd60f">score::paintSlider</a></div><div class="ttdeci">void paintSlider(QPainter &amp;p, const QRectF &amp;r, double ratio, Qt::Orientation orientation, const QRectF &amp;text)</div><div class="ttdef"><b>Definition</b> DoubleSlider.cpp:198</div></div>
-<div class="ttc" id="anamespacescore_html_ac3c2dabce80f7bc9ebc1098780fc89cd"><div class="ttname"><a href="namespacescore.html#ac3c2dabce80f7bc9ebc1098780fc89cd">score::paintSliderWithText</a></div><div class="ttdeci">void paintSliderWithText(QPainter &amp;p, const QRectF &amp;r, double ratio, Qt::Orientation orientation, const QString &amp;s)</div><div class="ttdoc">A slider with its value written in it, on one line.</div><div class="ttdef"><b>Definition</b> DoubleSlider.cpp:261</div></div>
-<div class="ttc" id="anamespacescore_html_aedaa5ff2a4964ca0a4130a98ac9f3def"><div class="ttname"><a href="namespacescore.html#aedaa5ff2a4964ca0a4130a98ac9f3def">score::placeEditor</a></div><div class="ttdeci">void placeEditor(QWidget &amp;editor, const QWidget &amp;field, QPoint pos, Qt::Orientation orientation)</div><div class="ttdef"><b>Definition</b> DoubleSlider.cpp:284</div></div>
+<div class="ttc" id="anamespacescore_html_aa88f6d240ca2d7a768282c9baf6cd60f"><div class="ttname"><a href="namespacescore.html#aa88f6d240ca2d7a768282c9baf6cd60f">score::paintSlider</a></div><div class="ttdeci">void paintSlider(QPainter &amp;p, const QRectF &amp;r, double ratio, Qt::Orientation orientation, const QRectF &amp;text)</div><div class="ttdef"><b>Definition</b> DoubleSlider.cpp:211</div></div>
+<div class="ttc" id="anamespacescore_html_ac3c2dabce80f7bc9ebc1098780fc89cd"><div class="ttname"><a href="namespacescore.html#ac3c2dabce80f7bc9ebc1098780fc89cd">score::paintSliderWithText</a></div><div class="ttdeci">void paintSliderWithText(QPainter &amp;p, const QRectF &amp;r, double ratio, Qt::Orientation orientation, const QString &amp;s)</div><div class="ttdoc">A slider with its value written in it, on one line.</div><div class="ttdef"><b>Definition</b> DoubleSlider.cpp:274</div></div>
+<div class="ttc" id="anamespacescore_html_aedaa5ff2a4964ca0a4130a98ac9f3def"><div class="ttname"><a href="namespacescore.html#aedaa5ff2a4964ca0a4130a98ac9f3def">score::placeEditor</a></div><div class="ttdeci">void placeEditor(QWidget &amp;editor, const QWidget &amp;field, QPoint pos, Qt::Orientation orientation)</div><div class="ttdef"><b>Definition</b> DoubleSlider.cpp:297</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

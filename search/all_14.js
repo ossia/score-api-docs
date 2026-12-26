@@ -55,7 +55,7 @@ var searchData=
   ['tapmonitor_52',['TapMonitor',['../struct_execution_1_1_tap_monitor.html',1,'Execution']]],
   ['tapped_53',['tapped',['../class_gfx_1_1_texture_preview.html#ae62d055720b7442ed4b867a492987457',1,'Gfx::TexturePreview']]],
   ['tapticker_54',['TapTicker',['../class_execution_1_1_tap_ticker.html',1,'Execution']]],
-  ['target_55',['target',['../struct_recording_1_1_record_options.html#a89c4369017849fe6e9074b33f5c5729d',1,'Recording::RecordOptions::Target'],['../struct_ui_1_1_loudness_1_1_target.html',1,'Ui::Loudness::Target'],['../struct_jit_1_1_addon_data.html#aed62da6207e9c888d7c448d89b180eb7',1,'Jit::AddonData::target'],['../structscore_1_1_bars_drag.html#ae2a4a164a4c63f7567ae61bfa8737564',1,'score::BarsDrag::target']]],
+  ['target_55',['target',['../structscore_1_1_bars_drag.html#ae2a4a164a4c63f7567ae61bfa8737564',1,'score::BarsDrag::target'],['../struct_ui_1_1_loudness_1_1_target.html',1,'Ui::Loudness::Target'],['../struct_recording_1_1_record_options.html#a89c4369017849fe6e9074b33f5c5729d',1,'Recording::RecordOptions::Target'],['../struct_jit_1_1_addon_data.html#aed62da6207e9c888d7c448d89b180eb7',1,'Jit::AddonData::target']]],
   ['targets_56',['targets',['../class_local_tree_1_1_scriptable_tree_base.html#a840976d2cab95ce3a71f3b3bffcc1d45',1,'LocalTree::ScriptableTreeBase::targets()'],['../class_j_s_1_1_edit_js_context.html#aa55ee47c1393b846d50e31af7803c216',1,'JS::EditJsContext::targets()'],['../class_local_tree_1_1_document_plugin.html#ac5f9ed5df9bed6c091733fc1eb559ccc',1,'LocalTree::DocumentPlugin::targets()']]],
   ['taskpool_57',['TaskPool',['../classscore_1_1_task_pool.html',1,'score']]],
   ['tcpportdeviceresource_58',['TCPPortDeviceResource',['../struct_device_1_1_t_c_p_port_device_resource.html',1,'Device']]],

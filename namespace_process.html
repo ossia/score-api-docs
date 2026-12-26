@@ -316,6 +316,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_live_take_span.html">LiveTakeSpan</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_loaded_name.html">LoadedName</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_load_preset_command_factory.html">LoadPresetCommandFactory</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_load_preset_command_factory_list.html">LoadPresetCommandFactoryList</a></td></tr>
@@ -464,6 +466,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_remote_control_provider_list.html">RemoteControlProviderList</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_sample_ring.html">SampleRing</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_saved_name.html">SavedName</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The name and label of a process, to put them back as they were.  <a href="struct_process_1_1_saved_name.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_script_change_result.html">ScriptChangeResult</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -984,6 +989,14 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>toString</b> (<a c
 <tr class="memitem:ae01a4c533a7383d3c98200409d377f3a" id="r_ae01a4c533a7383d3c98200409d377f3a"><td class="memItemLeft" align="right" valign="top"><a id="ae01a4c533a7383d3c98200409d377f3a" name="ae01a4c533a7383d3c98200409d377f3a"></a>
 QPixmap&#160;</td><td class="memItemRight" valign="bottom"><b>makeGlyphs</b> (const QString &amp;glyph, const QPen &amp;pen)</td></tr>
 <tr class="separator:ae01a4c533a7383d3c98200409d377f3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a30e8438f2163750b04bb8cc9564675ab" id="r_a30e8438f2163750b04bb8cc9564675ab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#a30e8438f2163750b04bb8cc9564675ab">isNamedAfter</a> (const <a class="el" href="classscore_1_1_model_metadata.html">score::ModelMetadata</a> &amp;m, QString script)</td></tr>
+<tr class="separator:a30e8438f2163750b04bb8cc9564675ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0dfce147fcaf6dd6377fc95a7131ebe" id="r_ac0dfce147fcaf6dd6377fc95a7131ebe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#ac0dfce147fcaf6dd6377fc95a7131ebe">nameAfterScript</a> (<a class="el" href="classscore_1_1_model_metadata.html">score::ModelMetadata</a> &amp;m, const QString &amp;previous, const QString &amp;script)</td></tr>
+<tr class="separator:ac0dfce147fcaf6dd6377fc95a7131ebe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a99c46b19cde2beb682cc70aa08225e06" id="r_a99c46b19cde2beb682cc70aa08225e06"><td class="memItemLeft" align="right" valign="top"><a id="a99c46b19cde2beb682cc70aa08225e06" name="a99c46b19cde2beb682cc70aa08225e06"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>labelAfterScript</b> (<a class="el" href="classscore_1_1_model_metadata.html">score::ModelMetadata</a> &amp;m, const QString &amp;previous, const QString &amp;script)</td></tr>
+<tr class="memdesc:a99c46b19cde2beb682cc70aa08225e06"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same for its label. <br /></td></tr>
+<tr class="separator:a99c46b19cde2beb682cc70aa08225e06"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adc8f4f4c22b731009c4282f5a72d5808" id="r_adc8f4f4c22b731009c4282f5a72d5808"><td class="memItemLeft" align="right" valign="top"><a class="el" href="struct_process_1_1_file_report.html">FileReport</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_process.html#adc8f4f4c22b731009c4282f5a72d5808">analyzeMediaTrim</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, const <a class="el" href="struct_process_1_1_trim_options.html">TrimOptions</a> &amp;opts)</td></tr>
 <tr class="memdesc:adc8f4f4c22b731009c4282f5a72d5808"><td class="mdescLeft">&#160;</td><td class="mdescRight">Plan trimming every media file down to the part the document reads.  <br /></td></tr>
 <tr class="separator:adc8f4f4c22b731009c4282f5a72d5808"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1924,6 +1937,43 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
 
 </div>
 </div>
+<a id="a30e8438f2163750b04bb8cc9564675ab" name="a30e8438f2163750b04bb8cc9564675ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a30e8438f2163750b04bb8cc9564675ab">&#9670;&#160;</a></span>isNamedAfter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Process::isNamedAfter </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classscore_1_1_model_metadata.html">score::ModelMetadata</a> &amp;&#160;</td>
+          <td class="paramname"><em>m</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QString&#160;</td>
+          <td class="paramname"><em>script</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether a process has the name of its script, or that name with the number that tells it from its siblings. </p>
+
+</div>
+</div>
 <a id="a99260e81f69818a60e5b0ee89315f494" name="a99260e81f69818a60e5b0ee89315f494"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a99260e81f69818a60e5b0ee89315f494">&#9670;&#160;</a></span>isVisibleInBody()</h2>
 
@@ -2252,6 +2302,49 @@ constexpr int&#160;</td><td class="memItemRight" valign="bottom"><b>takeTicksPer
       </table>
 </div><div class="memdoc">
 <p>Changes where this process's editor / UI opens (see <a class="el" href="struct_process_1_1_u_i_placement_settings.html#afa0f108ba3a7cd73d869d5da09b8f969" title="Identifiers stored in the settings, in the order of the UIPlacement enum.">UIPlacementSettings::names()</a>, an empty name meaning the user's default), moving it if it is open. </p>
+
+</div>
+</div>
+<a id="ac0dfce147fcaf6dd6377fc95a7131ebe" name="ac0dfce147fcaf6dd6377fc95a7131ebe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0dfce147fcaf6dd6377fc95a7131ebe">&#9670;&#160;</a></span>nameAfterScript()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Process::nameAfterScript </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1_model_metadata.html">score::ModelMetadata</a> &amp;&#160;</td>
+          <td class="paramname"><em>m</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>previous</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>script</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Names a process after the script it has now. A name that the user chose stays: one that is not that of the previous script. </p>
 
 </div>
 </div>

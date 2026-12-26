@@ -775,6 +775,7 @@ var hierarchy =
         ] ]
       ] ]
     ] ],
+    [ "score::ComponentsVisitor< F >", "structscore_1_1_components_visitor.html", null ],
     [ "Media::Sound::ComputedWaveform", "struct_media_1_1_sound_1_1_computed_waveform.html", null ],
     [ "score::gfx::ComputeEncoder", "structscore_1_1gfx_1_1_compute_encoder.html", [
       [ "score::gfx::BGRAComputeEncoder", "structscore_1_1gfx_1_1_b_g_r_a_compute_encoder.html", null ],
@@ -1727,8 +1728,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
+    [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -2568,6 +2569,7 @@ var hierarchy =
     [ "Device::ListenerList< const State::Address &, const ossia::value & >", "class_device_1_1_listener_list.html", null ],
     [ "ao::Switch::Literal", "structao_1_1_switch_1_1_literal.html", null ],
     [ "Recording::LiveNotes", "struct_recording_1_1_live_notes.html", null ],
+    [ "Process::LoadedName", "class_process_1_1_loaded_name.html", null ],
     [ "score::LoadedPluginVersions", "structscore_1_1_loaded_plugin_versions.html", null ],
     [ "score::gfx::FlatScene::LoaderLight", "structscore_1_1gfx_1_1_flat_scene_1_1_loader_light.html", null ],
     [ "score::gfx::RenderedScenePreprocessorNode::LoaderLightSlots", "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_loader_light_slots.html", null ],
@@ -5233,6 +5235,7 @@ var hierarchy =
     [ "Process::SampleRing", "class_process_1_1_sample_ring.html", null ],
     [ "JS::SampleTimings", "struct_j_s_1_1_sample_timings.html", null ],
     [ "Ui::Monitor::Buffer::Sampling", "struct_ui_1_1_monitor_1_1_buffer_1_1_sampling.html", null ],
+    [ "Process::SavedName", "struct_process_1_1_saved_name.html", null ],
     [ "Dataflow::SavedPort", "struct_dataflow_1_1_saved_port.html", null ],
     [ "Protocols::MIDIDevices::Scale", "struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html", null ],
     [ "Ui::VUMeter::Scale", "struct_ui_1_1_v_u_meter_1_1_scale.html", null ],

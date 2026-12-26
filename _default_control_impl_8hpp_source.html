@@ -116,44 +116,59 @@ $(document).ready(function(){initNavTree('_default_control_impl_8hpp_source.html
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;QPointer&gt;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;QTimer&gt;</span></div>
 <div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacescore.html">score</a></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>{</div>
-<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="structscore_1_1_default_control_impl.html">    9</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1_default_control_impl.html">DefaultControlImpl</a></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacescore.html">score</a></div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>{</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> editWidgetInContextMenu(</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>      <span class="keyword">auto</span>&amp; self, QGraphicsScene* scene, QGraphicsItem* obj, <span class="keywordtype">double</span> v)</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>  {</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    self.m_value = self.unmap(v);</div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="structscore_1_1_default_control_impl.html">   11</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1_default_control_impl.html">DefaultControlImpl</a></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="structscore_1_1_default_control_impl.html#a40feeb6cf1ccfe617895911ecc869470">   14</a></span>  <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="structscore_1_1_default_control_impl.html#a40feeb6cf1ccfe617895911ecc869470">differs</a>(<span class="keywordtype">double</span> a, <span class="keywordtype">double</span> b) <span class="keyword">noexcept</span> { <span class="keywordflow">return</span> std::abs(a - b) &gt; 1e-12; }</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span> </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    QPointer p{&amp;self};</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { self.m_noValueChangeOnMove; })</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    {</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>      <span class="keywordflow">if</span>(!self.m_noValueChangeOnMove)</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>        self.sliderMoved();</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    }</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    {</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>      self.sliderMoved();</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    }</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">if</span>(p)</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>    {</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>      self.update();</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    }</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    {</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>      QTimer::singleShot(0, &amp;self, [scene, obj] {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        scene-&gt;removeItem(obj);</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keyword">delete</span> obj;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>      });</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    }</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  }</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>};</div>
+<div class="foldopen" id="foldopen00017" data-start="{" data-end="}">
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="structscore_1_1_default_control_impl.html#af6488e1307f6dd05782a247447ff96c4">   17</a></span>  <span class="keyword">static</span> <span class="keywordtype">bool</span> <a class="code hl_function" href="structscore_1_1_default_control_impl.html#af6488e1307f6dd05782a247447ff96c4">setToInit</a>(<span class="keyword">auto</span>&amp; self) <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  {</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keyword">const</span> <span class="keyword">auto</span> before = self.m_value;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    self.m_value = self.unmap(self.init);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="structscore_1_1_default_control_impl.html#a40feeb6cf1ccfe617895911ecc869470">differs</a>(before, self.m_value);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  }</div>
 </div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>}</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> editWidgetInContextMenu(</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>      <span class="keyword">auto</span>&amp; self, QGraphicsScene* scene, QGraphicsItem* obj, <span class="keywordtype">double</span> v)</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    self.m_value = self.unmap(v);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    QPointer p{&amp;self};</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { self.m_noValueChangeOnMove; })</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    {</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>      <span class="keywordflow">if</span>(!self.m_noValueChangeOnMove)</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        self.sliderMoved();</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    }</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>      self.sliderMoved();</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    }</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span> </div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordflow">if</span>(p)</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    {</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>      self.update();</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    }</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>      QTimer::singleShot(0, &amp;self, [scene, obj] {</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        scene-&gt;removeItem(obj);</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>        <span class="keyword">delete</span> obj;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>      });</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    }</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
+</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>}</div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
-<div class="ttc" id="astructscore_1_1_default_control_impl_html"><div class="ttname"><a href="structscore_1_1_default_control_impl.html">score::DefaultControlImpl</a></div><div class="ttdef"><b>Definition</b> DefaultControlImpl.hpp:10</div></div>
+<div class="ttc" id="astructscore_1_1_default_control_impl_html"><div class="ttname"><a href="structscore_1_1_default_control_impl.html">score::DefaultControlImpl</a></div><div class="ttdef"><b>Definition</b> DefaultControlImpl.hpp:12</div></div>
+<div class="ttc" id="astructscore_1_1_default_control_impl_html_a40feeb6cf1ccfe617895911ecc869470"><div class="ttname"><a href="structscore_1_1_default_control_impl.html#a40feeb6cf1ccfe617895911ecc869470">score::DefaultControlImpl::differs</a></div><div class="ttdeci">static bool differs(double a, double b) noexcept</div><div class="ttdoc">Beyond what mapping a value to its range and back rounds.</div><div class="ttdef"><b>Definition</b> DefaultControlImpl.hpp:14</div></div>
+<div class="ttc" id="astructscore_1_1_default_control_impl_html_af6488e1307f6dd05782a247447ff96c4"><div class="ttname"><a href="structscore_1_1_default_control_impl.html#af6488e1307f6dd05782a247447ff96c4">score::DefaultControlImpl::setToInit</a></div><div class="ttdeci">static bool setToInit(auto &amp;self) noexcept</div><div class="ttdoc">Whether the control was elsewhere.</div><div class="ttdef"><b>Definition</b> DefaultControlImpl.hpp:17</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

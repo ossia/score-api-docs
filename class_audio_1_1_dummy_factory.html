@@ -130,10 +130,11 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ae411ece30a6e002b15552f80ec76ef7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2147146f9b4e24838551402e4b85244" id="r_aa2147146f9b4e24838551402e4b85244"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; ossia::audio_engine &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_dummy_factory.html#aa2147146f9b4e24838551402e4b85244">make_engine</a> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;set, const <a class="el" href="structscore_1_1_application_context.html">score::ApplicationContext</a> &amp;ctx) override</td></tr>
 <tr class="separator:aa2147146f9b4e24838551402e4b85244"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a32dcd8f542ab0b29aded6ccf3ecce222" id="r_a32dcd8f542ab0b29aded6ccf3ecce222"><td class="memItemLeft" align="right" valign="top">std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_dummy_factory.html#a32dcd8f542ab0b29aded6ccf3ecce222">engineChannels</a> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;set) override</td></tr>
-<tr class="separator:a32dcd8f542ab0b29aded6ccf3ecce222"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a50516811d0efee5e0677a4ba0ab6f4d6" id="r_a50516811d0efee5e0677a4ba0ab6f4d6"><td class="memItemLeft" align="right" valign="top">QWidget *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_dummy_factory.html#a50516811d0efee5e0677a4ba0ab6f4d6">make_settings</a> (<a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;m, <a class="el" href="class_audio_1_1_settings_1_1_view.html">Audio::Settings::View</a> &amp;v, <a class="el" href="classscore_1_1_settings_command_dispatcher.html">score::SettingsCommandDispatcher</a> &amp;m_disp, QWidget *parent) override</td></tr>
 <tr class="separator:a50516811d0efee5e0677a4ba0ab6f4d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_class_audio_1_1_audio_factory"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_class_audio_1_1_audio_factory')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="class_audio_1_1_audio_factory.html">Audio::AudioFactory</a></td></tr>
+<tr class="memitem:a3a7d4b00a5fc5f844981a045ddfdf76c inherit pub_methods_class_audio_1_1_audio_factory" id="r_a3a7d4b00a5fc5f844981a045ddfdf76c"><td class="memItemLeft" align="right" valign="top">virtual std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_audio_1_1_audio_factory.html#a3a7d4b00a5fc5f844981a045ddfdf76c">engineChannels</a> (const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;settings)</td></tr>
+<tr class="separator:a3a7d4b00a5fc5f844981a045ddfdf76c inherit pub_methods_class_audio_1_1_audio_factory"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_interface_base"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_interface_base')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_interface_base.html">score::InterfaceBase</a></td></tr>
 <tr class="memitem:a993744914ec2a9cdf05f07f6f1643d55 inherit pub_methods_classscore_1_1_interface_base" id="r_a993744914ec2a9cdf05f07f6f1643d55"><td class="memItemLeft" align="right" valign="top">
 virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td class="memItemRight" valign="bottom"><b>interfaceKey</b> () const noexcept=0</td></tr>
@@ -178,35 +179,6 @@ static QComboBox *&#160;</td><td class="memItemRight" valign="bottom"><b>addSamp
 </div><div class="memdoc">
 
 <p>Implements <a class="el" href="class_audio_1_1_audio_factory.html">Audio::AudioFactory</a>.</p>
-
-</div>
-</div>
-<a id="a32dcd8f542ab0b29aded6ccf3ecce222" name="a32dcd8f542ab0b29aded6ccf3ecce222"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a32dcd8f542ab0b29aded6ccf3ecce222">&#9670;&#160;</a></span>engineChannels()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::pair&lt; int, int &gt; Audio::DummyFactory::engineChannels </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="class_audio_1_1_settings_1_1_model.html">Audio::Settings::Model</a> &amp;&#160;</td>
-          <td class="paramname"><em>settings</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>The inputs and outputs of the engine make_engine would open with these settings: by default the counts saved in them. An estimate where the device decides (ALSA, ASIO and PortAudio open at most what it has). </p>
-
-<p>Reimplemented from <a class="el" href="class_audio_1_1_audio_factory.html#a3a7d4b00a5fc5f844981a045ddfdf76c">Audio::AudioFactory</a>.</p>
 
 </div>
 </div>
