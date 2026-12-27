@@ -131,63 +131,62 @@ $(document).ready(function(){initNavTree('_number_text_8hpp_source.html',''); in
 <div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  bits_t bits{};</div>
 <div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="keyword">static_assert</span>(<span class="keyword">sizeof</span>(bits) == <span class="keyword">sizeof</span>(value));</div>
 <div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  std::memcpy(&amp;bits, &amp;value, <span class="keyword">sizeof</span>(bits));</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="comment">// The sign bit, also of -0, which a comparison does not see</span></div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keywordflow">if</span>(bits &gt;&gt; (8 * <span class="keyword">sizeof</span>(bits) - 1))</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  {</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    *out++ = <span class="charliteral">&#39;-&#39;</span>;</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    value = -value;</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  }</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keywordflow">if</span>(value == T(0))</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  {</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    *out++ = <span class="charliteral">&#39;0&#39;</span>;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordflow">return</span> out;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  }</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  <span class="comment">// value = digits * 10^exponent, the fewest digits that read back as it</span></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  <span class="keyword">const</span> <span class="keyword">auto</span> dec = fmt::detail::dragonbox::to_decimal(value);</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <span class="keywordtype">char</span> digits[24];</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> n = int(fmt::format_to(digits, <span class="stringliteral">&quot;{}&quot;</span>, dec.significand) - digits);</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> e = dec.exponent;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="comment">// d.ddd * 10^x</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> x = n - 1 + e;</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> scientific = n + (n &gt; 1) + 2 + (std::abs(x) &gt;= 100 ? 3 : 2);</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> fixed = e &gt;= 0 ? n + e : -e &lt; n ? n + 1 : 2 + (-e - n) + n;</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  <span class="keywordflow">if</span>(fixed &lt;= scientific)</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  {</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordflow">if</span>(e == 0)</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>      <span class="keywordflow">return</span> std::copy(digits, digits + n, out);</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="comment">// Whole, past its digits: the digits of the exact value, the nearest of</span></div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="comment">// the texts as short</span></div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">if</span>(e &gt; 0)</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>      <span class="keywordflow">return</span> fmt::format_to(out, <span class="stringliteral">&quot;{:.0f}&quot;</span>, <span class="keywordtype">double</span>(value));</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordflow">if</span>(-e &lt; n)</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    {</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>      out = std::copy(digits, digits + n + e, out);</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>      *out++ = <span class="charliteral">&#39;.&#39;</span>;</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>      <span class="keywordflow">return</span> std::copy(digits + n + e, digits + n, out);</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    }</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    *out++ = <span class="charliteral">&#39;0&#39;</span>;</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    *out++ = <span class="charliteral">&#39;.&#39;</span>;</div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    out = std::fill_n(out, -e - n, <span class="charliteral">&#39;0&#39;</span>);</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordflow">return</span> std::copy(digits, digits + n, out);</div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  }</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span> </div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  *out++ = digits[0];</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  <span class="keywordflow">if</span>(n &gt; 1)</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  {</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    *out++ = <span class="charliteral">&#39;.&#39;</span>;</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    out = std::copy(digits + 1, digits + n, out);</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  }</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  *out++ = <span class="charliteral">&#39;e&#39;</span>;</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  *out++ = x &lt; 0 ? <span class="charliteral">&#39;-&#39;</span> : <span class="charliteral">&#39;+&#39;</span>;</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> ax = std::abs(x);</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keywordflow">if</span>(ax &lt; 10)</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    *out++ = <span class="charliteral">&#39;0&#39;</span>;</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordflow">return</span> fmt::format_to(out, <span class="stringliteral">&quot;{}&quot;</span>, ax);</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <span class="comment">// From the bits only: score runs with denormals flushed to zero, where a</span></div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="comment">// subnormal compares equal to 0. The sign bit is also that of -0.</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keyword">constexpr</span> bits_t sign = bits_t(1) &lt;&lt; (8 * <span class="keyword">sizeof</span>(bits) - 1);</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keywordflow">if</span>(bits &amp; sign)</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    *out++ = <span class="charliteral">&#39;-&#39;</span>;</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    bits &amp;= ~sign;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    std::memcpy(&amp;value, &amp;bits, <span class="keyword">sizeof</span>(bits));</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  }</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  <span class="comment">// value = digits * 10^exponent, the fewest digits that read back as it;</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  <span class="comment">// 0 for zero</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  <span class="keyword">const</span> <span class="keyword">auto</span> dec = fmt::detail::dragonbox::to_decimal(value);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  <span class="keywordtype">char</span> digits[24];</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> n = int(fmt::format_to(digits, <span class="stringliteral">&quot;{}&quot;</span>, dec.significand) - digits);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> e = dec.exponent;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="comment">// d.ddd * 10^x</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> x = n - 1 + e;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> scientific = n + (n &gt; 1) + 2 + (std::abs(x) &gt;= 100 ? 3 : 2);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> fixed = e &gt;= 0 ? n + e : -e &lt; n ? n + 1 : 2 + (-e - n) + n;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  <span class="keywordflow">if</span>(fixed &lt;= scientific)</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>    <span class="keywordflow">if</span>(e == 0)</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>      <span class="keywordflow">return</span> std::copy(digits, digits + n, out);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="comment">// Whole, past its digits: the digits of the exact value, the nearest of</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="comment">// the texts as short</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">if</span>(e &gt; 0)</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>      <span class="keywordflow">return</span> fmt::format_to(out, <span class="stringliteral">&quot;{:.0f}&quot;</span>, <span class="keywordtype">double</span>(value));</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">if</span>(-e &lt; n)</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    {</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>      out = std::copy(digits, digits + n + e, out);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>      *out++ = <span class="charliteral">&#39;.&#39;</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>      <span class="keywordflow">return</span> std::copy(digits + n + e, digits + n, out);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    *out++ = <span class="charliteral">&#39;0&#39;</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    *out++ = <span class="charliteral">&#39;.&#39;</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    out = std::fill_n(out, -e - n, <span class="charliteral">&#39;0&#39;</span>);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keywordflow">return</span> std::copy(digits, digits + n, out);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  }</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  *out++ = digits[0];</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  <span class="keywordflow">if</span>(n &gt; 1)</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  {</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    *out++ = <span class="charliteral">&#39;.&#39;</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    out = std::copy(digits + 1, digits + n, out);</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  }</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  *out++ = <span class="charliteral">&#39;e&#39;</span>;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  *out++ = x &lt; 0 ? <span class="charliteral">&#39;-&#39;</span> : <span class="charliteral">&#39;+&#39;</span>;</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="keyword">const</span> <span class="keywordtype">int</span> ax = std::abs(x);</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keywordflow">if</span>(ax &lt; 10)</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    *out++ = <span class="charliteral">&#39;0&#39;</span>;</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="keywordflow">return</span> fmt::format_to(out, <span class="stringliteral">&quot;{}&quot;</span>, ax);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>}</div>
 </div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>}</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
 </div>
 <div class="ttc" id="anamespace_dataset_1_1detail_html"><div class="ttname"><a href="namespace_dataset_1_1detail.html">Dataset::detail</a></div><div class="ttdoc">Shared between a reader on a worker thread and the GUI.</div><div class="ttdef"><b>Definition</b> NumberText.hpp:11</div></div>
 <div class="ttc" id="anamespace_dataset_1_1detail_html_ae99ca4237ce777369b6b1a561f9cccdd"><div class="ttname"><a href="namespace_dataset_1_1detail.html#ae99ca4237ce777369b6b1a561f9cccdd">Dataset::detail::shortestText</a></div><div class="ttdeci">char * shortestText(char *out, T value) noexcept</div><div class="ttdoc">What std::to_chars(first, last, value) writes for a finite float or double: the fewest digits that re...</div><div class="ttdef"><b>Definition</b> NumberText.hpp:24</div></div>
