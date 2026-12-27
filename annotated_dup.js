@@ -2370,7 +2370,7 @@ var annotated_dup =
       ] ],
       [ "WS", null, [
         [ "DefaultProcessComponent", "class_remote_control_1_1_w_s_1_1_default_process_component.html", null ],
-        [ "DocumentPlugin", "class_remote_control_1_1_w_s_1_1_document_plugin.html", null ],
+        [ "DocumentPlugin", "class_remote_control_1_1_w_s_1_1_document_plugin.html", "class_remote_control_1_1_w_s_1_1_document_plugin" ],
         [ "Event", "class_remote_control_1_1_w_s_1_1_event.html", null ],
         [ "Handler", "struct_remote_control_1_1_w_s_1_1_handler.html", "struct_remote_control_1_1_w_s_1_1_handler" ],
         [ "Interval", "class_remote_control_1_1_w_s_1_1_interval.html", null ],
@@ -3310,7 +3310,7 @@ var annotated_dup =
       [ "DocumentManager", "classscore_1_1_document_manager.html", "classscore_1_1_document_manager" ],
       [ "DocumentMetadata", "structscore_1_1_document_metadata.html", null ],
       [ "DocumentModel", "classscore_1_1_document_model.html", null ],
-      [ "DocumentPlugin", "classscore_1_1_document_plugin.html", null ],
+      [ "DocumentPlugin", "classscore_1_1_document_plugin.html", "classscore_1_1_document_plugin" ],
       [ "DocumentPluginFactory", "classscore_1_1_document_plugin_factory.html", null ],
       [ "DocumentPluginFactory_T", "classscore_1_1_document_plugin_factory___t.html", null ],
       [ "DocumentPluginFactoryList", "classscore_1_1_document_plugin_factory_list.html", null ],

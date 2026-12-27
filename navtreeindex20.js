@@ -1,5 +1,17 @@
 var NAVTREEINDEX20 =
 {
+"class_media_1_1_step_1_1step__node.html#a00525c16b40c80164ee6f3e02fae42fa":[12,0,38,5,6,10],
+"class_media_1_1_step_1_1step__node.html#a0732a8d32826e77058f0fcc4b9c05406":[12,0,38,5,6,8],
+"class_media_1_1_step_1_1step__node.html#a1db2294e15db3825bccdcbfcc91256c0":[12,0,38,5,6,9],
+"class_media_1_1_step_1_1step__node.html#a3ec94bd5d6116c27a7e6e23c6eba2ccd":[12,0,38,5,6,2],
+"class_media_1_1_step_1_1step__node.html#a404fd0d52d6b4e690bf7b4f4e7581ead":[12,0,38,5,6,5],
+"class_media_1_1_step_1_1step__node.html#a711acc7f229250ce47131301d5ef0349":[12,0,38,5,6,3],
+"class_media_1_1_step_1_1step__node.html#a7d75fd4ac54640e54eb9b4d3b2b6138a":[12,0,38,5,6,1],
+"class_media_1_1_step_1_1step__node.html#ab5f0e2b6309810b7e6b1dfb08e2bf0f4":[12,0,38,5,6,7],
+"class_media_1_1_step_1_1step__node.html#addf2b73201450d59d88662d3ce663b4c":[12,0,38,5,6,6],
+"class_media_1_1_step_1_1step__node.html#aea7ffe87b9536fb032a7aab508c104f8":[12,0,38,5,6,0],
+"class_media_1_1_step_1_1step__node.html#af8edf3ef05e57737d261695eb3b0fc84":[12,0,38,5,6,4],
+"class_media_1_1_wav_metadata.html":[12,0,38,34],
 "class_media_1_1_wav_metadata.html#a14d0bf94d16a895aa5db3a14fc3a4dd7":[12,0,38,34,3],
 "class_media_1_1detail_1_1_probe_read.html":[12,0,38,0,2],
 "class_merge_time_syncs_test.html":[12,0,182],
@@ -237,17 +249,5 @@ var NAVTREEINDEX20 =
 "class_pd_1_1_process_model.html":[12,0,47,12],
 "class_pd_1_1_process_model.html#ada52190ffcf2a86de51c265e3d25ea9a":[12,0,47,12,0],
 "class_pd_1_1_set_audio_ins.html":[12,0,47,13],
-"class_pd_1_1_set_audio_outs.html":[12,0,47,14],
-"class_pd_1_1_set_midi_in.html":[12,0,47,15],
-"class_pd_1_1_set_midi_out.html":[12,0,47,16],
-"class_pd_1_1pd__process.html":[12,0,47,9],
-"class_pd_dataflow_test.html":[12,0,227],
-"class_pretty_name__k.html":[12,0,228],
-"class_process_1_1_address_accessor_edit_widget.html":[11,0,11,2],
-"class_process_1_1_address_accessor_edit_widget.html":[12,0,49,1],
-"class_process_1_1_address_accessor_line_edit.html":[11,0,11,3],
-"class_process_1_1_address_accessor_line_edit.html":[12,0,49,2],
-"class_process_1_1_address_line_edit.html":[12,0,49,3],
-"class_process_1_1_address_line_edit.html":[11,0,11,4],
-"class_process_1_1_address_line_edit_base.html":[12,0,49,4]
+"class_pd_1_1_set_audio_outs.html":[12,0,47,14]
 };

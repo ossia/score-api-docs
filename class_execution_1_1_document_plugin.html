@@ -136,8 +136,16 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>reload</b> (bool forc
 <tr class="memitem:a69d3f871e36166342c60045c95a0dd49" id="r_a69d3f871e36166342c60045c95a0dd49"><td class="memItemLeft" align="right" valign="top"><a id="a69d3f871e36166342c60045c95a0dd49" name="a69d3f871e36166342c60045c95a0dd49"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>clear</b> ()</td></tr>
 <tr class="separator:a69d3f871e36166342c60045c95a0dd49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb29c17af6ed99b30f13d6cddf5e8981" id="r_aeb29c17af6ed99b30f13d6cddf5e8981"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_execution_1_1_document_plugin.html#aeb29c17af6ed99b30f13d6cddf5e8981">on_documentStopping</a> () override</td></tr>
+<tr class="separator:aeb29c17af6ed99b30f13d6cddf5e8981"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a39d6f748489ff38a80205562c3bee632" id="r_a39d6f748489ff38a80205562c3bee632"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_execution_1_1_document_plugin.html#a39d6f748489ff38a80205562c3bee632">released</a> () override</td></tr>
+<tr class="separator:a39d6f748489ff38a80205562c3bee632"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1b87e00b84199fec8346fc078e012f32" id="r_a1b87e00b84199fec8346fc078e012f32"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_execution_1_1_document_plugin.html#a1b87e00b84199fec8346fc078e012f32">on_documentClosing</a> () override</td></tr>
 <tr class="separator:a1b87e00b84199fec8346fc078e012f32"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7a5b0d896323d4a371a1941b8115cd5" id="r_ad7a5b0d896323d4a371a1941b8115cd5"><td class="memItemLeft" align="right" valign="top"><a id="ad7a5b0d896323d4a371a1941b8115cd5" name="ad7a5b0d896323d4a371a1941b8115cd5"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setPlayTick</b> (std::weak_ptr&lt; const void &gt; tick) noexcept</td></tr>
+<tr class="memdesc:ad7a5b0d896323d4a371a1941b8115cd5"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the play tick of the execution that starts owns. <br /></td></tr>
+<tr class="separator:ad7a5b0d896323d4a371a1941b8115cd5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8aead00a59ac2ccf24aa9e387c69104e" id="r_a8aead00a59ac2ccf24aa9e387c69104e"><td class="memItemLeft" align="right" valign="top"><a id="a8aead00a59ac2ccf24aa9e387c69104e" name="a8aead00a59ac2ccf24aa9e387c69104e"></a>
 const std::shared_ptr&lt; BaseScenarioElement &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>baseScenario</b> () const noexcept</td></tr>
 <tr class="separator:a8aead00a59ac2ccf24aa9e387c69104e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -268,6 +276,62 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html">score::DocumentPlugin</a>.</p>
+
+</div>
+</div>
+<a id="aeb29c17af6ed99b30f13d6cddf5e8981" name="aeb29c17af6ed99b30f13d6cddf5e8981"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb29c17af6ed99b30f13d6cddf5e8981">&#9670;&#160;</a></span>on_documentStopping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Execution::DocumentPlugin::on_documentStopping </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Before any plug-in of the closing document is closed: stops what other threads, such as the audio one, do with the document's objects. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html#a5b41f085c6f69b863f7d8a2d31a2cf9b">score::DocumentPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a39d6f748489ff38a80205562c3bee632" name="a39d6f748489ff38a80205562c3bee632"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a39d6f748489ff38a80205562c3bee632">&#9670;&#160;</a></span>released()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Execution::DocumentPlugin::released </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the audio thread is done with the play tick of the last execution, whose graph reads the devices' parameters. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html#a49b333a3d491818789603056301ae36c">score::DocumentPlugin</a>.</p>
 
 </div>
 </div>

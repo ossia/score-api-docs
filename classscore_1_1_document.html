@@ -171,6 +171,10 @@ const <a class="el" href="structscore_1_1_document_context.html">DocumentContext
 <tr class="memitem:ae0d833c7a7a974587e353a821dbe62ef" id="r_ae0d833c7a7a974587e353a821dbe62ef"><td class="memItemLeft" align="right" valign="top"><a id="ae0d833c7a7a974587e353a821dbe62ef" name="ae0d833c7a7a974587e353a821dbe62ef"></a>
 <a class="el" href="classscore_1_1_document_backup_manager.html">DocumentBackupManager</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>backupManager</b> () const noexcept</td></tr>
 <tr class="separator:ae0d833c7a7a974587e353a821dbe62ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7b868c284942100ec03c002d2fd92b41" id="r_a7b868c284942100ec03c002d2fd92b41"><td class="memItemLeft" align="right" valign="top"><a id="a7b868c284942100ec03c002d2fd92b41" name="a7b868c284942100ec03c002d2fd92b41"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>discardBackups</b> ()</td></tr>
+<tr class="memdesc:a7b868c284942100ec03c002d2fd92b41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Closed, but deleted later: it has nothing to restore after a crash. <br /></td></tr>
+<tr class="separator:a7b868c284942100ec03c002d2fd92b41"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aea78eafd4c3e243d91cf7931d2a14947" id="r_aea78eafd4c3e243d91cf7931d2a14947"><td class="memItemLeft" align="right" valign="top"><a id="aea78eafd4c3e243d91cf7931d2a14947" name="aea78eafd4c3e243d91cf7931d2a14947"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>saveDocumentModelAsJson</b> (<a class="el" href="class_j_s_o_n_reader.html">JSONObject::Serializer</a> &amp;writer)</td></tr>
 <tr class="separator:aea78eafd4c3e243d91cf7931d2a14947"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -235,7 +239,7 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>DocumentContext</b>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>The plug-ins are closed, the model is about to be: nothing new is to be started on it by the events which are still processed. </p>
+<p>From the start of its close, which can wait for the audio thread to release it: nothing new is to be started on it by the events which are still processed. </p>
 
 </div>
 </div>

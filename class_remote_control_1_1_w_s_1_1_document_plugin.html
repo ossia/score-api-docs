@@ -134,8 +134,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>registerInterval</b> 
 <tr class="memitem:ac0919424c5140ebf8cbc6f3e08b2cf63" id="r_ac0919424c5140ebf8cbc6f3e08b2cf63"><td class="memItemLeft" align="right" valign="top"><a id="ac0919424c5140ebf8cbc6f3e08b2cf63" name="ac0919424c5140ebf8cbc6f3e08b2cf63"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>unregisterInterval</b> (<a class="el" href="class_scenario_1_1_interval_model.html">Scenario::IntervalModel</a> &amp;m)</td></tr>
 <tr class="separator:ac0919424c5140ebf8cbc6f3e08b2cf63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af25427e665834d294ba736fd3635e26f" id="r_af25427e665834d294ba736fd3635e26f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_remote_control_1_1_w_s_1_1_document_plugin.html#af25427e665834d294ba736fd3635e26f">on_documentStopping</a> () override</td></tr>
+<tr class="separator:af25427e665834d294ba736fd3635e26f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adccf6193cc1ea1ad96560796e8b55e92" id="r_adccf6193cc1ea1ad96560796e8b55e92"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_remote_control_1_1_w_s_1_1_document_plugin.html#adccf6193cc1ea1ad96560796e8b55e92">on_documentClosing</a> () override</td></tr>
 <tr class="separator:adccf6193cc1ea1ad96560796e8b55e92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ebee313a7cd1e2ab658c01e1532f56a" id="r_a4ebee313a7cd1e2ab658c01e1532f56a"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const std::atomic_bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_remote_control_1_1_w_s_1_1_document_plugin.html#a4ebee313a7cd1e2ab658c01e1532f56a">runsScripts</a> () const noexcept</td></tr>
+<tr class="separator:a4ebee313a7cd1e2ab658c01e1532f56a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1_document_plugin"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1_document_plugin')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1_document_plugin.html">score::DocumentPlugin</a></td></tr>
 <tr class="memitem:ad26a92ca12a114e70c55bdc274bd8a55 inherit pub_methods_classscore_1_1_document_plugin" id="r_ad26a92ca12a114e70c55bdc274bd8a55"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>DocumentPlugin</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;, const QString &amp;name, QObject *parent)</td></tr>
@@ -147,6 +151,8 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 template&lt;typename Impl &gt; </td></tr>
 <tr class="memitem:a448df1dd2de8cb695194d0462761d475 inherit pub_methods_classscore_1_1_document_plugin"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DocumentPlugin</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, Impl &amp;vis, QObject *parent)</td></tr>
 <tr class="separator:a448df1dd2de8cb695194d0462761d475 inherit pub_methods_classscore_1_1_document_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49b333a3d491818789603056301ae36c inherit pub_methods_classscore_1_1_document_plugin" id="r_a49b333a3d491818789603056301ae36c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_document_plugin.html#a49b333a3d491818789603056301ae36c">released</a> ()</td></tr>
+<tr class="separator:a49b333a3d491818789603056301ae36c inherit pub_methods_classscore_1_1_document_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -214,6 +220,60 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html">score::DocumentPlugin</a>.</p>
+
+</div>
+</div>
+<a id="af25427e665834d294ba736fd3635e26f" name="af25427e665834d294ba736fd3635e26f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af25427e665834d294ba736fd3635e26f">&#9670;&#160;</a></span>on_documentStopping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void RemoteControl::WS::DocumentPlugin::on_documentStopping </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Before any plug-in of the closing document is closed: stops what other threads, such as the audio one, do with the document's objects. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html#a5b41f085c6f69b863f7d8a2d31a2cf9b">score::DocumentPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a4ebee313a7cd1e2ab658c01e1532f56a" name="a4ebee313a7cd1e2ab658c01e1532f56a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ebee313a7cd1e2ab658c01e1532f56a">&#9670;&#160;</a></span>runsScripts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; const std::atomic_bool &gt; RemoteControl::WS::DocumentPlugin::runsScripts </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether what the local device's /script node gets is run: no longer once the document starts closing. Read from the network threads. </p>
 
 </div>
 </div>

@@ -128,10 +128,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a01d36d367fbd70db12e2bda414279ea5" id="r_a01d36d367fbd70db12e2bda414279ea5"><td class="memItemLeft" align="right" valign="top"><a id="a01d36d367fbd70db12e2bda414279ea5" name="a01d36d367fbd70db12e2bda414279ea5"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>init</b> ()</td></tr>
 <tr class="separator:a01d36d367fbd70db12e2bda414279ea5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acceae6793d761c4351531ae27004b33c" id="r_acceae6793d761c4351531ae27004b33c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_local_tree_1_1_document_plugin.html#acceae6793d761c4351531ae27004b33c">on_documentStopping</a> () override</td></tr>
+<tr class="separator:acceae6793d761c4351531ae27004b33c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1e71a28af83cebfa93a6db47ab0267d0" id="r_a1e71a28af83cebfa93a6db47ab0267d0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_local_tree_1_1_document_plugin.html#a1e71a28af83cebfa93a6db47ab0267d0">on_documentClosing</a> () override</td></tr>
 <tr class="separator:a1e71a28af83cebfa93a6db47ab0267d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1689229d51aa3a3859e4b88bf02c4d54" id="r_a1689229d51aa3a3859e4b88bf02c4d54"><td class="memItemLeft" align="right" valign="top">ossia::net::device_base &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_local_tree_1_1_document_plugin.html#a1689229d51aa3a3859e4b88bf02c4d54">device</a> () const noexcept override</td></tr>
 <tr class="separator:a1689229d51aa3a3859e4b88bf02c4d54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5c3a12f84ade4d12d5d02e3885a778b" id="r_ab5c3a12f84ade4d12d5d02e3885a778b"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const std::atomic_bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_local_tree_1_1_document_plugin.html#ab5c3a12f84ade4d12d5d02e3885a778b">acts</a> () const noexcept</td></tr>
+<tr class="separator:ab5c3a12f84ade4d12d5d02e3885a778b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af12a727c382fdb311ebf0625c6e8820c" id="r_af12a727c382fdb311ebf0625c6e8820c"><td class="memItemLeft" align="right" valign="top"><a id="af12a727c382fdb311ebf0625c6e8820c" name="af12a727c382fdb311ebf0625c6e8820c"></a>
 <a class="el" href="class_protocols_1_1_local_device.html">Protocols::LocalDevice</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>localDevice</b> ()</td></tr>
 <tr class="separator:af12a727c382fdb311ebf0625c6e8820c"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -228,6 +232,8 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 template&lt;typename Impl &gt; </td></tr>
 <tr class="memitem:a448df1dd2de8cb695194d0462761d475 inherit pub_methods_classscore_1_1_document_plugin"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DocumentPlugin</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, Impl &amp;vis, QObject *parent)</td></tr>
 <tr class="separator:a448df1dd2de8cb695194d0462761d475 inherit pub_methods_classscore_1_1_document_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49b333a3d491818789603056301ae36c inherit pub_methods_classscore_1_1_document_plugin" id="r_a49b333a3d491818789603056301ae36c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_document_plugin.html#a49b333a3d491818789603056301ae36c">released</a> ()</td></tr>
+<tr class="separator:a49b333a3d491818789603056301ae36c inherit pub_methods_classscore_1_1_document_plugin"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -272,6 +278,32 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ab5c3a12f84ade4d12d5d02e3885a778b" name="ab5c3a12f84ade4d12d5d02e3885a778b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5c3a12f84ade4d12d5d02e3885a778b">&#9670;&#160;</a></span>acts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt; const std::atomic_bool &gt; LocalTree::DocumentPlugin::acts </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>False once the document starts closing: what the network asks of the application through this tree, from its own thread, is then not done. The close can wait for the audio thread, and outlive the application. </p>
+
+</div>
+</div>
 <a id="a2e6835643d047b88fbcee31726ae02a9" name="a2e6835643d047b88fbcee31726ae02a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2e6835643d047b88fbcee31726ae02a9">&#9670;&#160;</a></span>beginRecall()</h2>
 
@@ -507,6 +539,34 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html">score::DocumentPlugin</a>.</p>
+
+</div>
+</div>
+<a id="acceae6793d761c4351531ae27004b33c" name="acceae6793d761c4351531ae27004b33c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acceae6793d761c4351531ae27004b33c">&#9670;&#160;</a></span>on_documentStopping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LocalTree::DocumentPlugin::on_documentStopping </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Before any plug-in of the closing document is closed: stops what other threads, such as the audio one, do with the document's objects. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1_document_plugin.html#a5b41f085c6f69b863f7d8a2d31a2cf9b">score::DocumentPlugin</a>.</p>
 
 </div>
 </div>

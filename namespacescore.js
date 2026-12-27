@@ -94,7 +94,7 @@ var namespacescore =
     [ "DocumentManager", "classscore_1_1_document_manager.html", "classscore_1_1_document_manager" ],
     [ "DocumentMetadata", "structscore_1_1_document_metadata.html", null ],
     [ "DocumentModel", "classscore_1_1_document_model.html", null ],
-    [ "DocumentPlugin", "classscore_1_1_document_plugin.html", null ],
+    [ "DocumentPlugin", "classscore_1_1_document_plugin.html", "classscore_1_1_document_plugin" ],
     [ "DocumentPluginFactory", "classscore_1_1_document_plugin_factory.html", null ],
     [ "DocumentPluginFactory_T", "classscore_1_1_document_plugin_factory___t.html", null ],
     [ "DocumentPluginFactoryList", "classscore_1_1_document_plugin_factory_list.html", null ],

@@ -143,6 +143,10 @@ const <a class="el" href="structscore_1_1_document_context.html">score::Document
 template&lt;typename Impl &gt; </td></tr>
 <tr class="memitem:a448df1dd2de8cb695194d0462761d475"><td class="memTemplItemLeft" align="right" valign="top">&#160;</td><td class="memTemplItemRight" valign="bottom"><b>DocumentPlugin</b> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, Impl &amp;vis, QObject *parent)</td></tr>
 <tr class="separator:a448df1dd2de8cb695194d0462761d475"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b41f085c6f69b863f7d8a2d31a2cf9b" id="r_a5b41f085c6f69b863f7d8a2d31a2cf9b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_document_plugin.html#a5b41f085c6f69b863f7d8a2d31a2cf9b">on_documentStopping</a> ()</td></tr>
+<tr class="separator:a5b41f085c6f69b863f7d8a2d31a2cf9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49b333a3d491818789603056301ae36c" id="r_a49b333a3d491818789603056301ae36c"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_document_plugin.html#a49b333a3d491818789603056301ae36c">released</a> ()</td></tr>
+<tr class="separator:a49b333a3d491818789603056301ae36c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0d2db308d35e1813ffc585388ea8bd57" id="r_a0d2db308d35e1813ffc585388ea8bd57"><td class="memItemLeft" align="right" valign="top"><a id="a0d2db308d35e1813ffc585388ea8bd57" name="a0d2db308d35e1813ffc585388ea8bd57"></a>
 virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>on_documentClosing</b> ()</td></tr>
 <tr class="separator:a0d2db308d35e1813ffc585388ea8bd57"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -153,6 +157,63 @@ Protected Attributes</h2></td></tr>
 const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>m_context</b></td></tr>
 <tr class="separator:a20dff93aac621a35fd5afac0de76be35"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a5b41f085c6f69b863f7d8a2d31a2cf9b" name="a5b41f085c6f69b863f7d8a2d31a2cf9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b41f085c6f69b863f7d8a2d31a2cf9b">&#9670;&#160;</a></span>on_documentStopping()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::DocumentPlugin::on_documentStopping </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Before any plug-in of the closing document is closed: stops what other threads, such as the audio one, do with the document's objects. </p>
+
+<p>Reimplemented in <a class="el" href="class_execution_1_1_document_plugin.html#aeb29c17af6ed99b30f13d6cddf5e8981">Execution::DocumentPlugin</a>, <a class="el" href="class_local_tree_1_1_document_plugin.html#acceae6793d761c4351531ae27004b33c">LocalTree::DocumentPlugin</a>, and <a class="el" href="class_remote_control_1_1_w_s_1_1_document_plugin.html#af25427e665834d294ba736fd3635e26f">RemoteControl::WS::DocumentPlugin</a>.</p>
+
+</div>
+</div>
+<a id="a49b333a3d491818789603056301ae36c" name="a49b333a3d491818789603056301ae36c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49b333a3d491818789603056301ae36c">&#9670;&#160;</a></span>released()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::DocumentPlugin::released </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Asked once every plug-in is stopped, then until it is true: whether those threads are done with the document. The plug-ins are closed and the document deleted only then. </p>
+
+<p>Reimplemented in <a class="el" href="class_execution_1_1_document_plugin.html#a39d6f748489ff38a80205562c3bee632">Execution::DocumentPlugin</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_document_plugin_base_8hpp_source.html">DocumentPluginBase.hpp</a></li>
 <li><b>lib/score/plugins/documentdelegate/plugin/DocumentPlugin.cpp</b></li>
