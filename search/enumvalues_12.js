@@ -12,6 +12,7 @@ var searchData=
   ['topleftpixels_9',['TopLeftPixels',['../namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca91b6d4ac642086fe6575c357993d111a',1,'score']]],
   ['topleftpoints_10',['TopLeftPoints',['../namespacescore.html#a7c2305e8359e14e345fd90e3f73578fca66a890df0b0c6c8282f8b1a15712a201',1,'score']]],
   ['transferfailed_11',['TransferFailed',['../_rdma_playout_probe_8hpp.html#ab7eb5d14c0670c75fb0102fac64212dcadfead1190472442ff0cb2402ac3d4e49',1,'score::gfx::interop']]],
-  ['trimmed_12',['Trimmed',['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079ae1e28709ab80bb364fbc4c6c950471fa',1,'Process']]],
-  ['truncate_13',['Truncate',['../namespace_nodes_1_1_looper.html#a46037de107d8d753fc333f5d7757d4ffaa8156810bfee2bd2b44765b9e91db3bd',1,'Nodes::Looper']]]
+  ['triangle_12',['Triangle',['../classscore_1_1_flat_header_button.html#a1456366e555ef70d84751787fbb46e7aa5e5500cb2b82eb72d550de644bd1b64b',1,'score::FlatHeaderButton']]],
+  ['trimmed_13',['Trimmed',['../namespace_process.html#a10d23874bbbd9dcf91f2054338003079ae1e28709ab80bb364fbc4c6c950471fa',1,'Process']]],
+  ['truncate_14',['Truncate',['../namespace_nodes_1_1_looper.html#a46037de107d8d753fc333f5d7757d4ffaa8156810bfee2bd2b44765b9e91db3bd',1,'Nodes::Looper']]]
 ];

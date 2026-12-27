@@ -8,7 +8,7 @@
         <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
         <meta name="generator" content="Doxygen 1.9.8"/>
         <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-        <title>score: Scenario::IntervalSummaryWidget Class Reference</title>
+        <title>score: Scenario::SharedTime Class Reference</title>
         <!--<link href="tabs.css" rel="stylesheet" type="text/css"/>-->
         <script type="text/javascript" src="dynsections.js"></script>
         <link href="navtree.css" rel="stylesheet" type="text/css"/>
@@ -76,7 +76,7 @@ $(function() {
 </div>
 <script type="text/javascript">
 /* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('class_scenario_1_1_interval_summary_widget.html',''); initResizable(); });
+$(document).ready(function(){initNavTree('class_scenario_1_1_shared_time.html',''); initResizable(); });
 /* @license-end */
 </script>
 <div id="doc-content">
@@ -105,32 +105,47 @@ $(document).ready(function(){initNavTree('class_scenario_1_1_interval_summary_wi
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="class_scenario_1_1_interval_summary_widget-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">Scenario::IntervalSummaryWidget Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
+<a href="class_scenario_1_1_shared_time-members.html">List of all members</a>  </div>
+  <div class="headertitle"><div class="title">Scenario::SharedTime Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>The time several objects have, or "Mixed".  
+ <a href="class_scenario_1_1_shared_time.html#details">More...</a></p>
 <div class="dynheader">
-Inheritance diagram for Scenario::IntervalSummaryWidget:</div>
+Inheritance diagram for Scenario::SharedTime:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="class_scenario_1_1_interval_summary_widget.png" alt=""/>
+  <img src="class_scenario_1_1_shared_time.png" alt=""/>
  </div></div>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>The time several objects have, or "Mixed". </p>
+<p>A click or F2 on "Mixed" opens the editor of the field, on the time of the first object: Return gives it to all, leaving gives nothing. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a872a02133710a70d8b5eb8c737b12425" id="r_a872a02133710a70d8b5eb8c737b12425"><td class="memItemLeft" align="right" valign="top"><a id="a872a02133710a70d8b5eb8c737b12425" name="a872a02133710a70d8b5eb8c737b12425"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>IntervalSummaryWidget</b> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;object, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;doc, QWidget *parent=nullptr)</td></tr>
-<tr class="separator:a872a02133710a70d8b5eb8c737b12425"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac201bd2bd78d8b9ef93ca7ea533e46f6" id="r_ac201bd2bd78d8b9ef93ca7ea533e46f6"><td class="memItemLeft" align="right" valign="top"><a id="ac201bd2bd78d8b9ef93ca7ea533e46f6" name="ac201bd2bd78d8b9ef93ca7ea533e46f6"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>SharedTime</b> (const QString &amp;name, const QString &amp;none)</td></tr>
+<tr class="separator:ac201bd2bd78d8b9ef93ca7ea533e46f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1cd9ac20c42cbdd6897b9c72aed6065f" id="r_a1cd9ac20c42cbdd6897b9c72aed6065f"><td class="memItemLeft" align="right" valign="top"><a id="a1cd9ac20c42cbdd6897b9c72aed6065f" name="a1cd9ac20c42cbdd6897b9c72aed6065f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setNone</b> ()</td></tr>
+<tr class="separator:a1cd9ac20c42cbdd6897b9c72aed6065f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aabd3e7388739d1cfadd61fea778ccd76" id="r_aabd3e7388739d1cfadd61fea778ccd76"><td class="memItemLeft" align="right" valign="top"><a id="aabd3e7388739d1cfadd61fea778ccd76" name="aabd3e7388739d1cfadd61fea778ccd76"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setTimes</b> (const <a class="el" href="struct_time_val.html">TimeVal</a> &amp;first, bool mixed)</td></tr>
+<tr class="separator:aabd3e7388739d1cfadd61fea778ccd76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85e70b62bdfef9aaa0fcfd268662c367" id="r_a85e70b62bdfef9aaa0fcfd268662c367"><td class="memItemLeft" align="right" valign="top"><a id="a85e70b62bdfef9aaa0fcfd268662c367" name="a85e70b62bdfef9aaa0fcfd268662c367"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>edited</b> () const</td></tr>
+<tr class="memdesc:a85e70b62bdfef9aaa0fcfd268662c367"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether there is a time to give to the objects. <br /></td></tr>
+<tr class="separator:a85e70b62bdfef9aaa0fcfd268662c367"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a5f04a02d53802ebbe92ffb5c2ebf182f" id="r_a5f04a02d53802ebbe92ffb5c2ebf182f"><td class="memItemLeft" align="right" valign="top"><a id="a5f04a02d53802ebbe92ffb5c2ebf182f" name="a5f04a02d53802ebbe92ffb5c2ebf182f"></a>
-const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>interval</b></td></tr>
-<tr class="separator:a5f04a02d53802ebbe92ffb5c2ebf182f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab66456ead813e2cbbda4f9a3dcfe8d92" id="r_ab66456ead813e2cbbda4f9a3dcfe8d92"><td class="memItemLeft" align="right" valign="top"><a id="ab66456ead813e2cbbda4f9a3dcfe8d92" name="ab66456ead813e2cbbda4f9a3dcfe8d92"></a>
+<a class="el" href="classscore_1_1_time_spin_box.html">score::TimeSpinBox</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_time</b></td></tr>
+<tr class="separator:ab66456ead813e2cbbda4f9a3dcfe8d92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<hr/>The documentation for this class was generated from the following files:<ul>
-<li><a class="el" href="_interval_summary_widget_8hpp_source.html">IntervalSummaryWidget.hpp</a></li>
-<li><b>IntervalSummaryWidget.cpp</b></li>
+<hr/>The documentation for this class was generated from the following file:<ul>
+<li><b>SummaryInspectorWidget.cpp</b></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

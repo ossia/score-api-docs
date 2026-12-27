@@ -1,5 +1,6 @@
 var class_process_1_1_process_model =
 [
+    [ "changePortAddress", "class_process_1_1_process_model.html#a594287d4d61aeed34c4059b89882e757", null ],
     [ "contentDurationChanged", "class_process_1_1_process_model.html#a2ac6d0a3636f3e3b82879ebc9fe39e34", null ],
     [ "durationInFlicks", "class_process_1_1_process_model.html#a1aa22747711ce408a8636f595c985922", null ],
     [ "executing", "class_process_1_1_process_model.html#afd358c3ac7b8106e2d3fb36ee748f734", null ],

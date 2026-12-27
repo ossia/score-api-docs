@@ -310,6 +310,8 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>forEachContro
 <tr class="separator:aade83e078da656d15ced5f20d0fd981e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5fc601322e437e1f337678fa8a5bfb2a" id="r_a5fc601322e437e1f337678fa8a5bfb2a"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classscore_1_1_command.html">score::Command</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a5fc601322e437e1f337678fa8a5bfb2a">refreshFromExternalSource</a> (const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const</td></tr>
 <tr class="separator:a5fc601322e437e1f337678fa8a5bfb2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a594287d4d61aeed34c4059b89882e757" id="r_a594287d4d61aeed34c4059b89882e757"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classscore_1_1_command.html">score::Command</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_process_model.html#a594287d4d61aeed34c4059b89882e757">changePortAddress</a> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="struct_device_1_1_full_address_accessor_settings.html">Device::FullAddressAccessorSettings</a> &amp;address) const</td></tr>
+<tr class="separator:a594287d4d61aeed34c4059b89882e757"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae527bf9f4653fbbcf5af0af13dbc4d89" id="r_ae527bf9f4653fbbcf5af0af13dbc4d89"><td class="memItemLeft" align="right" valign="top"><a id="ae527bf9f4653fbbcf5af0af13dbc4d89" name="ae527bf9f4653fbbcf5af0af13dbc4d89"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>externalSourceOutOfDateChanged</b> (bool v)</td></tr>
 <tr class="separator:ae527bf9f4653fbbcf5af0af13dbc4d89"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -578,6 +580,45 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
 <tr class="separator:a78ad8bcfb6b25f7023b461c6b7246430 inherit pub_static_attribs_class_identified_object"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="a594287d4d61aeed34c4059b89882e757" name="a594287d4d61aeed34c4059b89882e757"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a594287d4d61aeed34c4059b89882e757">&#9670;&#160;</a></span>changePortAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classscore_1_1_command.html">score::Command</a> * Process::ProcessModel::changePortAddress </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#160;</td>
+          <td class="paramname"><em>port</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_device_1_1_full_address_accessor_settings.html">Device::FullAddressAccessorSettings</a> &amp;&#160;</td>
+          <td class="paramname"><em>address</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The command for an address given to one of the ports, when the process takes more from it than the address, such as its range. Null otherwise. </p>
+
+<p>Reimplemented in <a class="el" href="class_mapping_1_1_process_model.html#a6a9ad23bdcaaf99511781af04684b6ca">Mapping::ProcessModel</a>.</p>
+
+</div>
+</div>
 <a id="a1aa22747711ce408a8636f595c985922" name="a1aa22747711ce408a8636f595c985922"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1aa22747711ce408a8636f595c985922">&#9670;&#160;</a></span>durationInFlicks()</h2>
 

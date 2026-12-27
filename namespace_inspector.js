@@ -1,11 +1,25 @@
 var namespace_inspector =
 [
+    [ "CheckedField", "class_inspector_1_1_checked_field.html", null ],
+    [ "ChoiceButton", "class_inspector_1_1_choice_button.html", "class_inspector_1_1_choice_button" ],
+    [ "Form", "class_inspector_1_1_form.html", "class_inspector_1_1_form" ],
+    [ "Header", "class_inspector_1_1_header.html", "class_inspector_1_1_header" ],
     [ "InspectorSectionWidget", "class_inspector_1_1_inspector_section_widget.html", "class_inspector_1_1_inspector_section_widget" ],
     [ "InspectorWidgetBase", "class_inspector_1_1_inspector_widget_base.html", "class_inspector_1_1_inspector_widget_base" ],
     [ "InspectorWidgetFactory", "class_inspector_1_1_inspector_widget_factory.html", "class_inspector_1_1_inspector_widget_factory" ],
     [ "InspectorWidgetList", "class_inspector_1_1_inspector_widget_list.html", null ],
-    [ "Layout", "class_inspector_1_1_layout.html", null ],
+    [ "Layout", "class_inspector_1_1_layout.html", "class_inspector_1_1_layout" ],
     [ "MenuButton", "class_inspector_1_1_menu_button.html", null ],
+    [ "ObjectLink", "class_inspector_1_1_object_link.html", "class_inspector_1_1_object_link" ],
+    [ "RowLabel", "class_inspector_1_1_row_label.html", "class_inspector_1_1_row_label" ],
+    [ "Section", "class_inspector_1_1_section.html", "class_inspector_1_1_section" ],
     [ "VBoxLayout", "class_inspector_1_1_v_box_layout.html", null ],
-    [ "fitInInspector", "namespace_inspector.html#ada5555bb41b0b8d27149626b146adc66", null ]
+    [ "alignForms", "namespace_inspector.html#a3b7110c22ad88bcfa7d8cf275ac3479a", null ],
+    [ "fitField", "namespace_inspector.html#ac4787698cef8be0c3237cd0960d60787", null ],
+    [ "fitInInspector", "namespace_inspector.html#ada5555bb41b0b8d27149626b146adc66", null ],
+    [ "minimumPanelWidth", "namespace_inspector.html#a9673831ad43e4688de3e9647b57ac69b", null ],
+    [ "outlineBox", "namespace_inspector.html#a414d669dac3640d6f129c2f54ed20875", null ],
+    [ "raised", "namespace_inspector.html#a2cde2a5a66320a35191a143f352b2b90", null ],
+    [ "setupColumns", "namespace_inspector.html#a7f14a818b188f5eda48cae6f29c040ab", null ],
+    [ "sideMargin", "namespace_inspector.html#a840a7324f046326b0388d4ded1a6f7d5", null ]
 ];

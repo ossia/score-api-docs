@@ -652,6 +652,7 @@ var hierarchy =
         [ "Scenario::Command::DropProcessInIntervalMacro", "class_scenario_1_1_command_1_1_drop_process_in_interval_macro.html", null ],
         [ "Scenario::Command::DropProcessInStateMacro", "class_scenario_1_1_command_1_1_drop_process_in_state_macro.html", null ],
         [ "Scenario::Command::DuplicateProcess", "class_scenario_1_1_command_1_1_duplicate_process.html", null ],
+        [ "Scenario::Command::EditIntervals", "class_scenario_1_1_command_1_1_edit_intervals.html", null ],
         [ "Scenario::Command::Encapsulate", "class_scenario_1_1_command_1_1_encapsulate.html", null ],
         [ "Scenario::Command::InsertSnippetMacro", "class_scenario_1_1_command_1_1_insert_snippet_macro.html", null ],
         [ "Scenario::Command::MergeEventMacro", "class_scenario_1_1_command_1_1_merge_event_macro.html", null ],
@@ -1809,8 +1810,8 @@ var hierarchy =
     [ "Steinberg::Vst::IHostApplication", null, [
       [ "vst3::HostApp", "structvst3_1_1_host_app.html", null ]
     ] ],
-    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "score::gfx::image", "structscore_1_1gfx_1_1image.html", null ],
+    [ "score::gfx::Image", "structscore_1_1gfx_1_1_image.html", null ],
     [ "Threedim::LiveLink::image_message", "struct_threedim_1_1_live_link_1_1image__message.html", null ],
     [ "Gfx::ImageCache", "struct_gfx_1_1_image_cache.html", null ],
     [ "Video::ImageFormat", "struct_video_1_1_image_format.html", [
@@ -3154,6 +3155,7 @@ var hierarchy =
       [ "Scenario::ScenarioPresenter", "class_scenario_1_1_scenario_presenter.html", null ],
       [ "Scenario::StateModel", "class_scenario_1_1_state_model.html", null ],
       [ "Scenario::StatePresenter", "class_scenario_1_1_state_presenter.html", null ],
+      [ "Scenario::SummaryInspectorWidget", "class_scenario_1_1_summary_inspector_widget.html", null ],
       [ "Scenario::TimenodeGraph", "struct_scenario_1_1_timenode_graph.html", null ],
       [ "SimpleHierarchicalScenarioComponent< Component_T, Scenario_T, IntervalComponent_T, HasOwnership >", "class_simple_hierarchical_scenario_component.html", null ],
       [ "avnd_tools::PatternDeviceObserver", "structavnd__tools_1_1_pattern_device_observer.html", null ],
@@ -3834,9 +3836,7 @@ var hierarchy =
       [ "Explorer::BoundingModeComboBox", "class_explorer_1_1_bounding_mode_combo_box.html", null ],
       [ "Process::PortAddressComboBox", "class_process_1_1_port_address_combo_box.html", null ],
       [ "State::TypeComboBox", "class_state_1_1_type_combo_box.html", null ],
-      [ "score::ComboBox", "classscore_1_1_combo_box.html", [
-        [ "Scenario::SimpleComboBox", "class_scenario_1_1_simple_combo_box.html", null ]
-      ] ],
+      [ "score::ComboBox", "classscore_1_1_combo_box.html", null ],
       [ "score::ComboBoxWithEnter", "classscore_1_1_combo_box_with_enter.html", null ],
       [ "score::QuantificationWidget", "classscore_1_1_quantification_widget.html", null ]
     ] ],
@@ -3911,7 +3911,6 @@ var hierarchy =
       [ "Library::FileSystemModel", "class_library_1_1_file_system_model.html", null ]
     ] ],
     [ "QFormLayout", null, [
-      [ "score::MarginLess< QFormLayout >", "classscore_1_1_margin_less.html", null ],
       [ "Inspector::Layout", "class_inspector_1_1_layout.html", null ]
     ] ],
     [ "QFrame", null, [
@@ -4171,7 +4170,6 @@ var hierarchy =
       [ "oscr::View", "structoscr_1_1_view.html", null ]
     ] ],
     [ "QGridLayout", null, [
-      [ "score::MarginLess< QGridLayout >", "classscore_1_1_margin_less.html", null ],
       [ "score::FormLayout", "classscore_1_1_form_layout.html", null ]
     ] ],
     [ "QHBoxLayout", null, [
@@ -4182,6 +4180,8 @@ var hierarchy =
       [ "avnd_tools::value_serialization::cbor_output", "structavnd__tools_1_1value__serialization_1_1cbor__output.html", null ]
     ] ],
     [ "QLabel", null, [
+      [ "Inspector::ObjectLink", "class_inspector_1_1_object_link.html", null ],
+      [ "Inspector::RowLabel", "class_inspector_1_1_row_label.html", null ],
       [ "TextLabel", "class_text_label.html", null ],
       [ "score::HelperPanelDelegate::FasterLabel", "structscore_1_1_helper_panel_delegate_1_1_faster_label.html", null ],
       [ "score::ReactiveLabel< Property_T >", "classscore_1_1_reactive_label.html", null ]
@@ -4203,6 +4203,7 @@ var hierarchy =
       [ "State::AddressFragmentLineEdit", "class_state_1_1_address_fragment_line_edit.html", null ],
       [ "State::ExpandableTextEdit", "class_state_1_1_expandable_text_edit.html", null ],
       [ "score::FilterEdit", "classscore_1_1_filter_edit.html", null ],
+      [ "score::InlineEdit", "classscore_1_1_inline_edit.html", null ],
       [ "score::PromptLineEdit", "classscore_1_1_prompt_line_edit.html", null ],
       [ "score::SearchLineEdit", "classscore_1_1_search_line_edit.html", [
         [ "Explorer::ExplorerSearchLineEdit", "class_explorer_1_1_explorer_search_line_edit.html", null ],
@@ -4985,6 +4986,9 @@ var hierarchy =
       [ "oscr::GraphWidget", "structoscr_1_1_graph_widget.html", null ],
       [ "score::RectSplitter", "classscore_1_1_rect_splitter.html", null ]
     ] ],
+    [ "QStackedWidget", null, [
+      [ "Scenario::SharedTime", "class_scenario_1_1_shared_time.html", null ]
+    ] ],
     [ "QState", null, [
       [ "Scenario::StateBase< Scenario::ProcessModel >", "class_scenario_1_1_state_base.html", [
         [ "Scenario::MoveIntervalState< T >", "class_scenario_1_1_move_interval_state.html", null ]
@@ -5056,8 +5060,10 @@ var hierarchy =
     ] ],
     [ "QToolButton", null, [
       [ "Dataset::ChipButton", "class_dataset_1_1_chip_button.html", null ],
+      [ "Inspector::ChoiceButton", "class_inspector_1_1_choice_button.html", null ],
       [ "Inspector::MenuButton", "class_inspector_1_1_menu_button.html", null ],
       [ "Mixer::ColorToggle", "class_mixer_1_1_color_toggle.html", null ],
+      [ "Scenario::ColorButton", "class_scenario_1_1_color_button.html", null ],
       [ "SelectionButton", "class_selection_button.html", null ],
       [ "score::ArrowButton", "classscore_1_1_arrow_button.html", null ],
       [ "score::DragOverToolButton", "structscore_1_1_drag_over_tool_button.html", null ],
@@ -5200,6 +5206,9 @@ var hierarchy =
       [ "Gfx::RhiPreviewWidget", "class_gfx_1_1_rhi_preview_widget.html", null ],
       [ "Gfx::ShaderPreviewWidget", "class_gfx_1_1_shader_preview_widget.html", null ],
       [ "Gfx::TextureSizeWidget", "struct_gfx_1_1_texture_size_widget.html", null ],
+      [ "Inspector::CheckedField", "class_inspector_1_1_checked_field.html", null ],
+      [ "Inspector::Form", "class_inspector_1_1_form.html", null ],
+      [ "Inspector::Header", "class_inspector_1_1_header.html", null ],
       [ "Inspector::InspectorSectionWidget", "class_inspector_1_1_inspector_section_widget.html", null ],
       [ "Inspector::InspectorWidgetBase", "class_inspector_1_1_inspector_widget_base.html", [
         [ "Automation::StateInspectorWidget", "class_automation_1_1_state_inspector_widget.html", null ],
@@ -5251,9 +5260,7 @@ var hierarchy =
       [ "Scenario::DurationWidget", "class_scenario_1_1_duration_widget.html", null ],
       [ "Scenario::EditionGrid", "class_scenario_1_1_edition_grid.html", null ],
       [ "Scenario::EventShortCut", "class_scenario_1_1_event_short_cut.html", null ],
-      [ "Scenario::EventSummaryWidget", "class_scenario_1_1_event_summary_widget.html", null ],
       [ "Scenario::ExpressionEditorWidget", "class_scenario_1_1_expression_editor_widget.html", null ],
-      [ "Scenario::IntervalSummaryWidget", "class_scenario_1_1_interval_summary_widget.html", null ],
       [ "Scenario::MetadataWidget", "class_scenario_1_1_metadata_widget.html", null ],
       [ "Scenario::NodalOverview", "class_scenario_1_1_nodal_overview.html", null ],
       [ "Scenario::SelectionStackWidget", "class_scenario_1_1_selection_stack_widget.html", null ],
@@ -5261,9 +5268,7 @@ var hierarchy =
       [ "Scenario::SimpleExpressionEditorWidget", "class_scenario_1_1_simple_expression_editor_widget.html", null ],
       [ "Scenario::SizePolicyWidget", "class_scenario_1_1_size_policy_widget.html", null ],
       [ "Scenario::SpeedWidget", "class_scenario_1_1_speed_widget.html", null ],
-      [ "Scenario::TimeSyncSummaryWidget", "class_scenario_1_1_time_sync_summary_widget.html", null ],
       [ "Scenario::TransportDisplay", "class_scenario_1_1_transport_display.html", null ],
-      [ "Scenario::TriggerInspectorWidget", "class_scenario_1_1_trigger_inspector_widget.html", null ],
       [ "State::DestinationQualifierWidget", "class_state_1_1_destination_qualifier_widget.html", null ],
       [ "State::NumericDomainWidget< T >", "class_state_1_1_numeric_domain_widget.html", null ],
       [ "State::UnitWidget", "class_state_1_1_unit_widget.html", null ],
@@ -5281,7 +5286,11 @@ var hierarchy =
       [ "score::BottomToolbarWidget", "classscore_1_1_bottom_toolbar_widget.html", null ],
       [ "score::CategoryDrawer", "classscore_1_1_category_drawer.html", null ],
       [ "score::CentralViewStack", "classscore_1_1_central_view_stack.html", null ],
-      [ "score::CollapsibleSection", "classscore_1_1_collapsible_section.html", null ],
+      [ "score::CollapsibleSection", "classscore_1_1_collapsible_section.html", [
+        [ "Inspector::Section", "class_inspector_1_1_section.html", [
+          [ "Scenario::TriggerInspectorWidget", "class_scenario_1_1_trigger_inspector_widget.html", null ]
+        ] ]
+      ] ],
       [ "score::DoubleSlider", "classscore_1_1_double_slider.html", [
         [ "Mixer::DragSlider", "class_mixer_1_1_drag_slider.html", [
           [ "Mixer::GainFader", "class_mixer_1_1_gain_fader.html", null ],

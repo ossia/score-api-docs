@@ -8,7 +8,7 @@
         <meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
         <meta name="generator" content="Doxygen 1.9.8"/>
         <script type="text/javascript" src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-        <title>score: Scenario::TimeSyncSummaryWidget Class Reference</title>
+        <title>score: score::InlineEdit Class Reference</title>
         <!--<link href="tabs.css" rel="stylesheet" type="text/css"/>-->
         <script type="text/javascript" src="dynsections.js"></script>
         <link href="navtree.css" rel="stylesheet" type="text/css"/>
@@ -76,7 +76,7 @@ $(function() {
 </div>
 <script type="text/javascript">
 /* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
-$(document).ready(function(){initNavTree('class_scenario_1_1_time_sync_summary_widget.html',''); initResizable(); });
+$(document).ready(function(){initNavTree('classscore_1_1_inline_edit.html',''); initResizable(); });
 /* @license-end */
 </script>
 <div id="doc-content">
@@ -103,34 +103,60 @@ $(document).ready(function(){initNavTree('class_scenario_1_1_time_sync_summary_w
 
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-attribs">Public Attributes</a> &#124;
-<a href="class_scenario_1_1_time_sync_summary_widget-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">Scenario::TimeSyncSummaryWidget Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
+<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="classscore_1_1_inline_edit-members.html">List of all members</a>  </div>
+  <div class="headertitle"><div class="title">score::InlineEdit Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>The line of text that opens over a field to type its value.  
+ <a href="classscore_1_1_inline_edit.html#details">More...</a></p>
 <div class="dynheader">
-Inheritance diagram for Scenario::TimeSyncSummaryWidget:</div>
+Inheritance diagram for score::InlineEdit:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="class_scenario_1_1_time_sync_summary_widget.png" alt=""/>
+  <img src="classscore_1_1_inline_edit.png" alt=""/>
  </div></div>
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>The line of text that opens over a field to type its value. </p>
+<p>It ends once: with Return, with Escape, or when the focus goes elsewhere, whether or not something was typed. It then deletes itself. </p>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:a41bde7c30e39bec744847f7828c8d80d" id="r_a41bde7c30e39bec744847f7828c8d80d"><td class="memItemLeft" align="right" valign="top"><a id="a41bde7c30e39bec744847f7828c8d80d" name="a41bde7c30e39bec744847f7828c8d80d"></a>enum class &#160;</td><td class="memItemRight" valign="bottom"><b>End</b> { <b>Confirmed</b>
+, <b>Left</b>
+, <b>Cancelled</b>
+ }</td></tr>
+<tr class="separator:a41bde7c30e39bec744847f7828c8d80d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aebfb0952c5bea9155d8e08c2ecc02054" id="r_aebfb0952c5bea9155d8e08c2ecc02054"><td class="memItemLeft" align="right" valign="top"><a id="aebfb0952c5bea9155d8e08c2ecc02054" name="aebfb0952c5bea9155d8e08c2ecc02054"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>TimeSyncSummaryWidget</b> (const <a class="el" href="class_scenario_1_1_time_sync_model.html">TimeSyncModel</a> &amp;, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;doc, QWidget *parent=nullptr)</td></tr>
-<tr class="separator:aebfb0952c5bea9155d8e08c2ecc02054"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad486635ef31432c4f070d0caacdca9ea" id="r_ad486635ef31432c4f070d0caacdca9ea"><td class="memItemLeft" align="right" valign="top"><a id="ad486635ef31432c4f070d0caacdca9ea" name="ad486635ef31432c4f070d0caacdca9ea"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>InlineEdit</b> (const QString &amp;text, std::function&lt; bool(End)&gt; onEnd, QWidget *parent)</td></tr>
+<tr class="memdesc:ad486635ef31432c4f070d0caacdca9ea"><td class="mdescLeft">&#160;</td><td class="mdescRight"><code>onEnd</code> returns false to stay open, for a text that has to be corrected <br /></td></tr>
+<tr class="separator:ad486635ef31432c4f070d0caacdca9ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae690b072b6672b9068fd7796d4a4d501" id="r_ae690b072b6672b9068fd7796d4a4d501"><td class="memItemLeft" align="right" valign="top"><a id="ae690b072b6672b9068fd7796d4a4d501" name="ae690b072b6672b9068fd7796d4a4d501"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>edited</b> () const</td></tr>
+<tr class="memdesc:ae690b072b6672b9068fd7796d4a4d501"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the text is another one than at the start. <br /></td></tr>
+<tr class="separator:ae690b072b6672b9068fd7796d4a4d501"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Public Attributes</h2></td></tr>
-<tr class="memitem:a66e0235404c22a9d9e6228ef1cd936c8" id="r_a66e0235404c22a9d9e6228ef1cd936c8"><td class="memItemLeft" align="right" valign="top"><a id="a66e0235404c22a9d9e6228ef1cd936c8" name="a66e0235404c22a9d9e6228ef1cd936c8"></a>
-const <a class="el" href="class_scenario_1_1_time_sync_model.html">TimeSyncModel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>sync</b></td></tr>
-<tr class="separator:a66e0235404c22a9d9e6228ef1cd936c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:aeb31b27e9cee4d9d2a7e0c1fc4768834" id="r_aeb31b27e9cee4d9d2a7e0c1fc4768834"><td class="memItemLeft" align="right" valign="top"><a id="aeb31b27e9cee4d9d2a7e0c1fc4768834" name="aeb31b27e9cee4d9d2a7e0c1fc4768834"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>event</b> (QEvent *event) override</td></tr>
+<tr class="separator:aeb31b27e9cee4d9d2a7e0c1fc4768834"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bb86341fef3c490b49db86d6d7482c0" id="r_a3bb86341fef3c490b49db86d6d7482c0"><td class="memItemLeft" align="right" valign="top"><a id="a3bb86341fef3c490b49db86d6d7482c0" name="a3bb86341fef3c490b49db86d6d7482c0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>keyPressEvent</b> (QKeyEvent *event) override</td></tr>
+<tr class="separator:a3bb86341fef3c490b49db86d6d7482c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a28c51e24bbc6d233e0b0a2d3c6be9fab" id="r_a28c51e24bbc6d233e0b0a2d3c6be9fab"><td class="memItemLeft" align="right" valign="top"><a id="a28c51e24bbc6d233e0b0a2d3c6be9fab" name="a28c51e24bbc6d233e0b0a2d3c6be9fab"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>focusOutEvent</b> (QFocusEvent *event) override</td></tr>
+<tr class="separator:a28c51e24bbc6d233e0b0a2d3c6be9fab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this class was generated from the following files:<ul>
-<li><a class="el" href="_time_sync_summary_widget_8hpp_source.html">TimeSyncSummaryWidget.hpp</a></li>
-<li><b>TimeSyncSummaryWidget.cpp</b></li>
+<li><a class="el" href="_inline_edit_8hpp_source.html">InlineEdit.hpp</a></li>
+<li><b>InlineEdit.cpp</b></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

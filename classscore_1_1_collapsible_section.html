@@ -116,8 +116,12 @@ $(document).ready(function(){initNavTree('classscore_1_1_collapsible_section.htm
 Inheritance diagram for score::CollapsibleSection:</div>
 <div class="dyncontent">
  <div class="center">
-  <img src="classscore_1_1_collapsible_section.png" alt=""/>
- </div></div>
+  <img src="classscore_1_1_collapsible_section.png" usemap="#score::CollapsibleSection_map" alt=""/>
+  <map id="score::CollapsibleSection_map" name="score::CollapsibleSection_map">
+<area href="class_inspector_1_1_section.html" title="A titled part of an inspector, which folds under its header." alt="Inspector::Section" shape="rect" coords="0,112,200,136"/>
+<area href="class_scenario_1_1_trigger_inspector_widget.html" title="The Trigger section: whether there is one, what it does, its expression." alt="Scenario::TriggerInspectorWidget" shape="rect" coords="0,168,200,192"/>
+  </map>
+</div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A titled section whose content folds under its header. </p>
 <p>It starts expanded. The content is a widget whose layout is given through setContentLayout. </p>
@@ -138,6 +142,10 @@ Public Member Functions</h2></td></tr>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setContentLayout</b> (QLayout *layout, <a class="el" href="classscore_1_1_collapsible_section.html#ab9dd68bdbc6992f142886cd649b8782b">Margins</a> margins=<a class="el" href="classscore_1_1_collapsible_section.html#ab9dd68bdbc6992f142886cd649b8782bab8da6df14bf06283cbf588df6998722e">Margins::Panel</a>)</td></tr>
 <tr class="memdesc:a08433917c6fca22e5c7353ac3efeca5f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the layout of the content. A section has only one content layout. <br /></td></tr>
 <tr class="separator:a08433917c6fca22e5c7353ac3efeca5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5686952a0ddca4424c3c48558b39a5bb" id="r_a5686952a0ddca4424c3c48558b39a5bb"><td class="memItemLeft" align="right" valign="top"><a id="a5686952a0ddca4424c3c48558b39a5bb" name="a5686952a0ddca4424c3c48558b39a5bb"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>addHeaderWidget</b> (QWidget *widget)</td></tr>
+<tr class="memdesc:a5686952a0ddca4424c3c48558b39a5bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shown at the end of the header, before the chevron. <br /></td></tr>
+<tr class="separator:a5686952a0ddca4424c3c48558b39a5bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2832743e124a4656414db68d93096aa8" id="r_a2832743e124a4656414db68d93096aa8"><td class="memItemLeft" align="right" valign="top"><a id="a2832743e124a4656414db68d93096aa8" name="a2832743e124a4656414db68d93096aa8"></a>
 <a class="el" href="classscore_1_1_flat_header_button.html">FlatHeaderButton</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>header</b> () const noexcept</td></tr>
 <tr class="separator:a2832743e124a4656414db68d93096aa8"><td class="memSeparator" colspan="2">&#160;</td></tr>

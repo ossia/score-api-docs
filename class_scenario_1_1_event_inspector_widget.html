@@ -126,7 +126,8 @@ Inheritance diagram for Scenario::EventInspectorWidget:</div>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a09e2f483ac50554936c3799b1f031188" id="r_a09e2f483ac50554936c3799b1f031188"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_event_inspector_widget.html#a09e2f483ac50554936c3799b1f031188">EventInspectorWidget</a> (const <a class="el" href="class_scenario_1_1_event_model.html">EventModel</a> &amp;object, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;context, QWidget *parent=nullptr)</td></tr>
+<tr class="memitem:a09e2f483ac50554936c3799b1f031188" id="r_a09e2f483ac50554936c3799b1f031188"><td class="memItemLeft" align="right" valign="top"><a id="a09e2f483ac50554936c3799b1f031188" name="a09e2f483ac50554936c3799b1f031188"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>EventInspectorWidget</b> (const <a class="el" href="class_scenario_1_1_event_model.html">EventModel</a> &amp;object, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;context, QWidget *parent=nullptr)</td></tr>
 <tr class="separator:a09e2f483ac50554936c3799b1f031188"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86a8aa707b276d25914b0fa6e4c57363" id="r_a86a8aa707b276d25914b0fa6e4c57363"><td class="memItemLeft" align="right" valign="top"><a id="a86a8aa707b276d25914b0fa6e4c57363" name="a86a8aa707b276d25914b0fa6e4c57363"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>expandEventSection</b> (bool b)</td></tr>
@@ -148,8 +149,13 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>updateAreaLayout</b> 
 void&#160;</td><td class="memItemRight" valign="bottom"><b>updateAreaLayout</b> (std::initializer_list&lt; QWidget * &gt; contents)</td></tr>
 <tr class="separator:a294e1ccf9eb5abf238a1d06d4e5a4a46 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae99b30e5a795f2b1a6152e0f98f3dff4 inherit pub_methods_class_inspector_1_1_inspector_widget_base" id="r_ae99b30e5a795f2b1a6152e0f98f3dff4"><td class="memItemLeft" align="right" valign="top">
-void&#160;</td><td class="memItemRight" valign="bottom"><b>addHeader</b> (QWidget *header)</td></tr>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>addHeader</b> (QWidget *<a class="el" href="class_inspector_1_1_inspector_widget_base.html#a1a09eedba72837c15f0fc60f139065e0">header</a>)</td></tr>
+<tr class="memdesc:ae99b30e5a795f2b1a6152e0f98f3dff4 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">Above the area: the name of the object, its label and comment. <br /></td></tr>
 <tr class="separator:ae99b30e5a795f2b1a6152e0f98f3dff4 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a09eedba72837c15f0fc60f139065e0 inherit pub_methods_class_inspector_1_1_inspector_widget_base" id="r_a1a09eedba72837c15f0fc60f139065e0"><td class="memItemLeft" align="right" valign="top">
+<a class="el" href="class_inspector_1_1_header.html">Header</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>header</b> () const noexcept</td></tr>
+<tr class="memdesc:a1a09eedba72837c15f0fc60f139065e0 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="mdescLeft">&#160;</td><td class="mdescRight">The band at the top, with the kind of the object and its buttons. <br /></td></tr>
+<tr class="separator:a1a09eedba72837c15f0fc60f139065e0 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad2bdd6eff4d335bc948bf05a011f3877 inherit pub_methods_class_inspector_1_1_inspector_widget_base" id="r_ad2bdd6eff4d335bc948bf05a011f3877"><td class="memItemLeft" align="right" valign="top">
 const <a class="el" href="class_identified_object_abstract.html">IdentifiedObjectAbstract</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>inspectedObject</b> () const</td></tr>
 <tr class="separator:ad2bdd6eff4d335bc948bf05a011f3877 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -163,50 +169,6 @@ QVBoxLayout *&#160;</td><td class="memItemRight" valign="bottom"><b>areaLayout</
 <a class="el" href="class_command_dispatcher.html">CommandDispatcher</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>commandDispatcher</b> () const</td></tr>
 <tr class="separator:afd6a6eb39197af6631d39be1239f4df2 inherit pub_methods_class_inspector_1_1_inspector_widget_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a09e2f483ac50554936c3799b1f031188" name="a09e2f483ac50554936c3799b1f031188"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09e2f483ac50554936c3799b1f031188">&#9670;&#160;</a></span>EventInspectorWidget()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">Scenario::EventInspectorWidget::EventInspectorWidget </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="class_scenario_1_1_event_model.html">EventModel</a> &amp;&#160;</td>
-          <td class="paramname"><em>object</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
-          <td class="paramname"><em>context</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">QWidget *&#160;</td>
-          <td class="paramname"><em>parent</em> = <code>nullptr</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<p>BODY Information</p>
-
-</div>
-</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_event_inspector_widget_8hpp_source.html">EventInspectorWidget.hpp</a></li>
 <li><b>EventInspectorWidget.cpp</b></li>

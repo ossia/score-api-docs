@@ -34,7 +34,7 @@ var searchData=
   ['hash_3c_20stringkey_3c_20t_20_3e_20_3e_31',['hash&lt; StringKey&lt; T &gt; &gt;',['../structstd_1_1hash_3_01_string_key_3_01_t_01_4_01_4.html',1,'std']]],
   ['hash_3c_20timeval_20_3e_32',['hash&lt; TimeVal &gt;',['../structstd_1_1hash_3_01_time_val_01_4.html',1,'std']]],
   ['hash_3c_20uuidkey_3c_20t_20_3e_20_3e_33',['hash&lt; uuidkey&lt; t &gt; &gt;',['../structossia_1_1hash_3_01_uuid_key_3_01_t_01_4_01_4.html',1,'ossia::hash&lt; UuidKey&lt; T &gt; &gt;'],['../structstd_1_1hash_3_01_uuid_key_3_01_t_01_4_01_4.html',1,'std::hash&lt; UuidKey&lt; T &gt; &gt;']]],
-  ['header_34',['header',['../struct_l_v2_1_1message__ring_1_1header.html',1,'LV2::message_ring::header'],['../struct_media_1_1_r_m_s_data_1_1_header.html',1,'Media::RMSData::Header']]],
+  ['header_34',['header',['../class_inspector_1_1_header.html',1,'Inspector::Header'],['../struct_l_v2_1_1message__ring_1_1header.html',1,'LV2::message_ring::header'],['../struct_media_1_1_r_m_s_data_1_1_header.html',1,'Media::RMSData::Header']]],
   ['headerbar_35',['HeaderBar',['../classscore_1_1_header_bar.html',1,'score']]],
   ['headerdelegate_36',['HeaderDelegate',['../class_process_1_1_header_delegate.html',1,'Process']]],
   ['headertabs_37',['HeaderTabs',['../classscore_1_1_header_tabs.html',1,'score']]],

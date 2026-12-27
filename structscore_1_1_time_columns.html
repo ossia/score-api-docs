@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('structscore_1_1_time_columns.html','')
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="structscore_1_1_time_columns-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">score::TimeColumns Struct Reference</div></div>
@@ -114,14 +115,25 @@ $(document).ready(function(){initNavTree('structscore_1_1_time_columns.html','')
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a6a68555688f367c71f68af7457aacdf3" id="r_a6a68555688f367c71f68af7457aacdf3"><td class="memItemLeft" align="right" valign="top"><a id="a6a68555688f367c71f68af7457aacdf3" name="a6a68555688f367c71f68af7457aacdf3"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>TimeColumns</b> (const QFont &amp;f, QRect r, const QString(&amp;widest)[3], const QString(&amp;seps)[3])</td></tr>
-<tr class="separator:a6a68555688f367c71f68af7457aacdf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d003d6bb1a09982dbcc165375d6893b" id="r_a4d003d6bb1a09982dbcc165375d6893b"><td class="memItemLeft" align="right" valign="top"><a id="a4d003d6bb1a09982dbcc165375d6893b" name="a4d003d6bb1a09982dbcc165375d6893b"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TimeColumns</b> (const QFont &amp;f, QRect r, const QString &amp;first, const QString(&amp;widest)[3], const QString(&amp;spaced)[3])</td></tr>
+<tr class="memdesc:a4d003d6bb1a09982dbcc165375d6893b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The separators lose their spaces when the first field would be cut. <br /></td></tr>
+<tr class="separator:a4d003d6bb1a09982dbcc165375d6893b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa9aee103f15b70b92b7ca45ed99aa747" id="r_aa9aee103f15b70b92b7ca45ed99aa747"><td class="memItemLeft" align="right" valign="top"><a id="aa9aee103f15b70b92b7ca45ed99aa747" name="aa9aee103f15b70b92b7ca45ed99aa747"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>place</b> (const QFontMetricsF &amp;fm, QRect r, const QString(&amp;widest)[3])</td></tr>
+<tr class="separator:aa9aee103f15b70b92b7ca45ed99aa747"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2de3af0161dcf0c6da88b2a18857f7b6" id="r_a2de3af0161dcf0c6da88b2a18857f7b6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_time_columns.html#a2de3af0161dcf0c6da88b2a18857f7b6">field</a> (qreal x) const noexcept</td></tr>
 <tr class="separator:a2de3af0161dcf0c6da88b2a18857f7b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa777ebaf0fd9fd4a87bffcf7ffad3782" id="r_aa777ebaf0fd9fd4a87bffcf7ffad3782"><td class="memItemLeft" align="right" valign="top"><a id="aa777ebaf0fd9fd4a87bffcf7ffad3782" name="aa777ebaf0fd9fd4a87bffcf7ffad3782"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>paint</b> (QPainter &amp;p, QRect r, const QString(&amp;text)[4], const QString(&amp;seps)[3]) const</td></tr>
-<tr class="separator:aa777ebaf0fd9fd4a87bffcf7ffad3782"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a901cd223a4c00754ece8f49adb599d1d" id="r_a901cd223a4c00754ece8f49adb599d1d"><td class="memItemLeft" align="right" valign="top"><a id="a901cd223a4c00754ece8f49adb599d1d" name="a901cd223a4c00754ece8f49adb599d1d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>paint</b> (QPainter &amp;p, QRect r, const QString(&amp;text)[4]) const</td></tr>
+<tr class="separator:a901cd223a4c00754ece8f49adb599d1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ae7e1b726ed7ba340f591d6a387b07382" id="r_ae7e1b726ed7ba340f591d6a387b07382"><td class="memItemLeft" align="right" valign="top"><a id="ae7e1b726ed7ba340f591d6a387b07382" name="ae7e1b726ed7ba340f591d6a387b07382"></a>
+static int&#160;</td><td class="memItemRight" valign="bottom"><b>narrowest</b> (const QFont &amp;f, const QString &amp;first, const QString(&amp;widest)[3], const QString(&amp;spaced)[3])</td></tr>
+<tr class="memdesc:ae7e1b726ed7ba340f591d6a387b07382"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the narrowest layout needs. <br /></td></tr>
+<tr class="separator:ae7e1b726ed7ba340f591d6a387b07382"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -133,6 +145,9 @@ qreal&#160;</td><td class="memItemRight" valign="bottom"><b>left</b> [3] {}</td>
 qreal&#160;</td><td class="memItemRight" valign="bottom"><b>sep</b> [3] {}</td></tr>
 <tr class="memdesc:ad608a0612b6a6ea404bc076650b4ba93"><td class="mdescLeft">&#160;</td><td class="mdescRight">The separators' widths before them. <br /></td></tr>
 <tr class="separator:ad608a0612b6a6ea404bc076650b4ba93"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f3d6d476941d4de5f65296426d128fa" id="r_a6f3d6d476941d4de5f65296426d128fa"><td class="memItemLeft" align="right" valign="top"><a id="a6f3d6d476941d4de5f65296426d128fa" name="a6f3d6d476941d4de5f65296426d128fa"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>seps</b> [3]</td></tr>
+<tr class="separator:a6f3d6d476941d4de5f65296426d128fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
 <a id="a2de3af0161dcf0c6da88b2a18857f7b6" name="a2de3af0161dcf0c6da88b2a18857f7b6"></a>

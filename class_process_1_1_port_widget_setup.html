@@ -113,13 +113,13 @@ $(document).ready(function(){initNavTree('class_process_1_1_port_widget_setup.ht
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_port_widget_setup_1_1_drawer.html">Drawer</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A collapsible group of rows shown under a port.  <a href="struct_process_1_1_port_widget_setup_1_1_drawer.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The details of a port, shown under its row while its button is down.  <a href="struct_process_1_1_port_widget_setup_1_1_drawer.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a58f49255e2406f9cdc2ade2856934ea6" id="r_a58f49255e2406f9cdc2ade2856934ea6"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="struct_process_1_1_port_widget_setup_1_1_drawer.html">Drawer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_port_widget_setup.html#a58f49255e2406f9cdc2ade2856934ea6">setupWithDrawer</a> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, QWidget *main, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
-<tr class="memdesc:a58f49255e2406f9cdc2ade2856934ea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the row of a port: its name, then <code>main</code> (the address picker, a control...).  <br /></td></tr>
+<tr class="memdesc:a58f49255e2406f9cdc2ade2856934ea6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the row of a port: its name, the button of its details, then <code>main</code> (the address picker, a control...).  <br /></td></tr>
 <tr class="separator:a58f49255e2406f9cdc2ade2856934ea6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab66142c41ff6fea012a5f02d02c41418" id="r_ab66142c41ff6fea012a5f02d02c41418"><td class="memItemLeft" align="right" valign="top"><a id="ab66142c41ff6fea012a5f02d02c41418" name="ab66142c41ff6fea012a5f02d02c41418"></a>
 static void&#160;</td><td class="memItemRight" valign="bottom"><b>setupAddressPort</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
@@ -129,6 +129,10 @@ static void&#160;</td><td class="memItemRight" valign="bottom"><b>setupAddressPo
 static QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>makeCablesWidget</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, QWidget *parent)</td></tr>
 <tr class="memdesc:a9a4333f5715d5b35d21a6fa53a6c94f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">The cables of a port, each with a link to the other end; hidden without cables. <br /></td></tr>
 <tr class="separator:a9a4333f5715d5b35d21a6fa53a6c94f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a33c0943b88e4c30bc76236ea09cc58f1" id="r_a33c0943b88e4c30bc76236ea09cc58f1"><td class="memItemLeft" align="right" valign="top"><a id="a33c0943b88e4c30bc76236ea09cc58f1" name="a33c0943b88e4c30bc76236ea09cc58f1"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>addCablesRow</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
+<tr class="memdesc:a33c0943b88e4c30bc76236ea09cc58f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">The row of the cables of a port, among its details. <br /></td></tr>
+<tr class="separator:a33c0943b88e4c30bc76236ea09cc58f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad96666299b496cef035059284a79c1f7" id="r_ad96666299b496cef035059284a79c1f7"><td class="memItemLeft" align="right" valign="top">static QWidget *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_port_widget_setup.html#ad96666299b496cef035059284a79c1f7">withAddressStatus</a> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, QWidget *address_widget, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, QWidget *parent)</td></tr>
 <tr class="separator:ad96666299b496cef035059284a79c1f7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6c24542105e1bb75f2f26be7c811050e" id="r_a6c24542105e1bb75f2f26be7c811050e"><td class="memItemLeft" align="right" valign="top"><a id="a6c24542105e1bb75f2f26be7c811050e" name="a6c24542105e1bb75f2f26be7c811050e"></a>
@@ -141,21 +145,72 @@ static void&#160;</td><td class="memItemRight" valign="bottom"><b>setupInInspect
 <tr class="memitem:aee150997794740b5c498b9ee1208c4c1" id="r_aee150997794740b5c498b9ee1208c4c1"><td class="memItemLeft" align="right" valign="top"><a id="aee150997794740b5c498b9ee1208c4c1" name="aee150997794740b5c498b9ee1208c4c1"></a>
 static void&#160;</td><td class="memItemRight" valign="bottom"><b>setupInLayout</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
 <tr class="separator:aee150997794740b5c498b9ee1208c4c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5e71e636ab4380501c2612c259dd6a78" id="r_a5e71e636ab4380501c2612c259dd6a78"><td class="memItemLeft" align="right" valign="top"><a id="a5e71e636ab4380501c2612c259dd6a78" name="a5e71e636ab4380501c2612c259dd6a78"></a>
-static void&#160;</td><td class="memItemRight" valign="bottom"><b>setupControl</b> (const <a class="el" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a> &amp;inlet, QWidget *inlet_widget, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
-<tr class="separator:a5e71e636ab4380501c2612c259dd6a78"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acfae4591dbadc5536dc2ae6414a5b034" id="r_acfae4591dbadc5536dc2ae6414a5b034"><td class="memItemLeft" align="right" valign="top"><a id="acfae4591dbadc5536dc2ae6414a5b034" name="acfae4591dbadc5536dc2ae6414a5b034"></a>
-static void&#160;</td><td class="memItemRight" valign="bottom"><b>setupControl</b> (const <a class="el" href="class_process_1_1_control_outlet.html">Process::ControlOutlet</a> &amp;inlet, QWidget *inlet_widget, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
-<tr class="separator:acfae4591dbadc5536dc2ae6414a5b034"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf3da6873ce32bffdaf0a2506d628e14" id="r_aaf3da6873ce32bffdaf0a2506d628e14"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_port_widget_setup.html#aaf3da6873ce32bffdaf0a2506d628e14">setupControl</a> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, QWidget *control, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, QWidget *parent)</td></tr>
+<tr class="separator:aaf3da6873ce32bffdaf0a2506d628e14"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abc29bc94e17172313d4676d5179a8524" id="r_abc29bc94e17172313d4676d5179a8524"><td class="memItemLeft" align="right" valign="top"><a id="abc29bc94e17172313d4676d5179a8524" name="abc29bc94e17172313d4676d5179a8524"></a>
 static QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>makeAddressWidget</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, QWidget *parent)</td></tr>
 <tr class="separator:abc29bc94e17172313d4676d5179a8524"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a24af08f86c0b2ab529ab5e1ed5ebbadb" id="r_a24af08f86c0b2ab529ab5e1ed5ebbadb"><td class="memItemLeft" align="right" valign="top"><a id="a24af08f86c0b2ab529ab5e1ed5ebbadb" name="a24af08f86c0b2ab529ab5e1ed5ebbadb"></a>
 static QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>makeScriptableWidget</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, QWidget *parent)</td></tr>
-<tr class="memdesc:a24af08f86c0b2ab529ab5e1ed5ebbadb"><td class="mdescLeft">&#160;</td><td class="mdescRight">A checkbox and the scripting name under which the port is published. <br /></td></tr>
+<tr class="memdesc:a24af08f86c0b2ab529ab5e1ed5ebbadb"><td class="mdescLeft">&#160;</td><td class="mdescRight">A whole row: a check box and the scripting name of the port. <br /></td></tr>
 <tr class="separator:a24af08f86c0b2ab529ab5e1ed5ebbadb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="aaf3da6873ce32bffdaf0a2506d628e14" name="aaf3da6873ce32bffdaf0a2506d628e14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf3da6873ce32bffdaf0a2506d628e14">&#9670;&#160;</a></span>setupControl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Process::PortWidgetSetup::setupControl </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#160;</td>
+          <td class="paramname"><em>port</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QWidget *&#160;</td>
+          <td class="paramname"><em>control</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;&#160;</td>
+          <td class="paramname"><em>lay</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QWidget *&#160;</td>
+          <td class="paramname"><em>parent</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The row of a control, with its address, cables and scripting name in the details </p>
+
+</div>
+</div>
 <a id="a58f49255e2406f9cdc2ade2856934ea6" name="a58f49255e2406f9cdc2ade2856934ea6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a58f49255e2406f9cdc2ade2856934ea6">&#9670;&#160;</a></span>setupWithDrawer()</h2>
 
@@ -208,8 +263,8 @@ static QWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>makeScrip
 </table>
 </div><div class="memdoc">
 
-<p>Adds the row of a port: its name, then <code>main</code> (the address picker, a control...). </p>
-<p>The drawer it returns is not added: the caller fills its layout, ending with makeCablesWidget so that the cables of the port are listed inside it, and adds its widget where the settings go. </p>
+<p>Adds the row of a port: its name, the button of its details, then <code>main</code> (the address picker, a control...). </p>
+<p>The drawer it returns is not added: the caller fills its layout, with addCablesRow for the cables of the port, and adds its widget where the settings go. </p>
 
 </div>
 </div>

@@ -6,6 +6,7 @@ var dir_26dd136f78614afd40df1ddfde562423 =
     [ "AddProcessToInterval.hpp", "_add_process_to_interval_8hpp_source.html", null ],
     [ "CreateProcessInExistingSlot.hpp", "_create_process_in_existing_slot_8hpp_source.html", null ],
     [ "CreateProcessInNewSlot.hpp", "_create_process_in_new_slot_8hpp_source.html", null ],
+    [ "EditIntervals.hpp", "_edit_intervals_8hpp_source.html", null ],
     [ "InsertContentInInterval.hpp", "_insert_content_in_interval_8hpp_source.html", null ],
     [ "MakeBus.hpp", "_make_bus_8hpp_source.html", null ],
     [ "MoveProcess.hpp", "_move_process_8hpp_source.html", null ],

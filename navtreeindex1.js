@@ -16,6 +16,7 @@ var NAVTREEINDEX1 =
 "_coding_style.html#Values":[0,3],
 "_coherency_checker_factory_interface_8hpp_source.html":[13,0,0,2,33,4,5,0],
 "_collapsible_section_8hpp_source.html":[13,0,0,1,1,13,5],
+"_color_button_8hpp_source.html":[13,0,0,2,33,4,6,8],
 "_color_interpolator_8hpp_source.html":[13,0,0,1,1,7,2],
 "_color_reference_8hpp_source.html":[13,0,0,1,1,7,3],
 "_color_space_8hpp_source.html":[13,0,0,2,18,1,4,0,3],
@@ -51,7 +52,7 @@ var NAVTREEINDEX1 =
 "_comment_block_model_8hpp_source.html":[13,0,0,2,33,4,3,1,0],
 "_comment_block_presenter_8hpp_source.html":[13,0,0,2,33,4,3,1,1],
 "_comment_block_view_8hpp_source.html":[13,0,0,2,33,4,3,1,2],
-"_comment_edit_8hpp_source.html":[13,0,0,2,33,4,6,8],
+"_comment_edit_8hpp_source.html":[13,0,0,2,33,4,6,9],
 "_common_selection_state_8hpp_source.html":[13,0,0,1,1,11,0],
 "_common_types_8hpp_source.html":[13,0,0,1,1,10,2],
 "_common_u_b_os_8hpp_source.html":[13,0,0,2,18,1,4,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "_direct_show_subtype_8hpp.html#a68b7887c4e6944d65903aca035d51453":[13,0,0,2,18,1,4,2,14,4],
 "_direct_show_subtype_8hpp.html#a92e395c38659895fa673e408db7dc559":[13,0,0,2,18,1,4,2,14,3],
 "_direct_show_subtype_8hpp.html#aae949756af7f43ea4d4650bc3449b071":[13,0,0,2,18,1,4,2,14,1],
-"_direct_show_subtype_8hpp_source.html":[13,0,0,2,18,1,4,2,14],
-"_direct_video_node_renderer_8hpp_source.html":[13,0,0,2,18,1,4,8]
+"_direct_show_subtype_8hpp_source.html":[13,0,0,2,18,1,4,2,14]
 };

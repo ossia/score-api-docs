@@ -147,13 +147,13 @@ $(document).ready(function(){initNavTree('_widget_inlet_factory_8hpp_source.html
 <div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">auto</span> widg = Widget::make_widget(ctrl, ctx, parent, parent);</div>
 <div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">if</span>(widg)</div>
 <div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    {</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>      Process::PortWidgetSetup::setupControl(ctrl, widg, ctx, lay, parent);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>      <a class="code hl_function" href="class_process_1_1_port_widget_setup.html#aaf3da6873ce32bffdaf0a2506d628e14">Process::PortWidgetSetup::setupControl</a>(ctrl, widg, ctx, lay, parent);</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    }</div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keywordflow">else</span></div>
 <div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    {</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <span class="keyword">auto</span> item = makeControlItem(ctrl, ctx, <span class="keyword">nullptr</span>, context);</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>      <span class="keyword">auto</span> widg = makeGraphicsViewForInspectorItem(item, parent);</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      Process::PortWidgetSetup::setupControl(ctrl, widg, ctx, lay, parent);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      <a class="code hl_function" href="class_process_1_1_port_widget_setup.html#aaf3da6873ce32bffdaf0a2506d628e14">Process::PortWidgetSetup::setupControl</a>(ctrl, widg, ctx, lay, parent);</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    }</div>
 <div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  }</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
@@ -195,7 +195,7 @@ $(document).ready(function(){initNavTree('_widget_inlet_factory_8hpp_source.html
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="keyword">  </span>{</div>
 <div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>    <span class="keyword">auto</span>&amp; ctrl = <span class="keyword">static_cast&lt;</span><span class="keyword">const </span>Model_T&amp;<span class="keyword">&gt;</span>(port);</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>    <span class="keyword">auto</span> widg = Widget::make_widget(ctrl, ctx, parent, parent);</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    Process::PortWidgetSetup::setupControl(ctrl, widg, ctx, lay, parent);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>    <a class="code hl_function" href="class_process_1_1_port_widget_setup.html#aaf3da6873ce32bffdaf0a2506d628e14">Process::PortWidgetSetup::setupControl</a>(ctrl, widg, ctx, lay, parent);</div>
 <div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  }</div>
 <div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span> </div>
 <div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  QGraphicsItem* makeControlItem(</div>
@@ -213,11 +213,12 @@ $(document).ready(function(){initNavTree('_widget_inlet_factory_8hpp_source.html
 <div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>};</div>
 </div>
 <div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>}</div>
-<div class="ttc" id="aclass_inspector_1_1_layout_html"><div class="ttname"><a href="class_inspector_1_1_layout.html">Inspector::Layout</a></div><div class="ttdef"><b>Definition</b> lib/score/widgets/Layout.hpp:53</div></div>
+<div class="ttc" id="aclass_inspector_1_1_layout_html"><div class="ttname"><a href="class_inspector_1_1_layout.html">Inspector::Layout</a></div><div class="ttdef"><b>Definition</b> lib/score/widgets/Layout.hpp:85</div></div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:262</div></div>
 <div class="ttc" id="aclass_process_1_1_control_outlet_html"><div class="ttname"><a href="class_process_1_1_control_outlet.html">Process::ControlOutlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:520</div></div>
 <div class="ttc" id="aclass_process_1_1_inlet_html"><div class="ttname"><a href="class_process_1_1_inlet.html">Process::Inlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:236</div></div>
 <div class="ttc" id="aclass_process_1_1_outlet_html"><div class="ttname"><a href="class_process_1_1_outlet.html">Process::Outlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:344</div></div>
+<div class="ttc" id="aclass_process_1_1_port_widget_setup_html_aaf3da6873ce32bffdaf0a2506d628e14"><div class="ttname"><a href="class_process_1_1_port_widget_setup.html#aaf3da6873ce32bffdaf0a2506d628e14">Process::PortWidgetSetup::setupControl</a></div><div class="ttdeci">static void setupControl(const Process::Port &amp;port, QWidget *control, const score::DocumentContext &amp;ctx, Inspector::Layout &amp;lay, QWidget *parent)</div><div class="ttdef"><b>Definition</b> PortListWidget.cpp:727</div></div>
 <div class="ttc" id="aclass_uuid_key_html"><div class="ttname"><a href="class_uuid_key.html">UuidKey</a></div><div class="ttdef"><b>Definition</b> UuidKey.hpp:348</div></div>
 <div class="ttc" id="astruct_dataflow_1_1_control_inlet_factory_html"><div class="ttname"><a href="struct_dataflow_1_1_control_inlet_factory.html">Dataflow::ControlInletFactory</a></div><div class="ttdef"><b>Definition</b> ControlInletItem.hpp:7</div></div>
 <div class="ttc" id="astruct_dataflow_1_1_control_outlet_factory_html"><div class="ttname"><a href="struct_dataflow_1_1_control_outlet_factory.html">Dataflow::ControlOutletFactory</a></div><div class="ttdef"><b>Definition</b> ControlOutletItem.hpp:7</div></div>

@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('class_scenario_1_1_edition_grid.html',
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="class_scenario_1_1_edition_grid-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Scenario::EditionGrid Class Reference</div></div>
@@ -118,9 +119,9 @@ Inheritance diagram for Scenario::EditionGrid:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a3e9252b1e2d7c4c1f6702fab1221988a" id="r_a3e9252b1e2d7c4c1f6702fab1221988a"><td class="memItemLeft" align="right" valign="top"><a id="a3e9252b1e2d7c4c1f6702fab1221988a" name="a3e9252b1e2d7c4c1f6702fab1221988a"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>EditionGrid</b> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;m, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;fac, QFormLayout &amp;lay, const <a class="el" href="class_scenario_1_1_edition_settings.html">Scenario::EditionSettings</a> &amp;set)</td></tr>
-<tr class="separator:a3e9252b1e2d7c4c1f6702fab1221988a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb33a18a43da417d77a5b5d4da402639" id="r_abb33a18a43da417d77a5b5d4da402639"><td class="memItemLeft" align="right" valign="top"><a id="abb33a18a43da417d77a5b5d4da402639" name="abb33a18a43da417d77a5b5d4da402639"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>EditionGrid</b> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;m, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;fac, <a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;lay, const <a class="el" href="class_scenario_1_1_edition_settings.html">Scenario::EditionSettings</a> &amp;set)</td></tr>
+<tr class="separator:abb33a18a43da417d77a5b5d4da402639"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a78e3dc097fa9b3b870a331fcabcdde54" id="r_a78e3dc097fa9b3b870a331fcabcdde54"><td class="memItemLeft" align="right" valign="top"><a id="a78e3dc097fa9b3b870a331fcabcdde54" name="a78e3dc097fa9b3b870a331fcabcdde54"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>defaultDurationSpinboxChanged</b> (ossia::time_value val)</td></tr>
 <tr class="separator:a78e3dc097fa9b3b870a331fcabcdde54"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -159,14 +160,20 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>minDurationSpinboxCha
 void&#160;</td><td class="memItemRight" valign="bottom"><b>maxDurationSpinboxChanged</b> (ossia::time_value val)</td></tr>
 <tr class="separator:a46a4a5b4cf6cb0c64970bd73b697afb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ab81e286e387544198af381d7eb8d93ac" id="r_ab81e286e387544198af381d7eb8d93ac"><td class="memItemLeft" align="right" valign="top"><a id="ab81e286e387544198af381d7eb8d93ac" name="ab81e286e387544198af381d7eb8d93ac"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>check</b> (<a class="el" href="class_inspector_1_1_checked_field.html">Inspector::CheckedField</a> &amp;field, bool accepted, const QString &amp;reason)</td></tr>
+<tr class="separator:ab81e286e387544198af381d7eb8d93ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:adf19cd7184d0fcdb09e0dbbe3a3c72a4" id="r_adf19cd7184d0fcdb09e0dbbe3a3c72a4"><td class="memItemLeft" align="right" valign="top"><a id="adf19cd7184d0fcdb09e0dbbe3a3c72a4" name="adf19cd7184d0fcdb09e0dbbe3a3c72a4"></a>
 const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>m_model</b></td></tr>
 <tr class="separator:adf19cd7184d0fcdb09e0dbbe3a3c72a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adfa703e6466812e10221f646a73efa13" id="r_adfa703e6466812e10221f646a73efa13"><td class="memItemLeft" align="right" valign="top"><a id="adfa703e6466812e10221f646a73efa13" name="adfa703e6466812e10221f646a73efa13"></a>
-QFormLayout &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>m_form</b></td></tr>
-<tr class="separator:adfa703e6466812e10221f646a73efa13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a639d3a45c48b4e2a2f9fd3e26e027559" id="r_a639d3a45c48b4e2a2f9fd3e26e027559"><td class="memItemLeft" align="right" valign="top"><a id="a639d3a45c48b4e2a2f9fd3e26e027559" name="a639d3a45c48b4e2a2f9fd3e26e027559"></a>
+<a class="el" href="class_inspector_1_1_layout.html">Inspector::Layout</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>m_form</b></td></tr>
+<tr class="separator:a639d3a45c48b4e2a2f9fd3e26e027559"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a85ab31e1de2679feaadf531db4eae855" id="r_a85ab31e1de2679feaadf531db4eae855"><td class="memItemLeft" align="right" valign="top"><a id="a85ab31e1de2679feaadf531db4eae855" name="a85ab31e1de2679feaadf531db4eae855"></a>
 const <a class="el" href="class_scenario_1_1_interval_durations.html">IntervalDurations</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>m_dur</b></td></tr>
 <tr class="separator:a85ab31e1de2679feaadf531db4eae855"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -179,33 +186,45 @@ const <a class="el" href="class_scenario_1_1_edition_settings.html">Scenario::Ed
 <tr class="memitem:a9785e6907f558993628f475eddafc1d5" id="r_a9785e6907f558993628f475eddafc1d5"><td class="memItemLeft" align="right" valign="top"><a id="a9785e6907f558993628f475eddafc1d5" name="a9785e6907f558993628f475eddafc1d5"></a>
 <a class="el" href="classscore_1_1_command.html">score::Command</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_resizeCommand</b> {}</td></tr>
 <tr class="separator:a9785e6907f558993628f475eddafc1d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab00512681f2e7769b5bb901114246b1a" id="r_ab00512681f2e7769b5bb901114246b1a"><td class="memItemLeft" align="right" valign="top"><a id="ab00512681f2e7769b5bb901114246b1a" name="ab00512681f2e7769b5bb901114246b1a"></a>
+<a class="el" href="classscore_1_1_time_spin_box.html">score::TimeSpinBox</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_startSpin</b> {}</td></tr>
+<tr class="separator:ab00512681f2e7769b5bb901114246b1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5396f6b4062e682f6e48e27230c7a8ca" id="r_a5396f6b4062e682f6e48e27230c7a8ca"><td class="memItemLeft" align="right" valign="top"><a id="a5396f6b4062e682f6e48e27230c7a8ca" name="a5396f6b4062e682f6e48e27230c7a8ca"></a>
 <a class="el" href="classscore_1_1_time_spin_box.html">score::TimeSpinBox</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_valueSpin</b> {}</td></tr>
 <tr class="separator:a5396f6b4062e682f6e48e27230c7a8ca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6bd4948ae0637cc51f0041ddfe8d9149" id="r_a6bd4948ae0637cc51f0041ddfe8d9149"><td class="memItemLeft" align="right" valign="top"><a id="a6bd4948ae0637cc51f0041ddfe8d9149" name="a6bd4948ae0637cc51f0041ddfe8d9149"></a>
+<a class="el" href="class_inspector_1_1_checked_field.html">Inspector::CheckedField</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_valueField</b> {}</td></tr>
+<tr class="separator:a6bd4948ae0637cc51f0041ddfe8d9149"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aede4879217a3051fc13af7b94de67b6d" id="r_aede4879217a3051fc13af7b94de67b6d"><td class="memItemLeft" align="right" valign="top"><a id="aede4879217a3051fc13af7b94de67b6d" name="aede4879217a3051fc13af7b94de67b6d"></a>
 QCheckBox *&#160;</td><td class="memItemRight" valign="bottom"><b>m_minNonNullBox</b> {}</td></tr>
 <tr class="separator:aede4879217a3051fc13af7b94de67b6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:affd4adbafa282cbc6ab49a6d6eb0f334" id="r_affd4adbafa282cbc6ab49a6d6eb0f334"><td class="memItemLeft" align="right" valign="top"><a id="affd4adbafa282cbc6ab49a6d6eb0f334" name="affd4adbafa282cbc6ab49a6d6eb0f334"></a>
-QLabel *&#160;</td><td class="memItemRight" valign="bottom"><b>m_minNull</b> {}</td></tr>
-<tr class="separator:affd4adbafa282cbc6ab49a6d6eb0f334"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9518553c0dcfcd484c569ef601cc0fe7" id="r_a9518553c0dcfcd484c569ef601cc0fe7"><td class="memItemLeft" align="right" valign="top"><a id="a9518553c0dcfcd484c569ef601cc0fe7" name="a9518553c0dcfcd484c569ef601cc0fe7"></a>
+QLineEdit *&#160;</td><td class="memItemRight" valign="bottom"><b>m_minNull</b> {}</td></tr>
+<tr class="separator:a9518553c0dcfcd484c569ef601cc0fe7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa0374ab07eba6eb12318b67e1739093e" id="r_aa0374ab07eba6eb12318b67e1739093e"><td class="memItemLeft" align="right" valign="top"><a id="aa0374ab07eba6eb12318b67e1739093e" name="aa0374ab07eba6eb12318b67e1739093e"></a>
 <a class="el" href="classscore_1_1_time_spin_box.html">score::TimeSpinBox</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_minSpin</b> {}</td></tr>
 <tr class="separator:aa0374ab07eba6eb12318b67e1739093e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aca78c8ae95c13bc89fac414afae70e09" id="r_aca78c8ae95c13bc89fac414afae70e09"><td class="memItemLeft" align="right" valign="top"><a id="aca78c8ae95c13bc89fac414afae70e09" name="aca78c8ae95c13bc89fac414afae70e09"></a>
 QCheckBox *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxFiniteBox</b> {}</td></tr>
 <tr class="separator:aca78c8ae95c13bc89fac414afae70e09"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a204c1a93b3eac3b12a605972de8bd523" id="r_a204c1a93b3eac3b12a605972de8bd523"><td class="memItemLeft" align="right" valign="top"><a id="a204c1a93b3eac3b12a605972de8bd523" name="a204c1a93b3eac3b12a605972de8bd523"></a>
-QLabel *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxInfinity</b> {}</td></tr>
-<tr class="separator:a204c1a93b3eac3b12a605972de8bd523"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49fdd0fc395aa60508f6eab513f65e5f" id="r_a49fdd0fc395aa60508f6eab513f65e5f"><td class="memItemLeft" align="right" valign="top"><a id="a49fdd0fc395aa60508f6eab513f65e5f" name="a49fdd0fc395aa60508f6eab513f65e5f"></a>
+QLineEdit *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxInfinity</b> {}</td></tr>
+<tr class="separator:a49fdd0fc395aa60508f6eab513f65e5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8189f509a172826a0391ef1beeee4513" id="r_a8189f509a172826a0391ef1beeee4513"><td class="memItemLeft" align="right" valign="top"><a id="a8189f509a172826a0391ef1beeee4513" name="a8189f509a172826a0391ef1beeee4513"></a>
 <a class="el" href="classscore_1_1_time_spin_box.html">score::TimeSpinBox</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxSpin</b> {}</td></tr>
 <tr class="separator:a8189f509a172826a0391ef1beeee4513"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acd79e641d1079503b8b5340eda6438d4" id="r_acd79e641d1079503b8b5340eda6438d4"><td class="memItemLeft" align="right" valign="top"><a id="acd79e641d1079503b8b5340eda6438d4" name="acd79e641d1079503b8b5340eda6438d4"></a>
 QStackedWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>m_minStack</b> {}</td></tr>
 <tr class="separator:acd79e641d1079503b8b5340eda6438d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa171721502a50bf98bc1105b17a2abe1" id="r_aa171721502a50bf98bc1105b17a2abe1"><td class="memItemLeft" align="right" valign="top"><a id="aa171721502a50bf98bc1105b17a2abe1" name="aa171721502a50bf98bc1105b17a2abe1"></a>
+<a class="el" href="class_inspector_1_1_checked_field.html">Inspector::CheckedField</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_minField</b> {}</td></tr>
+<tr class="separator:aa171721502a50bf98bc1105b17a2abe1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afd589bf26281d139b7060478e77e6aae" id="r_afd589bf26281d139b7060478e77e6aae"><td class="memItemLeft" align="right" valign="top"><a id="afd589bf26281d139b7060478e77e6aae" name="afd589bf26281d139b7060478e77e6aae"></a>
 QStackedWidget *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxStack</b> {}</td></tr>
 <tr class="separator:afd589bf26281d139b7060478e77e6aae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a599dc0b7d5eba3bb48f272ab84c0c1bd" id="r_a599dc0b7d5eba3bb48f272ab84c0c1bd"><td class="memItemLeft" align="right" valign="top"><a id="a599dc0b7d5eba3bb48f272ab84c0c1bd" name="a599dc0b7d5eba3bb48f272ab84c0c1bd"></a>
+<a class="el" href="class_inspector_1_1_checked_field.html">Inspector::CheckedField</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>m_maxField</b> {}</td></tr>
+<tr class="separator:a599dc0b7d5eba3bb48f272ab84c0c1bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a179c36e197bf781cd46a5e5d37e235d0" id="r_a179c36e197bf781cd46a5e5d37e235d0"><td class="memItemLeft" align="right" valign="top"><a id="a179c36e197bf781cd46a5e5d37e235d0" name="a179c36e197bf781cd46a5e5d37e235d0"></a>
 <a class="el" href="struct_time_val.html">TimeVal</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_max</b></td></tr>
 <tr class="separator:a179c36e197bf781cd46a5e5d37e235d0"><td class="memSeparator" colspan="2">&#160;</td></tr>

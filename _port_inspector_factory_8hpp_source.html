@@ -111,57 +111,56 @@ $(document).ready(function(){initNavTree('_port_inspector_factory_8hpp_source.ht
 </div><!--header-->
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;Process/Dataflow/PortFactory.hpp&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;Process/Dataflow/PortListWidget.hpp&gt;</span></div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;Dataflow/PortItem.hpp&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;Inspector/InspectorLayout.hpp&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;score/application/GUIApplicationContext.hpp&gt;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;score/document/DocumentContext.hpp&gt;</span></div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span>Dataflow</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;Process/Dataflow/Port.hpp&gt;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;Process/Dataflow/PortFactory.hpp&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;Process/Dataflow/PortListWidget.hpp&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;Dataflow/PortItem.hpp&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;Inspector/InspectorHeader.hpp&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;Inspector/InspectorLayout.hpp&gt;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;score/application/GUIApplicationContext.hpp&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;score/document/DocumentContext.hpp&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;score/widgets/InspectorSection.hpp&gt;</span></div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="class_dataflow_1_1_port_tooltip.html">   14</a></span><span class="keyword">class </span><a class="code hl_class" href="class_dataflow_1_1_port_tooltip.html">PortTooltip</a> final : <span class="keyword">public</span> QWidget</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">namespace </span>Dataflow</div>
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  <a class="code hl_class" href="class_dataflow_1_1_port_tooltip.html">PortTooltip</a>(</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx, <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_inlet.html">Process::Inlet</a>&amp; port, QWidget* parent)</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>      : QWidget{parent}</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  {</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <span class="keyword">auto</span> lay = <span class="keyword">new</span> <a class="code hl_class" href="class_inspector_1_1_layout.html">Inspector::Layout</a>{<span class="keyword">this</span>};</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    lay-&gt;addRow(port.name(), (QWidget*)<span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">auto</span>&amp; pf = ctx.app.interfaces&lt;<a class="code hl_class" href="class_process_1_1_port_factory_list.html">Process::PortFactoryList</a>&gt;();</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keyword">auto</span> fact = pf.<a class="code hl_function" href="classscore_1_1_interface_list.html#ac8fa57db35efa0fcb50ab2fa8d8ca8a0">get</a>(port.concreteKey());</div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>    <span class="keywordflow">if</span>(fact)</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    {</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>      fact-&gt;setupInletInspector(port, ctx, <span class="keyword">this</span>, *lay, <span class="keyword">this</span>);</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    }</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    {</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>      Process::PortWidgetSetup::setupAlone(port, ctx, *lay, <span class="keyword">this</span>);</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>    }</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  }</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <a class="code hl_class" href="class_dataflow_1_1_port_tooltip.html">PortTooltip</a>(</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx, <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_outlet.html">Process::Outlet</a>&amp; port, QWidget* parent)</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>      : QWidget{parent}</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  {</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">auto</span> lay = <span class="keyword">new</span> <a class="code hl_class" href="class_inspector_1_1_layout.html">Inspector::Layout</a>{<span class="keyword">this</span>};</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    lay-&gt;addRow(port.name(), (QWidget*)<span class="keyword">nullptr</span>);</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">auto</span>&amp; pf = ctx.app.interfaces&lt;<a class="code hl_class" href="class_process_1_1_port_factory_list.html">Process::PortFactoryList</a>&gt;();</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">auto</span> fact = pf.<a class="code hl_function" href="classscore_1_1_interface_list.html#ac8fa57db35efa0fcb50ab2fa8d8ca8a0">get</a>(port.concreteKey());</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keywordflow">if</span>(fact)</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    {</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>      fact-&gt;setupOutletInspector(port, ctx, <span class="keyword">this</span>, *lay, <span class="keyword">this</span>);</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    {</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      Process::PortWidgetSetup::setupAlone(port, ctx, *lay, <span class="keyword">this</span>);</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
+<div class="foldopen" id="foldopen00018" data-start="{" data-end="};">
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="class_dataflow_1_1_port_tooltip.html">   18</a></span><span class="keyword">class </span><a class="code hl_class" href="class_dataflow_1_1_port_tooltip.html">PortTooltip</a> final : <span class="keyword">public</span> QWidget</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>{</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  <a class="code hl_class" href="class_dataflow_1_1_port_tooltip.html">PortTooltip</a>(</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx, <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_inlet.html">Process::Inlet</a>&amp; port, QWidget* parent)</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>      : QWidget{parent}</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    setup(port, ctx);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  }</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <a class="code hl_class" href="class_dataflow_1_1_port_tooltip.html">PortTooltip</a>(</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx, <span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_outlet.html">Process::Outlet</a>&amp; port, QWidget* parent)</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>      : QWidget{parent}</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  {</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    setup(port, ctx);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  }</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>  <span class="keywordtype">void</span> setup(<span class="keyword">const</span> <a class="code hl_class" href="class_process_1_1_port.html">Process::Port</a>&amp; port, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1_document_context.html">score::DocumentContext</a>&amp; ctx)</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">auto</span> lay = <span class="keyword">new</span> <a class="code hl_class" href="class_inspector_1_1_v_box_layout.html">Inspector::VBoxLayout</a>{<span class="keyword">this</span>};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    lay-&gt;setSpacing(0);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <a class="code hl_function" href="namespace_inspector.html#a7f14a818b188f5eda48cae6f29c040ab">Inspector::setupColumns</a>(*<span class="keyword">this</span>);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">auto</span> header = <span class="keyword">new</span> <a class="code hl_class" href="class_inspector_1_1_header.html">Inspector::Header</a>{</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        qobject_cast&lt;const Process::Inlet*&gt;(&amp;port) ? tr(<span class="stringliteral">&quot;Input&quot;</span>) : tr(<span class="stringliteral">&quot;Output&quot;</span>), <span class="keyword">this</span>};</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">auto</span> showName = [header, &amp;port] { header-&gt;setDetail(<a class="code hl_function" href="namespace_process.html#a7e62e347c8ec4a4395abfd0feca5d8d6">Process::displayName</a>(port)); };</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    showName();</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    connect(&amp;port, &amp;Process::Port::nameChanged, header, showName);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    connect(&amp;port, &amp;Process::Port::exposedChanged, header, showName);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    lay-&gt;addWidget(header);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keyword">auto</span> form = <span class="keyword">new</span> <a class="code hl_class" href="class_inspector_1_1_form.html">Inspector::Form</a>{<span class="keyword">this</span>};</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    form-&gt;<a class="code hl_function" href="class_inspector_1_1_form.html#a13ab47832e22c773a721654fb2acddff">setPadding</a>(8);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    lay-&gt;addWidget(form);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    lay-&gt;addStretch(1);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <a class="code hl_function" href="class_process_1_1_port_widget_setup.html#a940417ab3c8fe098fef7cb42902d5cde">Process::PortWidgetSetup::setupInInspector</a>(port, ctx, form-&gt;rows(), form);</div>
 <div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  }</div>
 <div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
 </div>
@@ -226,13 +225,18 @@ $(document).ready(function(){initNavTree('_port_inspector_factory_8hpp_source.ht
 <div class="ttc" id="aclass_dataflow_1_1_inlet_inspector_factory_html_a0a8206e062913bfd0c962a16bc6455f7"><div class="ttname"><a href="class_dataflow_1_1_inlet_inspector_factory.html#a0a8206e062913bfd0c962a16bc6455f7">Dataflow::InletInspectorFactory::make</a></div><div class="ttdeci">QWidget * make(const InspectedObjects &amp;sourceElements, const score::DocumentContext &amp;doc, QWidget *parent) const override</div><div class="ttdoc">makeWidget Makes a widget for the inspector from an object</div><div class="ttdef"><b>Definition</b> PortInspectorFactory.hpp:65</div></div>
 <div class="ttc" id="aclass_dataflow_1_1_outlet_inspector_factory_html"><div class="ttname"><a href="class_dataflow_1_1_outlet_inspector_factory.html">Dataflow::OutletInspectorFactory</a></div><div class="ttdef"><b>Definition</b> PortInspectorFactory.hpp:80</div></div>
 <div class="ttc" id="aclass_dataflow_1_1_outlet_inspector_factory_html_a0e11bcd22639333de06e40f3f9fb041f"><div class="ttname"><a href="class_dataflow_1_1_outlet_inspector_factory.html#a0e11bcd22639333de06e40f3f9fb041f">Dataflow::OutletInspectorFactory::make</a></div><div class="ttdeci">QWidget * make(const InspectedObjects &amp;sourceElements, const score::DocumentContext &amp;doc, QWidget *parent) const override</div><div class="ttdoc">makeWidget Makes a widget for the inspector from an object</div><div class="ttdef"><b>Definition</b> PortInspectorFactory.hpp:89</div></div>
-<div class="ttc" id="aclass_dataflow_1_1_port_tooltip_html"><div class="ttname"><a href="class_dataflow_1_1_port_tooltip.html">Dataflow::PortTooltip</a></div><div class="ttdef"><b>Definition</b> PortInspectorFactory.hpp:15</div></div>
+<div class="ttc" id="aclass_dataflow_1_1_port_tooltip_html"><div class="ttname"><a href="class_dataflow_1_1_port_tooltip.html">Dataflow::PortTooltip</a></div><div class="ttdoc">The rows of one port on their own.</div><div class="ttdef"><b>Definition</b> PortInspectorFactory.hpp:19</div></div>
+<div class="ttc" id="aclass_inspector_1_1_form_html"><div class="ttname"><a href="class_inspector_1_1_form.html">Inspector::Form</a></div><div class="ttdoc">Rows of an inspector, from one side of the panel to the other.</div><div class="ttdef"><b>Definition</b> InspectorSection.hpp:16</div></div>
+<div class="ttc" id="aclass_inspector_1_1_form_html_a13ab47832e22c773a721654fb2acddff"><div class="ttname"><a href="class_inspector_1_1_form.html#a13ab47832e22c773a721654fb2acddff">Inspector::Form::setPadding</a></div><div class="ttdeci">void setPadding(int px)</div><div class="ttdoc">Space above and under the rows, before the scale of the font.</div><div class="ttdef"><b>Definition</b> InspectorSection.cpp:30</div></div>
+<div class="ttc" id="aclass_inspector_1_1_header_html"><div class="ttname"><a href="class_inspector_1_1_header.html">Inspector::Header</a></div><div class="ttdoc">The band at the top of an inspector: what is shown, by icon and name, and the buttons that act on it.</div><div class="ttdef"><b>Definition</b> InspectorHeader.hpp:20</div></div>
 <div class="ttc" id="aclass_inspector_1_1_inspector_widget_factory_html"><div class="ttname"><a href="class_inspector_1_1_inspector_widget_factory.html">Inspector::InspectorWidgetFactory</a></div><div class="ttdoc">The InspectorWidgetFactoryInterface class.</div><div class="ttdef"><b>Definition</b> InspectorWidgetFactoryInterface.hpp:32</div></div>
-<div class="ttc" id="aclass_inspector_1_1_layout_html"><div class="ttname"><a href="class_inspector_1_1_layout.html">Inspector::Layout</a></div><div class="ttdef"><b>Definition</b> lib/score/widgets/Layout.hpp:53</div></div>
+<div class="ttc" id="aclass_inspector_1_1_v_box_layout_html"><div class="ttname"><a href="class_inspector_1_1_v_box_layout.html">Inspector::VBoxLayout</a></div><div class="ttdef"><b>Definition</b> lib/score/widgets/Layout.hpp:143</div></div>
 <div class="ttc" id="aclass_process_1_1_inlet_html"><div class="ttname"><a href="class_process_1_1_inlet.html">Process::Inlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:236</div></div>
 <div class="ttc" id="aclass_process_1_1_outlet_html"><div class="ttname"><a href="class_process_1_1_outlet.html">Process::Outlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:344</div></div>
-<div class="ttc" id="aclass_process_1_1_port_factory_list_html"><div class="ttname"><a href="class_process_1_1_port_factory_list.html">Process::PortFactoryList</a></div><div class="ttdef"><b>Definition</b> PortFactory.hpp:121</div></div>
-<div class="ttc" id="aclassscore_1_1_interface_list_html_ac8fa57db35efa0fcb50ab2fa8d8ca8a0"><div class="ttname"><a href="classscore_1_1_interface_list.html#ac8fa57db35efa0fcb50ab2fa8d8ca8a0">score::InterfaceList::get</a></div><div class="ttdeci">FactoryType * get(const key_type &amp;k) const noexcept</div><div class="ttdoc">Get a particular factory from its ConcreteKey.</div><div class="ttdef"><b>Definition</b> InterfaceList.hpp:128</div></div>
+<div class="ttc" id="aclass_process_1_1_port_html"><div class="ttname"><a href="class_process_1_1_port.html">Process::Port</a></div><div class="ttdef"><b>Definition</b> Port.hpp:106</div></div>
+<div class="ttc" id="aclass_process_1_1_port_widget_setup_html_a940417ab3c8fe098fef7cb42902d5cde"><div class="ttname"><a href="class_process_1_1_port_widget_setup.html#a940417ab3c8fe098fef7cb42902d5cde">Process::PortWidgetSetup::setupInInspector</a></div><div class="ttdeci">static void setupInInspector(const Process::Port &amp;port, const score::DocumentContext &amp;ctx, Inspector::Layout &amp;lay, QWidget *parent)</div><div class="ttdoc">The rows of a port in an inspector, as its PortFactory lays them out: the gain and propagation of an ...</div><div class="ttdef"><b>Definition</b> PortListWidget.cpp:702</div></div>
+<div class="ttc" id="anamespace_inspector_html_a7f14a818b188f5eda48cae6f29c040ab"><div class="ttname"><a href="namespace_inspector.html#a7f14a818b188f5eda48cae6f29c040ab">Inspector::setupColumns</a></div><div class="ttdeci">void setupColumns(QWidget &amp;frame)</div><div class="ttdef"><b>Definition</b> FormColumns.cpp:341</div></div>
+<div class="ttc" id="anamespace_process_html_a7e62e347c8ec4a4395abfd0feca5d8d6"><div class="ttname"><a href="namespace_process.html#a7e62e347c8ec4a4395abfd0feca5d8d6">Process::displayName</a></div><div class="ttdeci">QString displayName(const Port &amp;port)</div><div class="ttdef"><b>Definition</b> Port.cpp:128</div></div>
 <div class="ttc" id="astructmatches_html"><div class="ttname"><a href="structmatches.html">matches</a></div><div class="ttdef"><b>Definition</b> ObjectMatches.hpp:6</div></div>
 <div class="ttc" id="astructscore_1_1_document_context_html"><div class="ttname"><a href="structscore_1_1_document_context.html">score::DocumentContext</a></div><div class="ttdef"><b>Definition</b> DocumentContext.hpp:18</div></div>
 </div><!-- fragment --></div><!-- contents -->
