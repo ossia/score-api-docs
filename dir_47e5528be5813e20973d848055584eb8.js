@@ -11,7 +11,7 @@ var dir_47e5528be5813e20973d848055584eb8 =
     [ "Editor.hpp", "_editor_8hpp_source.html", null ],
     [ "score-plugin-dataset/Dataset/Executor.hpp", "score-plugin-dataset_2_dataset_2_executor_8hpp_source.html", null ],
     [ "GpuFeeder.hpp", "_gpu_feeder_8hpp_source.html", null ],
-    [ "score-plugin-dataset/Dataset/GpuNode.hpp", "score-plugin-dataset_2_dataset_2_gpu_node_8hpp_source.html", null ],
+    [ "score-plugin-dataset/Dataset/GPUNode.hpp", "score-plugin-dataset_2_dataset_2_g_p_u_node_8hpp_source.html", null ],
     [ "GpuOutputs.hpp", "_gpu_outputs_8hpp_source.html", null ],
     [ "GpuOutputsEditor.hpp", "_gpu_outputs_editor_8hpp_source.html", null ],
     [ "Groups.hpp", "_groups_8hpp_source.html", null ],

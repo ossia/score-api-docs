@@ -155,6 +155,9 @@ SignalDisplay ossia score Plot a value as a rolling as an array grid or or a his
 <tr class="memitem:a741a8f0b3a4e9c870465774daee53782" id="r_a741a8f0b3a4e9c870465774daee53782"><td class="memItemLeft" align="right" valign="top"><a id="a741a8f0b3a4e9c870465774daee53782" name="a741a8f0b3a4e9c870465774daee53782"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>halp_flag</b> (ossia_show_ports_by_default)</td></tr>
 <tr class="separator:a741a8f0b3a4e9c870465774daee53782"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a9ee1dfc44fc703db86295d5815c66f" id="r_a8a9ee1dfc44fc703db86295d5815c66f"><td class="memItemLeft" align="right" valign="top"><a id="a8a9ee1dfc44fc703db86295d5815c66f" name="a8a9ee1dfc44fc703db86295d5815c66f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>prepare</b> (halp::setup s)</td></tr>
+<tr class="separator:a8a9ee1dfc44fc703db86295d5815c66f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aed06ef045a9c51b96402b891f4011914" id="r_aed06ef045a9c51b96402b891f4011914"><td class="memItemLeft" align="right" valign="top"><a id="aed06ef045a9c51b96402b891f4011914" name="aed06ef045a9c51b96402b891f4011914"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>monitor_tick</b> (const halp::tick_flicks &amp;tk, double start_time, double duration)</td></tr>
 <tr class="memdesc:aed06ef045a9c51b96402b891f4011914"><td class="mdescLeft">&#160;</td><td class="mdescRight">Every message of the tick, at the time and position of its frame. <br /></td></tr>
@@ -244,6 +247,8 @@ double&#160;</td><td class="memItemRight" valign="bottom"><b>elapsed</b> {}</td>
 <tr class="memitem:a04e8f705e9e1d53c7b35473b8cdd7aee" id="r_a04e8f705e9e1d53c7b35473b8cdd7aee"><td class="memItemLeft" align="right" valign="top"><a id="a04e8f705e9e1d53c7b35473b8cdd7aee" name="a04e8f705e9e1d53c7b35473b8cdd7aee"></a>
 <a class="el" href="struct_ui_1_1_signal_display_1_1_array_frame.html">ArrayFrame</a>&#160;</td><td class="memItemRight" valign="bottom"><b>array</b></td></tr>
 <tr class="separator:a04e8f705e9e1d53c7b35473b8cdd7aee"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8729cdb63a0165a78313df68f1f8e0a3" id="r_a8729cdb63a0165a78313df68f1f8e0a3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::pair&lt; int64_t, uint32_t &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_ui_1_1_signal_display_1_1_node.html#a8729cdb63a0165a78313df68f1f8e0a3">m_order</a></td></tr>
+<tr class="separator:a8729cdb63a0165a78313df68f1f8e0a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
 <a id="a4ac1374a8405b3891b6eb1383025917d" name="a4ac1374a8405b3891b6eb1383025917d"></a>
@@ -298,6 +303,22 @@ double&#160;</td><td class="memItemRight" valign="bottom"><b>elapsed</b> {}</td>
 </table>
 </div><div class="memdoc">
 <p>The values at the bottom and at the top of a row which received values from seen_min to seen_max. Equal: the row is drawn flat. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a8729cdb63a0165a78313df68f1f8e0a3" name="a8729cdb63a0165a78313df68f1f8e0a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8729cdb63a0165a78313df68f1f8e0a3">&#9670;&#160;</a></span>m_order</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;std::pair&lt;int64_t, uint32_t&gt; &gt; Ui::SignalDisplay::Node::m_order</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The messages of a tick by frame, then by arrival, when they do not come in that order: as many as the timed input holds, reserved in prepare() </p>
 
 </div>
 </div>
