@@ -121,17 +121,19 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3be86ec03940e7836137c3b2bfeeedbc" id="r_a3be86ec03940e7836137c3b2bfeeedbc"><td class="memItemLeft" align="right" valign="top"><a id="a3be86ec03940e7836137c3b2bfeeedbc" name="a3be86ec03940e7836137c3b2bfeeedbc"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>DropOnCable</b> (const <a class="el" href="class_dataflow_1_1_cable_item.html">Dataflow::CableItem</a> &amp;item, const <a class="el" href="class_scenario_1_1_scenario_document_model.html">ScenarioDocumentModel</a> &amp;sm, const <a class="el" href="struct_process_1_1_context.html">Process::Context</a> &amp;m_context)</td></tr>
 <tr class="separator:a3be86ec03940e7836137c3b2bfeeedbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a422adb80ce965b94c8aa3247bcd3e42b" id="r_a422adb80ce965b94c8aa3247bcd3e42b"><td class="memItemLeft" align="right" valign="top"><a id="a422adb80ce965b94c8aa3247bcd3e42b" name="a422adb80ce965b94c8aa3247bcd3e42b"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>createPreset</b> (QPointF pos, const QByteArray &amp;presetData)</td></tr>
-<tr class="separator:a422adb80ce965b94c8aa3247bcd3e42b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aca3ced5110f5841d566f2dc68d270d4a" id="r_aca3ced5110f5841d566f2dc68d270d4a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_drop_on_cable.html#aca3ced5110f5841d566f2dc68d270d4a">insertCopy</a> (const rapidjson::Document &amp;json)</td></tr>
-<tr class="separator:aca3ced5110f5841d566f2dc68d270d4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af6459dda1c084838e24c76ca5336354b" id="r_af6459dda1c084838e24c76ca5336354b"><td class="memItemLeft" align="right" valign="top"><a id="af6459dda1c084838e24c76ca5336354b" name="af6459dda1c084838e24c76ca5336354b"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>createProcess</b> (QPointF pos, const <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">Process::ProcessDropHandler::ProcessDrop</a> &amp;proc)</td></tr>
-<tr class="separator:af6459dda1c084838e24c76ca5336354b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6a068ea5b832948f56a89a5db7a9cd6d" id="r_a6a068ea5b832948f56a89a5db7a9cd6d"><td class="memItemLeft" align="right" valign="top"><a id="a6a068ea5b832948f56a89a5db7a9cd6d" name="a6a068ea5b832948f56a89a5db7a9cd6d"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>drop</b> (const QPointF &amp;pos, const QMimeData &amp;mime)</td></tr>
-<tr class="separator:a6a068ea5b832948f56a89a5db7a9cd6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac2eb92ce9b7aa17956cce9efb1aa6e46" id="r_ac2eb92ce9b7aa17956cce9efb1aa6e46"><td class="memItemLeft" align="right" valign="top">std::optional&lt; QPointF &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_drop_on_cable.html#ac2eb92ce9b7aa17956cce9efb1aa6e46">nodePosition</a> (QPointF pos) const</td></tr>
+<tr class="separator:ac2eb92ce9b7aa17956cce9efb1aa6e46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a357be4b5b76017b984cc60c3366808d7" id="r_a357be4b5b76017b984cc60c3366808d7"><td class="memItemLeft" align="right" valign="top"><a id="a357be4b5b76017b984cc60c3366808d7" name="a357be4b5b76017b984cc60c3366808d7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>createPreset</b> (std::optional&lt; QPointF &gt; pos, const QByteArray &amp;presetData)</td></tr>
+<tr class="separator:a357be4b5b76017b984cc60c3366808d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a409731207c9d167134f806e5634014a4" id="r_a409731207c9d167134f806e5634014a4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_drop_on_cable.html#a409731207c9d167134f806e5634014a4">insertCopy</a> (std::optional&lt; QPointF &gt; pos, const rapidjson::Document &amp;json)</td></tr>
+<tr class="separator:a409731207c9d167134f806e5634014a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7ecf48787df8ee5fa61d0155d24e4132" id="r_a7ecf48787df8ee5fa61d0155d24e4132"><td class="memItemLeft" align="right" valign="top"><a id="a7ecf48787df8ee5fa61d0155d24e4132" name="a7ecf48787df8ee5fa61d0155d24e4132"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>createProcess</b> (std::optional&lt; QPointF &gt; pos, const <a class="el" href="struct_process_1_1_process_drop_handler_1_1_process_drop.html">Process::ProcessDropHandler::ProcessDrop</a> &amp;proc)</td></tr>
+<tr class="separator:a7ecf48787df8ee5fa61d0155d24e4132"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a221277fbe83e332393c37f3d047cc353" id="r_a221277fbe83e332393c37f3d047cc353"><td class="memItemLeft" align="right" valign="top"><a id="a221277fbe83e332393c37f3d047cc353" name="a221277fbe83e332393c37f3d047cc353"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>drop</b> (const QPointF &amp;cablePos, const QMimeData &amp;mime)</td></tr>
+<tr class="separator:a221277fbe83e332393c37f3d047cc353"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -158,8 +160,8 @@ const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#
 <tr class="separator:a8a2ba1c16a927e3e3fa7292b61497763"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="aca3ced5110f5841d566f2dc68d270d4a" name="aca3ced5110f5841d566f2dc68d270d4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca3ced5110f5841d566f2dc68d270d4a">&#9670;&#160;</a></span>insertCopy()</h2>
+<a id="a409731207c9d167134f806e5634014a4" name="a409731207c9d167134f806e5634014a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a409731207c9d167134f806e5634014a4">&#9670;&#160;</a></span>insertCopy()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -170,9 +172,19 @@ const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#
         <tr>
           <td class="memname">void Scenario::DropOnCable::insertCopy </td>
           <td>(</td>
-          <td class="paramtype">const rapidjson::Document &amp;&#160;</td>
-          <td class="paramname"><em>json</em></td><td>)</td>
+          <td class="paramtype">std::optional&lt; QPointF &gt;&#160;</td>
+          <td class="paramname"><em>pos</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const rapidjson::Document &amp;&#160;</td>
+          <td class="paramname"><em>json</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
   </td>
@@ -182,6 +194,33 @@ const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;&#
 </table>
 </div><div class="memdoc">
 <p>A copy of the process a layer drag comes from, in the cable, when that process has an inlet or an outlet for what the cable carries </p>
+
+</div>
+</div>
+<a id="ac2eb92ce9b7aa17956cce9efb1aa6e46" name="ac2eb92ce9b7aa17956cce9efb1aa6e46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac2eb92ce9b7aa17956cce9efb1aa6e46">&#9670;&#160;</a></span>nodePosition()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; QPointF &gt; Scenario::DropOnCable::nodePosition </td>
+          <td>(</td>
+          <td class="paramtype">QPointF&#160;</td>
+          <td class="paramname"><em>pos</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p><code>pos</code>, in the cable's coordinates, in those of the node view the cable is drawn in; none for a cable of the timeline. </p>
 
 </div>
 </div>

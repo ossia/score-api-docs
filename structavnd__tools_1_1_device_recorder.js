@@ -14,6 +14,7 @@ var structavnd__tools_1_1_device_recorder =
     [ "m_generation", "structavnd__tools_1_1_device_recorder.html#afb5a15bce7c0eb5d22c81b2332f09b80", null ],
     [ "m_playing", "structavnd__tools_1_1_device_recorder.html#ae0489c027cc5dd25199decd3b4597e83", null ],
     [ "m_rec_columns", "structavnd__tools_1_1_device_recorder.html#a874ee9b93d6dc8bb32548a31da521b75", null ],
+    [ "m_rows", "structavnd__tools_1_1_device_recorder.html#a527a94524c74868af296029d2cdf7552", null ],
     [ "m_spare_row", "structavnd__tools_1_1_device_recorder.html#a22c16d270e5418ef445321c37a63d917", null ],
     [ "m_table", "structavnd__tools_1_1_device_recorder.html#a086bf3e85fdc382bc5afce25e49e2622", null ]
 ];

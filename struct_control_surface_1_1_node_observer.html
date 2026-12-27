@@ -119,7 +119,7 @@ Inheritance diagram for ControlSurface::NodeObserver&lt; Identifier, Func &gt;:<
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_control_surface_1_1_node_observer_1_1_available_node.html">AvailableNode</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_control_surface_1_1_node_observer_1_1_missing_node.html">MissingNode</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -130,9 +130,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af53ea2c9fb42c8a7e4ddb978ddb8ff5a" id="r_af53ea2c9fb42c8a7e4ddb978ddb8ff5a"><td class="memItemLeft" align="right" valign="top"><a id="af53ea2c9fb42c8a7e4ddb978ddb8ff5a" name="af53ea2c9fb42c8a7e4ddb978ddb8ff5a"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>listen</b> (<a class="el" href="struct_state_1_1_address.html">State::Address</a> addr, Identifier identifier)</td></tr>
 <tr class="separator:af53ea2c9fb42c8a7e4ddb978ddb8ff5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27a37403182977d60df45928bc3dd336" id="r_a27a37403182977d60df45928bc3dd336"><td class="memItemLeft" align="right" valign="top"><a id="a27a37403182977d60df45928bc3dd336" name="a27a37403182977d60df45928bc3dd336"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>unlisten</b> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr)</td></tr>
-<tr class="separator:a27a37403182977d60df45928bc3dd336"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6802c088fece4cf278a6530f318eda79" id="r_a6802c088fece4cf278a6530f318eda79"><td class="memItemLeft" align="right" valign="top"><a id="a6802c088fece4cf278a6530f318eda79" name="a6802c088fece4cf278a6530f318eda79"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>unlisten</b> (const Identifier &amp;identifier)</td></tr>
+<tr class="separator:a6802c088fece4cf278a6530f318eda79"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -142,12 +142,13 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a54bf83a0f3669ff435088972596f0ebb" id="r_a54bf83a0f3669ff435088972596f0ebb"><td class="memItemLeft" align="right" valign="top"><a id="a54bf83a0f3669ff435088972596f0ebb" name="a54bf83a0f3669ff435088972596f0ebb"></a>
 Func&#160;</td><td class="memItemRight" valign="bottom"><b>f</b></td></tr>
 <tr class="separator:a54bf83a0f3669ff435088972596f0ebb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a39ea8b598770c40a1573fbda507da8a1" id="r_a39ea8b598770c40a1573fbda507da8a1"><td class="memItemLeft" align="right" valign="top"><a id="a39ea8b598770c40a1573fbda507da8a1" name="a39ea8b598770c40a1573fbda507da8a1"></a>
-ossia::hash_map&lt; <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> *, <a class="el" href="struct_control_surface_1_1_node_observer_1_1_available_node.html">AvailableNode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>available</b></td></tr>
-<tr class="separator:a39ea8b598770c40a1573fbda507da8a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4a1288597dc0668e2139ac0263ec98d9" id="r_a4a1288597dc0668e2139ac0263ec98d9"><td class="memItemLeft" align="right" valign="top"><a id="a4a1288597dc0668e2139ac0263ec98d9" name="a4a1288597dc0668e2139ac0263ec98d9"></a>
-std::vector&lt; <a class="el" href="struct_control_surface_1_1_node_observer_1_1_available_node.html">AvailableNode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>missing</b></td></tr>
-<tr class="separator:a4a1288597dc0668e2139ac0263ec98d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a1222888349a08a3449ca688c4db6d5" id="r_a9a1222888349a08a3449ca688c4db6d5"><td class="memItemLeft" align="right" valign="top"><a id="a9a1222888349a08a3449ca688c4db6d5" name="a9a1222888349a08a3449ca688c4db6d5"></a>
+ossia::hash_map&lt; <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> *, std::vector&lt; Identifier &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>available</b></td></tr>
+<tr class="memdesc:a9a1222888349a08a3449ca688c4db6d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Several controls can be on the same address. <br /></td></tr>
+<tr class="separator:a9a1222888349a08a3449ca688c4db6d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01320c46e9cbc3742743f51309ff6de0" id="r_a01320c46e9cbc3742743f51309ff6de0"><td class="memItemLeft" align="right" valign="top"><a id="a01320c46e9cbc3742743f51309ff6de0" name="a01320c46e9cbc3742743f51309ff6de0"></a>
+std::vector&lt; <a class="el" href="struct_control_surface_1_1_node_observer_1_1_missing_node.html">MissingNode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>missing</b></td></tr>
+<tr class="separator:a01320c46e9cbc3742743f51309ff6de0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="score-plugin-controlsurface_2_control_surface_2_process_8hpp_source.html">score-plugin-controlsurface/ControlSurface/Process.hpp</a></li>

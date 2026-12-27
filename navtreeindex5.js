@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"_o_s_c_device_8hpp_source.html":[13,0,0,2,30,0,17,0],
 "_o_s_c_protocol_factory_8hpp_source.html":[13,0,0,2,30,0,17,1],
 "_o_s_c_protocol_settings_widget_8hpp_source.html":[13,0,0,2,30,0,17,2],
 "_o_s_c_query_device_8hpp_source.html":[13,0,0,2,30,0,18,0],
@@ -118,13 +119,13 @@ var NAVTREEINDEX5 =
 "_play_listening_handler_8hpp_source.html":[13,0,0,2,15,0,0,0],
 "_play_listening_handler_factory_8hpp_source.html":[13,0,0,2,15,0,0,1],
 "_play_tool_state_8hpp_source.html":[13,0,0,2,33,4,8,0,3],
-"_playback_8hpp_source.html":[13,0,0,2,13,0,22],
+"_playback_8hpp_source.html":[13,0,0,2,13,0,23],
 "_playback_time_8hpp.html":[13,0,0,2,25,2,12],
 "_playback_time_8hpp.html#a3c36f222bce92472383e8012eb97da49":[13,0,0,2,25,2,12,2],
 "_playback_time_8hpp.html#a49681cf83e97bdd3c712de02b75c14c0":[13,0,0,2,25,2,12,1],
 "_playback_time_8hpp.html#a750a21791f224c9657806b81144b54b3":[13,0,0,2,25,2,12,0],
 "_playback_time_8hpp_source.html":[13,0,0,2,25,2,12],
-"_playback_types_8hpp_source.html":[13,0,0,2,13,0,23],
+"_playback_types_8hpp_source.html":[13,0,0,2,13,0,24],
 "_plug_frame_8hpp_source.html":[13,0,0,2,40,0,0,1],
 "_plugin_8hpp_source.html":[13,0,0,2,40,0,11],
 "_plugin_dependency_graph_8hpp_source.html":[13,0,0,1,0,5,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "_q_graphics_note_matrix_8hpp_source.html":[13,0,0,1,1,5,1,17],
 "_q_graphics_path_generator_x_y_8hpp_source.html":[13,0,0,1,1,5,1,18],
 "_q_graphics_pixmap_button_8hpp_source.html":[13,0,0,1,1,5,1,19],
-"_q_graphics_pixmap_enum_8hpp_source.html":[13,0,0,1,1,5,1,20],
-"_q_graphics_pixmap_toggle_8hpp_source.html":[13,0,0,1,1,5,1,21]
+"_q_graphics_pixmap_enum_8hpp_source.html":[13,0,0,1,1,5,1,20]
 };

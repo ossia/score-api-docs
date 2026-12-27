@@ -111,10 +111,11 @@ $(document).ready(function(){initNavTree('namespace_dataset_1_1detail.html','');
 </div><!--header-->
 <div class="contents">
 
-<p>Shared by the readers ///.  
+<p>Shared between a reader on a worker thread and the GUI.  
 <a href="namespace_dataset_1_1detail.html#details">More...</a></p>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Shared by the readers ///. </p>
+<div class="textblock"><p>Shared between a reader on a worker thread and the GUI. </p>
+<p>Shared by the readers ///.</p>
 <p>Shared by the readers of columnar files (Arrow IPC / Feather, Parquet): the file says the type of each column before any row is read, so each column of the table is given its tier once and filled a batch of rows at a time. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
@@ -135,6 +136,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataset_1_1detail_1_1_table_limit.html">TableLimit</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataset_1_1detail_1_1_time_index_limit.html">TimeIndexLimit</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -147,6 +150,20 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:ae99ca4237ce777369b6b1a561f9cccdd" id="r_ae99ca4237ce777369b6b1a561f9cccdd"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
+<tr class="memitem:ae99ca4237ce777369b6b1a561f9cccdd"><td class="memTemplItemLeft" align="right" valign="top">char *&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1detail.html#ae99ca4237ce777369b6b1a561f9cccdd">shortestText</a> (char *out, T value) noexcept</td></tr>
+<tr class="memdesc:ae99ca4237ce777369b6b1a561f9cccdd"><td class="mdescLeft">&#160;</td><td class="mdescRight">What std::to_chars(first, last, value) writes for a finite float or double: the fewest digits that read back as the value, in fixed or scientific notation, whichever is shorter (fixed when both are as long), "." as decimal point, an exponent of at least two digits. Of the texts as short, the nearest to the value: a whole number in fixed notation has the digits of its exact value.  <br /></td></tr>
+<tr class="separator:ae99ca4237ce777369b6b1a561f9cccdd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38a03a983617983a34bb7a75967c0509" id="r_a38a03a983617983a34bb7a75967c0509"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1detail.html#a38a03a983617983a34bb7a75967c0509">timeIndexLimit</a> () noexcept</td></tr>
+<tr class="separator:a38a03a983617983a34bb7a75967c0509"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a801693c31ac38afef2bfded92f6565bd" id="r_a801693c31ac38afef2bfded92f6565bd"><td class="memItemLeft" align="right" valign="top"><a id="a801693c31ac38afef2bfded92f6565bd" name="a801693c31ac38afef2bfded92f6565bd"></a>
+int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>maxIndexedTimes</b> () noexcept</td></tr>
+<tr class="memdesc:a801693c31ac38afef2bfded92f6565bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The most rows whose times a stream opened on this thread indexes. <br /></td></tr>
+<tr class="separator:a801693c31ac38afef2bfded92f6565bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a1c5154fa403190cc3f749c14a5829a" id="r_a8a1c5154fa403190cc3f749c14a5829a"><td class="memItemLeft" align="right" valign="top"><a id="a8a1c5154fa403190cc3f749c14a5829a" name="a8a1c5154fa403190cc3f749c14a5829a"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>timesNotIndexed</b> ()</td></tr>
+<tr class="memdesc:a8a1c5154fa403190cc3f749c14a5829a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The error of a stream whose times go past <a class="el" href="namespace_dataset_1_1detail.html#a38a03a983617983a34bb7a75967c0509">timeIndexLimit()</a> <br /></td></tr>
+<tr class="separator:a8a1c5154fa403190cc3f749c14a5829a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae5ccf874a42047714eb12b880b0592f1" id="r_ae5ccf874a42047714eb12b880b0592f1"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1detail.html#ae5ccf874a42047714eb12b880b0592f1">tableLimit</a> () noexcept</td></tr>
 <tr class="separator:ae5ccf874a42047714eb12b880b0592f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab0a649020649be8c43836edc1b660418" id="r_ab0a649020649be8c43836edc1b660418"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1detail.html#ab0a649020649be8c43836edc1b660418">decodeLimit</a> () noexcept</td></tr>
@@ -174,6 +191,10 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>cellText</b> (
 <tr class="separator:a068fc58baf103125c7acfe31c16e6e39"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6ce2a5ad15b07b1ffa1c92cc3a2a0015" id="r_a6ce2a5ad15b07b1ffa1c92cc3a2a0015"><td class="memItemLeft" align="right" valign="top">std::vector&lt; int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1detail.html#a6ce2a5ad15b07b1ffa1c92cc3a2a0015">selectedColumns</a> (const <a class="el" href="struct_dataset_1_1_recipe.html">Recipe</a> &amp;r, int fileColumns)</td></tr>
 <tr class="separator:a6ce2a5ad15b07b1ffa1c92cc3a2a0015"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae2197cc81f0e5d2963e3b425964c4e47" id="r_ae2197cc81f0e5d2963e3b425964c4e47"><td class="memItemLeft" align="right" valign="top"><a id="ae2197cc81f0e5d2963e3b425964c4e47" name="ae2197cc81f0e5d2963e3b425964c4e47"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>readersClosing</b> () noexcept</td></tr>
+<tr class="memdesc:ae2197cc81f0e5d2963e3b425964c4e47"><td class="mdescLeft">&#160;</td><td class="mdescRight">The readers are being destroyed: every read in flight stops. <br /></td></tr>
+<tr class="separator:ae2197cc81f0e5d2963e3b425964c4e47"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acccd4d906f350595f755e2b19cc7305d" id="r_acccd4d906f350595f755e2b19cc7305d"><td class="memItemLeft" align="right" valign="top"><a id="acccd4d906f350595f755e2b19cc7305d" name="acccd4d906f350595f755e2b19cc7305d"></a>
 constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><b>mul_overflow</b> (int64_t a, int64_t b, int64_t *out) noexcept</td></tr>
 <tr class="separator:acccd4d906f350595f755e2b19cc7305d"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -511,6 +532,47 @@ constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>defaultM
 
 </div>
 </div>
+<a id="ae99ca4237ce777369b6b1a561f9cccdd" name="ae99ca4237ce777369b6b1a561f9cccdd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae99ca4237ce777369b6b1a561f9cccdd">&#9670;&#160;</a></span>shortestText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T &gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char * Dataset::detail::shortestText </td>
+          <td>(</td>
+          <td class="paramtype">char *&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What std::to_chars(first, last, value) writes for a finite float or double: the fewest digits that read back as the value, in fixed or scientific notation, whichever is shorter (fixed when both are as long), "." as decimal point, an exponent of at least two digits. Of the texts as short, the nearest to the value: a whole number in fixed notation has the digits of its exact value. </p>
+<p>Apple's library has those overloads from macOS 13.3 only. <code>out</code> has room for 32 characters; returns the end of what is written. </p>
+
+</div>
+</div>
 <a id="a12d6f00b5319666b700592d310b542e9" name="a12d6f00b5319666b700592d310b542e9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a12d6f00b5319666b700592d310b542e9">&#9670;&#160;</a></span>spanBetween()</h2>
 
@@ -618,6 +680,32 @@ constexpr int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>defaultM
 </table>
 </div><div class="memdoc">
 <p>What a file read whole on this thread may hold, the checks of what it says it holds included: <a class="el" href="namespace_dataset_1_1detail.html#ab0a649020649be8c43836edc1b660418">decodeLimit()</a>, or the limit of the innermost <a class="el" href="class_dataset_1_1detail_1_1_table_limit.html">TableLimit</a> alive on it </p>
+
+</div>
+</div>
+<a id="a38a03a983617983a34bb7a75967c0509" name="a38a03a983617983a34bb7a75967c0509"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38a03a983617983a34bb7a75967c0509">&#9670;&#160;</a></span>timeIndexLimit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t Dataset::detail::timeIndexLimit </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What the times of the rows of a stream take at most, held whole in memory whatever the memory budget: maxDecodedBatch, or the limit of the innermost <a class="el" href="class_dataset_1_1detail_1_1_time_index_limit.html">TimeIndexLimit</a> alive on this thread </p>
 
 </div>
 </div>

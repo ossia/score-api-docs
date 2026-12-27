@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"_q_graphics_pixmap_toggle_8hpp_source.html":[13,0,0,1,1,5,1,21],
 "_q_graphics_range_slider_8hpp_source.html":[13,0,0,1,1,5,1,22],
 "_q_graphics_selectable_pixmap_toggle_8hpp_source.html":[13,0,0,1,1,5,1,23],
 "_q_graphics_slider_8hpp_source.html":[13,0,0,1,1,5,1,24],
@@ -60,7 +61,7 @@ var NAVTREEINDEX6 =
 "_rdma_video_output_8hpp_source.html":[13,0,0,2,18,1,4,2,40],
 "_reactive_label_8hpp_source.html":[13,0,0,1,1,13,28],
 "_readback_stats_8hpp_source.html":[13,0,0,2,18,1,4,44],
-"_reader_8hpp_source.html":[13,0,0,2,13,0,24],
+"_reader_8hpp_source.html":[13,0,0,2,13,0,25],
 "_rebind_reference_8hpp_source.html":[13,0,0,2,33,4,1,7,3],
 "_recent_parse_cache_8hpp_source.html":[13,0,0,2,36,0,58],
 "_record_explorer_menu_8hpp_source.html":[13,0,0,2,31,0,4,0],
@@ -126,8 +127,8 @@ var NAVTREEINDEX6 =
 "_rolloff_8hpp_source.html":[13,0,0,2,5,0,12],
 "_routing_matrix_8hpp_source.html":[13,0,0,2,6,0,24],
 "_row_order_8hpp_source.html":[13,0,0,2,18,1,4,58],
-"_row_range_edit_8hpp_source.html":[13,0,0,2,13,0,25],
-"_rows_8hpp_source.html":[13,0,0,2,13,0,26],
+"_row_range_edit_8hpp_source.html":[13,0,0,2,13,0,26],
+"_rows_8hpp_source.html":[13,0,0,2,13,0,27],
 "_run_publisher_8hpp_source.html":[13,0,0,2,8,1,1],
 "_runtime_dispatcher_8hpp_source.html":[13,0,0,1,1,2,0,5],
 "_s_d_l_interface_8hpp_source.html":[13,0,0,2,6,0,25],
@@ -230,7 +231,7 @@ var NAVTREEINDEX6 =
 "_search_replace_widget_8hpp_source.html":[13,0,0,2,33,4,6,4,1],
 "_search_widget_8hpp_source.html":[13,0,0,2,33,4,6,4,2],
 "_section_memory_manager_8hpp_source.html":[13,0,0,2,20,2,0,3],
-"_segmented_8hpp_source.html":[13,0,0,2,13,0,27],
+"_segmented_8hpp_source.html":[13,0,0,2,13,0,28],
 "_selectable_8hpp_source.html":[13,0,0,1,1,9,1],
 "_selection_8hpp_source.html":[13,0,0,1,1,9,2],
 "_selection_button_8hpp_source.html":[13,0,0,1,1,13,30],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "_serial_widget_8hpp_source.html":[13,0,0,2,30,0,16,1],
 "_serializable_document_plugin_8hpp_source.html":[13,0,0,1,1,8,1,0,3],
 "_serializable_helpers_8hpp_source.html":[13,0,0,1,1,8,13],
-"_serializable_interface_8hpp_source.html":[13,0,0,1,1,8,14],
-"_serializable_move_event_8hpp_source.html":[13,0,0,2,33,4,1,5,2,10]
+"_serializable_interface_8hpp_source.html":[13,0,0,1,1,8,14]
 };

@@ -1,7 +1,7 @@
 var namespace_dataset_1_1_playback =
 [
     [ "InternalClock", "struct_dataset_1_1_playback_1_1_internal_clock.html", "struct_dataset_1_1_playback_1_1_internal_clock" ],
-    [ "Lookback", "struct_dataset_1_1_playback_1_1_lookback.html", null ],
+    [ "Lookback", "struct_dataset_1_1_playback_1_1_lookback.html", "struct_dataset_1_1_playback_1_1_lookback" ],
     [ "Span", "struct_dataset_1_1_playback_1_1_span.html", "struct_dataset_1_1_playback_1_1_span" ],
     [ "addOverflows", "namespace_dataset_1_1_playback.html#ac53b2e50e3b80f322054f2aa17302a43", null ],
     [ "cell", "namespace_dataset_1_1_playback.html#aee160efb16fbf815d0d0b272c10648fc", null ],

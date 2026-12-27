@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"_triple_buffer_index_8hpp.html":[13,0,0,2,18,1,4,2,43],
 "_triple_buffer_index_8hpp_source.html":[13,0,0,2,18,1,4,2,43],
 "_tuner_8hpp_source.html":[13,0,0,2,38,0,10],
 "_type_combo_box_8hpp_source.html":[13,0,0,2,4,0,0,0,4],
@@ -20,7 +21,7 @@ var NAVTREEINDEX8 =
 "_uniforms_8hpp_source.html":[13,0,0,2,18,1,4,73],
 "_unit_8hpp_source.html":[13,0,0,2,4,0,11],
 "_unit_widget_8hpp_source.html":[13,0,0,2,4,0,0,3],
-"_units_8hpp_source.html":[13,0,0,2,13,0,35],
+"_units_8hpp_source.html":[13,0,0,2,13,0,36],
 "_unix_datagram_widget_8hpp_source.html":[13,0,0,2,30,0,16,5],
 "_unix_stream_widget_8hpp_source.html":[13,0,0,2,30,0,16,6],
 "_unused_8hpp_source.html":[13,0,0,1,1,12,42],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "_wav_import_policy_8hpp_source.html":[13,0,0,2,25,0,26],
 "_wav_metadata_8hpp_source.html":[13,0,0,2,25,0,27],
 "_wav_stream_writer_8hpp_source.html":[13,0,0,2,31,0,6,7],
-"_waveform_8hpp_source.html":[13,0,0,2,8,3,31],
-"_waveform_computer_8hpp_source.html":[13,0,0,2,25,0,5,9]
+"_waveform_8hpp_source.html":[13,0,0,2,8,3,31]
 };

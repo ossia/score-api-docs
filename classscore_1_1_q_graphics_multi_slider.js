@@ -1,4 +1,5 @@
 var classscore_1_1_q_graphics_multi_slider =
 [
-    [ "range", "classscore_1_1_q_graphics_multi_slider.html#ab9c757506164832577c84b7f565d029b", null ]
+    [ "Range", "structscore_1_1_q_graphics_multi_slider_1_1_range.html", null ],
+    [ "setRange", "classscore_1_1_q_graphics_multi_slider.html#aba4f3d42b3adc595767eb9936bc354b3", null ]
 ];

@@ -43,7 +43,7 @@ var searchData=
   ['authors_40',['authors',['../struct_protocols_1_1_m_i_d_i_devices_1_1_source.html#a270c88d043db61006e45a5aa8c2e384b',1,'Protocols::MIDIDevices::Source']]],
   ['autoplay_41',['autoplay',['../structscore_1_1_application_settings.html#ae2b0c986e978926b5acc72732490123d',1,'score::ApplicationSettings']]],
   ['autoscrollhandler_42',['autoScrollHandler',['../class_scenario_1_1_process_graphics_view.html#ad952d3fd6772a48eee4b77a73b431ba1',1,'Scenario::ProcessGraphicsView']]],
-  ['available_43',['available',['../struct_ui_1_1_buffer_view_1_1_frame.html#a396e3a018c22e924003a3a20ec36d4b1',1,'Ui::BufferView::Frame']]],
+  ['available_43',['available',['../struct_control_surface_1_1_node_observer.html#a9a1222888349a08a3449ca688c4db6d5',1,'ControlSurface::NodeObserver::available'],['../struct_ui_1_1_buffer_view_1_1_frame.html#a396e3a018c22e924003a3a20ec36d4b1',1,'Ui::BufferView::Frame::available']]],
   ['axes_44',['axes',['../structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#ad570bfc614406e14ed35e60eda925a57',1,'score::gfx::ModelDisplayNode::Guides']]],
   ['azimuth_45',['azimuth',['../struct_ui_1_1_monitor_1_1_speaker.html#af55ef81e8eae3a18eff9b60c0f40521f',1,'Ui::Monitor::Speaker']]]
 ];

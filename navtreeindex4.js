@@ -248,6 +248,6 @@ var NAVTREEINDEX4 =
 "_nothing_transitions_8hpp_source.html":[13,0,0,2,33,4,8,1,3],
 "_notification_stack_8hpp_source.html":[13,0,0,1,0,9,4],
 "_notifications_8hpp_source.html":[13,0,0,1,1,13,23],
-"_numeric_value_widget_8hpp_source.html":[13,0,0,2,4,0,0,0,2],
-"_o_s_c_device_8hpp_source.html":[13,0,0,2,30,0,17,0]
+"_number_text_8hpp_source.html":[13,0,0,2,13,0,22],
+"_numeric_value_widget_8hpp_source.html":[13,0,0,2,4,0,0,0,2]
 };

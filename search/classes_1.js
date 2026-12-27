@@ -202,10 +202,9 @@ var searchData=
   ['autoscrollableview_199',['AutoScrollableView',['../class_dataflow_1_1_auto_scrollable_view.html',1,'Dataflow']]],
   ['auxiliaryssbo_200',['AuxiliarySSBO',['../structscore_1_1gfx_1_1_rendered_c_s_f_node_1_1_geometry_binding_1_1_auxiliary_s_s_b_o.html',1,'score::gfx::RenderedCSFNode::GeometryBinding']]],
   ['auxiliarytexture_201',['AuxiliaryTexture',['../structscore_1_1gfx_1_1_rendered_c_s_f_node_1_1_geometry_binding_1_1_auxiliary_texture.html',1,'score::gfx::RenderedCSFNode::GeometryBinding']]],
-  ['availablenode_202',['AvailableNode',['../struct_control_surface_1_1_node_observer_1_1_available_node.html',1,'ControlSurface::NodeObserver']]],
-  ['availableplugin_203',['AvailablePlugin',['../structvst3_1_1_available_plugin.html',1,'vst3']]],
-  ['avcodeccontext_5ffree_204',['AVCodecContext_Free',['../struct_media_1_1_a_v_codec_context___free.html',1,'Media']]],
-  ['avformatcontext_5ffree_205',['AVFormatContext_Free',['../struct_media_1_1_a_v_format_context___free.html',1,'Media']]],
-  ['avframe_5ffree_206',['AVFrame_Free',['../struct_media_1_1_a_v_frame___free.html',1,'Media']]],
-  ['avframed3d11_207',['AVFrameD3D11',['../structscore_1_1gfx_1_1interop_1_1_a_v_frame_d3_d11.html',1,'score::gfx::interop']]]
+  ['availableplugin_202',['AvailablePlugin',['../structvst3_1_1_available_plugin.html',1,'vst3']]],
+  ['avcodeccontext_5ffree_203',['AVCodecContext_Free',['../struct_media_1_1_a_v_codec_context___free.html',1,'Media']]],
+  ['avformatcontext_5ffree_204',['AVFormatContext_Free',['../struct_media_1_1_a_v_format_context___free.html',1,'Media']]],
+  ['avframe_5ffree_205',['AVFrame_Free',['../struct_media_1_1_a_v_frame___free.html',1,'Media']]],
+  ['avframed3d11_206',['AVFrameD3D11',['../structscore_1_1gfx_1_1interop_1_1_a_v_frame_d3_d11.html',1,'score::gfx::interop']]]
 ];

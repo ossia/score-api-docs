@@ -205,7 +205,7 @@ var annotated_dup =
       [ "Model", "class_control_surface_1_1_model.html", null ],
       [ "NodeObserver", "struct_control_surface_1_1_node_observer.html", "struct_control_surface_1_1_node_observer" ],
       [ "Presenter", "class_control_surface_1_1_presenter.html", "class_control_surface_1_1_presenter" ],
-      [ "ProcessExecutorComponent", "class_control_surface_1_1_process_executor_component.html", null ],
+      [ "ProcessExecutorComponent", "class_control_surface_1_1_process_executor_component.html", "class_control_surface_1_1_process_executor_component" ],
       [ "RemoveControl", "class_control_surface_1_1_remove_control.html", null ],
       [ "View", "class_control_surface_1_1_view.html", null ]
     ] ],
@@ -345,11 +345,12 @@ var annotated_dup =
         [ "ColumnPlan", "struct_dataset_1_1detail_1_1_column_plan.html", "struct_dataset_1_1detail_1_1_column_plan" ],
         [ "DecodeBudget", "class_dataset_1_1detail_1_1_decode_budget.html", "class_dataset_1_1detail_1_1_decode_budget" ],
         [ "MappedFile", "struct_dataset_1_1detail_1_1_mapped_file.html", "struct_dataset_1_1detail_1_1_mapped_file" ],
-        [ "TableLimit", "class_dataset_1_1detail_1_1_table_limit.html", null ]
+        [ "TableLimit", "class_dataset_1_1detail_1_1_table_limit.html", null ],
+        [ "TimeIndexLimit", "class_dataset_1_1detail_1_1_time_index_limit.html", null ]
       ] ],
       [ "Playback", "namespace_dataset_1_1_playback.html", [
         [ "InternalClock", "struct_dataset_1_1_playback_1_1_internal_clock.html", "struct_dataset_1_1_playback_1_1_internal_clock" ],
-        [ "Lookback", "struct_dataset_1_1_playback_1_1_lookback.html", null ],
+        [ "Lookback", "struct_dataset_1_1_playback_1_1_lookback.html", "struct_dataset_1_1_playback_1_1_lookback" ],
         [ "Span", "struct_dataset_1_1_playback_1_1_span.html", "struct_dataset_1_1_playback_1_1_span" ]
       ] ],
       [ "Settings", null, [
@@ -424,7 +425,8 @@ var annotated_dup =
       [ "Progress", "struct_dataset_1_1_progress.html", null ],
       [ "RawTime", "struct_dataset_1_1_raw_time.html", null ],
       [ "Reader", "class_dataset_1_1_reader.html", "class_dataset_1_1_reader" ],
-      [ "ReaderList", "class_dataset_1_1_reader_list.html", null ],
+      [ "ReaderJob", "class_dataset_1_1_reader_job.html", "class_dataset_1_1_reader_job" ],
+      [ "ReaderList", "class_dataset_1_1_reader_list.html", "class_dataset_1_1_reader_list" ],
       [ "ReadErrorLog", "class_dataset_1_1_read_error_log.html", null ],
       [ "Reading", "struct_dataset_1_1_reading.html", null ],
       [ "Recipe", "struct_dataset_1_1_recipe.html", "struct_dataset_1_1_recipe" ],

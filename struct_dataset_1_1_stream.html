@@ -119,7 +119,7 @@ $(document).ready(function(){initNavTree('struct_dataset_1_1_stream.html',''); i
 Public Member Functions</h2></td></tr>
 <tr class="memitem:abd3f32f85a0c97e645c644f05bebb947" id="r_abd3f32f85a0c97e645c644f05bebb947"><td class="memItemLeft" align="right" valign="top"><a id="abd3f32f85a0c97e645c644f05bebb947" name="abd3f32f85a0c97e645c644f05bebb947"></a>
 int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>rowBytes</b> () const noexcept</td></tr>
-<tr class="memdesc:abd3f32f85a0c97e645c644f05bebb947"><td class="mdescLeft">&#160;</td><td class="mdescRight">The bytes of the cells of a row in memory. <br /></td></tr>
+<tr class="memdesc:abd3f32f85a0c97e645c644f05bebb947"><td class="mdescLeft">&#160;</td><td class="mdescRight">The bytes of the cells of a row in memory, their texts included. <br /></td></tr>
 <tr class="separator:abd3f32f85a0c97e645c644f05bebb947"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6d49989d25c4b0333267faffd57d0b68" id="r_a6d49989d25c4b0333267faffd57d0b68"><td class="memItemLeft" align="right" valign="top"><a id="a6d49989d25c4b0333267faffd57d0b68" name="a6d49989d25c4b0333267faffd57d0b68"></a>
 <a class="el" href="struct_dataset_1_1_rows.html">Rows</a>&#160;</td><td class="memItemRight" valign="bottom"><b>rows</b> (const <a class="el" href="struct_dataset_1_1_chunk.html">Chunk</a> *const *chunks, int count) const noexcept</td></tr>
@@ -136,6 +136,8 @@ std::shared_ptr&lt; const <a class="el" href="class_dataset_1_1_row_source.html"
 <tr class="memitem:ae76d1a84083b061b539b6f954674f909" id="r_ae76d1a84083b061b539b6f954674f909"><td class="memItemLeft" align="right" valign="top"><a id="ae76d1a84083b061b539b6f954674f909" name="ae76d1a84083b061b539b6f954674f909"></a>
 <a class="el" href="struct_dataset_1_1_overview.html">Overview</a>&#160;</td><td class="memItemRight" valign="bottom"><b>overview</b></td></tr>
 <tr class="separator:ae76d1a84083b061b539b6f954674f909"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaab2c49972fc3e396fb62d96a692df1c" id="r_aaab2c49972fc3e396fb62d96a692df1c"><td class="memItemLeft" align="right" valign="top">int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_dataset_1_1_stream.html#aaab2c49972fc3e396fb62d96a692df1c">textBytes</a> {}</td></tr>
+<tr class="separator:aaab2c49972fc3e396fb62d96a692df1c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Data Documentation</h2>
 <a id="a071884c9fd0495b16e52b99fd6c29ced" name="a071884c9fd0495b16e52b99fd6c29ced"></a>
@@ -150,6 +152,21 @@ std::shared_ptr&lt; const <a class="el" href="class_dataset_1_1_row_source.html"
       </table>
 </div><div class="memdoc">
 <p>The columns with their statistics, the rows, the rate and the times: all but the cells, whose blocks are empty. </p>
+
+</div>
+</div>
+<a id="aaab2c49972fc3e396fb62d96a692df1c" name="aaab2c49972fc3e396fb62d96a692df1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaab2c49972fc3e396fb62d96a692df1c">&#9670;&#160;</a></span>textBytes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int64_t Dataset::Stream::textBytes {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The bytes of the texts of a row on average, besides their cells: told by the readers that know them. </p>
 
 </div>
 </div>

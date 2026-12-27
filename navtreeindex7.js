@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"_serializable_move_event_8hpp_source.html":[13,0,0,2,33,4,1,5,2,10],
 "_serialization.html":[8],
 "_serialization.html#DSObjDeser":[8,2,0,0],
 "_serialization.html#DataStreamSer":[8,1],
@@ -34,7 +35,7 @@ var NAVTREEINDEX7 =
 "_settings_delegate_presenter_8hpp_source.html":[13,0,0,1,1,8,5,2],
 "_settings_delegate_view_8hpp_source.html":[13,0,0,1,1,8,5,3],
 "_settings_presenter_8hpp_source.html":[13,0,0,1,0,7,1],
-"_settings_tabs_8hpp_source.html":[13,0,0,2,13,0,29],
+"_settings_tabs_8hpp_source.html":[13,0,0,2,13,0,30],
 "_settings_view_8hpp_source.html":[13,0,0,1,0,7,2],
 "_sh4lt_input_device_8hpp_source.html":[13,0,0,2,18,1,10,0],
 "_sh4lt_output_device_8hpp_source.html":[13,0,0,2,18,1,10,1],
@@ -125,9 +126,9 @@ var NAVTREEINDEX7 =
 "_std_variant_serialization_8hpp_source.html":[13,0,0,1,1,10,13],
 "_step_node_8hpp_source.html":[13,0,0,2,25,0,6,7],
 "_stepper_8hpp_source.html":[13,0,0,1,1,5,1,36],
-"_stream_8hpp_source.html":[13,0,0,2,13,0,30],
+"_stream_8hpp_source.html":[13,0,0,2,13,0,31],
 "_stream_harness_8hpp_source.html":[13,0,0,2,13,1,2],
-"_stream_window_8hpp_source.html":[13,0,0,2,13,0,31],
+"_stream_window_8hpp_source.html":[13,0,0,2,13,0,32],
 "_string_8hpp_source.html":[13,0,0,1,1,12,2,9],
 "_string_bytes_8hpp_source.html":[13,0,0,2,8,2,17],
 "_string_constants_8hpp_source.html":[13,0,0,1,1,10,14],
@@ -156,7 +157,7 @@ var NAVTREEINDEX7 =
 "_t_c_p_widget_8hpp_source.html":[13,0,0,2,30,0,16,3],
 "_table1_d_8hpp_source.html":[13,0,0,2,8,2,21],
 "_table2_d_8hpp_source.html":[13,0,0,2,8,2,22],
-"_table_edit_8hpp_source.html":[13,0,0,2,13,0,33],
+"_table_edit_8hpp_source.html":[13,0,0,2,13,0,34],
 "_tag_as_8hpp_source.html":[13,0,0,2,36,0,71],
 "_take_8hpp_source.html":[13,0,0,2,31,0,1,5],
 "_take_clock_8hpp_source.html":[13,0,0,2,31,0,1,6],
@@ -209,7 +210,7 @@ var NAVTREEINDEX7 =
 "_time_mode_8hpp_source.html":[13,0,0,1,1,13,38],
 "_time_ruler_8hpp_source.html":[13,0,0,2,33,4,3,10,0],
 "_time_ruler_graphics_view_8hpp_source.html":[13,0,0,2,33,4,3,10,1],
-"_time_scale_edit_8hpp_source.html":[13,0,0,2,13,0,34],
+"_time_scale_edit_8hpp_source.html":[13,0,0,2,13,0,35],
 "_time_signature_8hpp_source.html":[13,0,0,2,3,4,3,28],
 "_time_signature_item_8hpp_source.html":[13,0,0,2,33,4,3,5,0,5],
 "_time_signature_map_8hpp_source.html":[13,0,0,2,33,4,3,5,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "_trigger_command_factory_8hpp_source.html":[13,0,0,2,33,4,1,8,0,2],
 "_trigger_command_factory_list_8hpp_source.html":[13,0,0,2,33,4,1,8,0,3],
 "_trigger_inspector_widget_8hpp_source.html":[13,0,0,2,33,4,6,7,2],
-"_trigger_view_8hpp_source.html":[13,0,0,2,33,4,3,11,4],
-"_triple_buffer_index_8hpp.html":[13,0,0,2,18,1,4,2,43]
+"_trigger_view_8hpp_source.html":[13,0,0,2,33,4,3,11,4]
 };

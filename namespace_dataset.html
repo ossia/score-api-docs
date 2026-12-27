@@ -125,7 +125,7 @@ $(document).ready(function(){initNavTree('namespace_dataset.html',''); initResiz
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespace_dataset_1_1detail" id="r_namespace_dataset_1_1detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1detail.html">detail</a></td></tr>
-<tr class="memdesc:namespace_dataset_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shared by the readers ///. <br /></td></tr>
+<tr class="memdesc:namespace_dataset_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shared between a reader on a worker thread and the GUI. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespace_dataset_1_1_playback" id="r_namespace_dataset_1_1_playback"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset_1_1_playback.html">Playback</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -294,12 +294,14 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataset_1_1_process_model.html">ProcessModel</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_dataset_1_1_progress.html">Progress</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shared between a reader on a worker thread and the GUI.  <a href="struct_dataset_1_1_progress.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_dataset_1_1_raw_time.html">RawTime</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataset_1_1_reader.html">Reader</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reads one kind of data file into a <a class="el" href="struct_dataset_1_1_table.html">Table</a>.  <a href="class_dataset_1_1_reader.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataset_1_1_reader_job.html">ReaderJob</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Held by a job that uses a <a class="el" href="class_dataset_1_1_reader.html" title="Reads one kind of data file into a Table.">Reader</a> on a worker, until it ends: the readers of a <a class="el" href="class_dataset_1_1_reader_list.html">ReaderList</a> are destroyed once no such job runs.  <a href="class_dataset_1_1_reader_job.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataset_1_1_reader_list.html">ReaderList</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -754,6 +756,10 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>orderNotStreamable
 <tr class="memitem:ab30c0f7d59b32359b1dfef53cab02b1f" id="r_ab30c0f7d59b32359b1dfef53cab02b1f"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespace_dataset.html#af0b72dc00c6014aecd7783985ae3a4f3">ColumnList</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset.html#ab30c0f7d59b32359b1dfef53cab02b1f">readColumns</a> (const <a class="el" href="class_dataset_1_1_reader.html">Reader</a> &amp;reader, const QString &amp;path, const <a class="el" href="struct_dataset_1_1_recipe.html">Recipe</a> &amp;recipe)</td></tr>
 <tr class="memdesc:ab30c0f7d59b32359b1dfef53cab02b1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The columns <code>reader</code> gives <code>path</code> read with <code>recipe</code>, from its first rows: what the outlets of the file are made of before it is read whole. Any thread; bounded as a probe is.  <br /></td></tr>
 <tr class="separator:ab30c0f7d59b32359b1dfef53cab02b1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2261d559a8cfee1a5180aba61be68eb6" id="r_a2261d559a8cfee1a5180aba61be68eb6"><td class="memItemLeft" align="right" valign="top"><a id="a2261d559a8cfee1a5180aba61be68eb6" name="a2261d559a8cfee1a5180aba61be68eb6"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>exceptionText</b> (std::exception_ptr e)</td></tr>
+<tr class="memdesc:a2261d559a8cfee1a5180aba61be68eb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why a job stopped on the exception <code>e</code>. <br /></td></tr>
+<tr class="separator:a2261d559a8cfee1a5180aba61be68eb6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4c5d08a12657a5721572f45b250abc6" id="r_aa4c5d08a12657a5721572f45b250abc6"><td class="memItemLeft" align="right" valign="top">std::optional&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset.html#aa4c5d08a12657a5721572f45b250abc6">toNanoseconds</a> (double v, <a class="el" href="struct_dataset_1_1_time_format.html">TimeFormat</a> f) noexcept</td></tr>
 <tr class="separator:aa4c5d08a12657a5721572f45b250abc6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae43886f9d897afdb31ba61c0253c6351" id="r_ae43886f9d897afdb31ba61c0253c6351"><td class="memItemLeft" align="right" valign="top"><a id="ae43886f9d897afdb31ba61c0253c6351" name="ae43886f9d897afdb31ba61c0253c6351"></a>
@@ -766,6 +772,8 @@ std::optional&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom
 <tr class="separator:a432b6e0d9ad4ecf63c5401b728d2f8ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a87acb78070064059d6c5d03785f4de22" id="r_a87acb78070064059d6c5d03785f4de22"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset.html#a87acb78070064059d6c5d03785f4de22">parseNumber</a> (std::string_view s, double &amp;out, bool &amp;integral) noexcept</td></tr>
 <tr class="separator:a87acb78070064059d6c5d03785f4de22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45cdf3f3c16480ebc57dd05a59d8f36e" id="r_a45cdf3f3c16480ebc57dd05a59d8f36e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_dataset.html#a45cdf3f3c16480ebc57dd05a59d8f36e">parseNumber</a> (std::string_view s, double &amp;out, bool &amp;integral, int64_t &amp;exact, bool &amp;hasExact) noexcept</td></tr>
+<tr class="separator:a45cdf3f3c16480ebc57dd05a59d8f36e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e37416c1ce38bf39f7cf7bab6e3ae08" id="r_a6e37416c1ce38bf39f7cf7bab6e3ae08"><td class="memItemLeft" align="right" valign="top"><a id="a6e37416c1ce38bf39f7cf7bab6e3ae08" name="a6e37416c1ce38bf39f7cf7bab6e3ae08"></a>
 std::optional&lt; int64_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>parseTime</b> (std::string_view s, <a class="el" href="struct_dataset_1_1_time_format.html">TimeFormat</a> f) noexcept</td></tr>
 <tr class="memdesc:a6e37416c1ce38bf39f7cf7bab6e3ae08"><td class="mdescLeft">&#160;</td><td class="mdescRight">A cell of the time column: a number in <code>f</code>, or an ISO date. <br /></td></tr>
@@ -2673,7 +2681,7 @@ requires (std::same_as&lt;T, float&gt; || std::same_as&lt;T, double&gt;)</div>
 </div>
 </div>
 <a id="a87acb78070064059d6c5d03785f4de22" name="a87acb78070064059d6c5d03785f4de22"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a87acb78070064059d6c5d03785f4de22">&#9670;&#160;</a></span>parseNumber()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a87acb78070064059d6c5d03785f4de22">&#9670;&#160;</a></span>parseNumber() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2712,6 +2720,61 @@ requires (std::same_as&lt;T, float&gt; || std::same_as&lt;T, double&gt;)</div>
 </table>
 </div><div class="memdoc">
 <p>A number spelled the whole of <code>s</code> (spaces around it allowed). <code>integral:</code> no fraction, exponent, nan or inf. </p>
+
+</div>
+</div>
+<a id="a45cdf3f3c16480ebc57dd05a59d8f36e" name="a45cdf3f3c16480ebc57dd05a59d8f36e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45cdf3f3c16480ebc57dd05a59d8f36e">&#9670;&#160;</a></span>parseNumber() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Dataset::parseNumber </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view&#160;</td>
+          <td class="paramname"><em>s</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double &amp;&#160;</td>
+          <td class="paramname"><em>out</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>integral</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int64_t &amp;&#160;</td>
+          <td class="paramname"><em>exact</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool &amp;&#160;</td>
+          <td class="paramname"><em>hasExact</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The same; an integer an int64 holds also in <code>exact</code>, which a double may not (past 2^53). <code>exact</code> is set when the function returns true and <code>hasExact</code> is. </p>
 
 </div>
 </div>
