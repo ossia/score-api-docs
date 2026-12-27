@@ -1,5 +1,7 @@
 var NAVTREEINDEX53 =
 {
+"struct_nodes_1_1_looper_1_1pass__stack.html#a5d5138dfe1e557468882f0e74354c65b":[12,0,43,15,38,16],
+"struct_nodes_1_1_looper_1_1pass__stack.html#a6033d633159bb904c2fb8237f97fa8db":[12,0,43,15,38,17],
 "struct_nodes_1_1_looper_1_1pass__stack.html#a65be8e79f19cbd6b83e02a5055627eb9":[12,0,43,15,38,13],
 "struct_nodes_1_1_looper_1_1pass__stack.html#a6a9c66926932f91ccc6c870f895777ac":[12,0,43,15,38,30],
 "struct_nodes_1_1_looper_1_1pass__stack.html#a77295d07ae82279718d9dd3a3380d7a0":[12,0,43,15,38,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX53 =
 "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_numeric_value.html":[12,0,43,27,0,6],
 "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_settings.html":[12,0,43,27,0,8],
 "struct_nodes_1_1_pulse_to_note_1_1detail_1_1_statistics.html":[12,0,43,27,0,9],
-"struct_nodes_1_1_pulse_to_note_1_1detail_1_1_value_decoder.html":[12,0,43,27,0,10],
-"struct_nodes_1_1_quantifier_1_1_node.html":[12,0,43,28,1],
-"struct_nodes_1_1_quantifier_1_1_node_1_1_note.html":[12,0,43,28,1,0]
+"struct_nodes_1_1_pulse_to_note_1_1detail_1_1_value_decoder.html":[12,0,43,27,0,10]
 };

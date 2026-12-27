@@ -1,5 +1,7 @@
 var NAVTREEINDEX56 =
 {
+"struct_process_1_1default__t.html":[12,0,49,34],
+"struct_process_1_1default__t.html":[11,0,11,35],
 "struct_process_1_1pan__weight.html":[11,0,11,134],
 "struct_process_1_1pan__weight.html":[12,0,49,133],
 "struct_process_port_visitor.html":[12,0,231],
@@ -247,7 +249,5 @@ var NAVTREEINDEX56 =
 "struct_recording_1_1_recorded_note.html":[12,0,51,20],
 "struct_recording_1_1_recording_panel_widget_1_1_row.html":[12,0,51,24,0],
 "struct_recording_1_1_recording_panel_widget_1_1_row.html#a27f13824edb7683573f6e2d9fca7809d":[12,0,51,24,0,0],
-"struct_recording_1_1_settings_1_1_audio_formats.html":[12,0,51,0,0],
-"struct_recording_1_1_settings_1_1_click_sounds.html":[12,0,51,0,1],
-"struct_recording_1_1_settings_1_1_click_sounds.html#a7d25d607a7037c9a414344b5ade8bf7f":[12,0,51,0,1,0]
+"struct_recording_1_1_settings_1_1_audio_formats.html":[12,0,51,0,0]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html":[12,0,56,2,10],
+"structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html#a3afef2c4a930a631c5810a17d12cf70c":[12,0,56,2,10,1],
 "structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html#a3afef2c4a930a631c5810a17d12cf70c":[11,0,13,0,7,1],
 "structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html#ad96b6f7b46625fa2dfb5cf4e504923ed":[11,0,13,0,7,0],
 "structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html#ad96b6f7b46625fa2dfb5cf4e504923ed":[12,0,56,2,10,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "structscore_1_1gfx_1_1_geometry_filter_node_renderer.html#a2d0e8973c3dc042dab3f3d05b58b28c9":[11,0,13,0,50,1],
 "structscore_1_1gfx_1_1_geometry_filter_node_renderer.html#a7fc5a659da5682674fedddc82b2671f8":[11,0,13,0,50,3],
 "structscore_1_1gfx_1_1_geometry_filter_node_renderer.html#a7fc5a659da5682674fedddc82b2671f8":[12,0,56,2,53,3],
-"structscore_1_1gfx_1_1_gpu_description.html":[11,0,13,0,52],
-"structscore_1_1gfx_1_1_gpu_description.html":[12,0,56,2,55],
-"structscore_1_1gfx_1_1_gpu_description.html#a43337431f13ab4201a345727e7ac09ef":[12,0,56,2,55,1]
+"structscore_1_1gfx_1_1_gpu_description.html":[11,0,13,0,52]
 };

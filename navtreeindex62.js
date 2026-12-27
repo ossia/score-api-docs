@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"structoscr_1_1_logger.html":[11,0,9,39],
+"structoscr_1_1_matching_widget.html":[12,0,44,40],
 "structoscr_1_1_matching_widget.html":[11,0,9,40],
 "structoscr_1_1_matching_widget_3_01_field_01_4.html":[12,0,44,41],
 "structoscr_1_1_matching_widget_3_01_field_01_4.html":[11,0,9,41],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "structscore_1_1_application_settings.html#ac4485606b08677be4115260f2e30b241":[12,0,56,30,6],
 "structscore_1_1_application_settings.html#adf1c9cd0f8980bf337fb2ba639553011":[11,0,13,25,13],
 "structscore_1_1_application_settings.html#adf1c9cd0f8980bf337fb2ba639553011":[12,0,56,30,13],
-"structscore_1_1_application_settings.html#ae2b0c986e978926b5acc72732490123d":[11,0,13,25,2],
-"structscore_1_1_application_settings.html#ae2b0c986e978926b5acc72732490123d":[12,0,56,30,2],
-"structscore_1_1_bar_spin_box.html":[11,0,13,35]
+"structscore_1_1_application_settings.html#ae2b0c986e978926b5acc72732490123d":[11,0,13,25,2]
 };

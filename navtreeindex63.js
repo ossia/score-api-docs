@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"structscore_1_1_application_settings.html#ae2b0c986e978926b5acc72732490123d":[12,0,56,30,2],
+"structscore_1_1_bar_spin_box.html":[11,0,13,35],
 "structscore_1_1_bar_spin_box.html":[12,0,56,40],
 "structscore_1_1_bars_drag.html":[12,0,56,39],
 "structscore_1_1_bars_drag.html":[11,0,13,34],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "structscore_1_1_notifications_1_1_item.html#a2c2d01ea4f8d99ec41a9083127fe776d":[12,0,56,237,0,0],
 "structscore_1_1_notifications_1_1_record.html":[12,0,56,237,1],
 "structscore_1_1_notifications_1_1_record.html":[11,0,13,232,1],
-"structscore_1_1_numbered_event.html":[11,0,13,234],
-"structscore_1_1_numbered_event.html":[12,0,56,239],
-"structscore_1_1_numbered_with_path___event.html":[11,0,13,235]
+"structscore_1_1_numbered_event.html":[11,0,13,234]
 };

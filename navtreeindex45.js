@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"score-plugin-remotecontrol_2_remote_control_2_settings_2_factory_8hpp_source.html":[13,0,0,2,32,1,2,0],
+"score-plugin-remotecontrol_2_remote_control_2_settings_2_model_8hpp_source.html":[13,0,0,2,32,1,2,1],
 "score-plugin-remotecontrol_2_remote_control_2_settings_2_view_8hpp_source.html":[13,0,0,2,32,1,2,3],
 "score-plugin-remotecontrol_2_remote_control_2_websockets_2_scenario_2_process_8hpp_source.html":[13,0,0,2,32,1,3,0,2],
 "score-plugin-scenario_2_interpolation_2_commands_2_change_address_8hpp_source.html":[13,0,0,2,33,1,0,0],
@@ -158,18 +160,18 @@ var NAVTREEINDEX45 =
 "struct_automation_1_1_recreate_on_play_1_1range__position.html":[12,0,3,0,2],
 "struct_automation_1_1_value_take.html":[11,0,0,14],
 "struct_automation_1_1_value_take.html":[12,0,3,15],
-"struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[12,0,3,15,1],
 "struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[11,0,0,14,1],
-"struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[12,0,3,15,3],
+"struct_automation_1_1_value_take.html#a14fcf45ed18c4470db5ae86679732778":[12,0,3,15,1],
 "struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[11,0,0,14,3],
+"struct_automation_1_1_value_take.html#a89365d489723c86e382fd50a84bd698a":[12,0,3,15,3],
 "struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[11,0,0,14,4],
 "struct_automation_1_1_value_take.html#adc1358cb037949a388449e19be525b88":[12,0,3,15,4],
 "struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[11,0,0,14,2],
 "struct_automation_1_1_value_take.html#ae42a6295c4c9bcd980da0cc1b2df077c":[12,0,3,15,2],
 "struct_automation_1_1_value_take_1_1step.html":[11,0,0,14,0],
 "struct_automation_1_1_value_take_1_1step.html":[12,0,3,15,0],
-"struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[12,0,3,15,0,0],
 "struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[11,0,0,14,0,0],
+"struct_automation_1_1_value_take_1_1step.html#a6d74e37e8f86faa0fcf85e1ae5e40b51":[12,0,3,15,0,0],
 "struct_avnd_jit_1_1inlet__vis.html":[12,0,5,2],
 "struct_avnd_jit_1_1outlet__vis.html":[12,0,5,3],
 "struct_c_u_d_a___a_r_r_a_y3_d___d_e_s_c_r_i_p_t_o_r__st.html":[12,0,107],
@@ -204,8 +206,8 @@ var NAVTREEINDEX45 =
 "struct_cuda_interop_semaphore__t.html":[12,0,117],
 "struct_curve_1_1_curve_change.html":[12,0,11,8],
 "struct_curve_1_1_curve_change.html":[11,0,1,6],
-"struct_curve_1_1_curve_domain.html":[11,0,1,8],
 "struct_curve_1_1_curve_domain.html":[12,0,11,10],
+"struct_curve_1_1_curve_domain.html":[11,0,1,8],
 "struct_curve_1_1_curve_event.html":[11,0,1,10],
 "struct_curve_1_1_curve_event.html":[12,0,11,12],
 "struct_curve_1_1_curve_event.html#a4296e45b91be4140f96477a9067b0a7c":[11,0,1,10,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "struct_dataflow_1_1_curve_inlet.html":[12,0,12,28],
 "struct_dataflow_1_1_curve_inlet.html#a33840a2a4a201f7248e706bbb6cc7439":[12,0,12,28,0],
 "struct_dataflow_1_1_curve_inlet.html#a90bfd7e88c5c6cf1d7bfd0847e59c299":[12,0,12,28,2],
-"struct_dataflow_1_1_curve_inlet.html#ae1587139603ace7c919483fdc6f82c2f":[12,0,12,28,1],
-"struct_dataflow_1_1_curve_item.html":[12,0,12,29],
-"struct_dataflow_1_1_curve_item.html#a591ef25eb243bc59eaf09a88fffc9c9d":[12,0,12,29,1]
+"struct_dataflow_1_1_curve_inlet.html#ae1587139603ace7c919483fdc6f82c2f":[12,0,12,28,1]
 };

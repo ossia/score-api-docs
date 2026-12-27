@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"structscore_1_1_numbered_event.html":[12,0,56,239],
+"structscore_1_1_numbered_with_path___event.html":[11,0,13,235],
 "structscore_1_1_numbered_with_path___event.html":[12,0,56,240],
 "structscore_1_1_object_editor.html":[11,0,13,236],
 "structscore_1_1_object_editor.html":[12,0,56,241],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "structscore_1_1gfx_1_1_bayer_decoder.html#ad82beb5607fa332e14190b5ac9577bd7a0b27918290ff5323bea1e3b78a9cf04e":[11,0,13,0,6,1,1],
 "structscore_1_1gfx_1_1_bayer_decoder.html#ad82beb5607fa332e14190b5ac9577bd7a44a50f07b4bdc57740901280f9eddaf5":[12,0,56,2,9,1,0],
 "structscore_1_1gfx_1_1_bayer_decoder.html#ad82beb5607fa332e14190b5ac9577bd7a44a50f07b4bdc57740901280f9eddaf5":[11,0,13,0,6,1,0],
-"structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html":[11,0,13,0,7],
-"structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html":[12,0,56,2,10],
-"structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html#a3afef2c4a930a631c5810a17d12cf70c":[12,0,56,2,10,1]
+"structscore_1_1gfx_1_1_bayer_external_o_e_s_decoder.html":[11,0,13,0,7]
 };

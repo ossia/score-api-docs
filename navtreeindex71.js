@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"structscore_1_1gfx_1_1interop_1_1_compute_ring_dispatcher_config.html#a3ee9f3e973031b8287da24787ffe2b41":[12,0,56,2,2,12,0],
+"structscore_1_1gfx_1_1interop_1_1_compute_ring_dispatcher_config.html#a765a7b4a1530e54849cc8bd10a07f3de":[12,0,56,2,2,12,2],
 "structscore_1_1gfx_1_1interop_1_1_compute_ring_dispatcher_config.html#afaa3fa0f6e6592a8e5360b2f9e12ff5b":[12,0,56,2,2,12,1],
 "structscore_1_1gfx_1_1interop_1_1_cpu_staged_capture.html":[12,0,56,2,2,13],
 "structscore_1_1gfx_1_1interop_1_1_cpu_staged_capture.html#a069d577aa315333c122eb737da39eb3f":[12,0,56,2,2,13,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX71 =
 "structstd_1_1hash_3_01score_1_1uuid__t_01_4.html":[11,0,15,5],
 "structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[12,0,62,10],
 "structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01_q_string_01_4_01_4.html":[11,0,15,10],
-"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[11,0,15,9],
-"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[12,0,62,9],
-"structstd_1_1hash_3_01std_1_1tuple_3_01_q_string_00_01_q_string_00_01_q_string_00_01_q_string_01_4_01_4.html":[11,0,15,11]
+"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[11,0,15,9]
 };

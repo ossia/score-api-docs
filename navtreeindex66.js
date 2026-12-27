@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"structscore_1_1gfx_1_1_gpu_description.html":[12,0,56,2,55],
+"structscore_1_1gfx_1_1_gpu_description.html#a43337431f13ab4201a345727e7ac09ef":[12,0,56,2,55,1],
 "structscore_1_1gfx_1_1_gpu_description.html#a43337431f13ab4201a345727e7ac09ef":[11,0,13,0,52,1],
 "structscore_1_1gfx_1_1_gpu_description.html#a83f936c28a0f54f76813def3ed7b6f47":[11,0,13,0,52,0],
 "structscore_1_1gfx_1_1_gpu_description.html#a83f936c28a0f54f76813def3ed7b6f47":[12,0,56,2,55,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "structscore_1_1gfx_1_1_model_camera_u_b_o.html#a0a9f3c9e3811acf785f686280814c025":[12,0,56,2,96,0],
 "structscore_1_1gfx_1_1_model_camera_u_b_o.html#abe81cc50ca34f47c892dd5ec2f18df69":[11,0,13,0,93,1],
 "structscore_1_1gfx_1_1_model_camera_u_b_o.html#abe81cc50ca34f47c892dd5ec2f18df69":[12,0,56,2,96,1],
-"structscore_1_1gfx_1_1_model_display_node.html":[12,0,56,2,97],
-"structscore_1_1gfx_1_1_model_display_node.html":[11,0,13,0,94],
-"structscore_1_1gfx_1_1_model_display_node.html#a19155e671ffc2c2e6ea5b8f0692887e6":[12,0,56,2,97,4]
+"structscore_1_1gfx_1_1_model_display_node.html":[12,0,56,2,97]
 };

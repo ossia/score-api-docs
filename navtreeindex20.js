@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"class_media_1_1_wav_metadata.html#a14d0bf94d16a895aa5db3a14fc3a4dd7":[12,0,38,34,3],
+"class_media_1_1detail_1_1_probe_read.html":[12,0,38,0,2],
 "class_merge_time_syncs_test.html":[12,0,182],
 "class_method_printer.html":[12,0,198],
 "class_midi_1_1_add_note.html":[12,0,39,1],
@@ -243,11 +245,9 @@ var NAVTREEINDEX20 =
 "class_pretty_name__k.html":[12,0,228],
 "class_process_1_1_address_accessor_edit_widget.html":[11,0,11,2],
 "class_process_1_1_address_accessor_edit_widget.html":[12,0,49,1],
-"class_process_1_1_address_accessor_line_edit.html":[12,0,49,2],
 "class_process_1_1_address_accessor_line_edit.html":[11,0,11,3],
+"class_process_1_1_address_accessor_line_edit.html":[12,0,49,2],
 "class_process_1_1_address_line_edit.html":[12,0,49,3],
 "class_process_1_1_address_line_edit.html":[11,0,11,4],
-"class_process_1_1_address_line_edit_base.html":[11,0,11,5],
-"class_process_1_1_address_line_edit_base.html":[12,0,49,4],
-"class_process_1_1_address_line_edit_base.html#ad14c17d8e761aadafcd5530aa489e9d8":[12,0,49,4,0]
+"class_process_1_1_address_line_edit_base.html":[12,0,49,4]
 };

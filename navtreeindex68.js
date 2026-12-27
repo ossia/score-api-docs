@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structscore_1_1gfx_1_1_pixel_format_info.html#aca736a46d2b3ade23e6c70468fb2ba0c":[12,0,56,2,134,4],
+"structscore_1_1gfx_1_1_plain_mesh.html":[12,0,56,2,135],
 "structscore_1_1gfx_1_1_plain_mesh.html":[11,0,13,0,132],
 "structscore_1_1gfx_1_1_plain_mesh.html#ac831d7b47c4e3680439d6689de4b9673":[12,0,56,2,135,0],
 "structscore_1_1gfx_1_1_plain_mesh.html#ac831d7b47c4e3680439d6689de4b9673":[11,0,13,0,132,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_pending_gpu_copy.html":[11,0,13,0,163,7],
 "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_pending_layer.html":[11,0,13,0,163,8],
 "structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_pending_layer.html":[12,0,56,2,166,8],
-"structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_primitive_cloud_bucket.html":[11,0,13,0,163,9],
-"structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_primitive_cloud_bucket.html":[12,0,56,2,166,9],
-"structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_primitive_cloud_bucket_buffers.html":[11,0,13,0,163,10]
+"structscore_1_1gfx_1_1_rendered_scene_preprocessor_node_1_1_primitive_cloud_bucket.html":[11,0,13,0,163,9]
 };

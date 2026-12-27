@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"struct_threedim_1_1_inject_buffer_1_1ins.html":[12,0,63,48,0],
+"struct_threedim_1_1_inject_buffer_1_1outs.html":[12,0,63,48,1],
 "struct_threedim_1_1_inject_texture_1_1ins.html":[12,0,63,49,0],
 "struct_threedim_1_1_inject_texture_1_1outs.html":[12,0,63,49,1],
 "struct_threedim_1_1_instancer_1_1_bake.html":[12,0,63,50,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "struct_ui_1_1_signal_display_1_1_node_1_1fixed__visitor.html":[12,0,65,5,3,0],
 "struct_ui_1_1_signal_display_1_1_node_1_1value__visitor.html":[12,0,65,5,3,2],
 "struct_ui_1_1_signal_display_1_1_sample.html":[12,0,65,5,4],
-"struct_ui_1_1_signal_display_1_1_sample.html#aa9895333fa5e4dd62721b4eea35ea749":[12,0,65,5,4,0],
-"struct_ui_1_1_signal_display_1_1_sample.html#ae6b3da1023f60292b88e59689ffeb3a1":[12,0,65,5,4,1],
-"struct_ui_1_1_signal_display_1_1_signal_monitor.html":[12,0,65,5,5]
+"struct_ui_1_1_signal_display_1_1_sample.html#aa9895333fa5e4dd62721b4eea35ea749":[12,0,65,5,4,0]
 };

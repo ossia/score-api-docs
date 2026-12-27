@@ -1,5 +1,7 @@
 var NAVTREEINDEX44 =
 {
+"namespacescore_1_1gfx.html#ad820fc1e6ba331f8290bd3d1d4d6cd23":[11,0,13,0,345],
+"namespacescore_1_1gfx.html#ada089cc070ef249226502b8bc3a4206d":[11,0,13,0,387],
 "namespacescore_1_1gfx.html#ae58440ca1556c389be42e1373714351c":[11,0,13,0,312],
 "namespacescore_1_1gfx.html#ae6435fed7e6bd9d89fc845160eac610b":[11,0,13,0,299],
 "namespacescore_1_1gfx.html#ae6c47b279693f4d3ad5e8f0feec6826c":[11,0,13,0,303],
@@ -247,7 +249,5 @@ var NAVTREEINDEX44 =
 "score-plugin-recording_2_recording_2_application_plugin_8hpp_source.html":[13,0,0,2,31,0,8],
 "score-plugin-recording_2_recording_2_engine_2_audio_recorder_8hpp_source.html":[13,0,0,2,31,0,1,0],
 "score-plugin-remotecontrol_2_remote_control_2_application_plugin_8hpp_source.html":[13,0,0,2,32,1,4],
-"score-plugin-remotecontrol_2_remote_control_2_controller_2_remote_control_provider_8hpp_source.html":[13,0,0,2,32,1,0,1],
-"score-plugin-remotecontrol_2_remote_control_2_settings_2_factory_8hpp_source.html":[13,0,0,2,32,1,2,0],
-"score-plugin-remotecontrol_2_remote_control_2_settings_2_model_8hpp_source.html":[13,0,0,2,32,1,2,1]
+"score-plugin-remotecontrol_2_remote_control_2_controller_2_remote_control_provider_8hpp_source.html":[13,0,0,2,32,1,0,1]
 };

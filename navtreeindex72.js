@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structstd_1_1hash_3_01std_1_1pair_3_01_q_string_00_01const_01_q_pen_01_5_01_4_01_4.html":[12,0,62,9],
+"structstd_1_1hash_3_01std_1_1tuple_3_01_q_string_00_01_q_string_00_01_q_string_00_01_q_string_01_4_01_4.html":[11,0,15,11],
 "structstd_1_1hash_3_01std_1_1tuple_3_01_q_string_00_01_q_string_00_01_q_string_00_01_q_string_01_4_01_4.html":[12,0,62,11],
 "structtypeholder.html":[12,0,428],
 "structunused__t.html":[12,0,430],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX57 =
 {
+"struct_recording_1_1_settings_1_1_click_sounds.html":[12,0,51,0,1],
+"struct_recording_1_1_settings_1_1_click_sounds.html#a7d25d607a7037c9a414344b5ade8bf7f":[12,0,51,0,1,0],
 "struct_recording_1_1_settings_1_1_grids.html":[12,0,51,0,2],
 "struct_recording_1_1_settings_1_1_pass_kinds.html":[12,0,51,0,4],
 "struct_recording_1_1_settings_1_1_placements.html":[12,0,51,0,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX57 =
 "struct_scenario_rollback_strategy.html":[12,0,250],
 "struct_send_strategy_1_1_quiet.html":[12,0,57,0],
 "struct_send_strategy_1_1_simple.html":[12,0,57,1],
-"struct_send_strategy_1_1_undo_redo.html":[12,0,57,2],
-"struct_signal_utils.html":[12,0,295],
-"struct_simple_hierarchical_scenario_component_1_1_interval_pair.html":[12,0,296,0]
+"struct_send_strategy_1_1_undo_redo.html":[12,0,57,2]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"struct_ui_1_1_signal_display_1_1_sample.html#ae6b3da1023f60292b88e59689ffeb3a1":[12,0,65,5,4,1],
+"struct_ui_1_1_signal_display_1_1_signal_monitor.html":[12,0,65,5,5],
 "struct_ui_1_1_spectrum_1_1_layer.html":[12,0,65,6,0],
 "struct_ui_1_1_spectrum_1_1_layer.html#ae2c4cd1c6b0d034a0bcb3897f0c448f2":[12,0,65,6,0,2],
 "struct_ui_1_1_spectrum_1_1_layer_1_1_curve.html":[12,0,65,6,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "structavnd__tools_1_1_entity_to_midi_1_1ins.html":[12,0,4,9,1],
 "structavnd__tools_1_1_entity_to_midi_1_1out__msg.html":[12,0,4,9,2],
 "structavnd__tools_1_1_entity_to_midi_1_1outs.html":[12,0,4,9,3],
-"structavnd__tools_1_1_entity_to_midi_1_1speed__hist.html":[12,0,4,9,4],
-"structavnd__tools_1_1_entity_to_midi_1_1synth__state.html":[12,0,4,9,5],
-"structavnd__tools_1_1_entity_to_midi_1_1synth__state.html#a8781ba0271450d6c492a5e8ca71acda1":[12,0,4,9,5,0]
+"structavnd__tools_1_1_entity_to_midi_1_1speed__hist.html":[12,0,4,9,4]
 };
