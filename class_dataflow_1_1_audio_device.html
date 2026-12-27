@@ -124,12 +124,30 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a15d879169811a3d85cf0cbb1e63ba969" id="r_a15d879169811a3d85cf0cbb1e63ba969"><td class="memItemLeft" align="right" valign="top"><a id="a15d879169811a3d85cf0cbb1e63ba969" name="a15d879169811a3d85cf0cbb1e63ba969"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>AudioDevice</b> (const <a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> &amp;settings)</td></tr>
 <tr class="separator:a15d879169811a3d85cf0cbb1e63ba969"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6ee8cf9a1c6f6d445466df44c19bacb" id="r_ad6ee8cf9a1c6f6d445466df44c19bacb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#ad6ee8cf9a1c6f6d445466df44c19bacb">addNode</a> (const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;n) override</td></tr>
+<tr class="separator:ad6ee8cf9a1c6f6d445466df44c19bacb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4cd278615f2131a4959317d40354cc4" id="r_ad4cd278615f2131a4959317d40354cc4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#ad4cd278615f2131a4959317d40354cc4">addNodes</a> (const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;parent) override</td></tr>
+<tr class="memdesc:ad4cd278615f2131a4959317d40354cc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds the children of a node.  <br /></td></tr>
+<tr class="separator:ad4cd278615f2131a4959317d40354cc4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8feeb8352177206c7100324cc34bc3ef" id="r_a8feeb8352177206c7100324cc34bc3ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#a8feeb8352177206c7100324cc34bc3ef">addAddress</a> (const <a class="el" href="struct_device_1_1_full_address_settings.html">Device::FullAddressSettings</a> &amp;settings) override</td></tr>
 <tr class="separator:a8feeb8352177206c7100324cc34bc3ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac6728d3d590cf35fb357be8474541561" id="r_ac6728d3d590cf35fb357be8474541561"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#ac6728d3d590cf35fb357be8474541561">updateAddress</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;currentAddr, const <a class="el" href="struct_device_1_1_full_address_settings.html">Device::FullAddressSettings</a> &amp;settings) override</td></tr>
 <tr class="separator:ac6728d3d590cf35fb357be8474541561"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ed7503d4790c59ed478230d29f24c1b" id="r_a1ed7503d4790c59ed478230d29f24c1b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#a1ed7503d4790c59ed478230d29f24c1b">sendMessage</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr, const ossia::value &amp;v) override</td></tr>
+<tr class="separator:a1ed7503d4790c59ed478230d29f24c1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a739eb92e691b934c6432a802752944d6" id="r_a739eb92e691b934c6432a802752944d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#a739eb92e691b934c6432a802752944d6">removeNode</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;address) override</td></tr>
 <tr class="separator:a739eb92e691b934c6432a802752944d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a99684ab2a6ac239a21ad60e3a25d6e" id="r_a9a99684ab2a6ac239a21ad60e3a25d6e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#a9a99684ab2a6ac239a21ad60e3a25d6e">canRemoveNode</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;address) const override</td></tr>
+<tr class="memdesc:a9a99684ab2a6ac239a21ad60e3a25d6e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the user can remove that node; some may belong to the device.  <br /></td></tr>
+<tr class="separator:a9a99684ab2a6ac239a21ad60e3a25d6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa38c380523a5df834fdae8cc3103a2ac" id="r_aa38c380523a5df834fdae8cc3103a2ac"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#aa38c380523a5df834fdae8cc3103a2ac">canRenameNode</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;address) const override</td></tr>
+<tr class="memdesc:aa38c380523a5df834fdae8cc3103a2ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">False for the nodes that the device needs under the name they have.  <br /></td></tr>
+<tr class="separator:aa38c380523a5df834fdae8cc3103a2ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd106629f822cedac0c4b85460c76e99" id="r_afd106629f822cedac0c4b85460c76e99"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#afd106629f822cedac0c4b85460c76e99">addNodeText</a> () const override</td></tr>
+<tr class="memdesc:afd106629f822cedac0c4b85460c76e99"><td class="mdescLeft">&#160;</td><td class="mdescRight">What the explorer calls adding a node to the device.  <br /></td></tr>
+<tr class="separator:afd106629f822cedac0c4b85460c76e99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb2549f553ed1f33b09b1e2881fb3412" id="r_abb2549f553ed1f33b09b1e2881fb3412"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#abb2549f553ed1f33b09b1e2881fb3412">setupContextMenu</a> (QMenu &amp;menu) const override</td></tr>
+<tr class="separator:abb2549f553ed1f33b09b1e2881fb3412"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a02d065336b5e63abc2a3caed545946bd" id="r_a02d065336b5e63abc2a3caed545946bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#a02d065336b5e63abc2a3caed545946bd">reconnect</a> () override</td></tr>
 <tr class="separator:a02d065336b5e63abc2a3caed545946bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36e2463925ebd2387a2f34ea979bd52c" id="r_a36e2463925ebd2387a2f34ea979bd52c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#a36e2463925ebd2387a2f34ea979bd52c">recreate</a> (const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;n) override</td></tr>
@@ -142,9 +160,24 @@ const std::shared_ptr&lt; ossia::net::generic_device &gt; &amp;&#160;</td><td cl
 <tr class="memitem:abe535d3492eacd14ebe77b4556d22e4e" id="r_abe535d3492eacd14ebe77b4556d22e4e"><td class="memItemLeft" align="right" valign="top"><a id="abe535d3492eacd14ebe77b4556d22e4e" name="abe535d3492eacd14ebe77b4556d22e4e"></a>
 ossia::audio_protocol *&#160;</td><td class="memItemRight" valign="bottom"><b>getProtocol</b> () const</td></tr>
 <tr class="separator:abe535d3492eacd14ebe77b4556d22e4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1258634b879b8847507b50b9d0d0f7e" id="r_aa1258634b879b8847507b50b9d0d0f7e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#aa1258634b879b8847507b50b9d0d0f7e">setGain</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr, double gain)</td></tr>
+<tr class="separator:aa1258634b879b8847507b50b9d0d0f7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae32b3a9b917c3c0e4559052f818d6adb" id="r_ae32b3a9b917c3c0e4559052f818d6adb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#ae32b3a9b917c3c0e4559052f818d6adb">reportGains</a> ()</td></tr>
+<tr class="separator:ae32b3a9b917c3c0e4559052f818d6adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5696f7fae7960577111e9ed38715d2a" id="r_ae5696f7fae7960577111e9ed38715d2a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_dataflow_1_1_audio_device.html#ae5696f7fae7960577111e9ed38715d2a">acceptsBusName</a> (const QString &amp;name, const QStringList &amp;parentPath={}, const QString &amp;current={}) const</td></tr>
+<tr class="separator:ae5696f7fae7960577111e9ed38715d2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d85544bf5d84734adab44a97dc6bd2d" id="r_a3d85544bf5d84734adab44a97dc6bd2d"><td class="memItemLeft" align="right" valign="top"><a id="a3d85544bf5d84734adab44a97dc6bd2d" name="a3d85544bf5d84734adab44a97dc6bd2d"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>busNameProblem</b> (const QString &amp;name, const QStringList &amp;parentPath={}, const QString &amp;current={}) const</td></tr>
+<tr class="memdesc:a3d85544bf5d84734adab44a97dc6bd2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Why it cannot, for the user: empty when it can. <br /></td></tr>
+<tr class="separator:a3d85544bf5d84734adab44a97dc6bd2d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aace9fa3b0d6c8b9101416bbe2b3068cd" id="r_aace9fa3b0d6c8b9101416bbe2b3068cd"><td class="memItemLeft" align="right" valign="top"><a id="aace9fa3b0d6c8b9101416bbe2b3068cd" name="aace9fa3b0d6c8b9101416bbe2b3068cd"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>changed</b> ()</td></tr>
+<tr class="memdesc:aace9fa3b0d6c8b9101416bbe2b3068cd"><td class="mdescLeft">&#160;</td><td class="mdescRight">The whole device was rebuilt: every audio_parameter pointer is new. <br /></td></tr>
 <tr class="separator:aace9fa3b0d6c8b9101416bbe2b3068cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6ca8357c8ac1f876be398fd682b61c7" id="r_aa6ca8357c8ac1f876be398fd682b61c7"><td class="memItemLeft" align="right" valign="top"><a id="aa6ca8357c8ac1f876be398fd682b61c7" name="aa6ca8357c8ac1f876be398fd682b61c7"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>portsChanged</b> ()</td></tr>
+<tr class="memdesc:aa6ca8357c8ac1f876be398fd682b61c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">A mapped or virtual port was added, edited or removed. <br /></td></tr>
+<tr class="separator:aa6ca8357c8ac1f876be398fd682b61c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_class_device_1_1_device_interface"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_class_device_1_1_device_interface')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a></td></tr>
 <tr class="memitem:a7264ccfba5c291d234a3b9513269a693 inherit pub_methods_class_device_1_1_device_interface" id="r_a7264ccfba5c291d234a3b9513269a693"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>DeviceInterface</b> (<a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> s)</td></tr>
@@ -155,9 +188,6 @@ const <a class="el" href="struct_device_1_1_device_settings.html">Device::Device
 <tr class="memitem:a701130e0a50f5326ccaa444d0fdbadb7 inherit pub_methods_class_device_1_1_device_interface" id="r_a701130e0a50f5326ccaa444d0fdbadb7"><td class="memItemLeft" align="right" valign="top">
 const QString &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>name</b> () const noexcept</td></tr>
 <tr class="separator:a701130e0a50f5326ccaa444d0fdbadb7 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a00d77a2293a7026dddf3b13b94e6ecd0 inherit pub_methods_class_device_1_1_device_interface" id="r_a00d77a2293a7026dddf3b13b94e6ecd0"><td class="memItemLeft" align="right" valign="top">
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>addNode</b> (const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;n)</td></tr>
-<tr class="separator:a00d77a2293a7026dddf3b13b94e6ecd0 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1b775b66ed249feddacdc01725478ba0 inherit pub_methods_class_device_1_1_device_interface" id="r_a1b775b66ed249feddacdc01725478ba0"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="struct_device_1_1_device_capas.html">DeviceCapas</a>&#160;</td><td class="memItemRight" valign="bottom"><b>capabilities</b> () const noexcept</td></tr>
 <tr class="separator:a1b775b66ed249feddacdc01725478ba0 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -182,10 +212,6 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>request</b> (const <a
 <tr class="memitem:a7292f0875f766d1410386c67a530c3e4 inherit pub_methods_class_device_1_1_device_interface" id="r_a7292f0875f766d1410386c67a530c3e4"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>addToListening</b> (const std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt; &amp;)</td></tr>
 <tr class="separator:a7292f0875f766d1410386c67a530c3e4 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a23d3df8fa5467bf9f3877e965c2bf45d inherit pub_methods_class_device_1_1_device_interface" id="r_a23d3df8fa5467bf9f3877e965c2bf45d"><td class="memItemLeft" align="right" valign="top">
-std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>listening</b> () const</td></tr>
-<tr class="memdesc:a23d3df8fa5467bf9f3877e965c2bf45d inherit pub_methods_class_device_1_1_device_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">The addresses actually being listened to right now. <br /></td></tr>
-<tr class="separator:a23d3df8fa5467bf9f3877e965c2bf45d inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a447bf78392a1192c1e8334b174575b73 inherit pub_methods_class_device_1_1_device_interface" id="r_a447bf78392a1192c1e8334b174575b73"><td class="memItemLeft" align="right" valign="top">
 std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>listeningRequests</b> () const</td></tr>
 <tr class="memdesc:a447bf78392a1192c1e8334b174575b73 inherit pub_methods_class_device_1_1_device_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">The addresses listening was requested for, whether or not they exist yet. <br /></td></tr>
@@ -194,9 +220,6 @@ std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Addres
 void&#160;</td><td class="memItemRight" valign="bottom"><b>restoreListening</b> ()</td></tr>
 <tr class="memdesc:a482dd61ff69d174fcda52b33b002b03a inherit pub_methods_class_device_1_1_device_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight">Re-installs the value callbacks for every requested address that exists. <br /></td></tr>
 <tr class="separator:a482dd61ff69d174fcda52b33b002b03a inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae8e3468ae3d5eeebd3238b2f916f08e0 inherit pub_methods_class_device_1_1_device_interface" id="r_ae8e3468ae3d5eeebd3238b2f916f08e0"><td class="memItemLeft" align="right" valign="top">
-void&#160;</td><td class="memItemRight" valign="bottom"><b>sendMessage</b> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr, const ossia::value &amp;v)</td></tr>
-<tr class="separator:ae8e3468ae3d5eeebd3238b2f916f08e0 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a025935afde171df04c3298091ba94ad6 inherit pub_methods_class_device_1_1_device_interface" id="r_a025935afde171df04c3298091ba94ad6"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a>&#160;</td><td class="memItemRight" valign="bottom"><b>getNode</b> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;) const</td></tr>
 <tr class="separator:a025935afde171df04c3298091ba94ad6 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -218,9 +241,6 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setLearning</
 <tr class="memitem:a7358b3f80b6348fea3449953966a8c43 inherit pub_methods_class_device_1_1_device_interface" id="r_a7358b3f80b6348fea3449953966a8c43"><td class="memItemLeft" align="right" valign="top">
 virtual QMimeData *&#160;</td><td class="memItemRight" valign="bottom"><b>mimeData</b> () const</td></tr>
 <tr class="separator:a7358b3f80b6348fea3449953966a8c43 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7790ed05b7bee32477e60c8fbf1d4976 inherit pub_methods_class_device_1_1_device_interface" id="r_a7790ed05b7bee32477e60c8fbf1d4976"><td class="memItemLeft" align="right" valign="top">
-virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>setupContextMenu</b> (QMenu &amp;) const</td></tr>
-<tr class="separator:a7790ed05b7bee32477e60c8fbf1d4976 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71b63eb409657beae7fb8b472836ddb0 inherit pub_methods_class_device_1_1_device_interface" id="r_a71b63eb409657beae7fb8b472836ddb0"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>nodeCreated</b> (const ossia::net::node_base &amp;)</td></tr>
 <tr class="separator:a71b63eb409657beae7fb8b472836ddb0 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -251,11 +271,19 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>pathRemoved</b> (cons
 <tr class="memitem:ad03632f0081ecc41888750c90f1651e0 inherit pub_methods_class_device_1_1_device_interface" id="r_ad03632f0081ecc41888750c90f1651e0"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>namespaceUpdated</b> ()</td></tr>
 <tr class="separator:ad03632f0081ecc41888750c90f1651e0 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31ded0a92773378a04215e4043fa4c08 inherit pub_methods_class_device_1_1_device_interface" id="r_a31ded0a92773378a04215e4043fa4c08"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#a31ded0a92773378a04215e4043fa4c08">addressesChanged</a> ()</td></tr>
+<tr class="separator:a31ded0a92773378a04215e4043fa4c08 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3e4d13e1c5c1b079b90c3ac9997bfd3d inherit pub_methods_class_device_1_1_device_interface" id="r_a3e4d13e1c5c1b079b90c3ac9997bfd3d"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>deviceChanged</b> (ossia::net::device_base *old_dev, ossia::net::device_base *new_dev)</td></tr>
 <tr class="separator:a3e4d13e1c5c1b079b90c3ac9997bfd3d inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac65b39668e9241d44b218eb4e25f6a29 inherit pub_methods_class_device_1_1_device_interface" id="r_ac65b39668e9241d44b218eb4e25f6a29"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#ac65b39668e9241d44b218eb4e25f6a29">deviceClearing</a> (ossia::net::device_base *dev)</td></tr>
 <tr class="separator:ac65b39668e9241d44b218eb4e25f6a29 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab34257b819b69d17bd9d73e61792e643 inherit pub_methods_class_device_1_1_device_interface" id="r_ab34257b819b69d17bd9d73e61792e643"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_device_interface.html#ab34257b819b69d17bd9d73e61792e643">nodeAboutToBeRemoved</a> (ossia::net::node_base *node)</td></tr>
+<tr class="separator:ab34257b819b69d17bd9d73e61792e643 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a8122af19d1133e42ca459ec62f5873 inherit pub_methods_class_device_1_1_device_interface" id="r_a3a8122af19d1133e42ca459ec62f5873"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>nodeAboutToBeRenamed</b> (ossia::net::node_base *node)</td></tr>
+<tr class="memdesc:a3a8122af19d1133e42ca459ec62f5873 inherit pub_methods_class_device_1_1_device_interface"><td class="mdescLeft">&#160;</td><td class="mdescRight"><code>node</code> is about to take another name. <br /></td></tr>
+<tr class="separator:a3a8122af19d1133e42ca459ec62f5873 inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2a60c5443449fc05d87135d1534777d inherit pub_methods_class_device_1_1_device_interface" id="r_aa2a60c5443449fc05d87135d1534777d"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>logInbound</b> (const QString &amp;arg_1) const</td></tr>
 <tr class="separator:aa2a60c5443449fc05d87135d1534777d inherit pub_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -316,6 +344,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>disableCallbacks</b> 
 <tr class="memitem:ac116a42e9ce67e55cfa5ab17f8c2e6ff inherit pro_methods_class_device_1_1_device_interface" id="r_ac116a42e9ce67e55cfa5ab17f8c2e6ff"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a>&#160;</td><td class="memItemRight" valign="bottom"><b>simple_refresh</b> ()</td></tr>
 <tr class="separator:ac116a42e9ce67e55cfa5ab17f8c2e6ff inherit pro_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ad8ce93bfe3d8f62ff56c0ae9f24c65 inherit pro_methods_class_device_1_1_device_interface" id="r_a3ad8ce93bfe3d8f62ff56c0ae9f24c65"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>valueUpdated</b> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;addr, const ossia::value &amp;v)</td></tr>
+<tr class="separator:a3ad8ce93bfe3d8f62ff56c0ae9f24c65 inherit pro_methods_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_attribs_class_device_1_1_device_interface"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_class_device_1_1_device_interface')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a></td></tr>
 <tr class="memitem:a2f6e56e49f4085831e80c86a5b7abbdf inherit pro_attribs_class_device_1_1_device_interface" id="r_a2f6e56e49f4085831e80c86a5b7abbdf"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_settings</b></td></tr>
@@ -328,6 +359,41 @@ score::hash_map&lt; <a class="el" href="struct_state_1_1_address.html">State::Ad
 <tr class="separator:a1fbc2fbde0100ec5ba04e1425f487fd6 inherit pro_attribs_class_device_1_1_device_interface"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Function Documentation</h2>
+<a id="ae5696f7fae7960577111e9ed38715d2a" name="ae5696f7fae7960577111e9ed38715d2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5696f7fae7960577111e9ed38715d2a">&#9670;&#160;</a></span>acceptsBusName()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Dataflow::AudioDevice::acceptsBusName </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>name</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QStringList &amp;&#160;</td>
+          <td class="paramname"><em>parentPath</em> = <code>{}</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>current</em> = <code>{}</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Whether a bus can have that name under <code>parentPath</code>: not the one of another node, nor of a port of the card. <code>current</code> is the name it has already. </p>
+
+</div>
+</div>
 <a id="a8feeb8352177206c7100324cc34bc3ef" name="a8feeb8352177206c7100324cc34bc3ef"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8feeb8352177206c7100324cc34bc3ef">&#9670;&#160;</a></span>addAddress()</h2>
 
@@ -353,6 +419,153 @@ score::hash_map&lt; <a class="el" href="struct_state_1_1_address.html">State::Ad
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="ad6ee8cf9a1c6f6d445466df44c19bacb" name="ad6ee8cf9a1c6f6d445466df44c19bacb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6ee8cf9a1c6f6d445466df44c19bacb">&#9670;&#160;</a></span>addNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dataflow::AudioDevice::addNode </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="ad4cd278615f2131a4959317d40354cc4" name="ad4cd278615f2131a4959317d40354cc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4cd278615f2131a4959317d40354cc4">&#9670;&#160;</a></span>addNodes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dataflow::AudioDevice::addNodes </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a> &amp;&#160;</td>
+          <td class="paramname"><em>parent</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Adds the children of a node. </p>
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html#abd0fd968e37af24fa935a12cec62145d">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="afd106629f822cedac0c4b85460c76e99" name="afd106629f822cedac0c4b85460c76e99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd106629f822cedac0c4b85460c76e99">&#9670;&#160;</a></span>addNodeText()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString Dataflow::AudioDevice::addNodeText </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What the explorer calls adding a node to the device. </p>
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html#af96b005874a0994bb7b4f6406a273fed">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="a9a99684ab2a6ac239a21ad60e3a25d6e" name="a9a99684ab2a6ac239a21ad60e3a25d6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a99684ab2a6ac239a21ad60e3a25d6e">&#9670;&#160;</a></span>canRemoveNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Dataflow::AudioDevice::canRemoveNode </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the user can remove that node; some may belong to the device. </p>
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html#a44f792d590a417fa59f5e6162945d609">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="aa38c380523a5df834fdae8cc3103a2ac" name="aa38c380523a5df834fdae8cc3103a2ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa38c380523a5df834fdae8cc3103a2ac">&#9670;&#160;</a></span>canRenameNode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool Dataflow::AudioDevice::canRenameNode </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>False for the nodes that the device needs under the name they have. </p>
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html#ac1d9311e1ece4dc43801368ec97fadbf">Device::DeviceInterface</a>.</p>
 
 </div>
 </div>
@@ -453,6 +666,119 @@ score::hash_map&lt; <a class="el" href="struct_state_1_1_address.html">State::Ad
           <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
           <td class="paramname"><em>address</em></td><td>)</td>
           <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="ae32b3a9b917c3c0e4559052f818d6adb" name="ae32b3a9b917c3c0e4559052f818d6adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae32b3a9b917c3c0e4559052f818d6adb">&#9670;&#160;</a></span>reportGains()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dataflow::AudioDevice::reportGains </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Reports to the explorer the gains it shows that changed, e.g. by an automation. Called from a timer: a callback on the parameters would run on the audio thread. </p>
+
+</div>
+</div>
+<a id="a1ed7503d4790c59ed478230d29f24c1b" name="a1ed7503d4790c59ed478230d29f24c1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ed7503d4790c59ed478230d29f24c1b">&#9670;&#160;</a></span>sendMessage()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dataflow::AudioDevice::sendMessage </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"><em>addr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const ossia::value &amp;&#160;</td>
+          <td class="paramname"><em>v</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reimplemented from <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a>.</p>
+
+</div>
+</div>
+<a id="aa1258634b879b8847507b50b9d0d0f7e" name="aa1258634b879b8847507b50b9d0d0f7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1258634b879b8847507b50b9d0d0f7e">&#9670;&#160;</a></span>setGain()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dataflow::AudioDevice::setGain </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"><em>addr</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>gain</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Sets the gain of a port, which the document keeps: it is restored when the document is loaded and when the device reconnects. </p>
+
+</div>
+</div>
+<a id="abb2549f553ed1f33b09b1e2881fb3412" name="abb2549f553ed1f33b09b1e2881fb3412"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb2549f553ed1f33b09b1e2881fb3412">&#9670;&#160;</a></span>setupContextMenu()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Dataflow::AudioDevice::setupContextMenu </td>
+          <td>(</td>
+          <td class="paramtype">QMenu &amp;&#160;</td>
+          <td class="paramname"><em>menu</em></td><td>)</td>
+          <td> const</td>
         </tr>
       </table>
   </td>

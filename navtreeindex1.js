@@ -1,5 +1,8 @@
 var NAVTREEINDEX1 =
 {
+"_clear_state_8hpp_source.html":[13,0,0,2,33,4,1,5,1,1],
+"_clip_metadata_8hpp_source.html":[13,0,0,2,3,4,4,0],
+"_clip_mode_8hpp_source.html":[13,0,0,2,0,0,0,1],
 "_clock_factory_8hpp_source.html":[13,0,0,2,15,1,1,0],
 "_co_a_p_device_8hpp_source.html":[13,0,0,2,30,0,3,0],
 "_co_a_p_protocol_factory_8hpp_source.html":[13,0,0,2,30,0,3,1],
@@ -86,8 +89,8 @@ var NAVTREEINDEX1 =
 "_convert_to_automations_8hpp_source.html":[13,0,0,2,13,0,5],
 "_core_actions_8hpp_source.html":[13,0,0,1,0,6,2],
 "_core_application_plugin_8hpp_source.html":[13,0,0,1,0,6,3],
-"_core_audio_interface_8hpp_source.html":[13,0,0,2,6,0,11],
-"_core_audio_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,12],
+"_core_audio_interface_8hpp_source.html":[13,0,0,2,6,0,14],
+"_core_audio_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,15],
 "_count_in_8hpp_source.html":[13,0,0,2,31,0,1,1],
 "_cpu_analysis_node_8hpp_source.html":[13,0,0,2,8,3,3],
 "_cpu_filter_node_8hpp_source.html":[13,0,0,2,8,3,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX1 =
 "_direct_show_subtype_8hpp.html#a92e395c38659895fa673e408db7dc559":[13,0,0,2,18,1,4,2,14,3],
 "_direct_show_subtype_8hpp.html#aae949756af7f43ea4d4650bc3449b071":[13,0,0,2,18,1,4,2,14,1],
 "_direct_show_subtype_8hpp_source.html":[13,0,0,2,18,1,4,2,14],
-"_direct_video_node_renderer_8hpp_source.html":[13,0,0,2,18,1,4,8],
-"_direct_video_output_backend_8hpp.html":[13,0,0,2,18,1,4,9],
-"_direct_video_output_backend_8hpp_source.html":[13,0,0,2,18,1,4,9],
-"_direct_video_output_node_8hpp.html":[13,0,0,2,18,1,4,10]
+"_direct_video_node_renderer_8hpp_source.html":[13,0,0,2,18,1,4,8]
 };

@@ -205,6 +205,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>removeCable</b> (cons
 <tr class="memitem:af403cde6322f00e4ab2f2d23c7142476" id="r_af403cde6322f00e4ab2f2d23c7142476"><td class="memItemLeft" align="right" valign="top"><a id="af403cde6322f00e4ab2f2d23c7142476" name="af403cde6322f00e4ab2f2d23c7142476"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>removeCable</b> (const <a class="el" href="class_process_1_1_cable.html">Process::Cable</a> &amp;c, <a class="el" href="struct_execution_1_1_transaction.html">Transaction</a> &amp;vec)</td></tr>
 <tr class="separator:af403cde6322f00e4ab2f2d23c7142476"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0b214d657f9d1a60bcd0c5f2749044ef" id="r_a0b214d657f9d1a60bcd0c5f2749044ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_execution_1_1_setup_context.html#a0b214d657f9d1a60bcd0c5f2749044ef">rebind</a> (QObject *port)</td></tr>
+<tr class="separator:a0b214d657f9d1a60bcd0c5f2749044ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -227,6 +229,26 @@ score::hash_map&lt; std::shared_ptr&lt; ossia::graph_node &gt;, <a class="el" hr
 score::hash_map&lt; const ossia::graph_node *, const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>proc_map</b></td></tr>
 <tr class="separator:ab043559c6f517ca061b66359c4a42c80"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a0b214d657f9d1a60bcd0c5f2749044ef" name="a0b214d657f9d1a60bcd0c5f2749044ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b214d657f9d1a60bcd0c5f2749044ef">&#9670;&#160;</a></span>rebind()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Execution::SetupContext::rebind </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>port</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Sets the address of a registered port again, on the ossia port it is registered with now; nothing for a port that is no longer registered. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following files:<ul>
 <li><a class="el" href="_execution_setup_8hpp_source.html">ExecutionSetup.hpp</a></li>
 <li><b>ExecutionSetup.cpp</b></li>

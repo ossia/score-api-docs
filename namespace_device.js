@@ -1,6 +1,6 @@
 var namespace_device =
 [
-    [ "AddressDialog", "class_device_1_1_address_dialog.html", null ],
+    [ "AddressDialog", "class_device_1_1_address_dialog.html", "class_device_1_1_address_dialog" ],
     [ "AddressSettings", "struct_device_1_1_address_settings.html", null ],
     [ "AddressSettingsCommon", "struct_device_1_1_address_settings_common.html", null ],
     [ "DeviceCapas", "struct_device_1_1_device_capas.html", "struct_device_1_1_device_capas" ],
@@ -44,6 +44,7 @@ var namespace_device =
     [ "dumpTree", "namespace_device.html#a8d0d2923bc93c55003d111113918c390", null ],
     [ "findChildNode_it", "namespace_device.html#a5fb665cc670bb03a130e575a8c0cd9e1", null ],
     [ "hasEditableValue", "namespace_device.html#a80de34992a1ca4155f4ea4a1ddae1529", null ],
+    [ "is_parent", "namespace_device.html#acb77916e036523384e1745ba95b58d56", null ],
     [ "loadDeviceFromXML", "namespace_device.html#ae28e7db29ec71528be7138e7ff38e166", null ],
     [ "makeFullAddressAccessorSettings", "namespace_device.html#a862ec4c7f80047fbd2e8f16717fd1a9c", null ],
     [ "parametersList", "namespace_device.html#aa98fcd53aa1fbb8e0fc4f94a872c64ac", null ]

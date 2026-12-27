@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['gain_0',['gain',['../struct_nodes_1_1_looper_1_1audio__layer.html#aa99084d2cf0e2d3b454e64219db3a76a',1,'Nodes::Looper::audio_layer']]],
+  ['gain_0',['gain',['../class_mixer_1_1_gain_fader.html#a6ae0d1459b382d3777f2654b691b8347',1,'Mixer::GainFader::gain'],['../struct_nodes_1_1_looper_1_1audio__layer.html#aa99084d2cf0e2d3b454e64219db3a76a',1,'Nodes::Looper::audio_layer::gain']]],
   ['gamma_1',['gamma',['../structscore_1_1gfx_1_1_capture_adjust.html#a6ffdceb7428e9c6710fcac490a74c4bc',1,'score::gfx::CaptureAdjust']]],
   ['gamma_5flut_2',['gamma_lut',['../struct_process_1_1_monitoring_1_1_density_image.html#a18fabb7816f5b03029bd308f3fe1f2cc',1,'Process::Monitoring::DensityImage']]],
   ['gap_3',['Gap',['../classscore_1_1_category_drawer.html#a01a8207671d55c317b1705db60835154',1,'score::CategoryDrawer']]],

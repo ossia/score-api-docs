@@ -4,7 +4,7 @@ var namespace_local_tree =
     [ "BaseCallbackWrapper", "class_local_tree_1_1_base_callback_wrapper.html", null ],
     [ "BaseProperty", "struct_local_tree_1_1_base_property.html", null ],
     [ "Component", "class_local_tree_1_1_component.html", null ],
-    [ "DefaultProcessComponent", "class_local_tree_1_1_default_process_component.html", null ],
+    [ "DefaultProcessComponent", "class_local_tree_1_1_default_process_component.html", "class_local_tree_1_1_default_process_component" ],
     [ "DocumentPlugin", "class_local_tree_1_1_document_plugin.html", "class_local_tree_1_1_document_plugin" ],
     [ "Event", "class_local_tree_1_1_event.html", null ],
     [ "GetPropertyWrapper", "struct_local_tree_1_1_get_property_wrapper.html", null ],

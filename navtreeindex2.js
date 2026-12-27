@@ -1,5 +1,8 @@
 var NAVTREEINDEX2 =
 {
+"_direct_video_output_backend_8hpp.html":[13,0,0,2,18,1,4,9],
+"_direct_video_output_backend_8hpp_source.html":[13,0,0,2,18,1,4,9],
+"_direct_video_output_node_8hpp.html":[13,0,0,2,18,1,4,10],
 "_direct_video_output_node_8hpp_source.html":[13,0,0,2,18,1,4,10],
 "_displayed_elements_container_8hpp_source.html":[13,0,0,2,33,4,3,3,2],
 "_displayed_elements_model_8hpp_source.html":[13,0,0,2,33,4,3,3,3],
@@ -58,7 +61,7 @@ var NAVTREEINDEX2 =
 "_drop_process_in_interval_8hpp_source.html":[13,0,0,2,33,4,0,0,8],
 "_drop_process_in_scenario_8hpp_source.html":[13,0,0,2,33,4,0,0,9],
 "_drop_process_on_state_8hpp_source.html":[13,0,0,2,33,4,0,0,10],
-"_dummy_interface_8hpp_source.html":[13,0,0,2,6,0,13],
+"_dummy_interface_8hpp_source.html":[13,0,0,2,6,0,16],
 "_duplicate_interval_8hpp_source.html":[13,0,0,2,33,4,1,5,4],
 "_duration_section_widget_8hpp_source.html":[13,0,0,2,33,4,6,3,0,0],
 "_dvp_capture_d3_d11_8hpp_source.html":[13,0,0,2,18,1,4,2,23],
@@ -222,9 +225,10 @@ var NAVTREEINDEX2 =
 "_g_u_i_application_plugin_8hpp_source.html":[13,0,0,1,1,8,0,0],
 "_g_u_i_application_plugin___qt_interface_8hpp_source.html":[13,0,0,1,1,8,4,3],
 "_gain_8hpp_source.html":[13,0,0,2,20,0,0],
+"_gain_scale_8hpp_source.html":[13,0,0,1,1,12,20],
 "_gaussian_splat_node_8hpp_source.html":[13,0,0,2,36,0,9,1],
-"_generic_mini_audio_interface_8hpp_source.html":[13,0,0,2,6,0,14],
-"_generic_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,15],
+"_generic_mini_audio_interface_8hpp_source.html":[13,0,0,2,6,0,17],
+"_generic_port_audio_interface_8hpp_source.html":[13,0,0,2,6,0,18],
 "_generic_process_factory_8hpp_source.html":[13,0,0,2,3,4,28],
 "_geometry_8hpp_source.html":[13,0,0,2,8,3,9],
 "_geometry_filter_2_preview_widget_8hpp_source.html":[13,0,0,2,18,1,2,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX2 =
 "_gfx_input_device_8hpp_source.html":[13,0,0,2,18,1,35],
 "_gfx_node_8hpp_source.html":[13,0,0,2,8,3,10],
 "_gfx_parameter_8hpp_source.html":[13,0,0,2,18,1,36],
-"_gfx_plugins.html":[3],
-"_gfx_plugins.html#CustomNode":[3,0],
-"_gfx_plugins.html#ShaderConventions":[3,1],
-"_gfx_plugins.html#VideoDecoders":[3,2],
-"_gist_state_8hpp_source.html":[13,0,0,2,5,0,6]
+"_gfx_plugins.html":[3]
 };

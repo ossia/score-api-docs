@@ -110,10 +110,10 @@ $(document).ready(function(){initNavTree('structscore_1_1gfx_1_1_direct_video_ou
 </div><!--header-->
 <div class="contents">
 
-<p>Vendor playout backend. Constructed with its vendor-specific settings (video format, pixel format, channel, link, HDR, ...); <code><a class="el" href="structscore_1_1gfx_1_1_direct_video_output_backend.html#a11472d9916f0c19019f08b879d3e628b">open()</a></code> then brings the device up. The node queries geometry/format/planes and drives playout through the registrar + GPU-direct candidates + pacing hooks.  
+<p>Vendor playout backend. Constructed with its vendor-specific settings (video format, pixel format, channel, link, HDR, ...); <code>open()</code> then brings the device up. The node queries geometry/format/planes and drives playout through the registrar + GPU-direct candidates + pacing hooks.  
  <a href="structscore_1_1gfx_1_1_direct_video_output_backend.html#details">More...</a></p>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Vendor playout backend. Constructed with its vendor-specific settings (video format, pixel format, channel, link, HDR, ...); <code><a class="el" href="structscore_1_1gfx_1_1_direct_video_output_backend.html#a11472d9916f0c19019f08b879d3e628b">open()</a></code> then brings the device up. The node queries geometry/format/planes and drives playout through the registrar + GPU-direct candidates + pacing hooks. </p>
+<div class="textblock"><p>Vendor playout backend. Constructed with its vendor-specific settings (video format, pixel format, channel, link, HDR, ...); <code>open()</code> then brings the device up. The node queries geometry/format/planes and drives playout through the registrar + GPU-direct candidates + pacing hooks. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
@@ -137,7 +137,7 @@ virtual double&#160;</td><td class="memItemRight" valign="bottom"><b>frameRate</
 <tr class="separator:a7183effc705a9be551724c4484af34ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86d45841a5a8c2b8b7ba1bedc90e3439" id="r_a86d45841a5a8c2b8b7ba1bedc90e3439"><td class="memItemLeft" align="right" valign="top"><a id="a86d45841a5a8c2b8b7ba1bedc90e3439" name="a86d45841a5a8c2b8b7ba1bedc90e3439"></a>
 virtual bool&#160;</td><td class="memItemRight" valign="bottom"><b>isOpen</b> () const noexcept=0</td></tr>
-<tr class="memdesc:a86d45841a5a8c2b8b7ba1bedc90e3439"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once <a class="el" href="structscore_1_1gfx_1_1_direct_video_output_backend.html#a11472d9916f0c19019f08b879d3e628b">open()</a> has succeeded (drives canRender()). <br /></td></tr>
+<tr class="memdesc:a86d45841a5a8c2b8b7ba1bedc90e3439"><td class="mdescLeft">&#160;</td><td class="mdescRight">True once open() has succeeded (drives canRender()). <br /></td></tr>
 <tr class="separator:a86d45841a5a8c2b8b7ba1bedc90e3439"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a66833f13173168fe09a47b47f8737b22" id="r_a66833f13173168fe09a47b47f8737b22"><td class="memItemLeft" align="right" valign="top"><a id="a66833f13173168fe09a47b47f8737b22" name="a66833f13173168fe09a47b47f8737b22"></a>
 virtual <a class="el" href="_video_pixel_format_8hpp.html#a8aedb3a75f7488e58e53c47c0b5e3ccb">Video::VideoPixelFormat</a>&#160;</td><td class="memItemRight" valign="bottom"><b>wireFormat</b> () const noexcept=0</td></tr>

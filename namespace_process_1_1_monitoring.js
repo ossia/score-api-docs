@@ -1,7 +1,6 @@
 var namespace_process_1_1_monitoring =
 [
     [ "DensityImage", "struct_process_1_1_monitoring_1_1_density_image.html", "struct_process_1_1_monitoring_1_1_density_image" ],
-    [ "Tick", "struct_process_1_1_monitoring_1_1_tick.html", null ],
     [ "ColorMap", "namespace_process_1_1_monitoring.html#afbd12461de79a6d5a2923c79ba4bc6ad", [
       [ "Inferno", "namespace_process_1_1_monitoring.html#afbd12461de79a6d5a2923c79ba4bc6ada8bb279f735c1d9c831e935cca2613b58", null ],
       [ "Viridis", "namespace_process_1_1_monitoring.html#afbd12461de79a6d5a2923c79ba4bc6ada951ee92ee5e947e1e7e1cb6376523c1a", null ],
@@ -17,7 +16,5 @@ var namespace_process_1_1_monitoring =
     [ "drawYAxisLabels", "namespace_process_1_1_monitoring.html#a6ed71ed82fa2bae5be20bbe6673c0129", null ],
     [ "formatHz", "namespace_process_1_1_monitoring.html#a8758acebfb5412f31818d129f30d0d3e", null ],
     [ "frequencyTicks", "namespace_process_1_1_monitoring.html#a6c06b22d4eed4a6a4f00d649ac902699", null ],
-    [ "linearTicks", "namespace_process_1_1_monitoring.html#a8150382068433bcb86d22e85ed7b04c7", null ],
-    [ "zoneColor", "namespace_process_1_1_monitoring.html#ab271739f1ce92b1b8d94804411ed7052", null ],
-    [ "zoneGradient", "namespace_process_1_1_monitoring.html#a12c7e91f940d05c9c917388672870afe", null ]
+    [ "linearTicks", "namespace_process_1_1_monitoring.html#a8150382068433bcb86d22e85ed7b04c7", null ]
 ];

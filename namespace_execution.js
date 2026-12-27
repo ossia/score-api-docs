@@ -51,6 +51,8 @@ var namespace_execution =
     [ "TapLink", "class_execution_1_1_tap_link.html", "class_execution_1_1_tap_link" ],
     [ "TapMonitor", "struct_execution_1_1_tap_monitor.html", "struct_execution_1_1_tap_monitor" ],
     [ "TapTicker", "class_execution_1_1_tap_ticker.html", "class_execution_1_1_tap_ticker" ],
+    [ "Telemetry", "class_execution_1_1_telemetry.html", "class_execution_1_1_telemetry" ],
+    [ "TelemetryInterface", "class_execution_1_1_telemetry_interface.html", "class_execution_1_1_telemetry_interface" ],
     [ "TimeSyncComponent", "class_execution_1_1_time_sync_component.html", "class_execution_1_1_time_sync_component" ],
     [ "TimeSyncExecutionCallbacks", "struct_execution_1_1_time_sync_execution_callbacks.html", null ],
     [ "Transaction", "struct_execution_1_1_transaction.html", null ],
@@ -58,5 +60,5 @@ var namespace_execution =
     [ "addressBelongsTo", "namespace_execution.html#a4dcb26b6d9fc9854cc88b564ce1a5f7e", null ],
     [ "clearAddresses", "namespace_execution.html#ac23f74489ea2d77333585920779bae01", null ],
     [ "deviceAddresses", "namespace_execution.html#a1cd4932804d908e4c554a39da4e85341", null ],
-    [ "resetGainRamps", "namespace_execution.html#a1d8f52f1a15292a67b10b943ad93bab9", null ]
+    [ "resetGainRamps", "namespace_execution.html#ad6b7f1cf5603939b8ac50e6f8731882d", null ]
 ];

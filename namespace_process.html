@@ -551,6 +551,9 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_set_control_values.html">SetControlValues</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Several controls changed by one gesture: one undo step.  <a href="class_process_1_1_set_control_values.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_process_1_1_set_upmix.html">SetUpmix</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The kind of upmix and its channel count, as one step.  <a href="class_process_1_1_set_upmix.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_state_node_data.html">StateNodeData</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_process_1_1_state_node_values.html">StateNodeValues</a></td></tr>
@@ -947,6 +950,10 @@ std::unique_ptr&lt; <a class="el" href="class_process_1_1_midi_outlet.html">Midi
 <tr class="memitem:a56312088ddda32e3107a742859df40c5" id="r_a56312088ddda32e3107a742859df40c5"><td class="memItemLeft" align="right" valign="top"><a id="a56312088ddda32e3107a742859df40c5" name="a56312088ddda32e3107a742859df40c5"></a>
 std::vector&lt; <a class="el" href="struct_state_1_1_address.html">State::Address</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>listPortAddresses</b> (<a class="el" href="class_device_1_1_device_list.html">Device::DeviceList</a> &amp;devices, PortType type, bool inlet)</td></tr>
 <tr class="separator:a56312088ddda32e3107a742859df40c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a881592e90d3c3db78fb9f46e870d21de" id="r_a881592e90d3c3db78fb9f46e870d21de"><td class="memItemLeft" align="right" valign="top"><a id="a881592e90d3c3db78fb9f46e870d21de" name="a881592e90d3c3db78fb9f46e870d21de"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>acceptsAudioAddress</b> (<a class="el" href="class_device_1_1_device_list.html">Device::DeviceList</a> &amp;devices, const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;address, bool inlet)</td></tr>
+<tr class="memdesc:a881592e90d3c3db78fb9f46e870d21de"><td class="mdescLeft">&#160;</td><td class="mdescRight">False for a channel of the sound card that goes the other way: an output for an inlet, an input for an outlet. <br /></td></tr>
+<tr class="separator:a881592e90d3c3db78fb9f46e870d21de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab88451f7503a5ccc6e2784ccf5c342e3" id="r_ab88451f7503a5ccc6e2784ccf5c342e3"><td class="memItemLeft" align="right" valign="top"><a id="ab88451f7503a5ccc6e2784ccf5c342e3" name="ab88451f7503a5ccc6e2784ccf5c342e3"></a>
 QComboBox *&#160;</td><td class="memItemRight" valign="bottom"><b>makePortAddressCombo</b> (const <a class="el" href="class_process_1_1_port.html">Process::Port</a> &amp;port, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, QWidget *parent)</td></tr>
 <tr class="memdesc:ab88451f7503a5ccc6e2784ccf5c342e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">A <a class="el" href="class_process_1_1_port_address_combo_box.html" title="Address picker for the audio / midi / texture / geometry ports.">PortAddressComboBox</a> bound to a port: follows the port's address and submits a ChangePortAddress command when the user picks another one. <br /></td></tr>

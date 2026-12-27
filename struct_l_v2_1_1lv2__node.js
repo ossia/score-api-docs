@@ -49,5 +49,6 @@ var struct_l_v2_1_1lv2__node =
     [ "m_timeForged", "struct_l_v2_1_1lv2__node.html#a74241ef1698e40b205c63ff423417303", null ],
     [ "mustStop", "struct_l_v2_1_1lv2__node.html#ac44a9ec5cf65037c774098152c0adeb5", null ],
     [ "stoppedPositionBuffer", "struct_l_v2_1_1lv2__node.html#abc6ceded9292b7db0b1b2dca00006539", null ],
-    [ "ui", "struct_l_v2_1_1lv2__node.html#a9b0673e1f121fddcb4269ca2b62d50e6", null ]
+    [ "ui", "struct_l_v2_1_1lv2__node.html#a9b0673e1f121fddcb4269ca2b62d50e6", null ],
+    [ "ui_controls", "struct_l_v2_1_1lv2__node.html#a3a912a3499beed6bfc78acb39211e950", null ]
 ];

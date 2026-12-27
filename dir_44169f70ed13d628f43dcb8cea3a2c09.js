@@ -9,5 +9,6 @@ var dir_44169f70ed13d628f43dcb8cea3a2c09 =
     [ "DeviceAddresses.hpp", "_device_addresses_8hpp_source.html", null ],
     [ "plugins/score-plugin-engine/Execution/DocumentPlugin.hpp", "plugins_2score-plugin-engine_2_execution_2_document_plugin_8hpp_source.html", null ],
     [ "ExecutionController.hpp", "_execution_controller_8hpp_source.html", null ],
-    [ "ExecutionTick.hpp", "_execution_tick_8hpp_source.html", null ]
+    [ "ExecutionTick.hpp", "_execution_tick_8hpp_source.html", null ],
+    [ "Telemetry.hpp", "_telemetry_8hpp_source.html", null ]
 ];

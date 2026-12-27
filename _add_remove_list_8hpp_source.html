@@ -112,41 +112,54 @@ $(document).ready(function(){initNavTree('_add_remove_list_8hpp_source.html','')
 <div class="contents">
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;QListWidget&gt;</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;score_lib_base_export.h&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;verdigris&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacescore.html">score</a></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>{</div>
-<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="classscore_1_1_add_remove_list.html">    9</a></span><span class="keyword">class </span>SCORE_LIB_BASE_EXPORT <a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a> : <span class="keyword">public</span> QListWidget</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>{</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>  W_OBJECT(<a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>)</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>  <a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>(<span class="keyword">const</span> QString&amp; root, <span class="keyword">const</span> QStringList&amp; data, QWidget* parent);</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  <span class="keywordtype">void</span> on_itemChanged(QListWidgetItem* item);</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <span class="keywordtype">void</span> fix(<span class="keywordtype">int</span> k);</div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;QPointer&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;score_lib_base_export.h&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;verdigris&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">class </span>QSpinBox;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespacescore.html">score</a></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="classscore_1_1_add_remove_list.html">   12</a></span><span class="keyword">class </span>SCORE_LIB_BASE_EXPORT <a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a> : <span class="keyword">public</span> QListWidget</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>{</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>  W_OBJECT(<a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>)</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>(<span class="keyword">const</span> QString&amp; root, <span class="keyword">const</span> QStringList&amp; data, QWidget* parent);</div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keywordtype">void</span> replaceContent(<span class="keyword">const</span> QStringList&amp; values);</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  QStringList content() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  <span class="keywordtype">bool</span> sameContent(<span class="keyword">const</span> QStringList&amp; values);</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="keywordtype">void</span> on_add(<span class="keyword">const</span> QString&amp; name);</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <span class="keywordtype">void</span> on_remove();</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="keywordtype">void</span> setCount(<span class="keywordtype">int</span> i);</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordtype">void</span> changed() E_SIGNAL(SCORE_LIB_BASE_EXPORT, changed)</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>  <span class="keywordtype">void</span> on_itemChanged(QListWidgetItem* item);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  <span class="keywordtype">void</span> fix(<span class="keywordtype">int</span> k);</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  <span class="keywordtype">void</span> replaceContent(<span class="keyword">const</span> QStringList&amp; values);</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  QStringList content() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <span class="keywordtype">bool</span> sameContent(<span class="keyword">const</span> QStringList&amp; values);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  <span class="keywordtype">void</span> on_remove();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keywordtype">void</span> setCount(<span class="keywordtype">int</span> i);</div>
 <div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> sanitize(<a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>* changed, <span class="keyword">const</span> <a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>* other);</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  QString m_root;</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keywordtype">int</span> m_editing = 0;</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>};</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="keywordtype">void</span> setCountField(QSpinBox&amp; field);</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <span class="keywordtype">void</span> load(<span class="keyword">const</span> QStringList&amp; names, <span class="keywordtype">int</span> size);</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keywordtype">void</span> changed() E_SIGNAL(SCORE_LIB_BASE_EXPORT, changed)</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  </div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno"><a class="line" href="classscore_1_1_add_remove_list.html#aa6c989ce85374cb40e4929fbe9ef1d3a">   37</a></span>  void setSameName(<span class="keywordtype">bool</span> (*f)(const QString&amp;, const QString&amp;)) { m_same = f; }</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> sanitize(<a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>* changed, <span class="keyword">const</span> <a class="code hl_class" href="classscore_1_1_add_remove_list.html">AddRemoveList</a>* other);</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  <span class="keywordtype">void</span> grow(<span class="keywordtype">int</span> size);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  QString m_root;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  QPointer&lt;QSpinBox&gt; m_countField;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  bool (*m_same)(<span class="keyword">const</span> QString&amp;, <span class="keyword">const</span> QString&amp;)</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>      = [](<span class="keyword">const</span> QString&amp; a, <span class="keyword">const</span> QString&amp; b) { <span class="keywordflow">return</span> a == b; };</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <span class="keywordtype">int</span> m_editing = 0;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>};</div>
 </div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>}</div>
-<div class="ttc" id="aclassscore_1_1_add_remove_list_html"><div class="ttname"><a href="classscore_1_1_add_remove_list.html">score::AddRemoveList</a></div><div class="ttdef"><b>Definition</b> AddRemoveList.hpp:10</div></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
+<div class="ttc" id="aclassscore_1_1_add_remove_list_html"><div class="ttname"><a href="classscore_1_1_add_remove_list.html">score::AddRemoveList</a></div><div class="ttdef"><b>Definition</b> AddRemoveList.hpp:13</div></div>
 <div class="ttc" id="anamespacescore_html"><div class="ttname"><a href="namespacescore.html">score</a></div><div class="ttdoc">Base toolkit upon which the software is built.</div><div class="ttdef"><b>Definition</b> Application.cpp:85</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

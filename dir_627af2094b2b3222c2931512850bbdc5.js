@@ -18,6 +18,7 @@ var dir_627af2094b2b3222c2931512850bbdc5 =
     [ "GraphicWidgets.hpp", "_graphic_widgets_8hpp_source.html", null ],
     [ "InfiniteScroller.hpp", "_infinite_scroller_8hpp_source.html", null ],
     [ "ItemBounder.hpp", "_item_bounder_8hpp_source.html", null ],
+    [ "Metering.hpp", "_metering_8hpp_source.html", null ],
     [ "PainterPath.hpp", "_painter_path_8hpp_source.html", null ],
     [ "RectItem.hpp", "_rect_item_8hpp_source.html", null ],
     [ "RightClickWidget.hpp", "_right_click_widget_8hpp_source.html", null ],

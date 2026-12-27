@@ -178,6 +178,8 @@ virtual <a class="el" href="class_device_1_1_address_dialog.html">AddressDialog<
 <tr class="memitem:a6a8131b19b84e5b936f309cb908c4d70" id="r_a6a8131b19b84e5b936f309cb908c4d70"><td class="memItemLeft" align="right" valign="top"><a id="a6a8131b19b84e5b936f309cb908c4d70" name="a6a8131b19b84e5b936f309cb908c4d70"></a>
 virtual <a class="el" href="class_device_1_1_address_dialog.html">AddressDialog</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>makeEditAddressDialog</b> (const <a class="el" href="struct_device_1_1_address_settings.html">Device::AddressSettings</a> &amp;, const <a class="el" href="class_device_1_1_device_interface.html">Device::DeviceInterface</a> &amp;dev, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx, QWidget *)=0</td></tr>
 <tr class="separator:a6a8131b19b84e5b936f309cb908c4d70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d9b6654d505631ded15d77ef51d5bea" id="r_a7d9b6654d505631ded15d77ef51d5bea"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classscore_1_1_command.html">score::Command</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_protocol_factory.html#a7d9b6654d505631ded15d77ef51d5bea">makeEditAddressCommand</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;address, const <a class="el" href="struct_device_1_1_address_settings.html">Device::AddressSettings</a> &amp;before, const <a class="el" href="struct_device_1_1_address_settings.html">Device::AddressSettings</a> &amp;after, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;ctx) const</td></tr>
+<tr class="separator:a7d9b6654d505631ded15d77ef51d5bea"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a06ea917129c6c5e4eba154c34644e5a5" id="r_a06ea917129c6c5e4eba154c34644e5a5"><td class="memItemLeft" align="right" valign="top"><a id="a06ea917129c6c5e4eba154c34644e5a5" name="a06ea917129c6c5e4eba154c34644e5a5"></a>
 virtual const <a class="el" href="struct_device_1_1_device_settings.html">Device::DeviceSettings</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>defaultSettings</b> () const noexcept=0</td></tr>
 <tr class="separator:a06ea917129c6c5e4eba154c34644e5a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -259,6 +261,55 @@ virtual <a class="el" href="class_uuid_key.html">InterfaceKey</a>&#160;</td><td 
 </table>
 </div><div class="memdoc">
 <p>Returns true if the device can be instantiated. e.g. are the necessary ports available at the system level. Second argument is a map of all the used resources by other devices in the score. </p>
+
+</div>
+</div>
+<a id="a7d9b6654d505631ded15d77ef51d5bea" name="a7d9b6654d505631ded15d77ef51d5bea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d9b6654d505631ded15d77ef51d5bea">&#9670;&#160;</a></span>makeEditAddressCommand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classscore_1_1_command.html">score::Command</a> * Device::ProtocolFactory::makeEditAddressCommand </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"><em>address</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_device_1_1_address_settings.html">Device::AddressSettings</a> &amp;&#160;</td>
+          <td class="paramname"><em>before</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="struct_device_1_1_address_settings.html">Device::AddressSettings</a> &amp;&#160;</td>
+          <td class="paramname"><em>after</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;&#160;</td>
+          <td class="paramname"><em>ctx</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The command that edits a node of the device, when what uses the node has to follow. Null when only the node changes. </p>
 
 </div>
 </div>

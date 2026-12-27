@@ -20,6 +20,7 @@ var dir_97b556a87b7c53069d27ffc5d3c87ca6 =
     [ "FindStringInFile.hpp", "_find_string_in_file_8hpp_source.html", null ],
     [ "FolderFiles.hpp", "_folder_files_8hpp_source.html", null ],
     [ "ForEach.hpp", "_for_each_8hpp_source.html", null ],
+    [ "GainScale.hpp", "_gain_scale_8hpp_source.html", null ],
     [ "IdentifierGeneration.hpp", "_identifier_generation_8hpp_source.html", null ],
     [ "InvisibleWindow.hpp", "_invisible_window_8hpp_source.html", null ],
     [ "ListNetworkAddresses.hpp", "_list_network_addresses_8hpp_source.html", null ],

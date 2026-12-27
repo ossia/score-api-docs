@@ -36,19 +36,33 @@ var annotated_dup =
       [ "Settings", null, [
         [ "Model", "class_audio_1_1_settings_1_1_model.html", "class_audio_1_1_settings_1_1_model" ],
         [ "Presenter", "class_audio_1_1_settings_1_1_presenter.html", null ],
+        [ "UsedPortNames", "class_audio_1_1_settings_1_1_used_port_names.html", null ],
         [ "View", "class_audio_1_1_settings_1_1_view.html", null ]
       ] ],
       [ "ApplicationPlugin", "class_audio_1_1_application_plugin.html", "class_audio_1_1_application_plugin" ],
       [ "AudioFactory", "class_audio_1_1_audio_factory.html", "class_audio_1_1_audio_factory" ],
       [ "AudioFactoryList", "class_audio_1_1_audio_factory_list.html", null ],
       [ "AudioPreviewExecutor", "class_audio_1_1_audio_preview_executor.html", "class_audio_1_1_audio_preview_executor" ],
+      [ "Bus", "struct_audio_1_1_bus.html", null ],
+      [ "BusDialog", "class_audio_1_1_bus_dialog.html", "class_audio_1_1_bus_dialog" ],
+      [ "BusSettings", "struct_audio_1_1_bus_settings.html", "struct_audio_1_1_bus_settings" ],
+      [ "ChangeRouting", "class_audio_1_1_change_routing.html", null ],
+      [ "ChannelPicker", "class_audio_1_1_channel_picker.html", "class_audio_1_1_channel_picker" ],
       [ "DummyFactory", "class_audio_1_1_dummy_factory.html", null ],
-      [ "JackFactory", "class_audio_1_1_jack_factory.html", null ],
+      [ "JackFactory", "class_audio_1_1_jack_factory.html", "class_audio_1_1_jack_factory" ],
       [ "PortAudioCard", "struct_audio_1_1_port_audio_card.html", null ],
       [ "PortAudioFactory", "class_audio_1_1_port_audio_factory.html", null ],
       [ "PortAudioScope", "struct_audio_1_1_port_audio_scope.html", null ],
+      [ "PortGainGesture", "class_audio_1_1_port_gain_gesture.html", "class_audio_1_1_port_gain_gesture" ],
       [ "PulseAudioFactory", "class_audio_1_1_pulse_audio_factory.html", null ],
-      [ "SDLFactory", "class_audio_1_1_s_d_l_factory.html", "class_audio_1_1_s_d_l_factory" ]
+      [ "RoutingBusTable", "class_audio_1_1_routing_bus_table.html", null ],
+      [ "RoutingGrid", "class_audio_1_1_routing_grid.html", null ],
+      [ "RoutingMatrix", "class_audio_1_1_routing_matrix.html", "class_audio_1_1_routing_matrix" ],
+      [ "RoutingState", "struct_audio_1_1_routing_state.html", "struct_audio_1_1_routing_state" ],
+      [ "SDLFactory", "class_audio_1_1_s_d_l_factory.html", "class_audio_1_1_s_d_l_factory" ],
+      [ "SetPortGain", "class_audio_1_1_set_port_gain.html", null ],
+      [ "SetPortGainMacro", "class_audio_1_1_set_port_gain_macro.html", null ],
+      [ "UpdateBus", "class_audio_1_1_update_bus.html", null ]
     ] ],
     [ "Automation", "namespace_automation.html", [
       [ "RecreateOnPlay", null, [
@@ -261,8 +275,7 @@ var annotated_dup =
     ] ],
     [ "Dataflow", null, [
       [ "AddressPropagationItem", "struct_dataflow_1_1_address_propagation_item.html", null ],
-      [ "AudioAddressDialog", "class_dataflow_1_1_audio_address_dialog.html", "class_dataflow_1_1_audio_address_dialog" ],
-      [ "AudioDevice", "class_dataflow_1_1_audio_device.html", null ],
+      [ "AudioDevice", "class_dataflow_1_1_audio_device.html", "class_dataflow_1_1_audio_device" ],
       [ "AudioInletFactory", "struct_dataflow_1_1_audio_inlet_factory.html", null ],
       [ "AudioOutletFactory", "struct_dataflow_1_1_audio_outlet_factory.html", null ],
       [ "AudioOutletItem", "class_dataflow_1_1_audio_outlet_item.html", null ],
@@ -439,7 +452,7 @@ var annotated_dup =
       [ "WorkerReplies", "class_dataset_1_1_worker_replies.html", "class_dataset_1_1_worker_replies" ]
     ] ],
     [ "Device", "namespace_device.html", [
-      [ "AddressDialog", "class_device_1_1_address_dialog.html", null ],
+      [ "AddressDialog", "class_device_1_1_address_dialog.html", "class_device_1_1_address_dialog" ],
       [ "AddressSettings", "struct_device_1_1_address_settings.html", null ],
       [ "AddressSettingsCommon", "struct_device_1_1_address_settings_common.html", null ],
       [ "DeviceCapas", "struct_device_1_1_device_capas.html", "struct_device_1_1_device_capas" ],
@@ -547,6 +560,8 @@ var annotated_dup =
       [ "TapLink", "class_execution_1_1_tap_link.html", "class_execution_1_1_tap_link" ],
       [ "TapMonitor", "struct_execution_1_1_tap_monitor.html", "struct_execution_1_1_tap_monitor" ],
       [ "TapTicker", "class_execution_1_1_tap_ticker.html", "class_execution_1_1_tap_ticker" ],
+      [ "Telemetry", "class_execution_1_1_telemetry.html", "class_execution_1_1_telemetry" ],
+      [ "TelemetryInterface", "class_execution_1_1_telemetry_interface.html", "class_execution_1_1_telemetry_interface" ],
       [ "TimeSyncComponent", "class_execution_1_1_time_sync_component.html", "class_execution_1_1_time_sync_component" ],
       [ "TimeSyncExecutionCallbacks", "struct_execution_1_1_time_sync_execution_callbacks.html", null ],
       [ "Transaction", "struct_execution_1_1_transaction.html", null ]
@@ -1235,7 +1250,7 @@ var annotated_dup =
       [ "BaseCallbackWrapper", "class_local_tree_1_1_base_callback_wrapper.html", null ],
       [ "BaseProperty", "struct_local_tree_1_1_base_property.html", null ],
       [ "Component", "class_local_tree_1_1_component.html", null ],
-      [ "DefaultProcessComponent", "class_local_tree_1_1_default_process_component.html", null ],
+      [ "DefaultProcessComponent", "class_local_tree_1_1_default_process_component.html", "class_local_tree_1_1_default_process_component" ],
       [ "DocumentPlugin", "class_local_tree_1_1_document_plugin.html", "class_local_tree_1_1_document_plugin" ],
       [ "Event", "class_local_tree_1_1_event.html", null ],
       [ "GetPropertyWrapper", "struct_local_tree_1_1_get_property_wrapper.html", null ],
@@ -1445,14 +1460,17 @@ var annotated_dup =
       [ "View", "class_midi_1_1_view.html", "class_midi_1_1_view" ]
     ] ],
     [ "Mixer", null, [
-      [ "AudioBusWidget", "class_mixer_1_1_audio_bus_widget.html", null ],
-      [ "AudioDeviceSlider", "class_mixer_1_1_audio_device_slider.html", null ],
-      [ "AudioSliderWidget", "class_mixer_1_1_audio_slider_widget.html", null ],
+      [ "BusStrip", "class_mixer_1_1_bus_strip.html", null ],
+      [ "ColorToggle", "class_mixer_1_1_color_toggle.html", null ],
+      [ "DragSlider", "class_mixer_1_1_drag_slider.html", "class_mixer_1_1_drag_slider" ],
+      [ "GainFader", "class_mixer_1_1_gain_fader.html", "class_mixer_1_1_gain_fader" ],
       [ "MixerPanel", "class_mixer_1_1_mixer_panel.html", null ],
-      [ "MixerTabBar", "class_mixer_1_1_mixer_tab_bar.html", null ],
       [ "PanelDelegate", "class_mixer_1_1_panel_delegate.html", "class_mixer_1_1_panel_delegate" ],
       [ "PanelDelegateFactory", "class_mixer_1_1_panel_delegate_factory.html", null ],
-      [ "PanSliderWidget", "class_mixer_1_1_pan_slider_widget.html", null ]
+      [ "PanSlider", "class_mixer_1_1_pan_slider.html", "class_mixer_1_1_pan_slider" ],
+      [ "PortStrip", "class_mixer_1_1_port_strip.html", "class_mixer_1_1_port_strip" ],
+      [ "Strip", "class_mixer_1_1_strip.html", "class_mixer_1_1_strip" ],
+      [ "StripTitle", "class_mixer_1_1_strip_title.html", "class_mixer_1_1_strip_title" ]
     ] ],
     [ "mtk", null, [
       [ "midi_clock", "namespacemtk_1_1midi__clock.html", [
@@ -1887,8 +1905,7 @@ var annotated_dup =
     ] ],
     [ "Process", "namespace_process.html", [
       [ "Monitoring", "namespace_process_1_1_monitoring.html", [
-        [ "DensityImage", "struct_process_1_1_monitoring_1_1_density_image.html", "struct_process_1_1_monitoring_1_1_density_image" ],
-        [ "Tick", "struct_process_1_1_monitoring_1_1_tick.html", null ]
+        [ "DensityImage", "struct_process_1_1_monitoring_1_1_density_image.html", "struct_process_1_1_monitoring_1_1_density_image" ]
       ] ],
       [ "AddressAccessorEditWidget", "class_process_1_1_address_accessor_edit_widget.html", null ],
       [ "AddressAccessorLineEdit", "class_process_1_1_address_accessor_line_edit.html", null ],
@@ -1898,7 +1915,7 @@ var annotated_dup =
       [ "ApplicationPlugin", "class_process_1_1_application_plugin.html", "class_process_1_1_application_plugin" ],
       [ "AudioFileChooser", "struct_process_1_1_audio_file_chooser.html", null ],
       [ "AudioInlet", "class_process_1_1_audio_inlet.html", null ],
-      [ "AudioOutlet", "class_process_1_1_audio_outlet.html", null ],
+      [ "AudioOutlet", "class_process_1_1_audio_outlet.html", "class_process_1_1_audio_outlet" ],
       [ "AutomatableFactory", "class_process_1_1_automatable_factory.html", "class_process_1_1_automatable_factory" ],
       [ "AutomatableFactoryList", "struct_process_1_1_automatable_factory_list.html", null ],
       [ "Bargraph", "struct_process_1_1_bargraph.html", null ],
@@ -2075,6 +2092,7 @@ var annotated_dup =
       [ "SetControlOutletValue", "class_process_1_1_set_control_outlet_value.html", null ],
       [ "SetControlValue", "class_process_1_1_set_control_value.html", "class_process_1_1_set_control_value" ],
       [ "SetControlValues", "class_process_1_1_set_control_values.html", null ],
+      [ "SetUpmix", "class_process_1_1_set_upmix.html", null ],
       [ "StateNodeData", "struct_process_1_1_state_node_data.html", "struct_process_1_1_state_node_data" ],
       [ "StateNodeValues", "struct_process_1_1_state_node_values.html", null ],
       [ "StringListEditor", "class_process_1_1_string_list_editor.html", null ],
@@ -3172,6 +3190,12 @@ var annotated_dup =
       [ "libav", null, [
         [ "MediaInfo", "structscore_1_1libav_1_1_media_info.html", "structscore_1_1libav_1_1_media_info" ]
       ] ],
+      [ "metering", "namespacescore_1_1metering.html", [
+        [ "Bar", "structscore_1_1metering_1_1_bar.html", "structscore_1_1metering_1_1_bar" ],
+        [ "BarPainter", "classscore_1_1metering_1_1_bar_painter.html", "classscore_1_1metering_1_1_bar_painter" ],
+        [ "Scale", "structscore_1_1metering_1_1_scale.html", null ],
+        [ "Tick", "structscore_1_1metering_1_1_tick.html", null ]
+      ] ],
       [ "note_values", "namespacescore_1_1note__values.html", [
         [ "NoteValue", "structscore_1_1note__values_1_1_note_value.html", null ]
       ] ],
@@ -3197,7 +3221,7 @@ var annotated_dup =
       [ "ActionGroup", "classscore_1_1_action_group.html", "classscore_1_1_action_group" ],
       [ "ActionManager", "classscore_1_1_action_manager.html", null ],
       [ "Addon", "structscore_1_1_addon.html", null ],
-      [ "AddRemoveList", "classscore_1_1_add_remove_list.html", null ],
+      [ "AddRemoveList", "classscore_1_1_add_remove_list.html", "classscore_1_1_add_remove_list" ],
       [ "AggregateCommand", "classscore_1_1_aggregate_command.html", "classscore_1_1_aggregate_command" ],
       [ "any_serializer", "structscore_1_1any__serializer.html", null ],
       [ "any_serializer_t", "structscore_1_1any__serializer__t.html", null ],
@@ -3327,6 +3351,7 @@ var annotated_dup =
       [ "FoldOnRelease", "structscore_1_1_fold_on_release.html", null ],
       [ "FormLayout", "classscore_1_1_form_layout.html", null ],
       [ "FormWidget", "classscore_1_1_form_widget.html", null ],
+      [ "GainScale", "structscore_1_1_gain_scale.html", "structscore_1_1_gain_scale" ],
       [ "GenericComponent", "classscore_1_1_generic_component.html", null ],
       [ "GenericComponentFactory", "classscore_1_1_generic_component_factory.html", "classscore_1_1_generic_component_factory" ],
       [ "GenericComponentFactoryImpl", "classscore_1_1_generic_component_factory_impl.html", null ],
@@ -3386,6 +3411,7 @@ var annotated_dup =
       [ "ItemBounder", "classscore_1_1_item_bounder.html", null ],
       [ "LayoutSelection", "structscore_1_1_layout_selection.html", "structscore_1_1_layout_selection" ],
       [ "lazy_init_t", "structscore_1_1lazy__init__t.html", null ],
+      [ "LevelMeter", "classscore_1_1_level_meter.html", "classscore_1_1_level_meter" ],
       [ "LicenseInfo", "structscore_1_1_license_info.html", "structscore_1_1_license_info" ],
       [ "linear_id_generator", "structscore_1_1linear__id__generator.html", null ],
       [ "LoadedPluginVersions", "structscore_1_1_loaded_plugin_versions.html", null ],
@@ -4063,8 +4089,10 @@ var annotated_dup =
     [ "ArraySerializer", "struct_array_serializer.html", null ],
     [ "AtomBuffer", "struct_atom_buffer.html", null ],
     [ "audio_channels_attr", "structaudio__channels__attr.html", null ],
+    [ "audio_gain_attr", "structaudio__gain__attr.html", null ],
     [ "audio_kind_attr", "structaudio__kind__attr.html", null ],
     [ "audio_mapping_attr", "structaudio__mapping__attr.html", null ],
+    [ "audio_out_mapping_attr", "structaudio__out__mapping__attr.html", null ],
     [ "base_kind", "structbase__kind.html", null ],
     [ "base_kind< T, std::enable_if_t<!std::is_same_v< T, typename T::score_base_type > > >", "structbase__kind_3_01_t_00_01std_1_1enable__if__t_3_9std_1_1is__same__v_3_01_t_00_01typename_01_97048677e56782543c9f1d394cf20849.html", null ],
     [ "BaseGraphicsObject", "class_base_graphics_object.html", null ],

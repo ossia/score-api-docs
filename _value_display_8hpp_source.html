@@ -317,8 +317,8 @@ $(document).ready(function(){initNavTree('_value_display_8hpp_source.html',''); 
 <div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span>    } values;</div>
 <div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>  } outputs;</div>
 <div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span> </div>
-<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>  <span class="comment">// The engine -&gt; UI queue for control outputs is drained keeping only the last</span></div>
-<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  <span class="comment">// entry, so a push has to carry everything the layer may still need. That is</span></div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>  <span class="comment">// The interface only reads the latest control output values, so a push has</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span>  <span class="comment">// to carry everything the layer may still need. That is</span></div>
 <div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>  <span class="comment">// never more than the log length, which bounds the ring exactly.</span></div>
 <div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>  boost::container::devector&lt;ossia::value&gt; m_ring;</div>
 <div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>  <span class="keywordtype">int</span> m_next_seq = 0;</div>
@@ -573,7 +573,7 @@ $(document).ready(function(){initNavTree('_value_display_8hpp_source.html',''); 
 </div>
 <div class="line"><a id="l00456" name="l00456"></a><span class="lineno">  456</span>}</div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:262</div></div>
-<div class="ttc" id="aclass_process_1_1_control_outlet_html"><div class="ttname"><a href="class_process_1_1_control_outlet.html">Process::ControlOutlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:496</div></div>
+<div class="ttc" id="aclass_process_1_1_control_outlet_html"><div class="ttname"><a href="class_process_1_1_control_outlet.html">Process::ControlOutlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:520</div></div>
 <div class="ttc" id="aclass_process_1_1_effect_layer_presenter_html"><div class="ttname"><a href="class_process_1_1_effect_layer_presenter.html">Process::EffectLayerPresenter</a></div><div class="ttdef"><b>Definition</b> EffectLayer.hpp:33</div></div>
 <div class="ttc" id="aclass_process_1_1_effect_layer_view_html"><div class="ttname"><a href="class_process_1_1_effect_layer_view.html">Process::EffectLayerView</a></div><div class="ttdef"><b>Definition</b> EffectLayer.hpp:17</div></div>
 <div class="ttc" id="aclass_process_1_1_layer_context_menu_manager_html"><div class="ttname"><a href="class_process_1_1_layer_context_menu_manager.html">Process::LayerContextMenuManager</a></div><div class="ttdef"><b>Definition</b> LayerContextMenu.hpp:38</div></div>

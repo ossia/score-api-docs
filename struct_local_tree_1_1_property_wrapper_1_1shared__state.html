@@ -112,25 +112,42 @@ $(document).ready(function(){initNavTree('struct_local_tree_1_1_property_wrapper
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a9cc1e3a41be8e0e584842d6508e9193a" id="r_a9cc1e3a41be8e0e584842d6508e9193a"><td class="memItemLeft" align="right" valign="top"><a id="a9cc1e3a41be8e0e584842d6508e9193a" name="a9cc1e3a41be8e0e584842d6508e9193a"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_echo</b> () const noexcept</td></tr>
+<tr class="separator:a9cc1e3a41be8e0e584842d6508e9193a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac73a9f61895567d1e2e8d8b26ac73563" id="r_ac73a9f61895567d1e2e8d8b26ac73563"><td class="memItemLeft" align="right" valign="top"><a id="ac73a9f61895567d1e2e8d8b26ac73563" name="ac73a9f61895567d1e2e8d8b26ac73563"></a>
 auto&#160;</td><td class="memItemRight" valign="bottom"><b>push_from_qt</b> () noexcept</td></tr>
 <tr class="separator:ac73a9f61895567d1e2e8d8b26ac73563"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a285b42dba2f8638b8df48671eb21cfd9" id="r_a285b42dba2f8638b8df48671eb21cfd9"><td class="memItemLeft" align="right" valign="top"><a id="a285b42dba2f8638b8df48671eb21cfd9" name="a285b42dba2f8638b8df48671eb21cfd9"></a>
-auto&#160;</td><td class="memItemRight" valign="bottom"><b>push_from_ossia</b> () noexcept</td></tr>
-<tr class="separator:a285b42dba2f8638b8df48671eb21cfd9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a0a4f13ee14794aff10de5c13234d5da9" id="r_a0a4f13ee14794aff10de5c13234d5da9"><td class="memItemLeft" align="right" valign="top"><a id="a0a4f13ee14794aff10de5c13234d5da9" name="a0a4f13ee14794aff10de5c13234d5da9"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>active</b> {}</td></tr>
-<tr class="separator:a0a4f13ee14794aff10de5c13234d5da9"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a49b530bc494333ecc44f74623b3a2816" id="r_a49b530bc494333ecc44f74623b3a2816"><td class="memItemLeft" align="right" valign="top"><a id="a49b530bc494333ecc44f74623b3a2816" name="a49b530bc494333ecc44f74623b3a2816"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>in_push_from_qt</b> {}</td></tr>
+<tr class="memitem:aa2bc2bcc968ef5d9155fcd2009f5ca98" id="r_aa2bc2bcc968ef5d9155fcd2009f5ca98"><td class="memItemLeft" align="right" valign="top"><a id="aa2bc2bcc968ef5d9155fcd2009f5ca98" name="aa2bc2bcc968ef5d9155fcd2009f5ca98"></a>
+std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>active</b> {true}</td></tr>
+<tr class="separator:aa2bc2bcc968ef5d9155fcd2009f5ca98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49b530bc494333ecc44f74623b3a2816" id="r_a49b530bc494333ecc44f74623b3a2816"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_local_tree_1_1_property_wrapper_1_1shared__state.html#a49b530bc494333ecc44f74623b3a2816">in_push_from_qt</a> {}</td></tr>
 <tr class="separator:a49b530bc494333ecc44f74623b3a2816"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2a25404bd8b043c7a403955fbea1eb2b" id="r_a2a25404bd8b043c7a403955fbea1eb2b"><td class="memItemLeft" align="right" valign="top"><a id="a2a25404bd8b043c7a403955fbea1eb2b" name="a2a25404bd8b043c7a403955fbea1eb2b"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>in_push_from_ossia</b> {}</td></tr>
-<tr class="separator:a2a25404bd8b043c7a403955fbea1eb2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4573bc19404c61d02d9ebb62c44c1783" id="r_a4573bc19404c61d02d9ebb62c44c1783"><td class="memItemLeft" align="right" valign="top"><a id="a4573bc19404c61d02d9ebb62c44c1783" name="a4573bc19404c61d02d9ebb62c44c1783"></a>
+const std::thread::id&#160;</td><td class="memItemRight" valign="bottom"><b>qt_thread</b> {std::this_thread::get_id()}</td></tr>
+<tr class="separator:a4573bc19404c61d02d9ebb62c44c1783"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a49b530bc494333ecc44f74623b3a2816" name="a49b530bc494333ecc44f74623b3a2816"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49b530bc494333ecc44f74623b3a2816">&#9670;&#160;</a></span>in_push_from_qt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Property &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="struct_local_tree_1_1_property_wrapper.html">LocalTree::PropertyWrapper</a>&lt; Property &gt;::shared_state::in_push_from_qt {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Of the thread this was made on, the only one that pushes from Qt: the callback also runs on those of the protocols, which are not echoes. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_property_8hpp_source.html">Property.hpp</a></li>
 </ul>

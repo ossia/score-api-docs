@@ -167,9 +167,11 @@ var hierarchy =
     [ "Threedim::BuffersToGeometry::AttributeState", "struct_threedim_1_1_buffers_to_geometry_1_1_attribute_state.html", null ],
     [ "audio_channels_attr", "structaudio__channels__attr.html", null ],
     [ "Gfx::libav_input_protocol::audio_excluded", "struct_gfx_1_1libav__input__protocol_1_1audio__excluded.html", null ],
+    [ "audio_gain_attr", "structaudio__gain__attr.html", null ],
     [ "audio_kind_attr", "structaudio__kind__attr.html", null ],
     [ "Nodes::Looper::audio_layer", "struct_nodes_1_1_looper_1_1audio__layer.html", null ],
     [ "audio_mapping_attr", "structaudio__mapping__attr.html", null ],
+    [ "audio_out_mapping_attr", "structaudio__out__mapping__attr.html", null ],
     [ "ossia::audio_parameter", null, [
       [ "Gfx::GStreamer::gstreamer_audio_parameter", "class_gfx_1_1_g_streamer_1_1gstreamer__audio__parameter.html", null ],
       [ "Gfx::GStreamer::gstreamer_output_audio_parameter", "class_gfx_1_1_g_streamer_1_1gstreamer__output__audio__parameter.html", null ],
@@ -223,6 +225,8 @@ var hierarchy =
     [ "Threedim::Instancer::BakeSource", "struct_threedim_1_1_instancer_1_1_bake_source.html", null ],
     [ "Scenario::VerticalMinimap::Band", "struct_scenario_1_1_vertical_minimap_1_1_band.html", null ],
     [ "Protocols::MIDIDevices::Bank", "struct_protocols_1_1_m_i_d_i_devices_1_1_bank.html", null ],
+    [ "score::metering::Bar", "structscore_1_1metering_1_1_bar.html", null ],
+    [ "score::metering::BarPainter", "classscore_1_1metering_1_1_bar_painter.html", null ],
     [ "score::BarsDrag", "structscore_1_1_bars_drag.html", null ],
     [ "score::BarSpinBox", "structscore_1_1_bar_spin_box.html", null ],
     [ "base_kind< T, U >", "structbase__kind.html", null ],
@@ -285,9 +289,12 @@ var hierarchy =
     [ "Threedim::BuffersToGeometry2", "class_threedim_1_1_buffers_to_geometry2.html", null ],
     [ "score::gfx::BufferView", "structscore_1_1gfx_1_1_buffer_view.html", null ],
     [ "Gfx::GStreamer::Bundle", "struct_gfx_1_1_g_streamer_1_1_bundle.html", null ],
+    [ "Audio::Bus", "struct_audio_1_1_bus.html", null ],
+    [ "Audio::RoutingMatrix::Bus", "struct_audio_1_1_routing_matrix_1_1_bus.html", null ],
     [ "Nodes::AudioLooper::Node::ui::bus", "struct_nodes_1_1_audio_looper_1_1_node_1_1ui_1_1bus.html", null ],
     [ "Nodes::MidiLooper::Node::ui::bus", "struct_nodes_1_1_midi_looper_1_1_node_1_1ui_1_1bus.html", null ],
     [ "Nodes::ValueLooper::Node::ui::bus", "struct_nodes_1_1_value_looper_1_1_node_1_1ui_1_1bus.html", null ],
+    [ "Audio::BusSettings", "struct_audio_1_1_bus_settings.html", null ],
     [ "WidgetFactory::Button", "struct_widget_factory_1_1_button.html", null ],
     [ "Jit::BytebeatLanguageSpec", "struct_jit_1_1_bytebeat_language_spec.html", null ],
     [ "avnd_tools::BytesToString", "structavnd__tools_1_1_bytes_to_string.html", null ],
@@ -300,6 +307,7 @@ var hierarchy =
       [ "Analysis::pulse_out", "struct_analysis_1_1pulse__out.html", null ]
     ] ],
     [ "score::RecursiveWatch::Callbacks", "structscore_1_1_recursive_watch_1_1_callbacks.html", null ],
+    [ "Execution::IntervalComponent::CallbackState", "struct_execution_1_1_interval_component_1_1_callback_state.html", null ],
     [ "Threedim::Camera", "class_threedim_1_1_camera.html", null ],
     [ "Threedim::LiveLink::camera_record", "struct_threedim_1_1_live_link_1_1camera__record.html", null ],
     [ "CameraAbilities", "struct_camera_abilities.html", null ],
@@ -342,6 +350,7 @@ var hierarchy =
     [ "avnd_tools::EntityToMidi::chan_info", "structavnd__tools_1_1_entity_to_midi_1_1chan__info.html", null ],
     [ "Process::ChangeListener", "struct_process_1_1_change_listener.html", null ],
     [ "Protocols::Artnet::Channel", "struct_protocols_1_1_artnet_1_1_channel.html", null ],
+    [ "score::LevelMeter::Channel", "structscore_1_1_level_meter_1_1_channel.html", null ],
     [ "Ui::VUMeter::Node::Channel", "struct_ui_1_1_v_u_meter_1_1_node_1_1_channel.html", null ],
     [ "check_enum_size< T >", "structcheck__enum__size.html", null ],
     [ "Nodal::HierarchyManager::ChildPair", "struct_nodal_1_1_hierarchy_manager_1_1_child_pair.html", null ],
@@ -376,6 +385,7 @@ var hierarchy =
     [ "Interpolation::Colors", "class_interpolation_1_1_colors.html", null ],
     [ "InterpState::Colors", "class_interp_state_1_1_colors.html", null ],
     [ "Mapping::Colors", "class_mapping_1_1_colors.html", null ],
+    [ "Audio::RoutingState::Column", "struct_audio_1_1_routing_state_1_1_column.html", null ],
     [ "Dataset::detail::ColumnarTable::Column", "struct_dataset_1_1detail_1_1_columnar_table_1_1_column.html", null ],
     [ "Dataset::TableBuilder::Column", "struct_dataset_1_1_table_builder_1_1_column.html", null ],
     [ "Dataset::detail::ColumnarTable", "class_dataset_1_1detail_1_1_columnar_table.html", null ],
@@ -451,6 +461,8 @@ var hierarchy =
           [ "score::StaticPropertyCommand< YSFX::ProcessModel::p_script >", "structscore_1_1_static_property_command_3_01_y_s_f_x_1_1_process_model_1_1p__script_01_4.html", null ]
         ] ]
       ] ],
+      [ "Audio::SetPortGain", "class_audio_1_1_set_port_gain.html", null ],
+      [ "Audio::UpdateBus", "class_audio_1_1_update_bus.html", null ],
       [ "Automation::ChangeAddress", "class_automation_1_1_change_address.html", null ],
       [ "Automation::InitAutomation", "class_automation_1_1_init_automation.html", null ],
       [ "ControlSurface::AddControl", "class_control_surface_1_1_add_control.html", null ],
@@ -509,6 +521,7 @@ var hierarchy =
       ] ],
       [ "Process::SetControlOutletValue", "class_process_1_1_set_control_outlet_value.html", null ],
       [ "Process::SetControlValue", "class_process_1_1_set_control_value.html", null ],
+      [ "Process::SetUpmix", "class_process_1_1_set_upmix.html", null ],
       [ "Scenario::Command::AddLayerInNewSlot", "class_scenario_1_1_command_1_1_add_layer_in_new_slot.html", null ],
       [ "Scenario::Command::AddLayerModelToSlot", "class_scenario_1_1_command_1_1_add_layer_model_to_slot.html", null ],
       [ "Scenario::Command::AddOnlyProcessToInterval", "class_scenario_1_1_command_1_1_add_only_process_to_interval.html", null ],
@@ -602,6 +615,8 @@ var hierarchy =
       [ "Spline3D::ChangeSpline", "class_spline3_d_1_1_change_spline.html", null ],
       [ "Spline::ChangeSpline", "class_spline_1_1_change_spline.html", null ],
       [ "score::AggregateCommand", "classscore_1_1_aggregate_command.html", [
+        [ "Audio::ChangeRouting", "class_audio_1_1_change_routing.html", null ],
+        [ "Audio::SetPortGainMacro", "class_audio_1_1_set_port_gain_macro.html", null ],
         [ "ControlSurface::AddControlMacro", "class_control_surface_1_1_add_control_macro.html", null ],
         [ "Dataflow::CreateModulation", "class_dataflow_1_1_create_modulation.html", null ],
         [ "Dataflow::RemoveCables", "class_dataflow_1_1_remove_cables.html", null ],
@@ -684,6 +699,7 @@ var hierarchy =
     [ "score::CommandData", "structscore_1_1_command_data.html", null ],
     [ "score::CommandFactory_QtInterface", "classscore_1_1_command_factory___qt_interface.html", [
       [ "score_lib_process", "classscore__lib__process.html", null ],
+      [ "score_plugin_audio", "classscore__plugin__audio.html", null ],
       [ "score_plugin_automation", "classscore__plugin__automation.html", null ],
       [ "score_plugin_controlsurface", "classscore__plugin__controlsurface.html", null ],
       [ "score_plugin_curve", "classscore__plugin__curve.html", null ],
@@ -1362,6 +1378,7 @@ var hierarchy =
     [ "oscr::function_argument< F >", "structoscr_1_1function__argument.html", null ],
     [ "oscr::function_argument< std::function< R(Arg)> >", "structoscr_1_1function__argument_3_01std_1_1function_3_01_r_07_arg_08_4_01_4.html", null ],
     [ "FW_T< Factory_T, Types_T >", "struct_f_w___t.html", null ],
+    [ "score::GainScale", "structscore_1_1_gain_scale.html", null ],
     [ "Ui::Monitor::Buffer::GatherParams", "struct_ui_1_1_monitor_1_1_buffer_1_1_gather_params.html", null ],
     [ "Ui::Monitor::Buffer::GatherPass", "class_ui_1_1_monitor_1_1_buffer_1_1_gather_pass.html", null ],
     [ "Ui::Monitor::Buffer::GatherPlan", "struct_ui_1_1_monitor_1_1_buffer_1_1_gather_plan.html", null ],
@@ -2804,6 +2821,7 @@ var hierarchy =
       ] ],
       [ "Faust::UpdateUI< Proc, SetInit, Synth >", "struct_faust_1_1_update_u_i.html", null ]
     ] ],
+    [ "Execution::Telemetry::Meter", "struct_execution_1_1_telemetry_1_1_meter.html", null ],
     [ "Execution::TapMonitor::Midi", "struct_execution_1_1_tap_monitor_1_1_midi.html", null ],
     [ "Nodes::Looper::midi_control", "struct_nodes_1_1_looper_1_1midi__control.html", null ],
     [ "Nodes::Looper::midi_export", "struct_nodes_1_1_looper_1_1midi__export.html", null ],
@@ -3114,7 +3132,7 @@ var hierarchy =
       [ "Media::Sound::WaveformRenderer", "class_media_1_1_sound_1_1_waveform_renderer.html", null ],
       [ "Midi::Executor::Component", "class_midi_1_1_executor_1_1_component.html", null ],
       [ "Midi::Presenter", "class_midi_1_1_presenter.html", null ],
-      [ "Mixer::AudioDeviceSlider", "class_mixer_1_1_audio_device_slider.html", null ],
+      [ "Mixer::PortStrip", "class_mixer_1_1_port_strip.html", null ],
       [ "Nodal::HierarchyManager", "class_nodal_1_1_hierarchy_manager.html", [
         [ "Nodal::NodalExecutor", "class_nodal_1_1_nodal_executor.html", null ]
       ] ],
@@ -3322,8 +3340,8 @@ var hierarchy =
     [ "Path< Media::Sound::ProcessModel >", "class_path.html", null ],
     [ "Path< Media::Step::Model >", "class_path.html", null ],
     [ "Path< Midi::ProcessModel >", "class_path.html", null ],
-    [ "Path< Model >", "class_path.html", null ],
     [ "Path< model >", "class_path.html", null ],
+    [ "Path< Model >", "class_path.html", null ],
     [ "Path< model_t >", "class_path.html", null ],
     [ "Path< Nodal::Model >", "class_path.html", null ],
     [ "Path< Note >", "class_path.html", null ],
@@ -3331,6 +3349,7 @@ var hierarchy =
     [ "Path< Pd::ProcessModel >", "class_path.html", null ],
     [ "Path< PointModel >", "class_path.html", null ],
     [ "Path< Port >", "class_path.html", null ],
+    [ "Path< Process::AudioOutlet >", "class_path.html", null ],
     [ "Path< Process::Cable >", "class_path.html", null ],
     [ "Path< Process::ControlInlet >", "class_path.html", null ],
     [ "Path< Process::ControlOutlet >", "class_path.html", null ],
@@ -3409,6 +3428,7 @@ var hierarchy =
     [ "avnd_tools::DeviceRecorder::player_thread", "structavnd__tools_1_1_device_recorder_1_1player__thread.html", null ],
     [ "Execution::PlayFromIntervalScenarioPruner", "struct_execution_1_1_play_from_interval_scenario_pruner.html", null ],
     [ "Dataset::DataView::Playhead", "struct_dataset_1_1_data_view_1_1_playhead.html", null ],
+    [ "Execution::TelemetryInterface::Playhead", "struct_execution_1_1_telemetry_interface_1_1_playhead.html", null ],
     [ "Scenario::PlayToolState", "class_scenario_1_1_play_tool_state.html", null ],
     [ "llvm::orc::ObjectLinkingLayer::Plugin", null, [
       [ "Jit::RuntimeInterposePlugin", "class_jit_1_1_runtime_interpose_plugin.html", null ]
@@ -3493,6 +3513,7 @@ var hierarchy =
     [ "vst3::PortCreationVisitor", "structvst3_1_1_port_creation_visitor.html", null ],
     [ "LocalTree::ScriptableProcessBase::PortEntry", "struct_local_tree_1_1_scriptable_process_base_1_1_port_entry.html", null ],
     [ "Library::PortFilter", "struct_library_1_1_port_filter.html", null ],
+    [ "Audio::PortGainGesture", "class_audio_1_1_port_gain_gesture.html", null ],
     [ "Process::PortItemLayout", "struct_process_1_1_port_item_layout.html", null ],
     [ "Scenario::Command::PortSignature", "struct_scenario_1_1_command_1_1_port_signature.html", null ],
     [ "Execution::PortTap", "class_execution_1_1_port_tap.html", null ],
@@ -3692,6 +3713,9 @@ var hierarchy =
     [ "score::puppet::puppet_arguments", "structscore_1_1puppet_1_1puppet__arguments.html", null ],
     [ "boost::spirit::traits::push_back_container< QString, QChar >", "structboost_1_1spirit_1_1traits_1_1push__back__container_3_01_q_string_00_01_q_char_01_4.html", null ],
     [ "Scenario::PutLayerModelToFront", "class_scenario_1_1_put_layer_model_to_front.html", null ],
+    [ "QAbstractButton", null, [
+      [ "Mixer::StripTitle", "class_mixer_1_1_strip_title.html", null ]
+    ] ],
     [ "QAbstractItemModel", null, [
       [ "Explorer::AddressItemModel", "class_explorer_1_1_address_item_model.html", null ],
       [ "Library::PresetItemModel", "class_library_1_1_preset_item_model.html", null ],
@@ -3825,7 +3849,7 @@ var hierarchy =
       [ "score::SettingsView< score::SettingsDelegateModel >", "classscore_1_1_settings_view.html", null ],
       [ "Dataset::ImportDialog", "class_dataset_1_1_import_dialog.html", null ],
       [ "Device::AddressDialog", "class_device_1_1_address_dialog.html", [
-        [ "Dataflow::AudioAddressDialog", "class_dataflow_1_1_audio_address_dialog.html", null ],
+        [ "Audio::BusDialog", "class_audio_1_1_bus_dialog.html", null ],
         [ "Explorer::AddressEditDialog", "class_explorer_1_1_address_edit_dialog.html", null ]
       ] ],
       [ "Explorer::DeviceEditDialog", "class_explorer_1_1_device_edit_dialog.html", null ],
@@ -4282,6 +4306,9 @@ var hierarchy =
       [ "Execution::ExecutionController", "class_execution_1_1_execution_controller.html", null ],
       [ "Execution::PlayContextMenu", "class_execution_1_1_play_context_menu.html", null ],
       [ "Execution::SetupContext", "struct_execution_1_1_setup_context.html", null ],
+      [ "Execution::TelemetryInterface", "class_execution_1_1_telemetry_interface.html", [
+        [ "Execution::Telemetry", "class_execution_1_1_telemetry.html", null ]
+      ] ],
       [ "Explorer::ExplorationWorker", "class_explorer_1_1_exploration_worker.html", null ],
       [ "Explorer::ExplorationWorkerWrapper< OnSuccess >", "class_explorer_1_1_exploration_worker_wrapper.html", null ],
       [ "Explorer::ListeningHandler", "class_explorer_1_1_listening_handler.html", [
@@ -5008,14 +5035,16 @@ var hierarchy =
     [ "ossia::qt_property_converter< State::AddressAccessor >", "structossia_1_1qt__property__converter_3_01_state_1_1_address_accessor_01_4.html", null ],
     [ "ossia::qt_property_converter<::TimeVal >", "structossia_1_1qt__property__converter_3_1_1_time_val_01_4.html", null ],
     [ "QTabBar", null, [
-      [ "Mixer::MixerTabBar", "class_mixer_1_1_mixer_tab_bar.html", null ],
       [ "Process::ScriptTabBar", "class_process_1_1_script_tab_bar.html", null ],
       [ "score::DocumentTabBar", "classscore_1_1_document_tab_bar.html", null ],
       [ "score::ViewTabBar", "classscore_1_1_view_tab_bar.html", null ]
     ] ],
+    [ "QTableView", null, [
+      [ "Audio::RoutingBusTable", "class_audio_1_1_routing_bus_table.html", null ],
+      [ "Audio::RoutingGrid", "class_audio_1_1_routing_grid.html", null ]
+    ] ],
     [ "QTabWidget", null, [
       [ "Dataset::SettingsTabs", "class_dataset_1_1_settings_tabs.html", null ],
-      [ "Mixer::MixerPanel", "class_mixer_1_1_mixer_panel.html", null ],
       [ "Process::ScriptTabWidget", "class_process_1_1_script_tab_widget.html", null ],
       [ "score::DocumentTabWidget", "classscore_1_1_document_tab_widget.html", null ]
     ] ],
@@ -5028,6 +5057,7 @@ var hierarchy =
     [ "QToolButton", null, [
       [ "Dataset::ChipButton", "class_dataset_1_1_chip_button.html", null ],
       [ "Inspector::MenuButton", "class_inspector_1_1_menu_button.html", null ],
+      [ "Mixer::ColorToggle", "class_mixer_1_1_color_toggle.html", null ],
       [ "SelectionButton", "class_selection_button.html", null ],
       [ "score::ArrowButton", "classscore_1_1_arrow_button.html", null ],
       [ "score::DragOverToolButton", "structscore_1_1_drag_over_tool_button.html", null ],
@@ -5098,6 +5128,8 @@ var hierarchy =
       ] ],
       [ "State::NumericDomainWidget< float >", "class_state_1_1_numeric_domain_widget.html", null ],
       [ "WidgetWrapper< Explorer::AddressSettingsWidget >", "class_widget_wrapper.html", null ],
+      [ "Audio::ChannelPicker", "class_audio_1_1_channel_picker.html", null ],
+      [ "Audio::RoutingMatrix", "class_audio_1_1_routing_matrix.html", null ],
       [ "Dataflow::ConnectionsWidget", "class_dataflow_1_1_connections_widget.html", null ],
       [ "Dataflow::PortTooltip", "class_dataflow_1_1_port_tooltip.html", null ],
       [ "Dataset::ColumnChart", "class_dataset_1_1_column_chart.html", null ],
@@ -5188,8 +5220,11 @@ var hierarchy =
       [ "Library::ProjectLibraryWidget", "class_library_1_1_project_library_widget.html", null ],
       [ "Library::SystemLibraryWidget", "class_library_1_1_system_library_widget.html", null ],
       [ "Media::Sound::AudioPreviewWidget", "class_media_1_1_sound_1_1_audio_preview_widget.html", null ],
-      [ "Mixer::AudioBusWidget", "class_mixer_1_1_audio_bus_widget.html", null ],
-      [ "Mixer::AudioDeviceSlider", "class_mixer_1_1_audio_device_slider.html", null ],
+      [ "Mixer::MixerPanel", "class_mixer_1_1_mixer_panel.html", null ],
+      [ "Mixer::Strip", "class_mixer_1_1_strip.html", [
+        [ "Mixer::BusStrip", "class_mixer_1_1_bus_strip.html", null ],
+        [ "Mixer::PortStrip", "class_mixer_1_1_port_strip.html", null ]
+      ] ],
       [ "Patternist::Editor", "class_patternist_1_1_editor.html", null ],
       [ "Pd::UiWrapper", "struct_pd_1_1_ui_wrapper.html", null ],
       [ "Process::AddressAccessorEditWidget", "class_process_1_1_address_accessor_edit_widget.html", null ],
@@ -5248,8 +5283,10 @@ var hierarchy =
       [ "score::CentralViewStack", "classscore_1_1_central_view_stack.html", null ],
       [ "score::CollapsibleSection", "classscore_1_1_collapsible_section.html", null ],
       [ "score::DoubleSlider", "classscore_1_1_double_slider.html", [
-        [ "Mixer::AudioSliderWidget", "class_mixer_1_1_audio_slider_widget.html", null ],
-        [ "Mixer::PanSliderWidget", "class_mixer_1_1_pan_slider_widget.html", null ],
+        [ "Mixer::DragSlider", "class_mixer_1_1_drag_slider.html", [
+          [ "Mixer::GainFader", "class_mixer_1_1_gain_fader.html", null ],
+          [ "Mixer::PanSlider", "class_mixer_1_1_pan_slider.html", null ]
+        ] ],
         [ "score::SpeedSlider", "structscore_1_1_speed_slider.html", null ],
         [ "score::ValueDoubleSlider", "structscore_1_1_value_double_slider.html", [
           [ "WidgetFactory::NormalizedSlider< Normalizer >", "struct_widget_factory_1_1_normalized_slider.html", null ]
@@ -5269,6 +5306,7 @@ var hierarchy =
         [ "score::ValueSlider", "structscore_1_1_value_slider.html", null ]
       ] ],
       [ "score::InteractiveLabel", "classscore_1_1_interactive_label.html", null ],
+      [ "score::LevelMeter", "classscore_1_1_level_meter.html", null ],
       [ "score::NavigationBar", "classscore_1_1_navigation_bar.html", null ],
       [ "score::NotificationCard", "classscore_1_1_notification_card.html", null ],
       [ "score::NotificationMore", "classscore_1_1_notification_more.html", null ],
@@ -5391,6 +5429,8 @@ var hierarchy =
     [ "RootLayout", null, [
       [ "oscr::RootItem< Info, RootLayout >", "structoscr_1_1_root_item.html", null ]
     ] ],
+    [ "Audio::RoutingState", "struct_audio_1_1_routing_state.html", null ],
+    [ "Audio::RoutingState::Row", "struct_audio_1_1_routing_state_1_1_row.html", null ],
     [ "Recording::RecordingPanelWidget::Row", "struct_recording_1_1_recording_panel_widget_1_1_row.html", null ],
     [ "Dataset::DataView::RowColumn", "struct_dataset_1_1_data_view_1_1_row_column.html", null ],
     [ "Dataset::RowFilter", "struct_dataset_1_1_row_filter.html", null ],
@@ -5424,7 +5464,9 @@ var hierarchy =
     [ "Dataset::SavedOutlets", "struct_dataset_1_1_saved_outlets.html", null ],
     [ "Dataflow::SavedPort", "struct_dataflow_1_1_saved_port.html", null ],
     [ "Protocols::MIDIDevices::Scale", "struct_protocols_1_1_m_i_d_i_devices_1_1_scale.html", null ],
-    [ "Ui::VUMeter::Scale", "struct_ui_1_1_v_u_meter_1_1_scale.html", null ],
+    [ "score::metering::Scale", "structscore_1_1metering_1_1_scale.html", [
+      [ "Ui::VUMeter::Scale", "struct_ui_1_1_v_u_meter_1_1_scale.html", null ]
+    ] ],
     [ "Protocols::FixtureDatabase::Scan", "struct_protocols_1_1_fixture_database_1_1_scan.html", null ],
     [ "score::gfx::ScatterSource", "structscore_1_1gfx_1_1_scatter_source.html", null ],
     [ "Scenario::ScenarioBeingCopied", "struct_scenario_1_1_scenario_being_copied.html", null ],
@@ -5841,7 +5883,7 @@ var hierarchy =
     [ "Threedim::TextureToBuffer", "class_threedim_1_1_texture_to_buffer.html", null ],
     [ "Ui::Monitor::ThirdOctave", "struct_ui_1_1_monitor_1_1_third_octave.html", null ],
     [ "score::ThreadPool", "classscore_1_1_thread_pool.html", null ],
-    [ "Process::Monitoring::Tick", "struct_process_1_1_monitoring_1_1_tick.html", null ],
+    [ "score::metering::Tick", "structscore_1_1metering_1_1_tick.html", null ],
     [ "Execution::Settings::TickPolicies", "struct_execution_1_1_settings_1_1_tick_policies.html", null ],
     [ "ossia::time_sync_callback", null, [
       [ "Execution::FinishCallback", "struct_execution_1_1_finish_callback.html", null ],
@@ -6072,6 +6114,7 @@ var hierarchy =
     [ "oscr::update_control_out_value_in_ui< Node >", "structoscr_1_1update__control__out__value__in__ui.html", null ],
     [ "oscr::update_control_value_in_ui< Node >", "structoscr_1_1update__control__value__in__ui.html", null ],
     [ "WidgetFactory::UpdatingNormalizer< Norm_T, Slider_T >", "struct_widget_factory_1_1_updating_normalizer.html", null ],
+    [ "Audio::Settings::UsedPortNames", "class_audio_1_1_settings_1_1_used_port_names.html", null ],
     [ "vcg::UsedTypes", null, [
       [ "Threedim::TUsedTypes", "struct_threedim_1_1_t_used_types.html", null ]
     ] ],

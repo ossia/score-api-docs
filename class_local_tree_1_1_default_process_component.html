@@ -104,6 +104,7 @@ $(document).ready(function(){initNavTree('class_local_tree_1_1_default_process_c
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="class_local_tree_1_1_default_process_component-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">LocalTree::DefaultProcessComponent Class Reference<span class="mlabels"><span class="mlabel">final</span></span></div></div>
 </div><!--header-->
@@ -125,6 +126,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a099614781d3c2de41e624febd2690172" id="r_a099614781d3c2de41e624febd2690172"><td class="memItemLeft" align="right" valign="top"><a id="a099614781d3c2de41e624febd2690172" name="a099614781d3c2de41e624febd2690172"></a>
 &#160;</td><td class="memItemRight" valign="bottom"><b>DefaultProcessComponent</b> (ossia::net::node_base &amp;node, <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;proc, const <a class="el" href="structscore_1_1_document_context.html">score::DocumentContext</a> &amp;doc, QObject *parent)</td></tr>
 <tr class="separator:a099614781d3c2de41e624febd2690172"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a416be2cf50a1088496cac262c7f24805" id="r_a416be2cf50a1088496cac262c7f24805"><td class="memItemLeft" align="right" valign="top"><a id="a416be2cf50a1088496cac262c7f24805" name="a416be2cf50a1088496cac262c7f24805"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>disconnectOutlets</b> ()</td></tr>
+<tr class="separator:a416be2cf50a1088496cac262c7f24805"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4da4597074c255743da42e46d56ed1be" id="r_a4da4597074c255743da42e46d56ed1be"><td class="memItemLeft" align="right" valign="top"><a id="a4da4597074c255743da42e46d56ed1be" name="a4da4597074c255743da42e46d56ed1be"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>recompute</b> ()</td></tr>
 <tr class="separator:a4da4597074c255743da42e46d56ed1be"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -152,6 +156,13 @@ template&lt;typename... Args&gt; </td></tr>
 <tr class="memitem:ad5c21a95207c6e6a10adec6b27d1b5b4 inherit pub_methods_class_process_1_1_process_component_base" id="r_ad5c21a95207c6e6a10adec6b27d1b5b4"><td class="memItemLeft" align="right" valign="top">
 ProcessBase_T &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>process</b> () const</td></tr>
 <tr class="separator:ad5c21a95207c6e6a10adec6b27d1b5b4 inherit pub_methods_class_process_1_1_process_component_base"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Public Attributes</h2></td></tr>
+<tr class="memitem:a58c3b3736d204201080c3584c49ed400" id="r_a58c3b3736d204201080c3584c49ed400"><td class="memItemLeft" align="right" valign="top"><a id="a58c3b3736d204201080c3584c49ed400" name="a58c3b3736d204201080c3584c49ed400"></a>
+std::vector&lt; QMetaObject::Connection &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_execution</b></td></tr>
+<tr class="memdesc:a58c3b3736d204201080c3584c49ed400"><td class="mdescLeft">&#160;</td><td class="mdescRight">From the outlets to the parameters in m_properties. <br /></td></tr>
+<tr class="separator:a58c3b3736d204201080c3584c49ed400"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>

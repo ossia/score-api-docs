@@ -133,6 +133,8 @@ Namespaces</h2></td></tr>
 <tr class="memitem:namespacescore_1_1gfx" id="r_namespacescore_1_1gfx"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1gfx.html">gfx</a></td></tr>
 <tr class="memdesc:namespacescore_1_1gfx"><td class="mdescLeft">&#160;</td><td class="mdescRight">Graphics rendering pipeline for ossia score. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:namespacescore_1_1metering" id="r_namespacescore_1_1metering"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1metering.html">metering</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespacescore_1_1note__values" id="r_namespacescore_1_1note__values"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1note__values.html">note_values</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:namespacescore_1_1_project_info" id="r_namespacescore_1_1_project_info"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore_1_1_project_info.html">ProjectInfo</a></td></tr>
@@ -474,6 +476,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_form_widget.html">FormWidget</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_gain_scale.html">GainScale</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_generic_component.html">GenericComponent</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A component that has a reference to a specific context object.  <a href="classscore_1_1_generic_component.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -604,6 +608,8 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_layout_selection.html">LayoutSelection</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1lazy__init__t.html">lazy_init_t</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_level_meter.html">LevelMeter</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_license_info.html">LicenseInfo</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A third-party component shipped with score and its license.  <a href="structscore_1_1_license_info.html#details">More...</a><br /></td></tr>
@@ -1463,6 +1469,10 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>toNumber</b> (int 
 template&lt;typename T &gt; </td></tr>
 <tr class="memitem:ab048638063c5cfe9d7de1185928b3e65"><td class="memTemplItemLeft" align="right" valign="top">double&#160;</td><td class="memTemplItemRight" valign="bottom"><b>operator*</b> (double lhs, const <a class="el" href="structscore_1_1_value_assigner.html">ValueAssigner</a>&lt; T &gt; &amp;rhs) noexcept</td></tr>
 <tr class="separator:ab048638063c5cfe9d7de1185928b3e65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62b268fefa8465f7217818c4d8b60aa0" id="r_a62b268fefa8465f7217818c4d8b60aa0"><td class="memItemLeft" align="right" valign="top"><a id="a62b268fefa8465f7217818c4d8b60aa0" name="a62b268fefa8465f7217818c4d8b60aa0"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>drawToggleCell</b> (QPainter &amp;p, const QRectF &amp;r, bool on, const QString &amp;text)</td></tr>
+<tr class="memdesc:a62b268fefa8465f7217818c4d8b60aa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">A cell that is on or off, as grids of toggles show it. <br /></td></tr>
+<tr class="separator:a62b268fefa8465f7217818c4d8b60aa0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adb7b1132a5013c8ee6f959bee4436405" id="r_adb7b1132a5013c8ee6f959bee4436405"><td class="memTemplParams" colspan="2">template&lt;typename T &gt; </td></tr>
 <tr class="memitem:adb7b1132a5013c8ee6f959bee4436405"><td class="memTemplItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacescore.html#adb7b1132a5013c8ee6f959bee4436405">component</a> (const <a class="el" href="structscore_1_1_components.html">score::Components</a> &amp;c)</td></tr>
 <tr class="memdesc:adb7b1132a5013c8ee6f959bee4436405"><td class="mdescLeft">&#160;</td><td class="mdescRight">component Fetch a <a class="el" href="classscore_1_1_component.html" title="A component adds custom data to an Entity.">Component</a> from <a class="el" href="structscore_1_1_components.html">Components</a> by type  <br /></td></tr>
@@ -1701,6 +1711,19 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>singleDroppedFile<
 <tr class="separator:ac0b93073d7360ee37a70b73b34bf66a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a27c38dbcc5dd7e0f4451aec558f63066" id="r_a27c38dbcc5dd7e0f4451aec558f63066"><td class="memItemLeft" align="right" valign="top">QStringList&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a27c38dbcc5dd7e0f4451aec558f63066">folderFiles</a> (const QString &amp;folder, const QStringList &amp;nameFilters, bool recursive=false)</td></tr>
 <tr class="separator:a27c38dbcc5dd7e0f4451aec558f63066"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a31d2e908e507f278aa69953bb06e69cc" id="r_a31d2e908e507f278aa69953bb06e69cc"><td class="memItemLeft" align="right" valign="top"><a id="a31d2e908e507f278aa69953bb06e69cc" name="a31d2e908e507f278aa69953bb06e69cc"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>gainToText</b> (double gain)</td></tr>
+<tr class="memdesc:a31d2e908e507f278aa69953bb06e69cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">"-6.0 dB", "-inf dB" <br /></td></tr>
+<tr class="separator:a31d2e908e507f278aa69953bb06e69cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa09b62ea6c3489fb88b3b28c6c7a4605" id="r_aa09b62ea6c3489fb88b3b28c6c7a4605"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#aa09b62ea6c3489fb88b3b28c6c7a4605">gainTextNumber</a> (QString text)</td></tr>
+<tr class="separator:aa09b62ea6c3489fb88b3b28c6c7a4605"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c120cf43b8b8c80660c5cbdeb5eb7b6" id="r_a4c120cf43b8b8c80660c5cbdeb5eb7b6"><td class="memItemLeft" align="right" valign="top"><a id="a4c120cf43b8b8c80660c5cbdeb5eb7b6" name="a4c120cf43b8b8c80660c5cbdeb5eb7b6"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>isSilenceText</b> (const QString &amp;number) noexcept</td></tr>
+<tr class="separator:a4c120cf43b8b8c80660c5cbdeb5eb7b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6368fc609f46d6a944d0e84c7de7994a" id="r_a6368fc609f46d6a944d0e84c7de7994a"><td class="memItemLeft" align="right" valign="top"><a id="a6368fc609f46d6a944d0e84c7de7994a" name="a6368fc609f46d6a944d0e84c7de7994a"></a>
+std::optional&lt; double &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>gainFromText</b> (const QString &amp;text)</td></tr>
+<tr class="memdesc:a6368fc609f46d6a944d0e84c7de7994a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The linear gain for "-6", "-1,5", "-6 dB" or "-inf", if it is one. <br /></td></tr>
+<tr class="separator:a6368fc609f46d6a944d0e84c7de7994a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abc4be92b21a9f09788a9635db1260af8" id="r_abc4be92b21a9f09788a9635db1260af8"><td class="memItemLeft" align="right" valign="top"><a id="abc4be92b21a9f09788a9635db1260af8" name="abc4be92b21a9f09788a9635db1260af8"></a>
 QStringList&#160;</td><td class="memItemRight" valign="bottom"><b>list_ipv4_for_connecting</b> () noexcept</td></tr>
 <tr class="separator:abc4be92b21a9f09788a9635db1260af8"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3092,6 +3115,33 @@ template&lt;typename T &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>The readable files of <code>folder</code> matching <code>nameFilters</code> ("*.wav"; all files when empty), as paths relative to it, in natural order. What indexes a folder's files and what shows them use this, so that the same number is the same file in both. </p>
+
+</div>
+</div>
+<a id="aa09b62ea6c3489fb88b3b28c6c7a4605" name="aa09b62ea6c3489fb88b3b28c6c7a4605"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa09b62ea6c3489fb88b3b28c6c7a4605">&#9670;&#160;</a></span>gainTextNumber()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString score::gainTextNumber </td>
+          <td>(</td>
+          <td class="paramtype">QString&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The number in a typed gain, with a point for the decimals: "-1,5 dB" is "-1.5". A unit that is still being typed is left out too. </p>
 
 </div>
 </div>

@@ -438,6 +438,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_primaryFree</b> {tr
 uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_restores</b> {}</td></tr>
 <tr class="memdesc:ae1b52f2cd894291ce45c3196837646d1"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="struct_l_v2_1_1_instance_handle.html#af99c7a65ca9d07ece16964ed9b41b2e1">InstanceHandle::restores</a> of that instance, when its controls came. <br /></td></tr>
 <tr class="separator:ae1b52f2cd894291ce45c3196837646d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a912a3499beed6bfc78acb39211e950" id="r_a3a912a3499beed6bfc78acb39211e950"><td class="memItemLeft" align="right" valign="top">ossia::triple_buffer&lt; ossia::float_vector &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_l_v2_1_1lv2__node.html#a3a912a3499beed6bfc78acb39211e950">ui_controls</a></td></tr>
+<tr class="separator:a3a912a3499beed6bfc78acb39211e950"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad05020e763c4ab9ad39c88ac5824c5ac" id="r_ad05020e763c4ab9ad39c88ac5824c5ac"><td class="memItemLeft" align="right" valign="top"><a id="ad05020e763c4ab9ad39c88ac5824c5ac" name="ad05020e763c4ab9ad39c88ac5824c5ac"></a>
 struct <a class="el" href="struct_l_v2_1_1lv2__node_1_1buffer__span.html">LV2::lv2_node::buffer_span</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_span</b></td></tr>
 <tr class="separator:ad05020e763c4ab9ad39c88ac5824c5ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -1448,6 +1450,23 @@ template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
       </table>
 </div><div class="memdoc">
 <p>What the UI of the plug-in and the plug-in say to each other, when it has one. Set on the main thread before the node runs. </p>
+
+</div>
+</div>
+<a id="a3a912a3499beed6bfc78acb39211e950" name="a3a912a3499beed6bfc78acb39211e950"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a912a3499beed6bfc78acb39211e950">&#9670;&#160;</a></span>ui_controls</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename OnExecStart , typename OnExecFinished &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">ossia::triple_buffer&lt;ossia::float_vector&gt; <a class="el" href="struct_l_v2_1_1lv2__node.html">LV2::lv2_node</a>&lt; OnExecStart, OnExecFinished &gt;::ui_controls</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The control outputs of the latest tick, for the interface. Every slot is sized at construction, so that publishing never allocates. </p>
 
 </div>
 </div>

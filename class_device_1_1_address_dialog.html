@@ -114,8 +114,8 @@ Inheritance diagram for Device::AddressDialog:</div>
  <div class="center">
   <img src="class_device_1_1_address_dialog.png" usemap="#Device::AddressDialog_map" alt=""/>
   <map id="Device::AddressDialog_map" name="Device::AddressDialog_map">
-<area href="class_dataflow_1_1_audio_address_dialog.html" alt="Dataflow::AudioAddressDialog" shape="rect" coords="0,112,183,136"/>
-<area href="class_explorer_1_1_address_edit_dialog.html" alt="Explorer::AddressEditDialog" shape="rect" coords="193,112,376,136"/>
+<area href="class_audio_1_1_bus_dialog.html" alt="Audio::BusDialog" shape="rect" coords="0,112,170,136"/>
+<area href="class_explorer_1_1_address_edit_dialog.html" alt="Explorer::AddressEditDialog" shape="rect" coords="180,112,350,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -124,7 +124,74 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:addc2f5b75ca8829baecde6fc944bc139" id="r_addc2f5b75ca8829baecde6fc944bc139"><td class="memItemLeft" align="right" valign="top"><a id="addc2f5b75ca8829baecde6fc944bc139" name="addc2f5b75ca8829baecde6fc944bc139"></a>
 virtual <a class="el" href="struct_device_1_1_address_settings.html">Device::AddressSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><b>getSettings</b> () const =0</td></tr>
 <tr class="separator:addc2f5b75ca8829baecde6fc944bc139"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7c7e8e334e4a209d23bb5bd7fe561a79" id="r_a7c7e8e334e4a209d23bb5bd7fe561a79"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_address_dialog.html#a7c7e8e334e4a209d23bb5bd7fe561a79">setAddress</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;)</td></tr>
+<tr class="memdesc:a7c7e8e334e4a209d23bb5bd7fe561a79"><td class="mdescLeft">&#160;</td><td class="mdescRight">Where the edited address is, for the dialogs that check its name.  <br /></td></tr>
+<tr class="separator:a7c7e8e334e4a209d23bb5bd7fe561a79"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afbd02a6621a89f5289e166f1151eb425" id="r_afbd02a6621a89f5289e166f1151eb425"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_device_1_1_address_dialog.html#afbd02a6621a89f5289e166f1151eb425">setParentAddress</a> (const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;)</td></tr>
+<tr class="memdesc:afbd02a6621a89f5289e166f1151eb425"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same, when adding one: where it goes.  <br /></td></tr>
+<tr class="separator:afbd02a6621a89f5289e166f1151eb425"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a7c7e8e334e4a209d23bb5bd7fe561a79" name="a7c7e8e334e4a209d23bb5bd7fe561a79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c7e8e334e4a209d23bb5bd7fe561a79">&#9670;&#160;</a></span>setAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Device::AddressDialog::setAddress </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Where the edited address is, for the dialogs that check its name. </p>
+
+<p>Reimplemented in <a class="el" href="class_audio_1_1_bus_dialog.html#a19da74af7ba72b3146a17ec8445d1ba6">Audio::BusDialog</a>.</p>
+
+</div>
+</div>
+<a id="afbd02a6621a89f5289e166f1151eb425" name="afbd02a6621a89f5289e166f1151eb425"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbd02a6621a89f5289e166f1151eb425">&#9670;&#160;</a></span>setParentAddress()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void Device::AddressDialog::setParentAddress </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_state_1_1_address.html">State::Address</a> &amp;&#160;</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Same, when adding one: where it goes. </p>
+
+<p>Reimplemented in <a class="el" href="class_audio_1_1_bus_dialog.html#a2d25e46ac49a1c6b0db4eeafd54a1d5d">Audio::BusDialog</a>.</p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_protocol_settings_widget_8hpp_source.html">ProtocolSettingsWidget.hpp</a></li>
 <li><b>ProtocolSettingsWidget.cpp</b></li>

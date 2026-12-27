@@ -136,18 +136,25 @@ QStringList&#160;</td><td class="memItemRight" valign="bottom"><b>content</b> ()
 <tr class="memitem:a8cda697a2298cd48e243d7af58894ebd" id="r_a8cda697a2298cd48e243d7af58894ebd"><td class="memItemLeft" align="right" valign="top"><a id="a8cda697a2298cd48e243d7af58894ebd" name="a8cda697a2298cd48e243d7af58894ebd"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>sameContent</b> (const QStringList &amp;values)</td></tr>
 <tr class="separator:a8cda697a2298cd48e243d7af58894ebd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1d27d1766f136f4d175034c9265143fb" id="r_a1d27d1766f136f4d175034c9265143fb"><td class="memItemLeft" align="right" valign="top"><a id="a1d27d1766f136f4d175034c9265143fb" name="a1d27d1766f136f4d175034c9265143fb"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>on_add</b> (const QString &amp;name)</td></tr>
-<tr class="separator:a1d27d1766f136f4d175034c9265143fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acf8ae24bcbc29816bb999546b0ca1441" id="r_acf8ae24bcbc29816bb999546b0ca1441"><td class="memItemLeft" align="right" valign="top"><a id="acf8ae24bcbc29816bb999546b0ca1441" name="acf8ae24bcbc29816bb999546b0ca1441"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>on_remove</b> ()</td></tr>
 <tr class="separator:acf8ae24bcbc29816bb999546b0ca1441"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a130cca9bf8244b421d9c3fab0c0743" id="r_a1a130cca9bf8244b421d9c3fab0c0743"><td class="memItemLeft" align="right" valign="top"><a id="a1a130cca9bf8244b421d9c3fab0c0743" name="a1a130cca9bf8244b421d9c3fab0c0743"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setCount</b> (int i)</td></tr>
 <tr class="separator:a1a130cca9bf8244b421d9c3fab0c0743"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c263d64312066dd3ded3955c59c6306" id="r_a8c263d64312066dd3ded3955c59c6306"><td class="memItemLeft" align="right" valign="top"><a id="a8c263d64312066dd3ded3955c59c6306" name="a8c263d64312066dd3ded3955c59c6306"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setCountField</b> (QSpinBox &amp;field)</td></tr>
+<tr class="memdesc:a8c263d64312066dd3ded3955c59c6306"><td class="mdescLeft">&#160;</td><td class="mdescRight">The field the number of entries is typed in. <br /></td></tr>
+<tr class="separator:a8c263d64312066dd3ded3955c59c6306"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a853bd2dd4a843fbbbcc858dd3c4b120e" id="r_a853bd2dd4a843fbbbcc858dd3c4b120e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_add_remove_list.html#a853bd2dd4a843fbbbcc858dd3c4b120e">load</a> (const QStringList &amp;names, int size)</td></tr>
+<tr class="separator:a853bd2dd4a843fbbbcc858dd3c4b120e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a437db111b9cb6e6326064b136d7a1639" id="r_a437db111b9cb6e6326064b136d7a1639"><td class="memItemLeft" align="right" valign="top"><a id="a437db111b9cb6e6326064b136d7a1639" name="a437db111b9cb6e6326064b136d7a1639"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>changed</b> ()</td></tr>
 <tr class="separator:a437db111b9cb6e6326064b136d7a1639"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6c989ce85374cb40e4929fbe9ef1d3a" id="r_aa6c989ce85374cb40e4929fbe9ef1d3a"><td class="memItemLeft" align="right" valign="top"><a id="aa6c989ce85374cb40e4929fbe9ef1d3a" name="aa6c989ce85374cb40e4929fbe9ef1d3a"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setSameName</b> (bool(*f)(const QString &amp;, const QString &amp;))</td></tr>
+<tr class="memdesc:aa6c989ce85374cb40e4929fbe9ef1d3a"><td class="mdescLeft">&#160;</td><td class="mdescRight">What makes two names the same one, if they do not have to be identical. <br /></td></tr>
+<tr class="separator:aa6c989ce85374cb40e4929fbe9ef1d3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -155,6 +162,36 @@ Static Public Member Functions</h2></td></tr>
 static void&#160;</td><td class="memItemRight" valign="bottom"><b>sanitize</b> (<a class="el" href="classscore_1_1_add_remove_list.html">AddRemoveList</a> *changed, const <a class="el" href="classscore_1_1_add_remove_list.html">AddRemoveList</a> *other)</td></tr>
 <tr class="separator:a4d33767c26db3b4dfdc0ea85866bab4a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a853bd2dd4a843fbbbcc858dd3c4b120e" name="a853bd2dd4a843fbbbcc858dd3c4b120e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a853bd2dd4a843fbbbcc858dd3c4b120e">&#9670;&#160;</a></span>load()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::AddRemoveList::load </td>
+          <td>(</td>
+          <td class="paramtype">const QStringList &amp;&#160;</td>
+          <td class="paramname"><em>names</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>size</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Shows the saved names, completed to <code>size</code> entries if there are fewer, and their number in the count field. This is no edit: nothing is reported. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_add_remove_list_8hpp_source.html">AddRemoveList.hpp</a></li>
 <li><b>AddRemoveList.cpp</b></li>
