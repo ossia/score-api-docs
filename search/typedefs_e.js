@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['zipprogress_0',['ZipProgress',['../namespacescore.html#af7a698bc64ebdf6edc567a10906b1550',1,'score']]]
+  ['wanted_0',['Wanted',['../class_dataset_1_1_stream_window.html#a7ff473729541c2f043763ccb5e294706',1,'Dataset::StreamWindow']]]
 ];

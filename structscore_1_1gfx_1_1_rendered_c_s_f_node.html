@@ -115,10 +115,15 @@ Inheritance diagram for score::gfx::RenderedCSFNode:</div>
  <div class="center">
   <img src="structscore_1_1gfx_1_1_rendered_c_s_f_node.png" usemap="#score::gfx::RenderedCSFNode_map" alt=""/>
   <map id="score::gfx::RenderedCSFNode_map" name="score::gfx::RenderedCSFNode_map">
-<area href="classscore_1_1gfx_1_1_node_renderer.html" title="Renderer for a given node." alt="score::gfx::NodeRenderer" shape="rect" coords="0,0,183,24"/>
+<area href="classscore_1_1gfx_1_1_node_renderer.html" alt="score::gfx::NodeRenderer" shape="rect" coords="0,0,183,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_rendered_c_s_f_node_1_1_ray_query_state.html">RayQueryState</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a9c17e77dc92ac4813f44d916c13bf400" id="r_a9c17e77dc92ac4813f44d916c13bf400"><td class="memItemLeft" align="right" valign="top"><a id="a9c17e77dc92ac4813f44d916c13bf400" name="a9c17e77dc92ac4813f44d916c13bf400"></a>
@@ -162,6 +167,20 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a66b2b03c8cb6c243e1ce3edcdf2ddf1e" id="r_a66b2b03c8cb6c243e1ce3edcdf2ddf1e"><td class="memItemLeft" align="right" valign="top"><a id="a66b2b03c8cb6c243e1ce3edcdf2ddf1e" name="a66b2b03c8cb6c243e1ce3edcdf2ddf1e"></a>
 std::vector&lt; <a class="el" href="structscore_1_1gfx_1_1_sampler.html">Sampler</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>allSamplers</b> () const noexcept</td></tr>
 <tr class="separator:a66b2b03c8cb6c243e1ce3edcdf2ddf1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae110046304a0d93bcc72f99532b6fa4b" id="r_ae110046304a0d93bcc72f99532b6fa4b"><td class="memItemLeft" align="right" valign="top"><a id="ae110046304a0d93bcc72f99532b6fa4b" name="ae110046304a0d93bcc72f99532b6fa4b"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>runOnceSkippedFrames</b> () const noexcept</td></tr>
+<tr class="memdesc:ae110046304a0d93bcc72f99532b6fa4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Frames in which a "RUN_ONCE" shader did not run its passes. For tests. <br /></td></tr>
+<tr class="separator:ae110046304a0d93bcc72f99532b6fa4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae45ddc885c9871984443ff1055525dba" id="r_ae45ddc885c9871984443ff1055525dba"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_rendered_c_s_f_node.html#ae45ddc885c9871984443ff1055525dba">pictureVersion</a> () const noexcept override</td></tr>
+<tr class="separator:ae45ddc885c9871984443ff1055525dba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a2102a1889a7f34e6fc240e6150b640" id="r_a5a2102a1889a7f34e6fc240e6150b640"><td class="memItemLeft" align="right" valign="top"><a id="a5a2102a1889a7f34e6fc240e6150b640" name="a5a2102a1889a7f34e6fc240e6150b640"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>expressionsCompiled</b> () const noexcept</td></tr>
+<tr class="memdesc:a5a2102a1889a7f34e6fc240e6150b640"><td class="mdescLeft">&#160;</td><td class="mdescRight">How many times a size / count / dispatch expression was compiled. <br /></td></tr>
+<tr class="separator:a5a2102a1889a7f34e6fc240e6150b640"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b7e0b0d45f5a02d4ead120dcf86dd14" id="r_a9b7e0b0d45f5a02d4ead120dcf86dd14"><td class="memItemLeft" align="right" valign="top"><a id="a9b7e0b0d45f5a02d4ead120dcf86dd14" name="a9b7e0b0d45f5a02d4ead120dcf86dd14"></a>
+int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>writeOnlyBytes</b> () const noexcept</td></tr>
+<tr class="memdesc:a9b7e0b0d45f5a02d4ead120dcf86dd14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bytes of the buffers of the first mesh's write_only attributes. <br /></td></tr>
+<tr class="separator:a9b7e0b0d45f5a02d4ead120dcf86dd14"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classscore_1_1gfx_1_1_node_renderer"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classscore_1_1gfx_1_1_node_renderer')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a></td></tr>
 <tr class="memitem:a8403de351fee4cf2990283c63cc8e1c0 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a8403de351fee4cf2990283c63cc8e1c0"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>NodeRenderer</b> (const <a class="el" href="classscore_1_1gfx_1_1_node.html">Node</a> &amp;node)</td></tr>
@@ -176,6 +195,10 @@ virtual <a class="el" href="structscore_1_1gfx_1_1_buffer_view.html">BufferView<
 <tr class="separator:a83c854139961efb13a3bf109b75b5ac5 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0a2730bcef91168ca755cb5e8c6b6dc7 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a0a2730bcef91168ca755cb5e8c6b6dc7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a0a2730bcef91168ca755cb5e8c6b6dc7">inputAboutToFinish</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a> &amp;renderer, const <a class="el" href="structscore_1_1gfx_1_1_port.html">Port</a> &amp;p, QRhiResourceUpdateBatch *&amp;)</td></tr>
 <tr class="separator:a0a2730bcef91168ca755cb5e8c6b6dc7 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe0c9197f17861de2b55b1b621b04c47 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_abe0c9197f17861de2b55b1b621b04c47"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#abe0c9197f17861de2b55b1b621b04c47">renderPassUnchanged</a> (const <a class="el" href="structscore_1_1gfx_1_1_edge.html">Edge</a> &amp;edge) const noexcept</td></tr>
+<tr class="separator:abe0c9197f17861de2b55b1b621b04c47 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc7fe451a74883df9b2d4632e84a9b6c inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_adc7fe451a74883df9b2d4632e84a9b6c"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#adc7fe451a74883df9b2d4632e84a9b6c">inputPictureVersions</a> (const <a class="el" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a> &amp;renderer) const noexcept</td></tr>
+<tr class="separator:adc7fe451a74883df9b2d4632e84a9b6c inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf61e69d0af5eb34b72c09a4f1301aa0 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_aaf61e69d0af5eb34b72c09a4f1301aa0"><td class="memItemLeft" align="right" valign="top">virtual QRhiGraphicsPipeline::CompareOp&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#aaf61e69d0af5eb34b72c09a4f1301aa0">depthCompare</a> () const noexcept</td></tr>
 <tr class="memdesc:aaf61e69d0af5eb34b72c09a4f1301aa0 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="mdescLeft">&#160;</td><td class="mdescRight">The depth compare this renderer's pipeline was built with.  <br /></td></tr>
 <tr class="separator:aaf61e69d0af5eb34b72c09a4f1301aa0 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -198,11 +221,15 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>process</b> (
 <tr class="memitem:a0f79f4b716f7b128d4c677ebfd7433b1 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a0f79f4b716f7b128d4c677ebfd7433b1"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>process</b> (int32_t port, const ossia::scene_spec &amp;v, const void *source_key)</td></tr>
 <tr class="separator:a0f79f4b716f7b128d4c677ebfd7433b1 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c84c9d5c9fd8e49c71c1664e0afb3e6 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a3c84c9d5c9fd8e49c71c1664e0afb3e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a3c84c9d5c9fd8e49c71c1664e0afb3e6">withdrawScene</a> (int32_t port, const void *source_key)</td></tr>
+<tr class="separator:a3c84c9d5c9fd8e49c71c1664e0afb3e6 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac0478272e7a65732be5dc390110af0c9 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_ac0478272e7a65732be5dc390110af0c9"><td class="memItemLeft" align="right" valign="top">const ossia::geometry_spec *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#ac0478272e7a65732be5dc390110af0c9">findGeometryByPort</a> (int32_t port) const</td></tr>
 <tr class="separator:ac0478272e7a65732be5dc390110af0c9 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab20b73db66693b34e16039529290ee33 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_ab20b73db66693b34e16039529290ee33"><td class="memTemplParams" colspan="2">template&lt;typename F &gt; </td></tr>
 <tr class="memitem:ab20b73db66693b34e16039529290ee33 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#ab20b73db66693b34e16039529290ee33">forEachSceneOnPort</a> (int32_t port, F &amp;&amp;fn) const</td></tr>
 <tr class="separator:ab20b73db66693b34e16039529290ee33 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a414bf1959f8731b36332954c06ff3c inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a0a414bf1959f8731b36332954c06ff3c"><td class="memItemLeft" align="right" valign="top">ossia::small_vector&lt; const ossia::scene_spec *, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a0a414bf1959f8731b36332954c06ff3c">mergedSceneInputs</a> () const</td></tr>
+<tr class="separator:a0a414bf1959f8731b36332954c06ff3c inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3b414c533c91f5b07a807440cbf74281 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a3b414c533c91f5b07a807440cbf74281"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a3b414c533c91f5b07a807440cbf74281">seedInitialOutputs</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a> &amp;renderer)</td></tr>
 <tr class="separator:a3b414c533c91f5b07a807440cbf74281 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a678040c3b62a4826ccda7ab77756c8f2 inherit pub_methods_classscore_1_1gfx_1_1_node_renderer" id="r_a678040c3b62a4826ccda7ab77756c8f2"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structscore_1_1gfx_1_1_mesh.html">Mesh</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a678040c3b62a4826ccda7ab77756c8f2">currentMesh</a> () const noexcept</td></tr>
@@ -232,14 +259,18 @@ ossia::small_flat_map&lt; <a class="el" href="classscore_1_1gfx_1_1_node_rendere
 ossia::small_flat_map&lt; <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a672157579c8f03046ba835c2dcfa453a">PortSourceKey</a>, ossia::scene_spec, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_portScenes</b></td></tr>
 <tr class="memdesc:a4cb0d5384dd88c926e446bbaa8e8350c inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="mdescLeft">&#160;</td><td class="mdescRight">Per-(port, source) scene storage. See m_portGeometries comment. <br /></td></tr>
 <tr class="separator:a4cb0d5384dd88c926e446bbaa8e8350c inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63424d73f2ce0f4557d854d1b284b309 inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer" id="r_a63424d73f2ce0f4557d854d1b284b309"><td class="memItemLeft" align="right" valign="top">
+ossia::small_flat_map&lt; <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a672157579c8f03046ba835c2dcfa453a">PortSourceKey</a>, <a class="el" href="structscore_1_1gfx_1_1_node_renderer_1_1_extracted_from.html">ExtractedFrom</a>, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_portExtracted</b></td></tr>
+<tr class="separator:a63424d73f2ce0f4557d854d1b284b309 inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac48193b7a5429b72e49435303814bedf inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer" id="r_ac48193b7a5429b72e49435303814bedf"><td class="memItemLeft" align="right" valign="top">
 ossia::small_vector&lt; <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a30ae9d23cc7c0deb7af0902fb7b3e1db">MergeCacheKey</a>, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_mergeCacheInputs</b></td></tr>
 <tr class="separator:ac48193b7a5429b72e49435303814bedf inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:affcc02e6eb88e72d911153c33d49814a inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer" id="r_affcc02e6eb88e72d911153c33d49814a"><td class="memItemLeft" align="right" valign="top">
 ossia::scene_spec&#160;</td><td class="memItemRight" valign="bottom"><b>m_mergeCacheOutput</b></td></tr>
 <tr class="separator:affcc02e6eb88e72d911153c33d49814a inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6afb0a9380b9f227ba66e167c059a92e inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer" id="r_a6afb0a9380b9f227ba66e167c059a92e"><td class="memItemLeft" align="right" valign="top">ossia::small_flat_map&lt; <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a672157579c8f03046ba835c2dcfa453a">PortSourceKey</a>, std::pair&lt; ossia::geometry_spec, ossia::scene_spec &gt;, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a6afb0a9380b9f227ba66e167c059a92e">m_wrapCache</a></td></tr>
-<tr class="separator:a6afb0a9380b9f227ba66e167c059a92e inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24f6f0763335747f73e149342b0a57ff inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer" id="r_a24f6f0763335747f73e149342b0a57ff"><td class="memItemLeft" align="right" valign="top">
+ossia::small_flat_map&lt; <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a672157579c8f03046ba835c2dcfa453a">PortSourceKey</a>, <a class="el" href="structscore_1_1gfx_1_1_node_renderer_1_1_wrapped_geometry.html">WrappedGeometry</a>, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_wrapCache</b></td></tr>
+<tr class="separator:a24f6f0763335747f73e149342b0a57ff inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa8a30302a09783bc9ad3ea54582a0427 inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer" id="r_aa8a30302a09783bc9ad3ea54582a0427"><td class="memItemLeft" align="right" valign="top">
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>nodeId</b> {-1}</td></tr>
 <tr class="separator:aa8a30302a09783bc9ad3ea54582a0427 inherit pub_attribs_classscore_1_1gfx_1_1_node_renderer"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -482,6 +513,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>renderTargetSpecsChan
 <p>Initialize edge-independent state: material UBO, samplers, mesh, shaders. Called once when the renderer enters a <a class="el" href="classscore_1_1gfx_1_1_render_list.html" title="List of nodes to be rendered to an output.">RenderList</a>. </p>
 
 <p>Reimplemented from <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#a6ef16f5b3d202ef2ef1b3de15bf9a4c1">score::gfx::NodeRenderer</a>.</p>
+
+</div>
+</div>
+<a id="ae45ddc885c9871984443ff1055525dba" name="ae45ddc885c9871984443ff1055525dba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae45ddc885c9871984443ff1055525dba">&#9670;&#160;</a></span>pictureVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t score::gfx::RenderedCSFNode::pictureVersion </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">override</span><span class="mlabel">virtual</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For a consumer that keeps what it made from this renderer's picture ("RUN_ONCE" passes): moves when the picture is another one, also when it is drawn in the same texture. Stays at 0 for a renderer that cannot tell. </p>
+
+<p>Reimplemented from <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html#aad12f2b9abfa61e1d32d25a065856023">score::gfx::NodeRenderer</a>.</p>
 
 </div>
 </div>

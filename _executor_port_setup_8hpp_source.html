@@ -650,293 +650,295 @@ $(document).ready(function(){initNavTree('_executor_port_setup_8hpp_source.html'
 <div class="line"><a id="l00555" name="l00555"></a><span class="lineno">  555</span>    <span class="comment">// FIXME handle dynamic ports correctly</span></div>
 <div class="line"><a id="l00556" name="l00556"></a><span class="lineno">  556</span> </div>
 <div class="line"><a id="l00557" name="l00557"></a><span class="lineno">  557</span>    <span class="comment">// First we can load it directly since execution hasn&#39;t started yet</span></div>
-<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>    <span class="keywordflow">if</span>(<span class="keyword">auto</span> hdl = loadRawfile(inlet-&gt;value(), this-&gt;ctx.doc, has_text, has_mmap))</div>
-<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>    {</div>
-<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::port_can_process&lt;Field&gt;)</div>
-<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>      {</div>
-<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>        <span class="comment">// FIXME also do it when we get a run-time message from the exec engine,</span></div>
-<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>        <span class="comment">// OSC, etc</span></div>
-<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>        <span class="keyword">auto</span> func = executePortPreprocess&lt;Field&gt;(*hdl);</div>
-<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>        this-&gt;node_ptr-&gt;file_loaded(</div>
-<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>            hdl, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
-<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>        <span class="keywordflow">if</span>(func)</div>
-<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>          func(this-&gt;node_ptr-&gt;impl.effect);</div>
-<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>      }</div>
-<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>      {</div>
-<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>        this-&gt;node_ptr-&gt;file_loaded(</div>
-<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>            hdl, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
-<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>      }</div>
-<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>    }</div>
-<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>  }</div>
-<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span> </div>
-<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span>  <span class="keywordtype">void</span> connect_control_to_ui(</div>
-<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>      dynamic_ports_component_data&lt;Node&gt;&amp;, Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet,</div>
-<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>      <span class="keywordtype">int</span> k)</div>
-<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>  {</div>
-<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>    <span class="comment">// Connect to changes</span></div>
-<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>    std::weak_ptr&lt;ExecNode&gt; weak_node = this-&gt;node_ptr;</div>
-<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>    std::weak_ptr&lt;ossia::execution_state&gt; weak_st = this-&gt;ctx.execState;</div>
-<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>    QObject::connect(</div>
-<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>        inlet, &amp;Process::ControlInlet::valueChanged, this-&gt;parent,</div>
-<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>        [inlet, &amp;ctx = this-&gt;ctx, weak_node = std::move(weak_node)] {</div>
-<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>      <span class="keywordflow">if</span>(<span class="keyword">auto</span> n = weak_node.lock())</div>
-<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> file = loadRawfile(inlet-&gt;value(), ctx.doc, has_text, has_mmap))</div>
-<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>        {</div>
-<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>          if constexpr(avnd::port_can_process&lt;Field&gt;)</div>
-<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>          {</div>
-<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span>            auto func = executePortPreprocess&lt;Field&gt;(*file);</div>
-<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>            ctx.executionQueue.enqueue([f = std::move(file), weak_node,</div>
-<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>                                        gcq = ctx.weakGCQueue(),</div>
-<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>                                        ff = std::move(func)]() mutable {</div>
-<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>              <span class="comment">// f becomes the file the port held before</span></div>
-<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>              if(auto n = weak_node.lock())</div>
-<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>              {</div>
-<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>                f = n-&gt;file_loaded(</div>
-<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>                    f, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
-<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>                if(ff)</div>
-<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>                  ff(n-&gt;impl.effect);</div>
-<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>              }</div>
-<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>              free_on_main_thread(gcq, f, ff);</div>
-<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>            });</div>
-<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>          }</div>
-<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span>          <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>          {</div>
-<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>            ctx.executionQueue.enqueue([f = std::move(file), weak_node,</div>
-<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>                                        gcq = ctx.weakGCQueue()]() mutable {</div>
-<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>              <span class="comment">// f becomes the file the port held before</span></div>
-<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>              if(auto n = weak_node.lock())</div>
-<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>                f = n-&gt;file_loaded(</div>
-<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>                    f, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
-<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>              free_on_main_thread(gcq, f);</div>
-<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>            });</div>
-<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>          }</div>
-<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>        }</div>
-<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>    });</div>
-<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>  }</div>
-<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>};</div>
-<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span> </div>
-<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span><span class="comment">// folder_port: a path-valued string control. Resolve &lt;LIBRARY&gt;: / &lt;PROJECT&gt;: /</span></div>
-<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span><span class="comment">// document-relative paths through score::locateFilePath before the object reads</span></div>
-<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span><span class="comment">// them -- exactly like the file ports above -- otherwise the object receives the</span></div>
-<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span><span class="comment">// raw library-relative string and cannot find the directory.</span></div>
-<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node, folder_control_port Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
-<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span><span class="keyword">struct </span>setup_control_for_exec&lt;<a class="code hl_typedef" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Node</a>, Field, N, NField&gt;</div>
-<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span>    : setup_control_for_exec_base&lt;Node, Field&gt;</div>
-<div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span>{</div>
-<div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
-<div class="line"><a id="l00633" name="l00633"></a><span class="lineno">  633</span>  <span class="keyword">using </span>Model = ProcessModel&lt;Node&gt;;</div>
-<div class="line"><a id="l00634" name="l00634"></a><span class="lineno">  634</span> </div>
-<div class="line"><a id="l00635" name="l00635"></a><span class="lineno">  635</span>  <span class="keywordtype">void</span> initialize_control(Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet, <span class="keywordtype">int</span> k)</div>
-<div class="line"><a id="l00636" name="l00636"></a><span class="lineno">  636</span>  {</div>
-<div class="line"><a id="l00637" name="l00637"></a><span class="lineno">  637</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(!<span class="keyword">requires</span> { param.value.reset(); })</div>
-<div class="line"><a id="l00638" name="l00638"></a><span class="lineno">  638</span>    {</div>
-<div class="line"><a id="l00639" name="l00639"></a><span class="lineno">  639</span>      this-&gt;node_ptr-&gt;from_ossia_value(</div>
-<div class="line"><a id="l00640" name="l00640"></a><span class="lineno">  640</span>          param, resolveControlPath&lt;Field&gt;(inlet-&gt;value(), this-&gt;ctx.doc), param.value,</div>
-<div class="line"><a id="l00641" name="l00641"></a><span class="lineno">  641</span>          avnd::field_index&lt;NField&gt;{});</div>
-<div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span>    }</div>
-<div class="line"><a id="l00643" name="l00643"></a><span class="lineno">  643</span>  }</div>
-<div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span> </div>
-<div class="line"><a id="l00645" name="l00645"></a><span class="lineno">  645</span>  <span class="keywordtype">void</span> connect_control_to_ui(</div>
-<div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span>      dynamic_ports_component_data&lt;Node&gt;&amp;, Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet,</div>
-<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span>      <span class="keywordtype">int</span> k)</div>
-<div class="line"><a id="l00648" name="l00648"></a><span class="lineno">  648</span>  {</div>
-<div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span>    std::weak_ptr&lt;ExecNode&gt; weak_node = this-&gt;node_ptr;</div>
-<div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span>    QObject::connect(</div>
-<div class="line"><a id="l00651" name="l00651"></a><span class="lineno">  651</span>        inlet, &amp;Process::ControlInlet::valueChanged, this-&gt;parent,</div>
-<div class="line"><a id="l00652" name="l00652"></a><span class="lineno">  652</span>        [&amp;ctx = this-&gt;ctx, weak_node = std::move(weak_node),</div>
-<div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>         field = &amp;param](<span class="keyword">const</span> ossia::value&amp; val) {</div>
-<div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>      <span class="comment">// Resolve the path on every change, then run the normal control-update</span></div>
-<div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span>      <span class="comment">// path (from_ossia_value + control_updated_from_ui) via con_unvalidated.</span></div>
-<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>      con_unvalidated&lt;Node, Field, N, NField&gt;{ctx, weak_node, *field}(</div>
-<div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>          resolveControlPath&lt;Field&gt;(val, ctx.doc));</div>
-<div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>    });</div>
-<div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span>  }</div>
-<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>};</div>
-<div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span> </div>
-<div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span><span class="comment">// halp::sound_set: a folder_port whose files the host lists, decodes and</span></div>
-<div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span><span class="comment">// watches. A SoundSetLoader does it on the UI side and the task pool, and</span></div>
-<div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span><span class="comment">// publishes each new set into the port between two ticks.</span></div>
-<div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="line"><a id="l00666" name="l00666"></a><span class="lineno"><a class="line" href="conceptoscr_1_1sound__set__control__port.html">  666</a></span><span class="keyword">concept </span><a class="code hl_concept" href="conceptoscr_1_1sound__set__control__port.html">sound_set_control_port</a> = <a class="code hl_concept" href="conceptoscr_1_1folder__control__port.html">folder_control_port&lt;T&gt;</a> &amp;&amp; avnd::sound_set_port&lt;T&gt;;</div>
-<div class="line"><a id="l00667" name="l00667"></a><span class="lineno">  667</span> </div>
-<div class="line"><a id="l00668" name="l00668"></a><span class="lineno">  668</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node, sound_set_control_port Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
-<div class="line"><a id="l00669" name="l00669"></a><span class="lineno">  669</span><span class="keyword">struct </span>setup_control_for_exec&lt;Node, Field, N, NField&gt;</div>
-<div class="line"><a id="l00670" name="l00670"></a><span class="lineno">  670</span>    : setup_control_for_exec_base&lt;Node, Field&gt;</div>
-<div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span>{</div>
-<div class="line"><a id="l00672" name="l00672"></a><span class="lineno">  672</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
-<div class="line"><a id="l00673" name="l00673"></a><span class="lineno">  673</span> </div>
-<div class="line"><a id="l00674" name="l00674"></a><span class="lineno">  674</span>  <span class="keywordtype">void</span> initialize_control(Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet, <span class="keywordtype">int</span> k)</div>
-<div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span>  {</div>
-<div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>    this-&gt;node_ptr-&gt;from_ossia_value(</div>
-<div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>        param, resolveControlPath&lt;Field&gt;(inlet-&gt;value(), this-&gt;ctx.doc), param.value,</div>
-<div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span>        avnd::field_index&lt;NField&gt;{});</div>
-<div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>  }</div>
-<div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span> </div>
-<div class="line"><a id="l00681" name="l00681"></a><span class="lineno">  681</span>  <span class="keywordtype">void</span> connect_control_to_ui(</div>
-<div class="line"><a id="l00682" name="l00682"></a><span class="lineno">  682</span>      dynamic_ports_component_data&lt;Node&gt;&amp;, Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet,</div>
-<div class="line"><a id="l00683" name="l00683"></a><span class="lineno">  683</span>      <span class="keywordtype">int</span> k)</div>
-<div class="line"><a id="l00684" name="l00684"></a><span class="lineno">  684</span>  {</div>
-<div class="line"><a id="l00685" name="l00685"></a><span class="lineno">  685</span>    <span class="keyword">auto</span>&amp; ctx = this-&gt;ctx;</div>
-<div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span>    std::weak_ptr&lt;ExecNode&gt; weak_node = this-&gt;node_ptr;</div>
-<div class="line"><a id="l00687" name="l00687"></a><span class="lineno">  687</span> </div>
-<div class="line"><a id="l00688" name="l00688"></a><span class="lineno">  688</span>    SoundSetOptions opts;</div>
-<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span>    opts.extensions = <a class="code hl_function" href="namespaceoscr.html#acb1cb24b4a57b426daff658e7b4b2060">soundSetExtensions</a>(Field::extensions());</div>
-<div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span>    opts.recursive = Field::recursive();</div>
-<div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>    opts.decoding = Field::decoding();</div>
-<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>    opts.rate = int(ossia::exec_state_facade{ctx.execState.get()}.sampleRate());</div>
-<div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span> </div>
-<div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>    <span class="comment">// The command keeps the snapshot alive while it is in flight; it is retired</span></div>
-<div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span>    <span class="comment">// to the UI thread with it. The loader keeps its own reference.</span></div>
-<div class="line"><a id="l00696" name="l00696"></a><span class="lineno">  696</span>    <span class="keyword">auto</span> publish = [&amp;ctx, weak_node](</div>
-<div class="line"><a id="l00697" name="l00697"></a><span class="lineno">  697</span>                       std::shared_ptr&lt;SoundSetSnapshot&gt; next,</div>
-<div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span>                       SoundSetSnapshot* previous) {</div>
-<div class="line"><a id="l00699" name="l00699"></a><span class="lineno">  699</span>      ctx.executionQueue.enqueue(</div>
-<div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>          [weak_node, next = std::move(next), previous]() <span class="keyword">mutable</span> {</div>
-<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> n = weak_node.lock())</div>
-<div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>          <span class="keywordflow">for</span>(<span class="keyword">auto</span> state : n-&gt;impl.full_state())</div>
-<div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span>            avnd::pfr::get&lt;NField&gt;(state.inputs).files = next-&gt;view();</div>
-<div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>        <span class="keywordflow">if</span>(previous)</div>
-<div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span>          previous-&gt;superseded.store(<span class="keyword">true</span>, std::memory_order_release);</div>
-<div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span>      });</div>
-<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>    };</div>
-<div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span>    <span class="comment">// When the loader goes, the node is being removed: what it may still read</span></div>
-<div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>    <span class="comment">// is freed with a command, which runs after the node&#39;s last tick.</span></div>
-<div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>    <span class="keyword">auto</span> dispose = [&amp;ctx](std::vector&lt;std::shared_ptr&lt;SoundSetSnapshot&gt;&gt; snaps) {</div>
-<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>      ctx.executionQueue.enqueue([snaps = std::move(snaps)] {});</div>
-<div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>    };</div>
-<div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span> </div>
-<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>    <span class="keyword">auto</span> loader = <span class="keyword">new</span> SoundSetLoader{</div>
-<div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span>        std::move(opts), std::move(publish), std::move(dispose), this-&gt;parent};</div>
-<div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>    loader-&gt;setPath(QString::fromStdString(ossia::convert&lt;std::string&gt;(</div>
-<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>        resolveControlPath&lt;Field&gt;(inlet-&gt;value(), ctx.doc))));</div>
-<div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span> </div>
-<div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>    QObject::connect(</div>
-<div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span>        inlet, &amp;Process::ControlInlet::valueChanged, loader,</div>
-<div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span>        [&amp;ctx, weak_node, field = &amp;param, loader](<span class="keyword">const</span> ossia::value&amp; val) {</div>
-<div class="line"><a id="l00722" name="l00722"></a><span class="lineno">  722</span>      <span class="keyword">const</span> <span class="keyword">auto</span> resolved = resolveControlPath&lt;Field&gt;(val, ctx.doc);</div>
-<div class="line"><a id="l00723" name="l00723"></a><span class="lineno">  723</span>      con_unvalidated&lt;Node, Field, N, NField&gt;{ctx, weak_node, *field}(resolved);</div>
-<div class="line"><a id="l00724" name="l00724"></a><span class="lineno">  724</span>      loader-&gt;setPath(QString::fromStdString(ossia::convert&lt;std::string&gt;(resolved)));</div>
-<div class="line"><a id="l00725" name="l00725"></a><span class="lineno">  725</span>    });</div>
-<div class="line"><a id="l00726" name="l00726"></a><span class="lineno">  726</span>  }</div>
-<div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span>};</div>
-<div class="line"><a id="l00728" name="l00728"></a><span class="lineno">  728</span> </div>
-<div class="line"><a id="l00732" name="l00732"></a><span class="lineno">  732</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field&gt;</div>
-<div class="line"><a id="l00733" name="l00733"></a><span class="lineno"><a class="line" href="namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69">  733</a></span><span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69">field_has_ui_controls</a></div>
-<div class="line"><a id="l00734" name="l00734"></a><span class="lineno">  734</span>    = !ossia_port&lt;avnd::concrete_port_type&lt;Field&gt;&gt;</div>
-<div class="line"><a id="l00735" name="l00735"></a><span class="lineno">  735</span>      &amp;&amp; (!avnd::dynamic_ports_port&lt;Field&gt;</div>
-<div class="line"><a id="l00736" name="l00736"></a><span class="lineno">  736</span>          || avnd::parameter_port&lt;avnd::concrete_port_type&lt;Field&gt;&gt;);</div>
-<div class="line"><a id="l00737" name="l00737"></a><span class="lineno">  737</span> </div>
-<div class="line"><a id="l00738" name="l00738"></a><span class="lineno">  738</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node&gt;</div>
-<div class="foldopen" id="foldopen00739" data-start="{" data-end="};">
-<div class="line"><a id="l00739" name="l00739"></a><span class="lineno"><a class="line" href="structoscr_1_1dispatch__control__setup.html">  739</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structoscr_1_1dispatch__control__setup.html">dispatch_control_setup</a></div>
-<div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span>{</div>
-<div class="line"><a id="l00741" name="l00741"></a><span class="lineno">  741</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
-<div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>  <span class="keyword">using </span><a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a> = <a class="code hl_class" href="classoscr_1_1_process_model.html">ProcessModel&lt;Node&gt;</a>;</div>
-<div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span> </div>
-<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>  <a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a>&amp; element;</div>
-<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span>  <span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp; ctx;</div>
-<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>  <span class="keyword">const</span> std::shared_ptr&lt;ExecNode&gt;&amp; node_ptr;</div>
-<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span>  <a class="code hl_struct" href="structoscr_1_1dynamic__ports__component__data.html">dynamic_ports_component_data&lt;Node&gt;</a>&amp; control_data;</div>
-<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span>  QObject* parent;</div>
-<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span> </div>
-<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>  <span class="comment">// Main function being invoked, which dispatches to all the actual implementations</span></div>
-<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
-<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>  <span class="keyword">constexpr</span> <span class="keywordtype">void</span></div>
-<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>  operator()(Field&amp; param, avnd::predicate_index&lt;N&gt; np, avnd::field_index&lt;NField&gt; nf)</div>
-<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>  {</div>
-<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>    <span class="keyword">const</span> <span class="keyword">auto</span> ports = element.avnd_input_idx_to_model_ports(NField);</div>
-<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span> </div>
-<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::dynamic_ports_port&lt;Field&gt;)</div>
-<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span>    {</div>
-<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>      param.ports.resize(ports.size());</div>
-<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>    }</div>
-<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span> </div>
-<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(field_has_ui_controls&lt;Field&gt;)</div>
-<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span>    {</div>
-<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>      <span class="keywordtype">int</span> k = 0;</div>
-<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span> p : ports)</div>
-<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>      {</div>
-<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> inlet = qobject_cast&lt;Process::ControlInlet*&gt;(p))</div>
-<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>        {</div>
-<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>          <a class="code hl_struct" href="structoscr_1_1setup__control__for__exec.html">setup_control_for_exec&lt;Node, Field, N, NField&gt;</a> setup{</div>
-<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>              element, ctx, node_ptr, parent};</div>
-<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span> </div>
-<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>          setup.initialize_control(param, inlet, k);</div>
+<div class="line"><a id="l00558" name="l00558"></a><span class="lineno">  558</span>    <span class="keywordflow">if</span>(<span class="keyword">auto</span> hdl = loadRawfile(</div>
+<div class="line"><a id="l00559" name="l00559"></a><span class="lineno">  559</span>           inlet-&gt;value(), this-&gt;ctx.doc, has_text, has_mmap, rawFilePredicate&lt;Field&gt;()))</div>
+<div class="line"><a id="l00560" name="l00560"></a><span class="lineno">  560</span>    {</div>
+<div class="line"><a id="l00561" name="l00561"></a><span class="lineno">  561</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::port_can_process&lt;Field&gt;)</div>
+<div class="line"><a id="l00562" name="l00562"></a><span class="lineno">  562</span>      {</div>
+<div class="line"><a id="l00563" name="l00563"></a><span class="lineno">  563</span>        <span class="comment">// FIXME also do it when we get a run-time message from the exec engine,</span></div>
+<div class="line"><a id="l00564" name="l00564"></a><span class="lineno">  564</span>        <span class="comment">// OSC, etc</span></div>
+<div class="line"><a id="l00565" name="l00565"></a><span class="lineno">  565</span>        <span class="keyword">auto</span> func = executePortPreprocess&lt;Field&gt;(*hdl);</div>
+<div class="line"><a id="l00566" name="l00566"></a><span class="lineno">  566</span>        this-&gt;node_ptr-&gt;file_loaded(</div>
+<div class="line"><a id="l00567" name="l00567"></a><span class="lineno">  567</span>            hdl, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
+<div class="line"><a id="l00568" name="l00568"></a><span class="lineno">  568</span>        <span class="keywordflow">if</span>(func)</div>
+<div class="line"><a id="l00569" name="l00569"></a><span class="lineno">  569</span>          func(this-&gt;node_ptr-&gt;impl.effect);</div>
+<div class="line"><a id="l00570" name="l00570"></a><span class="lineno">  570</span>      }</div>
+<div class="line"><a id="l00571" name="l00571"></a><span class="lineno">  571</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00572" name="l00572"></a><span class="lineno">  572</span>      {</div>
+<div class="line"><a id="l00573" name="l00573"></a><span class="lineno">  573</span>        this-&gt;node_ptr-&gt;file_loaded(</div>
+<div class="line"><a id="l00574" name="l00574"></a><span class="lineno">  574</span>            hdl, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
+<div class="line"><a id="l00575" name="l00575"></a><span class="lineno">  575</span>      }</div>
+<div class="line"><a id="l00576" name="l00576"></a><span class="lineno">  576</span>    }</div>
+<div class="line"><a id="l00577" name="l00577"></a><span class="lineno">  577</span>  }</div>
+<div class="line"><a id="l00578" name="l00578"></a><span class="lineno">  578</span> </div>
+<div class="line"><a id="l00579" name="l00579"></a><span class="lineno">  579</span>  <span class="keywordtype">void</span> connect_control_to_ui(</div>
+<div class="line"><a id="l00580" name="l00580"></a><span class="lineno">  580</span>      dynamic_ports_component_data&lt;Node&gt;&amp;, Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet,</div>
+<div class="line"><a id="l00581" name="l00581"></a><span class="lineno">  581</span>      <span class="keywordtype">int</span> k)</div>
+<div class="line"><a id="l00582" name="l00582"></a><span class="lineno">  582</span>  {</div>
+<div class="line"><a id="l00583" name="l00583"></a><span class="lineno">  583</span>    <span class="comment">// Connect to changes</span></div>
+<div class="line"><a id="l00584" name="l00584"></a><span class="lineno">  584</span>    std::weak_ptr&lt;ExecNode&gt; weak_node = this-&gt;node_ptr;</div>
+<div class="line"><a id="l00585" name="l00585"></a><span class="lineno">  585</span>    std::weak_ptr&lt;ossia::execution_state&gt; weak_st = this-&gt;ctx.execState;</div>
+<div class="line"><a id="l00586" name="l00586"></a><span class="lineno">  586</span>    QObject::connect(</div>
+<div class="line"><a id="l00587" name="l00587"></a><span class="lineno">  587</span>        inlet, &amp;Process::ControlInlet::valueChanged, this-&gt;parent,</div>
+<div class="line"><a id="l00588" name="l00588"></a><span class="lineno">  588</span>        [inlet, &amp;ctx = this-&gt;ctx, weak_node = std::move(weak_node)] {</div>
+<div class="line"><a id="l00589" name="l00589"></a><span class="lineno">  589</span>      <span class="keywordflow">if</span>(<span class="keyword">auto</span> n = weak_node.lock())</div>
+<div class="line"><a id="l00590" name="l00590"></a><span class="lineno">  590</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> file = loadRawfile(</div>
+<div class="line"><a id="l00591" name="l00591"></a><span class="lineno">  591</span>               inlet-&gt;value(), ctx.doc, has_text, has_mmap, rawFilePredicate&lt;Field&gt;()))</div>
+<div class="line"><a id="l00592" name="l00592"></a><span class="lineno">  592</span>        {</div>
+<div class="line"><a id="l00593" name="l00593"></a><span class="lineno">  593</span>          if constexpr(avnd::port_can_process&lt;Field&gt;)</div>
+<div class="line"><a id="l00594" name="l00594"></a><span class="lineno">  594</span>          {</div>
+<div class="line"><a id="l00595" name="l00595"></a><span class="lineno">  595</span>            auto func = executePortPreprocess&lt;Field&gt;(*file);</div>
+<div class="line"><a id="l00596" name="l00596"></a><span class="lineno">  596</span>            ctx.executionQueue.enqueue([f = std::move(file), weak_node,</div>
+<div class="line"><a id="l00597" name="l00597"></a><span class="lineno">  597</span>                                        gcq = ctx.weakGCQueue(),</div>
+<div class="line"><a id="l00598" name="l00598"></a><span class="lineno">  598</span>                                        ff = std::move(func)]() mutable {</div>
+<div class="line"><a id="l00599" name="l00599"></a><span class="lineno">  599</span>              <span class="comment">// f becomes the file the port held before</span></div>
+<div class="line"><a id="l00600" name="l00600"></a><span class="lineno">  600</span>              if(auto n = weak_node.lock())</div>
+<div class="line"><a id="l00601" name="l00601"></a><span class="lineno">  601</span>              {</div>
+<div class="line"><a id="l00602" name="l00602"></a><span class="lineno">  602</span>                f = n-&gt;file_loaded(</div>
+<div class="line"><a id="l00603" name="l00603"></a><span class="lineno">  603</span>                    f, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
+<div class="line"><a id="l00604" name="l00604"></a><span class="lineno">  604</span>                if(ff)</div>
+<div class="line"><a id="l00605" name="l00605"></a><span class="lineno">  605</span>                  ff(n-&gt;impl.effect);</div>
+<div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>              }</div>
+<div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>              free_on_main_thread(gcq, f, ff);</div>
+<div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span>            });</div>
+<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>          }</div>
+<div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>          <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>          {</div>
+<div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>            ctx.executionQueue.enqueue([f = std::move(file), weak_node,</div>
+<div class="line"><a id="l00613" name="l00613"></a><span class="lineno">  613</span>                                        gcq = ctx.weakGCQueue()]() mutable {</div>
+<div class="line"><a id="l00614" name="l00614"></a><span class="lineno">  614</span>              <span class="comment">// f becomes the file the port held before</span></div>
+<div class="line"><a id="l00615" name="l00615"></a><span class="lineno">  615</span>              if(auto n = weak_node.lock())</div>
+<div class="line"><a id="l00616" name="l00616"></a><span class="lineno">  616</span>                f = n-&gt;file_loaded(</div>
+<div class="line"><a id="l00617" name="l00617"></a><span class="lineno">  617</span>                    f, avnd::predicate_index&lt;N&gt;{}, avnd::field_index&lt;NField&gt;{});</div>
+<div class="line"><a id="l00618" name="l00618"></a><span class="lineno">  618</span>              free_on_main_thread(gcq, f);</div>
+<div class="line"><a id="l00619" name="l00619"></a><span class="lineno">  619</span>            });</div>
+<div class="line"><a id="l00620" name="l00620"></a><span class="lineno">  620</span>          }</div>
+<div class="line"><a id="l00621" name="l00621"></a><span class="lineno">  621</span>        }</div>
+<div class="line"><a id="l00622" name="l00622"></a><span class="lineno">  622</span>    });</div>
+<div class="line"><a id="l00623" name="l00623"></a><span class="lineno">  623</span>  }</div>
+<div class="line"><a id="l00624" name="l00624"></a><span class="lineno">  624</span>};</div>
+<div class="line"><a id="l00625" name="l00625"></a><span class="lineno">  625</span> </div>
+<div class="line"><a id="l00626" name="l00626"></a><span class="lineno">  626</span><span class="comment">// folder_port: a path-valued string control. Resolve &lt;LIBRARY&gt;: / &lt;PROJECT&gt;: /</span></div>
+<div class="line"><a id="l00627" name="l00627"></a><span class="lineno">  627</span><span class="comment">// document-relative paths through score::locateFilePath before the object reads</span></div>
+<div class="line"><a id="l00628" name="l00628"></a><span class="lineno">  628</span><span class="comment">// them -- exactly like the file ports above -- otherwise the object receives the</span></div>
+<div class="line"><a id="l00629" name="l00629"></a><span class="lineno">  629</span><span class="comment">// raw library-relative string and cannot find the directory.</span></div>
+<div class="line"><a id="l00630" name="l00630"></a><span class="lineno">  630</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node, folder_control_port Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
+<div class="line"><a id="l00631" name="l00631"></a><span class="lineno">  631</span><span class="keyword">struct </span>setup_control_for_exec&lt;<a class="code hl_typedef" href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Node</a>, Field, N, NField&gt;</div>
+<div class="line"><a id="l00632" name="l00632"></a><span class="lineno">  632</span>    : setup_control_for_exec_base&lt;Node, Field&gt;</div>
+<div class="line"><a id="l00633" name="l00633"></a><span class="lineno">  633</span>{</div>
+<div class="line"><a id="l00634" name="l00634"></a><span class="lineno">  634</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
+<div class="line"><a id="l00635" name="l00635"></a><span class="lineno">  635</span>  <span class="keyword">using </span>Model = ProcessModel&lt;Node&gt;;</div>
+<div class="line"><a id="l00636" name="l00636"></a><span class="lineno">  636</span> </div>
+<div class="line"><a id="l00637" name="l00637"></a><span class="lineno">  637</span>  <span class="keywordtype">void</span> initialize_control(Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet, <span class="keywordtype">int</span> k)</div>
+<div class="line"><a id="l00638" name="l00638"></a><span class="lineno">  638</span>  {</div>
+<div class="line"><a id="l00639" name="l00639"></a><span class="lineno">  639</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(!<span class="keyword">requires</span> { param.value.reset(); })</div>
+<div class="line"><a id="l00640" name="l00640"></a><span class="lineno">  640</span>    {</div>
+<div class="line"><a id="l00641" name="l00641"></a><span class="lineno">  641</span>      this-&gt;node_ptr-&gt;from_ossia_value(</div>
+<div class="line"><a id="l00642" name="l00642"></a><span class="lineno">  642</span>          param, resolveControlPath&lt;Field&gt;(inlet-&gt;value(), this-&gt;ctx.doc), param.value,</div>
+<div class="line"><a id="l00643" name="l00643"></a><span class="lineno">  643</span>          avnd::field_index&lt;NField&gt;{});</div>
+<div class="line"><a id="l00644" name="l00644"></a><span class="lineno">  644</span>    }</div>
+<div class="line"><a id="l00645" name="l00645"></a><span class="lineno">  645</span>  }</div>
+<div class="line"><a id="l00646" name="l00646"></a><span class="lineno">  646</span> </div>
+<div class="line"><a id="l00647" name="l00647"></a><span class="lineno">  647</span>  <span class="keywordtype">void</span> connect_control_to_ui(</div>
+<div class="line"><a id="l00648" name="l00648"></a><span class="lineno">  648</span>      dynamic_ports_component_data&lt;Node&gt;&amp;, Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet,</div>
+<div class="line"><a id="l00649" name="l00649"></a><span class="lineno">  649</span>      <span class="keywordtype">int</span> k)</div>
+<div class="line"><a id="l00650" name="l00650"></a><span class="lineno">  650</span>  {</div>
+<div class="line"><a id="l00651" name="l00651"></a><span class="lineno">  651</span>    std::weak_ptr&lt;ExecNode&gt; weak_node = this-&gt;node_ptr;</div>
+<div class="line"><a id="l00652" name="l00652"></a><span class="lineno">  652</span>    QObject::connect(</div>
+<div class="line"><a id="l00653" name="l00653"></a><span class="lineno">  653</span>        inlet, &amp;Process::ControlInlet::valueChanged, this-&gt;parent,</div>
+<div class="line"><a id="l00654" name="l00654"></a><span class="lineno">  654</span>        [&amp;ctx = this-&gt;ctx, weak_node = std::move(weak_node),</div>
+<div class="line"><a id="l00655" name="l00655"></a><span class="lineno">  655</span>         field = &amp;param](<span class="keyword">const</span> ossia::value&amp; val) {</div>
+<div class="line"><a id="l00656" name="l00656"></a><span class="lineno">  656</span>      <span class="comment">// Resolve the path on every change, then run the normal control-update</span></div>
+<div class="line"><a id="l00657" name="l00657"></a><span class="lineno">  657</span>      <span class="comment">// path (from_ossia_value + control_updated_from_ui) via con_unvalidated.</span></div>
+<div class="line"><a id="l00658" name="l00658"></a><span class="lineno">  658</span>      con_unvalidated&lt;Node, Field, N, NField&gt;{ctx, weak_node, *field}(</div>
+<div class="line"><a id="l00659" name="l00659"></a><span class="lineno">  659</span>          resolveControlPath&lt;Field&gt;(val, ctx.doc));</div>
+<div class="line"><a id="l00660" name="l00660"></a><span class="lineno">  660</span>    });</div>
+<div class="line"><a id="l00661" name="l00661"></a><span class="lineno">  661</span>  }</div>
+<div class="line"><a id="l00662" name="l00662"></a><span class="lineno">  662</span>};</div>
+<div class="line"><a id="l00663" name="l00663"></a><span class="lineno">  663</span> </div>
+<div class="line"><a id="l00664" name="l00664"></a><span class="lineno">  664</span><span class="comment">// halp::sound_set: a folder_port whose files the host lists, decodes and</span></div>
+<div class="line"><a id="l00665" name="l00665"></a><span class="lineno">  665</span><span class="comment">// watches. A SoundSetLoader does it on the UI side and the task pool, and</span></div>
+<div class="line"><a id="l00666" name="l00666"></a><span class="lineno">  666</span><span class="comment">// publishes each new set into the port between two ticks.</span></div>
+<div class="line"><a id="l00667" name="l00667"></a><span class="lineno">  667</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="line"><a id="l00668" name="l00668"></a><span class="lineno"><a class="line" href="conceptoscr_1_1sound__set__control__port.html">  668</a></span><span class="keyword">concept </span><a class="code hl_concept" href="conceptoscr_1_1sound__set__control__port.html">sound_set_control_port</a> = <a class="code hl_concept" href="conceptoscr_1_1folder__control__port.html">folder_control_port&lt;T&gt;</a> &amp;&amp; avnd::sound_set_port&lt;T&gt;;</div>
+<div class="line"><a id="l00669" name="l00669"></a><span class="lineno">  669</span> </div>
+<div class="line"><a id="l00670" name="l00670"></a><span class="lineno">  670</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node, sound_set_control_port Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
+<div class="line"><a id="l00671" name="l00671"></a><span class="lineno">  671</span><span class="keyword">struct </span>setup_control_for_exec&lt;Node, Field, N, NField&gt;</div>
+<div class="line"><a id="l00672" name="l00672"></a><span class="lineno">  672</span>    : setup_control_for_exec_base&lt;Node, Field&gt;</div>
+<div class="line"><a id="l00673" name="l00673"></a><span class="lineno">  673</span>{</div>
+<div class="line"><a id="l00674" name="l00674"></a><span class="lineno">  674</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
+<div class="line"><a id="l00675" name="l00675"></a><span class="lineno">  675</span> </div>
+<div class="line"><a id="l00676" name="l00676"></a><span class="lineno">  676</span>  <span class="keywordtype">void</span> initialize_control(Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet, <span class="keywordtype">int</span> k)</div>
+<div class="line"><a id="l00677" name="l00677"></a><span class="lineno">  677</span>  {</div>
+<div class="line"><a id="l00678" name="l00678"></a><span class="lineno">  678</span>    this-&gt;node_ptr-&gt;from_ossia_value(</div>
+<div class="line"><a id="l00679" name="l00679"></a><span class="lineno">  679</span>        param, resolveControlPath&lt;Field&gt;(inlet-&gt;value(), this-&gt;ctx.doc), param.value,</div>
+<div class="line"><a id="l00680" name="l00680"></a><span class="lineno">  680</span>        avnd::field_index&lt;NField&gt;{});</div>
+<div class="line"><a id="l00681" name="l00681"></a><span class="lineno">  681</span>  }</div>
+<div class="line"><a id="l00682" name="l00682"></a><span class="lineno">  682</span> </div>
+<div class="line"><a id="l00683" name="l00683"></a><span class="lineno">  683</span>  <span class="keywordtype">void</span> connect_control_to_ui(</div>
+<div class="line"><a id="l00684" name="l00684"></a><span class="lineno">  684</span>      dynamic_ports_component_data&lt;Node&gt;&amp;, Field&amp; param, <a class="code hl_class" href="class_process_1_1_control_inlet.html">Process::ControlInlet</a>* inlet,</div>
+<div class="line"><a id="l00685" name="l00685"></a><span class="lineno">  685</span>      <span class="keywordtype">int</span> k)</div>
+<div class="line"><a id="l00686" name="l00686"></a><span class="lineno">  686</span>  {</div>
+<div class="line"><a id="l00687" name="l00687"></a><span class="lineno">  687</span>    <span class="keyword">auto</span>&amp; ctx = this-&gt;ctx;</div>
+<div class="line"><a id="l00688" name="l00688"></a><span class="lineno">  688</span>    std::weak_ptr&lt;ExecNode&gt; weak_node = this-&gt;node_ptr;</div>
+<div class="line"><a id="l00689" name="l00689"></a><span class="lineno">  689</span> </div>
+<div class="line"><a id="l00690" name="l00690"></a><span class="lineno">  690</span>    SoundSetOptions opts;</div>
+<div class="line"><a id="l00691" name="l00691"></a><span class="lineno">  691</span>    opts.extensions = <a class="code hl_function" href="namespaceoscr.html#acb1cb24b4a57b426daff658e7b4b2060">soundSetExtensions</a>(Field::extensions());</div>
+<div class="line"><a id="l00692" name="l00692"></a><span class="lineno">  692</span>    opts.recursive = Field::recursive();</div>
+<div class="line"><a id="l00693" name="l00693"></a><span class="lineno">  693</span>    opts.decoding = Field::decoding();</div>
+<div class="line"><a id="l00694" name="l00694"></a><span class="lineno">  694</span>    opts.rate = int(ossia::exec_state_facade{ctx.execState.get()}.sampleRate());</div>
+<div class="line"><a id="l00695" name="l00695"></a><span class="lineno">  695</span> </div>
+<div class="line"><a id="l00696" name="l00696"></a><span class="lineno">  696</span>    <span class="comment">// The command keeps the snapshot alive while it is in flight; it is retired</span></div>
+<div class="line"><a id="l00697" name="l00697"></a><span class="lineno">  697</span>    <span class="comment">// to the UI thread with it. The loader keeps its own reference.</span></div>
+<div class="line"><a id="l00698" name="l00698"></a><span class="lineno">  698</span>    <span class="keyword">auto</span> publish = [&amp;ctx, weak_node](</div>
+<div class="line"><a id="l00699" name="l00699"></a><span class="lineno">  699</span>                       std::shared_ptr&lt;SoundSetSnapshot&gt; next,</div>
+<div class="line"><a id="l00700" name="l00700"></a><span class="lineno">  700</span>                       SoundSetSnapshot* previous) {</div>
+<div class="line"><a id="l00701" name="l00701"></a><span class="lineno">  701</span>      ctx.executionQueue.enqueue(</div>
+<div class="line"><a id="l00702" name="l00702"></a><span class="lineno">  702</span>          [weak_node, next = std::move(next), previous]() <span class="keyword">mutable</span> {</div>
+<div class="line"><a id="l00703" name="l00703"></a><span class="lineno">  703</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> n = weak_node.lock())</div>
+<div class="line"><a id="l00704" name="l00704"></a><span class="lineno">  704</span>          <span class="keywordflow">for</span>(<span class="keyword">auto</span> state : n-&gt;impl.full_state())</div>
+<div class="line"><a id="l00705" name="l00705"></a><span class="lineno">  705</span>            avnd::pfr::get&lt;NField&gt;(state.inputs).files = next-&gt;view();</div>
+<div class="line"><a id="l00706" name="l00706"></a><span class="lineno">  706</span>        <span class="keywordflow">if</span>(previous)</div>
+<div class="line"><a id="l00707" name="l00707"></a><span class="lineno">  707</span>          previous-&gt;superseded.store(<span class="keyword">true</span>, std::memory_order_release);</div>
+<div class="line"><a id="l00708" name="l00708"></a><span class="lineno">  708</span>      });</div>
+<div class="line"><a id="l00709" name="l00709"></a><span class="lineno">  709</span>    };</div>
+<div class="line"><a id="l00710" name="l00710"></a><span class="lineno">  710</span>    <span class="comment">// When the loader goes, the node is being removed: what it may still read</span></div>
+<div class="line"><a id="l00711" name="l00711"></a><span class="lineno">  711</span>    <span class="comment">// is freed with a command, which runs after the node&#39;s last tick.</span></div>
+<div class="line"><a id="l00712" name="l00712"></a><span class="lineno">  712</span>    <span class="keyword">auto</span> dispose = [&amp;ctx](std::vector&lt;std::shared_ptr&lt;SoundSetSnapshot&gt;&gt; snaps) {</div>
+<div class="line"><a id="l00713" name="l00713"></a><span class="lineno">  713</span>      ctx.executionQueue.enqueue([snaps = std::move(snaps)] {});</div>
+<div class="line"><a id="l00714" name="l00714"></a><span class="lineno">  714</span>    };</div>
+<div class="line"><a id="l00715" name="l00715"></a><span class="lineno">  715</span> </div>
+<div class="line"><a id="l00716" name="l00716"></a><span class="lineno">  716</span>    <span class="keyword">auto</span> loader = <span class="keyword">new</span> SoundSetLoader{</div>
+<div class="line"><a id="l00717" name="l00717"></a><span class="lineno">  717</span>        std::move(opts), std::move(publish), std::move(dispose), this-&gt;parent};</div>
+<div class="line"><a id="l00718" name="l00718"></a><span class="lineno">  718</span>    loader-&gt;setPath(QString::fromStdString(ossia::convert&lt;std::string&gt;(</div>
+<div class="line"><a id="l00719" name="l00719"></a><span class="lineno">  719</span>        resolveControlPath&lt;Field&gt;(inlet-&gt;value(), ctx.doc))));</div>
+<div class="line"><a id="l00720" name="l00720"></a><span class="lineno">  720</span> </div>
+<div class="line"><a id="l00721" name="l00721"></a><span class="lineno">  721</span>    QObject::connect(</div>
+<div class="line"><a id="l00722" name="l00722"></a><span class="lineno">  722</span>        inlet, &amp;Process::ControlInlet::valueChanged, loader,</div>
+<div class="line"><a id="l00723" name="l00723"></a><span class="lineno">  723</span>        [&amp;ctx, weak_node, field = &amp;param, loader](<span class="keyword">const</span> ossia::value&amp; val) {</div>
+<div class="line"><a id="l00724" name="l00724"></a><span class="lineno">  724</span>      <span class="keyword">const</span> <span class="keyword">auto</span> resolved = resolveControlPath&lt;Field&gt;(val, ctx.doc);</div>
+<div class="line"><a id="l00725" name="l00725"></a><span class="lineno">  725</span>      con_unvalidated&lt;Node, Field, N, NField&gt;{ctx, weak_node, *field}(resolved);</div>
+<div class="line"><a id="l00726" name="l00726"></a><span class="lineno">  726</span>      loader-&gt;setPath(QString::fromStdString(ossia::convert&lt;std::string&gt;(resolved)));</div>
+<div class="line"><a id="l00727" name="l00727"></a><span class="lineno">  727</span>    });</div>
+<div class="line"><a id="l00728" name="l00728"></a><span class="lineno">  728</span>  }</div>
+<div class="line"><a id="l00729" name="l00729"></a><span class="lineno">  729</span>};</div>
+<div class="line"><a id="l00730" name="l00730"></a><span class="lineno">  730</span> </div>
+<div class="line"><a id="l00734" name="l00734"></a><span class="lineno">  734</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field&gt;</div>
+<div class="line"><a id="l00735" name="l00735"></a><span class="lineno"><a class="line" href="namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69">  735</a></span><span class="keyword">constexpr</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69">field_has_ui_controls</a></div>
+<div class="line"><a id="l00736" name="l00736"></a><span class="lineno">  736</span>    = !ossia_port&lt;avnd::concrete_port_type&lt;Field&gt;&gt;</div>
+<div class="line"><a id="l00737" name="l00737"></a><span class="lineno">  737</span>      &amp;&amp; (!avnd::dynamic_ports_port&lt;Field&gt;</div>
+<div class="line"><a id="l00738" name="l00738"></a><span class="lineno">  738</span>          || avnd::parameter_port&lt;avnd::concrete_port_type&lt;Field&gt;&gt;);</div>
+<div class="line"><a id="l00739" name="l00739"></a><span class="lineno">  739</span> </div>
+<div class="line"><a id="l00740" name="l00740"></a><span class="lineno">  740</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node&gt;</div>
+<div class="foldopen" id="foldopen00741" data-start="{" data-end="};">
+<div class="line"><a id="l00741" name="l00741"></a><span class="lineno"><a class="line" href="structoscr_1_1dispatch__control__setup.html">  741</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structoscr_1_1dispatch__control__setup.html">dispatch_control_setup</a></div>
+<div class="line"><a id="l00742" name="l00742"></a><span class="lineno">  742</span>{</div>
+<div class="line"><a id="l00743" name="l00743"></a><span class="lineno">  743</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
+<div class="line"><a id="l00744" name="l00744"></a><span class="lineno">  744</span>  <span class="keyword">using </span><a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a> = <a class="code hl_class" href="classoscr_1_1_process_model.html">ProcessModel&lt;Node&gt;</a>;</div>
+<div class="line"><a id="l00745" name="l00745"></a><span class="lineno">  745</span> </div>
+<div class="line"><a id="l00746" name="l00746"></a><span class="lineno">  746</span>  <a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a>&amp; element;</div>
+<div class="line"><a id="l00747" name="l00747"></a><span class="lineno">  747</span>  <span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp; ctx;</div>
+<div class="line"><a id="l00748" name="l00748"></a><span class="lineno">  748</span>  <span class="keyword">const</span> std::shared_ptr&lt;ExecNode&gt;&amp; node_ptr;</div>
+<div class="line"><a id="l00749" name="l00749"></a><span class="lineno">  749</span>  <a class="code hl_struct" href="structoscr_1_1dynamic__ports__component__data.html">dynamic_ports_component_data&lt;Node&gt;</a>&amp; control_data;</div>
+<div class="line"><a id="l00750" name="l00750"></a><span class="lineno">  750</span>  QObject* parent;</div>
+<div class="line"><a id="l00751" name="l00751"></a><span class="lineno">  751</span> </div>
+<div class="line"><a id="l00752" name="l00752"></a><span class="lineno">  752</span>  <span class="comment">// Main function being invoked, which dispatches to all the actual implementations</span></div>
+<div class="line"><a id="l00753" name="l00753"></a><span class="lineno">  753</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
+<div class="line"><a id="l00754" name="l00754"></a><span class="lineno">  754</span>  <span class="keyword">constexpr</span> <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00755" name="l00755"></a><span class="lineno">  755</span>  operator()(Field&amp; param, avnd::predicate_index&lt;N&gt; np, avnd::field_index&lt;NField&gt; nf)</div>
+<div class="line"><a id="l00756" name="l00756"></a><span class="lineno">  756</span>  {</div>
+<div class="line"><a id="l00757" name="l00757"></a><span class="lineno">  757</span>    <span class="keyword">const</span> <span class="keyword">auto</span> ports = element.avnd_input_idx_to_model_ports(NField);</div>
+<div class="line"><a id="l00758" name="l00758"></a><span class="lineno">  758</span> </div>
+<div class="line"><a id="l00759" name="l00759"></a><span class="lineno">  759</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(avnd::dynamic_ports_port&lt;Field&gt;)</div>
+<div class="line"><a id="l00760" name="l00760"></a><span class="lineno">  760</span>    {</div>
+<div class="line"><a id="l00761" name="l00761"></a><span class="lineno">  761</span>      param.ports.resize(ports.size());</div>
+<div class="line"><a id="l00762" name="l00762"></a><span class="lineno">  762</span>    }</div>
+<div class="line"><a id="l00763" name="l00763"></a><span class="lineno">  763</span> </div>
+<div class="line"><a id="l00764" name="l00764"></a><span class="lineno">  764</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(field_has_ui_controls&lt;Field&gt;)</div>
+<div class="line"><a id="l00765" name="l00765"></a><span class="lineno">  765</span>    {</div>
+<div class="line"><a id="l00766" name="l00766"></a><span class="lineno">  766</span>      <span class="keywordtype">int</span> k = 0;</div>
+<div class="line"><a id="l00767" name="l00767"></a><span class="lineno">  767</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span> p : ports)</div>
+<div class="line"><a id="l00768" name="l00768"></a><span class="lineno">  768</span>      {</div>
+<div class="line"><a id="l00769" name="l00769"></a><span class="lineno">  769</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> inlet = qobject_cast&lt;Process::ControlInlet*&gt;(p))</div>
+<div class="line"><a id="l00770" name="l00770"></a><span class="lineno">  770</span>        {</div>
+<div class="line"><a id="l00771" name="l00771"></a><span class="lineno">  771</span>          <a class="code hl_struct" href="structoscr_1_1setup__control__for__exec.html">setup_control_for_exec&lt;Node, Field, N, NField&gt;</a> setup{</div>
+<div class="line"><a id="l00772" name="l00772"></a><span class="lineno">  772</span>              element, ctx, node_ptr, parent};</div>
 <div class="line"><a id="l00773" name="l00773"></a><span class="lineno">  773</span> </div>
-<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>          setup.invoke_update(param, k);</div>
+<div class="line"><a id="l00774" name="l00774"></a><span class="lineno">  774</span>          setup.initialize_control(param, inlet, k);</div>
 <div class="line"><a id="l00775" name="l00775"></a><span class="lineno">  775</span> </div>
-<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>          setup.connect_control_to_ui(control_data, param, inlet, k);</div>
-<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span>        }</div>
-<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>        k++;</div>
-<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>        <span class="comment">// Else it&#39;s an unhandled value inlet</span></div>
-<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>      }</div>
-<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>    }</div>
-<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>  }</div>
-<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>};</div>
+<div class="line"><a id="l00776" name="l00776"></a><span class="lineno">  776</span>          setup.invoke_update(param, k);</div>
+<div class="line"><a id="l00777" name="l00777"></a><span class="lineno">  777</span> </div>
+<div class="line"><a id="l00778" name="l00778"></a><span class="lineno">  778</span>          setup.connect_control_to_ui(control_data, param, inlet, k);</div>
+<div class="line"><a id="l00779" name="l00779"></a><span class="lineno">  779</span>        }</div>
+<div class="line"><a id="l00780" name="l00780"></a><span class="lineno">  780</span>        k++;</div>
+<div class="line"><a id="l00781" name="l00781"></a><span class="lineno">  781</span>        <span class="comment">// Else it&#39;s an unhandled value inlet</span></div>
+<div class="line"><a id="l00782" name="l00782"></a><span class="lineno">  782</span>      }</div>
+<div class="line"><a id="l00783" name="l00783"></a><span class="lineno">  783</span>    }</div>
+<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span>  }</div>
+<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span>};</div>
 </div>
-<div class="line"><a id="l00784" name="l00784"></a><span class="lineno">  784</span> </div>
-<div class="line"><a id="l00785" name="l00785"></a><span class="lineno">  785</span><span class="comment">// Only used when dynamic ports are added</span></div>
-<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node&gt;</div>
-<div class="foldopen" id="foldopen00787" data-start="{" data-end="};">
-<div class="line"><a id="l00787" name="l00787"></a><span class="lineno"><a class="line" href="structoscr_1_1dispatch__control__reconnect.html">  787</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structoscr_1_1dispatch__control__reconnect.html">dispatch_control_reconnect</a></div>
-<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span>{</div>
-<div class="line"><a id="l00789" name="l00789"></a><span class="lineno">  789</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
-<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>  <span class="keyword">using </span><a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a> = <a class="code hl_class" href="classoscr_1_1_process_model.html">ProcessModel&lt;Node&gt;</a>;</div>
-<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span> </div>
-<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>  <a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a>&amp; element;</div>
-<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span>  <span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp; ctx;</div>
-<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>  <span class="keyword">const</span> std::shared_ptr&lt;ExecNode&gt;&amp; node_ptr;</div>
-<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>  <a class="code hl_struct" href="structoscr_1_1dynamic__ports__component__data.html">dynamic_ports_component_data&lt;Node&gt;</a>&amp; control_data;</div>
-<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>  QObject* parent;</div>
-<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span> </div>
-<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>  <span class="comment">// Main function being invoked, which dispatches to all the actual implementations</span></div>
-<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
-<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>  <span class="keyword">constexpr</span> <span class="keywordtype">void</span></div>
-<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>  operator()(Field&amp; param, avnd::predicate_index&lt;N&gt; np, avnd::field_index&lt;NField&gt; nf)</div>
-<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>  {</div>
-<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(field_has_ui_controls&lt;Field&gt;)</div>
-<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>    {</div>
-<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>      <span class="keyword">const</span> <span class="keyword">auto</span> ports = element.avnd_input_idx_to_model_ports(NField);</div>
-<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>      <span class="keywordtype">int</span> k = 0;</div>
-<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span> p : ports)</div>
-<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>      {</div>
-<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> inlet = qobject_cast&lt;Process::ControlInlet*&gt;(p))</div>
-<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>        {</div>
-<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>          <a class="code hl_struct" href="structoscr_1_1setup__control__for__exec.html">setup_control_for_exec&lt;Node, Field, N, NField&gt;</a> setup{</div>
-<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>              element, ctx, node_ptr, parent};</div>
-<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span> </div>
-<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>          <span class="comment">// A port that was just added: connect it and give the exec side its</span></div>
-<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span>          <span class="comment">// current value. Ports that were already there keep their connection</span></div>
-<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>          <span class="comment">// and their value.</span></div>
-<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>          <span class="keywordflow">if</span>(setup.reconnect_control_to_ui(control_data, param, inlet, k))</div>
-<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>            setup.push_current_value(param, inlet, k);</div>
-<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>        }</div>
-<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>        k++;</div>
-<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>        <span class="comment">// Else it&#39;s an unhandled value inlet</span></div>
-<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>      }</div>
-<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>    }</div>
-<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>  }</div>
-<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>};</div>
+<div class="line"><a id="l00786" name="l00786"></a><span class="lineno">  786</span> </div>
+<div class="line"><a id="l00787" name="l00787"></a><span class="lineno">  787</span><span class="comment">// Only used when dynamic ports are added</span></div>
+<div class="line"><a id="l00788" name="l00788"></a><span class="lineno">  788</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Node&gt;</div>
+<div class="foldopen" id="foldopen00789" data-start="{" data-end="};">
+<div class="line"><a id="l00789" name="l00789"></a><span class="lineno"><a class="line" href="structoscr_1_1dispatch__control__reconnect.html">  789</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structoscr_1_1dispatch__control__reconnect.html">dispatch_control_reconnect</a></div>
+<div class="line"><a id="l00790" name="l00790"></a><span class="lineno">  790</span>{</div>
+<div class="line"><a id="l00791" name="l00791"></a><span class="lineno">  791</span>  <span class="keyword">using </span>ExecNode = safe_node&lt;Node&gt;;</div>
+<div class="line"><a id="l00792" name="l00792"></a><span class="lineno">  792</span>  <span class="keyword">using </span><a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a> = <a class="code hl_class" href="classoscr_1_1_process_model.html">ProcessModel&lt;Node&gt;</a>;</div>
+<div class="line"><a id="l00793" name="l00793"></a><span class="lineno">  793</span> </div>
+<div class="line"><a id="l00794" name="l00794"></a><span class="lineno">  794</span>  <a class="code hl_class" href="classoscr_1_1_process_model.html">Model</a>&amp; element;</div>
+<div class="line"><a id="l00795" name="l00795"></a><span class="lineno">  795</span>  <span class="keyword">const</span> <a class="code hl_struct" href="struct_execution_1_1_context.html">Execution::Context</a>&amp; ctx;</div>
+<div class="line"><a id="l00796" name="l00796"></a><span class="lineno">  796</span>  <span class="keyword">const</span> std::shared_ptr&lt;ExecNode&gt;&amp; node_ptr;</div>
+<div class="line"><a id="l00797" name="l00797"></a><span class="lineno">  797</span>  <a class="code hl_struct" href="structoscr_1_1dynamic__ports__component__data.html">dynamic_ports_component_data&lt;Node&gt;</a>&amp; control_data;</div>
+<div class="line"><a id="l00798" name="l00798"></a><span class="lineno">  798</span>  QObject* parent;</div>
+<div class="line"><a id="l00799" name="l00799"></a><span class="lineno">  799</span> </div>
+<div class="line"><a id="l00800" name="l00800"></a><span class="lineno">  800</span>  <span class="comment">// Main function being invoked, which dispatches to all the actual implementations</span></div>
+<div class="line"><a id="l00801" name="l00801"></a><span class="lineno">  801</span>  <span class="keyword">template</span> &lt;<span class="keyword">typename</span> Field, std::<span class="keywordtype">size_t</span> N, std::<span class="keywordtype">size_t</span> NField&gt;</div>
+<div class="line"><a id="l00802" name="l00802"></a><span class="lineno">  802</span>  <span class="keyword">constexpr</span> <span class="keywordtype">void</span></div>
+<div class="line"><a id="l00803" name="l00803"></a><span class="lineno">  803</span>  operator()(Field&amp; param, avnd::predicate_index&lt;N&gt; np, avnd::field_index&lt;NField&gt; nf)</div>
+<div class="line"><a id="l00804" name="l00804"></a><span class="lineno">  804</span>  {</div>
+<div class="line"><a id="l00805" name="l00805"></a><span class="lineno">  805</span>    <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(field_has_ui_controls&lt;Field&gt;)</div>
+<div class="line"><a id="l00806" name="l00806"></a><span class="lineno">  806</span>    {</div>
+<div class="line"><a id="l00807" name="l00807"></a><span class="lineno">  807</span>      <span class="keyword">const</span> <span class="keyword">auto</span> ports = element.avnd_input_idx_to_model_ports(NField);</div>
+<div class="line"><a id="l00808" name="l00808"></a><span class="lineno">  808</span>      <span class="keywordtype">int</span> k = 0;</div>
+<div class="line"><a id="l00809" name="l00809"></a><span class="lineno">  809</span>      <span class="keywordflow">for</span>(<span class="keyword">auto</span> p : ports)</div>
+<div class="line"><a id="l00810" name="l00810"></a><span class="lineno">  810</span>      {</div>
+<div class="line"><a id="l00811" name="l00811"></a><span class="lineno">  811</span>        <span class="keywordflow">if</span>(<span class="keyword">auto</span> inlet = qobject_cast&lt;Process::ControlInlet*&gt;(p))</div>
+<div class="line"><a id="l00812" name="l00812"></a><span class="lineno">  812</span>        {</div>
+<div class="line"><a id="l00813" name="l00813"></a><span class="lineno">  813</span>          <a class="code hl_struct" href="structoscr_1_1setup__control__for__exec.html">setup_control_for_exec&lt;Node, Field, N, NField&gt;</a> setup{</div>
+<div class="line"><a id="l00814" name="l00814"></a><span class="lineno">  814</span>              element, ctx, node_ptr, parent};</div>
+<div class="line"><a id="l00815" name="l00815"></a><span class="lineno">  815</span> </div>
+<div class="line"><a id="l00816" name="l00816"></a><span class="lineno">  816</span>          <span class="comment">// A port that was just added: connect it and give the exec side its</span></div>
+<div class="line"><a id="l00817" name="l00817"></a><span class="lineno">  817</span>          <span class="comment">// current value. Ports that were already there keep their connection</span></div>
+<div class="line"><a id="l00818" name="l00818"></a><span class="lineno">  818</span>          <span class="comment">// and their value.</span></div>
+<div class="line"><a id="l00819" name="l00819"></a><span class="lineno">  819</span>          <span class="keywordflow">if</span>(setup.reconnect_control_to_ui(control_data, param, inlet, k))</div>
+<div class="line"><a id="l00820" name="l00820"></a><span class="lineno">  820</span>            setup.push_current_value(param, inlet, k);</div>
+<div class="line"><a id="l00821" name="l00821"></a><span class="lineno">  821</span>        }</div>
+<div class="line"><a id="l00822" name="l00822"></a><span class="lineno">  822</span>        k++;</div>
+<div class="line"><a id="l00823" name="l00823"></a><span class="lineno">  823</span>        <span class="comment">// Else it&#39;s an unhandled value inlet</span></div>
+<div class="line"><a id="l00824" name="l00824"></a><span class="lineno">  824</span>      }</div>
+<div class="line"><a id="l00825" name="l00825"></a><span class="lineno">  825</span>    }</div>
+<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>  }</div>
+<div class="line"><a id="l00827" name="l00827"></a><span class="lineno">  827</span>};</div>
 </div>
-<div class="line"><a id="l00826" name="l00826"></a><span class="lineno">  826</span>}</div>
+<div class="line"><a id="l00828" name="l00828"></a><span class="lineno">  828</span>}</div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:262</div></div>
 <div class="ttc" id="aclassoscr_1_1_process_model_html"><div class="ttname"><a href="classoscr_1_1_process_model.html">oscr::ProcessModel</a></div><div class="ttdef"><b>Definition</b> score-plugin-avnd/Crousti/ProcessModel.hpp:124</div></div>
 <div class="ttc" id="aconceptoscr_1_1folder__control__port_html"><div class="ttname"><a href="conceptoscr_1_1folder__control__port.html">oscr::folder_control_port</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:60</div></div>
-<div class="ttc" id="aconceptoscr_1_1sound__set__control__port_html"><div class="ttname"><a href="conceptoscr_1_1sound__set__control__port.html">oscr::sound_set_control_port</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:666</div></div>
+<div class="ttc" id="aconceptoscr_1_1sound__set__control__port_html"><div class="ttname"><a href="conceptoscr_1_1sound__set__control__port.html">oscr::sound_set_control_port</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:668</div></div>
 <div class="ttc" id="anamespace_device_html_a5f5b5ed941f74703051e858d8733d0fc"><div class="ttname"><a href="namespace_device.html#a5f5b5ed941f74703051e858d8733d0fc">Device::Node</a></div><div class="ttdeci">TreeNode&lt; DeviceExplorerNode &gt; Node</div><div class="ttdef"><b>Definition</b> DeviceNode.hpp:74</div></div>
 <div class="ttc" id="anamespaceoscr_html"><div class="ttname"><a href="namespaceoscr.html">oscr</a></div><div class="ttdef"><b>Definition</b> Controls.hpp:31</div></div>
 <div class="ttc" id="anamespaceoscr_html_a01e609507cd684b712b45bfcf76c132e"><div class="ttname"><a href="namespaceoscr.html#a01e609507cd684b712b45bfcf76c132e">oscr::control_value_owns_memory</a></div><div class="ttdeci">constexpr bool control_value_owns_memory</div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:91</div></div>
 <div class="ttc" id="anamespaceoscr_html_aba311161d8802baf7215a4457e1dc192"><div class="ttname"><a href="namespaceoscr.html#aba311161d8802baf7215a4457e1dc192">oscr::resolveControlPath</a></div><div class="ttdeci">ossia::value resolveControlPath(const ossia::value &amp;v, const score::DocumentContext &amp;ctx)</div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:69</div></div>
 <div class="ttc" id="anamespaceoscr_html_acb1cb24b4a57b426daff658e7b4b2060"><div class="ttname"><a href="namespaceoscr.html#acb1cb24b4a57b426daff658e7b4b2060">oscr::soundSetExtensions</a></div><div class="ttdeci">QStringList soundSetExtensions(std::string_view exts)</div><div class="ttdoc">The extensions a sound_set port lists, from its extensions() string.</div><div class="ttdef"><b>Definition</b> SoundSet.cpp:138</div></div>
-<div class="ttc" id="anamespaceoscr_html_af07783ba70da8727ed32a7406a8acb69"><div class="ttname"><a href="namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69">oscr::field_has_ui_controls</a></div><div class="ttdeci">constexpr bool field_has_ui_controls</div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:734</div></div>
+<div class="ttc" id="anamespaceoscr_html_af07783ba70da8727ed32a7406a8acb69"><div class="ttname"><a href="namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69">oscr::field_has_ui_controls</a></div><div class="ttdeci">constexpr bool field_has_ui_controls</div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:736</div></div>
 <div class="ttc" id="astruct_execution_1_1_context_html"><div class="ttname"><a href="struct_execution_1_1_context.html">Execution::Context</a></div><div class="ttdef"><b>Definition</b> ExecutionContext.hpp:214</div></div>
 <div class="ttc" id="astruct_process_1_1_inlets_html"><div class="ttname"><a href="struct_process_1_1_inlets.html">Process::Inlets</a></div><div class="ttdef"><b>Definition</b> PortForward.hpp:23</div></div>
 <div class="ttc" id="astruct_process_1_1_outlets_html"><div class="ttname"><a href="struct_process_1_1_outlets.html">Process::Outlets</a></div><div class="ttdef"><b>Definition</b> PortForward.hpp:27</div></div>
 <div class="ttc" id="astructoscr_1_1con__unvalidated__dynamic__port_html"><div class="ttname"><a href="structoscr_1_1con__unvalidated__dynamic__port.html">oscr::con_unvalidated_dynamic_port</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:177</div></div>
 <div class="ttc" id="astructoscr_1_1con__unvalidated_html"><div class="ttname"><a href="structoscr_1_1con__unvalidated.html">oscr::con_unvalidated</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:120</div></div>
-<div class="ttc" id="astructoscr_1_1dispatch__control__reconnect_html"><div class="ttname"><a href="structoscr_1_1dispatch__control__reconnect.html">oscr::dispatch_control_reconnect</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:788</div></div>
-<div class="ttc" id="astructoscr_1_1dispatch__control__setup_html"><div class="ttname"><a href="structoscr_1_1dispatch__control__setup.html">oscr::dispatch_control_setup</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:740</div></div>
+<div class="ttc" id="astructoscr_1_1dispatch__control__reconnect_html"><div class="ttname"><a href="structoscr_1_1dispatch__control__reconnect.html">oscr::dispatch_control_reconnect</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:790</div></div>
+<div class="ttc" id="astructoscr_1_1dispatch__control__setup_html"><div class="ttname"><a href="structoscr_1_1dispatch__control__setup.html">oscr::dispatch_control_setup</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:742</div></div>
 <div class="ttc" id="astructoscr_1_1dynamic__ports__component__data_html"><div class="ttname"><a href="structoscr_1_1dynamic__ports__component__data.html">oscr::dynamic_ports_component_data</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:39</div></div>
 <div class="ttc" id="astructoscr_1_1node__with__ui__wakeups_html"><div class="ttname"><a href="structoscr_1_1node__with__ui__wakeups.html">oscr::node_with_ui_wakeups</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:24</div></div>
 <div class="ttc" id="astructoscr_1_1processor__write__back_html"><div class="ttname"><a href="structoscr_1_1processor__write__back.html">oscr::processor_write_back</a></div><div class="ttdef"><b>Definition</b> ExecutorPortSetup.hpp:101</div></div>

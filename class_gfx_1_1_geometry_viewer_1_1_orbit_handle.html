@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('class_gfx_1_1_geometry_viewer_1_1_orbi
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
@@ -117,23 +118,24 @@ Inheritance diagram for Gfx::GeometryViewer::OrbitHandle:</div>
   <img src="class_gfx_1_1_geometry_viewer_1_1_orbit_handle.png" alt=""/>
  </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>The world axes as the camera sees them, X red, Y green, Z blue, and the handle of the camera: dragging it orbits all the way round, the wheel zooms, a double click goes back to the default view. </p>
+<div class="textblock"><p>The world axes as a camera sees them, X red, Y green, Z blue, and the handle of that camera: dragging it orbits, the wheel zooms, a double click goes back to the default view. What the camera is and how it is moved is the business of whoever makes the handle: the Geometry viewer moves its controls with it, the Scene Editor the view of its preview. </p>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_geometry_viewer_1_1_orbit_handle_1_1_hooks.html">Hooks</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a76fa09a780b9aec749194c1e6662d531" id="r_a76fa09a780b9aec749194c1e6662d531"><td class="memItemLeft" align="right" valign="top"><a id="a76fa09a780b9aec749194c1e6662d531" name="a76fa09a780b9aec749194c1e6662d531"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>OrbitHandle</b> (const <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &amp;process, const <a class="el" href="struct_process_1_1_context.html">Process::Context</a> &amp;ctx, QGraphicsItem *parent)</td></tr>
-<tr class="separator:a76fa09a780b9aec749194c1e6662d531"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3965d6c62838649cc7ccd7a474583604" id="r_a3965d6c62838649cc7ccd7a474583604"><td class="memItemLeft" align="right" valign="top"><a id="a3965d6c62838649cc7ccd7a474583604" name="a3965d6c62838649cc7ccd7a474583604"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>OrbitHandle</b> (<a class="el" href="struct_gfx_1_1_geometry_viewer_1_1_orbit_handle_1_1_hooks.html">Hooks</a> hooks, QGraphicsItem *parent)</td></tr>
+<tr class="separator:a3965d6c62838649cc7ccd7a474583604"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:add2314d9e933ed5cd317c3c014d1cc77" id="r_add2314d9e933ed5cd317c3c014d1cc77"><td class="memItemLeft" align="right" valign="top"><a id="add2314d9e933ed5cd317c3c014d1cc77" name="add2314d9e933ed5cd317c3c014d1cc77"></a>
 QRectF&#160;</td><td class="memItemRight" valign="bottom"><b>boundingRect</b> () const override</td></tr>
 <tr class="separator:add2314d9e933ed5cd317c3c014d1cc77"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a823f09974ed63225f52ef6778fbd0628" id="r_a823f09974ed63225f52ef6778fbd0628"><td class="memItemLeft" align="right" valign="top"><a id="a823f09974ed63225f52ef6778fbd0628" name="a823f09974ed63225f52ef6778fbd0628"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>paint</b> (QPainter *p, const QStyleOptionGraphicsItem *, QWidget *) override</td></tr>
 <tr class="separator:a823f09974ed63225f52ef6778fbd0628"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a53f0275d56ebde632795e946a2ddaa35" id="r_a53f0275d56ebde632795e946a2ddaa35"><td class="memItemLeft" align="right" valign="top"><a id="a53f0275d56ebde632795e946a2ddaa35" name="a53f0275d56ebde632795e946a2ddaa35"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>watch</b> (QObject *owner)</td></tr>
-<tr class="memdesc:a53f0275d56ebde632795e946a2ddaa35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Repaints when the camera controls change. <br /></td></tr>
-<tr class="separator:a53f0275d56ebde632795e946a2ddaa35"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
@@ -160,7 +162,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>wheelEvent</b> (QGrap
 <tr class="separator:af0f92a3414e1c12dd0184e16b7290434"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this class was generated from the following file:<ul>
-<li><a class="el" href="score-plugin-threedim_2_threedim_2_geometry_viewer_2_layer_8hpp_source.html">score-plugin-threedim/Threedim/GeometryViewer/Layer.hpp</a></li>
+<li><a class="el" href="_orbit_handle_8hpp_source.html">OrbitHandle.hpp</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -951,6 +951,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_static_property_command_3_01_gfx_1_1_geometry_filter_1_1_model_1_1p__script_01_4.html">StaticPropertyCommand&lt; Gfx::GeometryFilter::Model::p_script &gt;</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_static_property_command_3_01_gfx_1_1_raytrace_pipeline_1_1_model_1_1p__source_01_4.html">StaticPropertyCommand&lt; Gfx::RaytracePipeline::Model::p_source &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_static_property_command_3_01_gfx_1_1_render_pipeline_1_1_model_1_1p__program_01_4.html">StaticPropertyCommand&lt; Gfx::RenderPipeline::Model::p_program &gt;</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1_static_property_command_3_01_gfx_1_1_v_s_a_1_1_model_1_1p__vertex_01_4.html">StaticPropertyCommand&lt; Gfx::VSA::Model::p_vertex &gt;</a></td></tr>
@@ -1827,6 +1829,8 @@ template&lt;typename CastTo , typename T &gt; </td></tr>
 template&lt;typename T &gt; </td></tr>
 <tr class="memitem:a76f8542469b25e8c3ca3e4347b92003f"><td class="memTemplItemLeft" align="right" valign="top">auto&#160;</td><td class="memTemplItemRight" valign="bottom"><b>wrap_indirect</b> (T &amp;container)</td></tr>
 <tr class="separator:a76f8542469b25e8c3ca3e4347b92003f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aafa5e7461883dc81a4b066b3553d6928" id="r_aafa5e7461883dc81a4b066b3553d6928"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#aafa5e7461883dc81a4b066b3553d6928">physicalMemory</a> () noexcept</td></tr>
+<tr class="separator:aafa5e7461883dc81a4b066b3553d6928"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a953599abdd1691f67aae251a5317e69d" id="r_a953599abdd1691f67aae251a5317e69d"><td class="memItemLeft" align="right" valign="top">constexpr uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#a953599abdd1691f67aae251a5317e69d">nextTimerDeadline</a> (uint64_t deadline, uint64_t now, uint64_t interval) noexcept</td></tr>
 <tr class="separator:a953599abdd1691f67aae251a5317e69d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af76a8c443579c1d667f83b757da48907" id="r_af76a8c443579c1d667f83b757da48907"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacescore.html#af76a8c443579c1d667f83b757da48907">utf8_to_path</a> (std::string_view s)</td></tr>
@@ -4078,6 +4082,32 @@ template&lt;typename T &gt; </div>
 </table>
 </div><div class="memdoc">
 <p>Narrowing a double that does not fit the destination is undefined, so the range is part of the type check. </p>
+
+</div>
+</div>
+<a id="aafa5e7461883dc81a4b066b3553d6928" name="aafa5e7461883dc81a4b066b3553d6928"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafa5e7461883dc81a4b066b3553d6928">&#9670;&#160;</a></span>physicalMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t score::physicalMemory </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The bytes of physical memory of the machine, 0 when the system does not say. In a browser: the most the page can use. </p>
 
 </div>
 </div>

@@ -209,6 +209,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>renderTargetChange</b
 <tr class="memitem:acb786dd39ba199b5f3e9c9bc66d9893a inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_acb786dd39ba199b5f3e9c9bc66d9893a"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasRenderTargetChanged</b> (int64_t &amp;renderer) const noexcept</td></tr>
 <tr class="separator:acb786dd39ba199b5f3e9c9bc66d9893a inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a777d220866d96f0550cdf6ee6ce58bd8"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a777d220866d96f0550cdf6ee6ce58bd8">sceneTlasRequest</a> () const noexcept</td></tr>
+<tr class="memdesc:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">What this node needs of a Scene Preprocessor upstream of its geometry input in order to trace rays; none for most nodes.  <br /></td></tr>
+<tr class="separator:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3eadc6eade8f48af0c6b6b6f1cf0e0f inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_ae3eadc6eade8f48af0c6b6b6f1cf0e0f"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setSceneTlasRequest</b> (std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; request)</td></tr>
+<tr class="separator:ae3eadc6eade8f48af0c6b6b6f1cf0e0f inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a086b847bb5817aa81399a77d84815ac6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a086b847bb5817aa81399a77d84815ac6">hasExplicitRenderTargetSize</a> (int32_t port) const noexcept</td></tr>
 <tr class="memdesc:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a given port has a user-specified render target size.  <br /></td></tr>
 <tr class="separator:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -282,6 +288,8 @@ std::atomic_int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>render
 <tr class="memitem:a44e5a040508487045b9f4933cf0c8c88 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a44e5a040508487045b9f4933cf0c8c88"><td class="memItemLeft" align="right" valign="top">
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>nodeId</b> = score::gfx::invalid_node_index</td></tr>
 <tr class="separator:a44e5a040508487045b9f4933cf0c8c88 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a345f08c9b2066d9a9625b7f0ffb675e2 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a345f08c9b2066d9a9625b7f0ffb675e2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a345f08c9b2066d9a9625b7f0ffb675e2">order</a> {}</td></tr>
+<tr class="separator:a345f08c9b2066d9a9625b7f0ffb675e2 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83182f75a9d0d9745e241df697965549 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a83182f75a9d0d9745e241df697965549"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}</td></tr>
 <tr class="separator:a83182f75a9d0d9745e241df697965549 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -353,8 +361,8 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <hr/>The documentation for this class was generated from the following files:<ul>
-<li><a class="el" href="score-plugin-dataset_2_dataset_2_gpu_node_8hpp_source.html">score-plugin-dataset/Dataset/GpuNode.hpp</a></li>
-<li><b>score-plugin-dataset/Dataset/GpuNode.cpp</b></li>
+<li><a class="el" href="score-plugin-dataset_2_dataset_2_g_p_u_node_8hpp_source.html">score-plugin-dataset/Dataset/GPUNode.hpp</a></li>
+<li><b>score-plugin-dataset/Dataset/GPUNode.cpp</b></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

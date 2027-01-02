@@ -116,6 +116,8 @@ $(document).ready(function(){initNavTree('struct_threedim_1_1_fbx_scene_extracto
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_fbx_scene_extractor_1_1_mesh_parts.html">MeshParts</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_fbx_scene_extractor_1_1transparency__t.html">transparency_t</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -125,6 +127,15 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>register_joint</b> (co
 <tr class="memitem:adfd54e32bb1249e71ecb624d8085b4c4" id="r_adfd54e32bb1249e71ecb624d8085b4c4"><td class="memItemLeft" align="right" valign="top"><a id="adfd54e32bb1249e71ecb624d8085b4c4" name="adfd54e32bb1249e71ecb624d8085b4c4"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>link_joint_parents</b> ()</td></tr>
 <tr class="separator:adfd54e32bb1249e71ecb624d8085b4c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a986d0d0e35f03f99f73c4c5f2903bb59" id="r_a986d0d0e35f03f99f73c4c5f2903bb59"><td class="memItemLeft" align="right" valign="top"><a id="a986d0d0e35f03f99f73c4c5f2903bb59" name="a986d0d0e35f03f99f73c4c5f2903bb59"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>texture_path</b> (const ufbx_texture *tex)</td></tr>
+<tr class="separator:a986d0d0e35f03f99f73c4c5f2903bb59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f6db9f8502ca4ffc4f7106f31ef78d8" id="r_a7f6db9f8502ca4ffc4f7106f31ef78d8"><td class="memItemLeft" align="right" valign="top"><a id="a7f6db9f8502ca4ffc4f7106f31ef78d8" name="a7f6db9f8502ca4ffc4f7106f31ef78d8"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_cut_out</b> (const std::string &amp;path)</td></tr>
+<tr class="separator:a7f6db9f8502ca4ffc4f7106f31ef78d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab29b920f516c0cfe3bd9f074736669a" id="r_aab29b920f516c0cfe3bd9f074736669a"><td class="memItemLeft" align="right" valign="top"><a id="aab29b920f516c0cfe3bd9f074736669a" name="aab29b920f516c0cfe3bd9f074736669a"></a>
+std::shared_ptr&lt; const ossia::texture_source &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>texture_source</b> (const ufbx_texture *tex)</td></tr>
+<tr class="separator:aab29b920f516c0cfe3bd9f074736669a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a29d950da0ce17533ee0fcf70e59d3c45" id="r_a29d950da0ce17533ee0fcf70e59d3c45"><td class="memItemLeft" align="right" valign="top"><a id="a29d950da0ce17533ee0fcf70e59d3c45" name="a29d950da0ce17533ee0fcf70e59d3c45"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>register_material</b> (const ufbx_material *m)</td></tr>
 <tr class="separator:a29d950da0ce17533ee0fcf70e59d3c45"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -146,6 +157,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>extract_scene</b> (co
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:aee025e91aca7a2af37adc44ea147c52e" id="r_aee025e91aca7a2af37adc44ea147c52e"><td class="memItemLeft" align="right" valign="top"><a id="aee025e91aca7a2af37adc44ea147c52e" name="aee025e91aca7a2af37adc44ea147c52e"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>is_classic_material</b> (const ufbx_material *m)</td></tr>
+<tr class="separator:aee025e91aca7a2af37adc44ea147c52e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3fc9170c67c1e33f4b78f905265b1cb2" id="r_a3fc9170c67c1e33f4b78f905265b1cb2"><td class="memItemLeft" align="right" valign="top"><a id="a3fc9170c67c1e33f4b78f905265b1cb2" name="a3fc9170c67c1e33f4b78f905265b1cb2"></a>
+static <a class="el" href="struct_threedim_1_1_fbx_scene_extractor_1_1transparency__t.html">transparency_t</a>&#160;</td><td class="memItemRight" valign="bottom"><b>classic_transparency</b> (const ufbx_material *m)</td></tr>
+<tr class="separator:a3fc9170c67c1e33f4b78f905265b1cb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a03665f13eaea43d9be56884b64ec8c9d" id="r_a03665f13eaea43d9be56884b64ec8c9d"><td class="memTemplParams" colspan="2"><a id="a03665f13eaea43d9be56884b64ec8c9d" name="a03665f13eaea43d9be56884b64ec8c9d"></a>
 template&lt;typename Read &gt; </td></tr>
 <tr class="memitem:a03665f13eaea43d9be56884b64ec8c9d"><td class="memTemplItemLeft" align="right" valign="top">static std::shared_ptr&lt; std::vector&lt; float &gt; &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>extract_attribute</b> (const ufbx_mesh *umesh, const ufbx_mesh_part &amp;part, int floats_per_vertex, std::vector&lt; uint32_t &gt; &amp;tris, Read &amp;&amp;read)</td></tr>
@@ -177,6 +194,18 @@ std::unordered_map&lt; const ufbx_node *, int &gt;&#160;</td><td class="memItemR
 <tr class="memitem:abb15de83b65f1e138c6d9b054231b4e6" id="r_abb15de83b65f1e138c6d9b054231b4e6"><td class="memItemLeft" align="right" valign="top"><a id="abb15de83b65f1e138c6d9b054231b4e6" name="abb15de83b65f1e138c6d9b054231b4e6"></a>
 std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>tri_indices</b></td></tr>
 <tr class="separator:abb15de83b65f1e138c6d9b054231b4e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5367301784fd96cf1458a503de3685e1" id="r_a5367301784fd96cf1458a503de3685e1"><td class="memItemLeft" align="right" valign="top"><a id="a5367301784fd96cf1458a503de3685e1" name="a5367301784fd96cf1458a503de3685e1"></a>
+ossia::hash_map&lt; const ufbx_texture *, std::shared_ptr&lt; const ossia::texture_source &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>texture_sources</b></td></tr>
+<tr class="separator:a5367301784fd96cf1458a503de3685e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c5e41bd702064c61d7459c0f969fa36" id="r_a3c5e41bd702064c61d7459c0f969fa36"><td class="memItemLeft" align="right" valign="top"><a id="a3c5e41bd702064c61d7459c0f969fa36" name="a3c5e41bd702064c61d7459c0f969fa36"></a>
+ossia::string_map&lt; std::shared_ptr&lt; const ossia::texture_source &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>file_sources</b></td></tr>
+<tr class="separator:a3c5e41bd702064c61d7459c0f969fa36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac55adc06188f22b300ced277f1a6d081" id="r_ac55adc06188f22b300ced277f1a6d081"><td class="memItemLeft" align="right" valign="top"><a id="ac55adc06188f22b300ced277f1a6d081" name="ac55adc06188f22b300ced277f1a6d081"></a>
+ossia::string_map&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>cut_outs</b></td></tr>
+<tr class="separator:ac55adc06188f22b300ced277f1a6d081"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aad8841159914665c32c1c12c26726f2b" id="r_aad8841159914665c32c1c12c26726f2b"><td class="memItemLeft" align="right" valign="top"><a id="aad8841159914665c32c1c12c26726f2b" name="aad8841159914665c32c1c12c26726f2b"></a>
+<a class="el" href="class_threedim_1_1_asset_folder.html">AssetFolder</a>&#160;</td><td class="memItemRight" valign="bottom"><b>folder</b></td></tr>
+<tr class="separator:aad8841159914665c32c1c12c26726f2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab19c47f8ab320a7dab5e4d6a57fd0308" id="r_ab19c47f8ab320a7dab5e4d6a57fd0308"><td class="memItemLeft" align="right" valign="top"><a id="ab19c47f8ab320a7dab5e4d6a57fd0308" name="ab19c47f8ab320a7dab5e4d6a57fd0308"></a>
 std::unordered_map&lt; const ufbx_mesh *, <a class="el" href="struct_threedim_1_1_fbx_scene_extractor_1_1_mesh_parts.html">MeshParts</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>mesh_parts</b></td></tr>
 <tr class="separator:ab19c47f8ab320a7dab5e4d6a57fd0308"><td class="memSeparator" colspan="2">&#160;</td></tr>

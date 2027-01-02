@@ -8,6 +8,7 @@ var searchData=
   ['whole_5',['Whole',['../namespace_nodes_1_1_looper.html#aae9242fd1ac725a527ef0c0c58030791ac8d2fc8ed10b21e647d7f58d4436b050',1,'Nodes::Looper']]],
   ['window_6',['Window',['../namespace_process.html#aacc0e0627a66b66fa3ea8bf30a30460bac89686a387d2b12b3c729ce35a0bcb5b',1,'Process']]],
   ['windows_7',['Windows',['../namespacescore.html#ad3c77f46dd71b488760b74509143376aaaea23489ce3aa9b6406ebb28e0cda430',1,'score']]],
-  ['wrap_8',['wrap',['../namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafbaa212b19ef5f2fb30acf92e6cbccc1f2d',1,'Nodes::Looper::Wrap'],['../namespace_nodes_1_1_looper.html#a46037de107d8d753fc333f5d7757d4ffaa212b19ef5f2fb30acf92e6cbccc1f2d',1,'Nodes::Looper::Wrap']]],
-  ['write_9',['Write',['../structavnd__tools_1_1_device_recorder_1_1command.html#a70ca81e9c81b0bf31f5a82e3c5bf106aadbe2852a159ccab5ec46a16e7347a86a',1,'avnd_tools::DeviceRecorder::command']]]
+  ['wireframe_8',['Wireframe',['../namespace_gfx_1_1_scene_editor.html#a462a238aae50ccb4f2af2fd06a090765a33e42d0f3b166a4c405127e4412fbef2',1,'Gfx::SceneEditor']]],
+  ['wrap_9',['wrap',['../namespace_nodes_1_1_looper.html#a038180c5ec44840a0f80559f1db5dafbaa212b19ef5f2fb30acf92e6cbccc1f2d',1,'Nodes::Looper::Wrap'],['../namespace_nodes_1_1_looper.html#a46037de107d8d753fc333f5d7757d4ffaa212b19ef5f2fb30acf92e6cbccc1f2d',1,'Nodes::Looper::Wrap']]],
+  ['write_10',['Write',['../structavnd__tools_1_1_device_recorder_1_1command.html#a70ca81e9c81b0bf31f5a82e3c5bf106aadbe2852a159ccab5ec46a16e7347a86a',1,'avnd_tools::DeviceRecorder::command']]]
 ];

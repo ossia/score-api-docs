@@ -112,6 +112,9 @@ $(document).ready(function(){initNavTree('classscore_1_1_task_pool.html',''); in
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:ae56b52d89ddd161d32865d00fce3b659" id="r_ae56b52d89ddd161d32865d00fce3b659"><td class="memItemLeft" align="right" valign="top"><a id="ae56b52d89ddd161d32865d00fce3b659" name="ae56b52d89ddd161d32865d00fce3b659"></a>
+&#160;</td><td class="memItemRight" valign="bottom"><b>TaskPool</b> (int threads, std::string_view name)</td></tr>
+<tr class="separator:ae56b52d89ddd161d32865d00fce3b659"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac87fb7f7938cd06557230ba7162115d8" id="r_ac87fb7f7938cd06557230ba7162115d8"><td class="memTemplParams" colspan="2"><a id="ac87fb7f7938cd06557230ba7162115d8" name="ac87fb7f7938cd06557230ba7162115d8"></a>
 template&lt;typename F &gt; </td></tr>
 <tr class="memitem:ac87fb7f7938cd06557230ba7162115d8"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>post</b> (F &amp;&amp;func)</td></tr>
@@ -119,10 +122,67 @@ template&lt;typename F &gt; </td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:a4a3919da3b94c67f71f59d36d34cb73c" id="r_a4a3919da3b94c67f71f59d36d34cb73c"><td class="memItemLeft" align="right" valign="top"><a id="a4a3919da3b94c67f71f59d36d34cb73c" name="a4a3919da3b94c67f71f59d36d34cb73c"></a>
-static <a class="el" href="classscore_1_1_task_pool.html">TaskPool</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>instance</b> ()</td></tr>
+<tr class="memitem:a4a3919da3b94c67f71f59d36d34cb73c" id="r_a4a3919da3b94c67f71f59d36d34cb73c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classscore_1_1_task_pool.html">TaskPool</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_task_pool.html#a4a3919da3b94c67f71f59d36d34cb73c">instance</a> ()</td></tr>
 <tr class="separator:a4a3919da3b94c67f71f59d36d34cb73c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68e1b854efd6d19f3f10aae6d6a39813" id="r_a68e1b854efd6d19f3f10aae6d6a39813"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classscore_1_1_task_pool.html">TaskPool</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1_task_pool.html#a68e1b854efd6d19f3f10aae6d6a39813">longTasks</a> ()</td></tr>
+<tr class="separator:a68e1b854efd6d19f3f10aae6d6a39813"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a599468f86a4e815f9e1868b6b8ea7661" id="r_a599468f86a4e815f9e1868b6b8ea7661"><td class="memItemLeft" align="right" valign="top"><a id="a599468f86a4e815f9e1868b6b8ea7661" name="a599468f86a4e815f9e1868b6b8ea7661"></a>
+static int&#160;</td><td class="memItemRight" valign="bottom"><b>longTaskThreads</b> () noexcept</td></tr>
+<tr class="separator:a599468f86a4e815f9e1868b6b8ea7661"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a4a3919da3b94c67f71f59d36d34cb73c" name="a4a3919da3b94c67f71f59d36d34cb73c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a3919da3b94c67f71f59d36d34cb73c">&#9670;&#160;</a></span>instance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classscore_1_1_task_pool.html">TaskPool</a> &amp; score::TaskPool::instance </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For jobs that are over in a moment: everything in the program that has something to do off its thread waits on this one, down to the writing of audio recordings. </p>
+
+</div>
+</div>
+<a id="a68e1b854efd6d19f3f10aae6d6a39813" name="a68e1b854efd6d19f3f10aae6d6a39813"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68e1b854efd6d19f3f10aae6d6a39813">&#9670;&#160;</a></span>longTasks()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classscore_1_1_task_pool.html">TaskPool</a> &amp; score::TaskPool::longTasks </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For jobs that keep their thread for seconds, such as decoding a volume file: they only wait for each other. </p>
+
+</div>
+</div>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_thread_pool_8hpp_source.html">ThreadPool.hpp</a></li>
 <li><b>ThreadPool.cpp</b></li>

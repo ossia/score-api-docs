@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['wanted_0',['Wanted',['../class_dataset_1_1_stream_window.html#a7ff473729541c2f043763ccb5e294706',1,'Dataset::StreamWindow']]]
+  ['time_5ffunction_0',['time_function',['../namespace_execution.html#aa65c041c9e6cd2071fd9f337e843f81d',1,'Execution']]]
 ];

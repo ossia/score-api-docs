@@ -119,6 +119,8 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_asset_loader_1_1outs.html">outs</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_asset_loader_1_1worker.html">worker</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -143,9 +145,15 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>update</b> (<a class=
 <tr class="memitem:ad98d45957081e6f07a827ffbba9954a3" id="r_ad98d45957081e6f07a827ffbba9954a3"><td class="memItemLeft" align="right" valign="top"><a id="ad98d45957081e6f07a827ffbba9954a3" name="ad98d45957081e6f07a827ffbba9954a3"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>release</b> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a> &amp;r)</td></tr>
 <tr class="separator:ad98d45957081e6f07a827ffbba9954a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaae347ba23e84468950cd0ad71e8f46f" id="r_aaae347ba23e84468950cd0ad71e8f46f"><td class="memItemLeft" align="right" valign="top"><a id="aaae347ba23e84468950cd0ad71e8f46f" name="aaae347ba23e84468950cd0ad71e8f46f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>rebuild_materials</b> ()</td></tr>
+<tr class="separator:aaae347ba23e84468950cd0ad71e8f46f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac938abbb2138acb8ec88db53b5a2a9cb" id="r_ac938abbb2138acb8ec88db53b5a2a9cb"><td class="memItemLeft" align="right" valign="top"><a id="ac938abbb2138acb8ec88db53b5a2a9cb" name="ac938abbb2138acb8ec88db53b5a2a9cb"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>rebuild_format_state</b> ()</td></tr>
 <tr class="separator:ac938abbb2138acb8ec88db53b5a2a9cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74c69299a24b01b4134dbe705edeeecc" id="r_a74c69299a24b01b4134dbe705edeeecc"><td class="memItemLeft" align="right" valign="top"><a id="a74c69299a24b01b4134dbe705edeeecc" name="a74c69299a24b01b4134dbe705edeeecc"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>load_volume</b> (std::string path)</td></tr>
+<tr class="separator:a74c69299a24b01b4134dbe705edeeecc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -161,9 +169,15 @@ struct <a class="el" href="struct_threedim_1_1_asset_loader_1_1ins.html">Threedi
 <tr class="memitem:ab168154b79aedc59cbd25a0e537fd611" id="r_ab168154b79aedc59cbd25a0e537fd611"><td class="memItemLeft" align="right" valign="top"><a id="ab168154b79aedc59cbd25a0e537fd611" name="ab168154b79aedc59cbd25a0e537fd611"></a>
 struct <a class="el" href="struct_threedim_1_1_asset_loader_1_1outs.html">Threedim::AssetLoader::outs</a>&#160;</td><td class="memItemRight" valign="bottom"><b>outputs</b></td></tr>
 <tr class="separator:ab168154b79aedc59cbd25a0e537fd611"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13d3bed24feaf787ebb598e6e9c18575" id="r_a13d3bed24feaf787ebb598e6e9c18575"><td class="memItemLeft" align="right" valign="top"><a id="a13d3bed24feaf787ebb598e6e9c18575" name="a13d3bed24feaf787ebb598e6e9c18575"></a>
+struct <a class="el" href="struct_threedim_1_1_asset_loader_1_1worker.html">Threedim::AssetLoader::worker</a>&#160;</td><td class="memItemRight" valign="bottom"><b>worker</b></td></tr>
+<tr class="separator:a13d3bed24feaf787ebb598e6e9c18575"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae85fe22d39df44fa805f5a3f44108048" id="r_ae85fe22d39df44fa805f5a3f44108048"><td class="memItemLeft" align="right" valign="top"><a id="ae85fe22d39df44fa805f5a3f44108048" name="ae85fe22d39df44fa805f5a3f44108048"></a>
 std::shared_ptr&lt; const ossia::scene_state &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_parsed_state</b></td></tr>
 <tr class="separator:ae85fe22d39df44fa805f5a3f44108048"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad490b3df49543d9180811f5baea28d39" id="r_ad490b3df49543d9180811f5baea28d39"><td class="memItemLeft" align="right" valign="top"><a id="ad490b3df49543d9180811f5baea28d39" name="ad490b3df49543d9180811f5baea28d39"></a>
+std::shared_ptr&lt; const ossia::scene_state &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_material_state</b></td></tr>
+<tr class="separator:ad490b3df49543d9180811f5baea28d39"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abdf8def0bdc49dac17fe58616ac01a28" id="r_abdf8def0bdc49dac17fe58616ac01a28"><td class="memItemLeft" align="right" valign="top"><a id="abdf8def0bdc49dac17fe58616ac01a28" name="abdf8def0bdc49dac17fe58616ac01a28"></a>
 std::shared_ptr&lt; const ossia::scene_state &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_overridden_state</b></td></tr>
 <tr class="separator:abdf8def0bdc49dac17fe58616ac01a28"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -179,6 +193,9 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_cached_forma
 <tr class="memitem:aa225891c8642de702b2224f7c5676268" id="r_aa225891c8642de702b2224f7c5676268"><td class="memItemLeft" align="right" valign="top"><a id="aa225891c8642de702b2224f7c5676268" name="aa225891c8642de702b2224f7c5676268"></a>
 int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_version_counter</b> {0}</td></tr>
 <tr class="separator:aa225891c8642de702b2224f7c5676268"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8cfb413f688578119333138dbaf73ac2" id="r_a8cfb413f688578119333138dbaf73ac2"><td class="memItemLeft" align="right" valign="top"><a id="a8cfb413f688578119333138dbaf73ac2" name="a8cfb413f688578119333138dbaf73ac2"></a>
+<a class="el" href="class_threedim_1_1load__counter.html">load_counter</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_load</b></td></tr>
+<tr class="separator:a8cfb413f688578119333138dbaf73ac2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a71ddf9aec2301fbd49f7be772da4a98f" id="r_a71ddf9aec2301fbd49f7be772da4a98f"><td class="memItemLeft" align="right" valign="top"><a id="a71ddf9aec2301fbd49f7be772da4a98f" name="a71ddf9aec2301fbd49f7be772da4a98f"></a>
 <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">score::gfx::GpuResourceRegistry::Slot</a>&#160;</td><td class="memItemRight" valign="bottom"><b>raw_transform_slot</b></td></tr>
 <tr class="separator:a71ddf9aec2301fbd49f7be772da4a98f"><td class="memSeparator" colspan="2">&#160;</td></tr>

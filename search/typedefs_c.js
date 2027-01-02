@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['time_5ffunction_0',['time_function',['../namespace_execution.html#aa65c041c9e6cd2071fd9f337e843f81d',1,'Execution']]]
+  ['savedbuses_0',['SavedBuses',['../namespace_scenario.html#aa95d4ba168fb5fb0862158b16747ddba',1,'Scenario']]],
+  ['sizeresolver_1',['SizeResolver',['../structscore_1_1gfx_1_1_raw_pipeline_aux_buffers.html#a0a336175ea75c373bc8f938ba6ed0dc6',1,'score::gfx::RawPipelineAuxBuffers']]]
 ];

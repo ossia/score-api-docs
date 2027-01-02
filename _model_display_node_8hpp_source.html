@@ -176,45 +176,48 @@ $(document).ready(function(){initNavTree('_model_display_node_8hpp_source.html',
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  ossia::vec3f position, center;</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#ab3c2bfaa1eaf0042ecd7e821fa3e23cd">   73</a></span>  ossia::vec3f up{0.f, 1.f, 0.f};</div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  <span class="keywordtype">float</span> fov{90.f}, near{0.001f}, far{1000.f};</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  <span class="keywordtype">int</span> texture_projection{};</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  <span class="keywordtype">int</span> draw_mode{};</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  <span class="keywordtype">int</span> camera_mode{};</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  <span class="keywordtype">int</span> blend_color_src{};</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="keywordtype">int</span> blend_color_dst{};</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keywordtype">int</span> blend_color_op{};</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keywordtype">int</span> blend_alpha_src{};</div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="keywordtype">int</span> blend_alpha_dst{};</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordtype">int</span> blend_alpha_op{};</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  <span class="keywordtype">bool</span> blend_enabled{};</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a2315bcb59638196e66cb6c958b1fae30">   88</a></span>  <span class="keywordtype">int</span> fallback_pattern{};</div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a1d5505563c6fb37b0cf921c419bd24ba">   90</a></span>  <span class="keywordtype">bool</span> prefer_vertex_colors{};</div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a59349e65c4ac9e3114a5fa1690f2a8ee">   92</a></span>  int64_t fit_request{};</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
-<div class="foldopen" id="foldopen00095" data-start="{" data-end="};">
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">   95</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">Guides</a></div>
-<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>  {</div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a464ed0898c5b0167b566239019d233ff">   99</a></span>    std::array&lt;float, 4&gt; top{}, bottom{};</div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a81f00ca37e1fde3e95e276f2b165402f">  101</a></span>    <span class="keywordtype">bool</span> plane{};</div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#ad570bfc614406e14ed35e60eda925a57">  104</a></span>    <span class="keywordtype">bool</span> axes{};</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    ossia::vec3f origin{};</div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a993d573049c51f8da8c8d5f546a81950">  107</a></span>    <span class="keywordtype">float</span> spacing{1.f};</div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span> </div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="keywordtype">bool</span> operator==(<span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">Guides</a>&amp;) <span class="keyword">const</span> <span class="keyword">noexcept</span> = <span class="keywordflow">default</span>;</div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keywordtype">bool</span> any() const noexcept { <span class="keywordflow">return</span> top[3] &gt; 0.f || bottom[3] &gt; 0.f || plane || axes; }</div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  } guides;</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a09eff126b2da09947c64bfd2c89b9cfe">   77</a></span>  <span class="keywordtype">float</span> ortho_height{};</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  <span class="keywordtype">int</span> texture_projection{};</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  <span class="keywordtype">int</span> draw_mode{};</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  <span class="keywordtype">int</span> camera_mode{};</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>  <span class="keywordtype">int</span> blend_color_src{};</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="keywordtype">int</span> blend_color_dst{};</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  <span class="keywordtype">int</span> blend_color_op{};</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  <span class="keywordtype">int</span> blend_alpha_src{};</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <span class="keywordtype">int</span> blend_alpha_dst{};</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  <span class="keywordtype">int</span> blend_alpha_op{};</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  <span class="keywordtype">bool</span> blend_enabled{};</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a2315bcb59638196e66cb6c958b1fae30">   91</a></span>  <span class="keywordtype">int</span> fallback_pattern{};</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a8f4a70b75584d34ac0c32719baa19a09">   93</a></span>  <span class="keywordtype">bool</span> force_fallback{};</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a1d5505563c6fb37b0cf921c419bd24ba">   95</a></span>  <span class="keywordtype">bool</span> prefer_vertex_colors{};</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node.html#a59349e65c4ac9e3114a5fa1690f2a8ee">   97</a></span>  int64_t fit_request{};</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
+<div class="foldopen" id="foldopen00100" data-start="{" data-end="};">
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">  100</a></span>  <span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">Guides</a></div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  {</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a464ed0898c5b0167b566239019d233ff">  104</a></span>    std::array&lt;float, 4&gt; top{}, bottom{};</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a81f00ca37e1fde3e95e276f2b165402f">  106</a></span>    <span class="keywordtype">bool</span> plane{};</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#ad570bfc614406e14ed35e60eda925a57">  109</a></span>    <span class="keywordtype">bool</span> axes{};</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    ossia::vec3f origin{};</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#a993d573049c51f8da8c8d5f546a81950">  112</a></span>    <span class="keywordtype">float</span> spacing{1.f};</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html#aa9ec93454ada0fb57663264d7fdbdce9">  115</a></span>    <span class="keywordtype">bool</span> fade{};</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordtype">bool</span> operator==(<span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">Guides</a>&amp;) <span class="keyword">const</span> <span class="keyword">noexcept</span> = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <span class="keywordtype">bool</span> any() const noexcept { <span class="keywordflow">return</span> top[3] &gt; 0.f || bottom[3] &gt; 0.f || plane || axes; }</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  } guides;</div>
 </div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>};</div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>};</div>
 </div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span> </div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>}</div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_node_model_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_node_model.html">score::gfx::NodeModel</a></div><div class="ttdoc">Common base class for most single-pass, simple nodes.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:329</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_node_renderer_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a></div><div class="ttdoc">Renderer for a given node.</div><div class="ttdef"><b>Definition</b> NodeRenderer.hpp:11</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:36</div></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span> </div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>}</div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_node_model_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_node_model.html">score::gfx::NodeModel</a></div><div class="ttdoc">Common base class for most single-pass, simple nodes.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:352</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_node_renderer_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a></div><div class="ttdef"><b>Definition</b> NodeRenderer.hpp:25</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:38</div></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html"><div class="ttname"><a href="namespacescore_1_1gfx.html">score::gfx</a></div><div class="ttdoc">Graphics rendering pipeline for ossia score.</div><div class="ttdef"><b>Definition</b> Filter/PreviewWidget.hpp:11</div></div>
-<div class="ttc" id="astructscore_1_1gfx_1_1_message_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_message.html">score::gfx::Message</a></div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:60</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_message_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_message.html">score::gfx::Message</a></div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Node.hpp:61</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_model_camera_u_b_o_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_model_camera_u_b_o.html">score::gfx::ModelCameraUBO</a></div><div class="ttdoc">UBO shared across all entities shown with the same camera.</div><div class="ttdef"><b>Definition</b> CommonUBOs.hpp:54</div></div>
-<div class="ttc" id="astructscore_1_1gfx_1_1_model_display_node_1_1_guides_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">score::gfx::ModelDisplayNode::Guides</a></div><div class="ttdoc">Drawn with the model, for viewers.</div><div class="ttdef"><b>Definition</b> ModelDisplayNode.hpp:96</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_model_display_node_1_1_guides_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_model_display_node_1_1_guides.html">score::gfx::ModelDisplayNode::Guides</a></div><div class="ttdoc">Drawn with the model, for viewers.</div><div class="ttdef"><b>Definition</b> ModelDisplayNode.hpp:101</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_model_display_node_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_model_display_node.html">score::gfx::ModelDisplayNode</a></div><div class="ttdoc">A node that renders a model to screen.</div><div class="ttdef"><b>Definition</b> ModelDisplayNode.hpp:51</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_model_display_node_html_a19155e671ffc2c2e6ea5b8f0692887e6"><div class="ttname"><a href="structscore_1_1gfx_1_1_model_display_node.html#a19155e671ffc2c2e6ea5b8f0692887e6">score::gfx::ModelDisplayNode::process</a></div><div class="ttdeci">void process(Message &amp;&amp;msg) override</div><div class="ttdoc">Process a message from the execution engine.</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_model_display_node_html_a337a8a5b32e6bd221cc0833e451d0eda"><div class="ttname"><a href="structscore_1_1gfx_1_1_model_display_node.html#a337a8a5b32e6bd221cc0833e451d0eda">score::gfx::ModelDisplayNode::createRenderer</a></div><div class="ttdeci">score::gfx::NodeRenderer * createRenderer(RenderList &amp;r) const noexcept override</div><div class="ttdoc">Create a renderer in a given context for this node.</div></div>

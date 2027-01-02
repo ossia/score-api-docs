@@ -105,6 +105,7 @@ $(document).ready(function(){initNavTree('class_gfx_1_1_i_s_f_executor_component
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="class_gfx_1_1_i_s_f_executor_component-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">Gfx::ISFExecutorComponent Class Reference</div></div>
 </div><!--header-->
@@ -115,11 +116,12 @@ Inheritance diagram for Gfx::ISFExecutorComponent:</div>
  <div class="center">
   <img src="class_gfx_1_1_i_s_f_executor_component.png" usemap="#Gfx::ISFExecutorComponent_map" alt=""/>
   <map id="Gfx::ISFExecutorComponent_map" name="Gfx::ISFExecutorComponent_map">
-<area href="class_execution_1_1_process_component.html" alt="Execution::ProcessComponent" shape="rect" coords="319,112,628,136"/>
-<area href="class_process_1_1_process_component_base.html" alt="Process::ProcessComponentBase&lt; ProcessBase_T, Component_T &gt;" shape="rect" coords="159,56,468,80"/>
+<area href="class_execution_1_1_process_component.html" alt="Execution::ProcessComponent" shape="rect" coords="478,112,787,136"/>
+<area href="class_process_1_1_process_component_base.html" alt="Process::ProcessComponentBase&lt; ProcessBase_T, Component_T &gt;" shape="rect" coords="319,56,628,80"/>
 <area href="class_gfx_1_1_c_s_f_1_1_process_executor_component.html" alt="Gfx::CSF::ProcessExecutorComponent" shape="rect" coords="0,224,309,248"/>
-<area href="class_gfx_1_1_render_pipeline_1_1_process_executor_component.html" alt="Gfx::RenderPipeline::ProcessExecutorComponent" shape="rect" coords="319,224,628,248"/>
-<area href="class_gfx_1_1_v_s_a_1_1_process_executor_component.html" alt="Gfx::VSA::ProcessExecutorComponent" shape="rect" coords="638,224,947,248"/>
+<area href="class_gfx_1_1_raytrace_pipeline_1_1_process_executor_component.html" alt="Gfx::RaytracePipeline::ProcessExecutorComponent" shape="rect" coords="319,224,628,248"/>
+<area href="class_gfx_1_1_render_pipeline_1_1_process_executor_component.html" alt="Gfx::RenderPipeline::ProcessExecutorComponent" shape="rect" coords="638,224,947,248"/>
+<area href="class_gfx_1_1_v_s_a_1_1_process_executor_component.html" alt="Gfx::VSA::ProcessExecutorComponent" shape="rect" coords="957,224,1266,248"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -165,6 +167,11 @@ Public Attributes</h2></td></tr>
 <a class="el" href="struct_process_1_1_outlets.html">Process::Outlets</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_oldOutlets</b></td></tr>
 <tr class="separator:ae8476cf54828b9ab5ec4f7ffa946fb96"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:ac36f7e31583633cc7728d4938197e223" id="r_ac36f7e31583633cc7728d4938197e223"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_i_s_f_executor_component.html#ac36f7e31583633cc7728d4938197e223">on_refused</a> (const QString &amp;why)</td></tr>
+<tr class="separator:ac36f7e31583633cc7728d4938197e223"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_attribs_class_execution_1_1_process_component"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_class_execution_1_1_process_component')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="class_execution_1_1_process_component.html">Execution::ProcessComponent</a></td></tr>
@@ -197,6 +204,33 @@ std::shared_ptr&lt; ossia::time_process &gt;&#160;</td><td class="memItemRight" 
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="class_execution_1_1_process_component.html">Execution::ProcessComponent</a>.</p>
+
+</div>
+</div>
+<a id="ac36f7e31583633cc7728d4938197e223" name="ac36f7e31583633cc7728d4938197e223"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac36f7e31583633cc7728d4938197e223">&#9670;&#160;</a></span>on_refused()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::ISFExecutorComponent::on_refused </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>why</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The node renders nothing, and why; empty when it renders again. Keeps it in the texture outlets, whose previews show it. </p>
 
 </div>
 </div>

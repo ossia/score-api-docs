@@ -1739,9 +1739,15 @@ template&lt;typename Scenario_T &gt; </td></tr>
 template&lt;typename Element_T &gt; </td></tr>
 <tr class="memitem:a959f1f0e1eb06cc7ca2cf15e5607cb08"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="class_scenario_1_1_scenario_interface.html">Scenario::ScenarioInterface</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><b>parentScenario</b> (Element_T &amp;&amp;e)</td></tr>
 <tr class="separator:a959f1f0e1eb06cc7ca2cf15e5607cb08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee835a402a6f140b761adec3c7bb74e9" id="r_aee835a402a6f140b761adec3c7bb74e9"><td class="memItemLeft" align="right" valign="top"><a id="aee835a402a6f140b761adec3c7bb74e9" name="aee835a402a6f140b761adec3c7bb74e9"></a>
+std::vector&lt; <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>processesAfter</b> (const <a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, const <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; &amp;proc)</td></tr>
+<tr class="memdesc:aee835a402a6f140b761adec3c7bb74e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The processes of the interval that come after <code>proc</code>, in order. <br /></td></tr>
+<tr class="separator:aee835a402a6f140b761adec3c7bb74e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9e09eafbe0e5cd29f4f45394279e6a5f" id="r_a9e09eafbe0e5cd29f4f45394279e6a5f"><td class="memItemLeft" align="right" valign="top"><a id="a9e09eafbe0e5cd29f4f45394279e6a5f" name="a9e09eafbe0e5cd29f4f45394279e6a5f"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>AddProcess</b> (<a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *proc)</td></tr>
 <tr class="separator:a9e09eafbe0e5cd29f4f45394279e6a5f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1971f8ea3256cb8c34977a74170b25a2" id="r_a1971f8ea3256cb8c34977a74170b25a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespace_scenario.html#a1971f8ea3256cb8c34977a74170b25a2">AddProcess</a> (<a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *proc, const std::vector&lt; <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; &gt; &amp;following)</td></tr>
+<tr class="separator:a1971f8ea3256cb8c34977a74170b25a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a437c8cb6cd3a5a05b5db4ef1d30f3fda" id="r_a437c8cb6cd3a5a05b5db4ef1d30f3fda"><td class="memItemLeft" align="right" valign="top"><a id="a437c8cb6cd3a5a05b5db4ef1d30f3fda" name="a437c8cb6cd3a5a05b5db4ef1d30f3fda"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>RemoveProcess</b> (<a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;interval, const <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; &amp;proc_id)</td></tr>
 <tr class="separator:a437c8cb6cd3a5a05b5db4ef1d30f3fda"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -2016,6 +2022,41 @@ constexpr double&#160;</td><td class="memItemRight" valign="bottom"><b>g_min_zoo
       </table>
 </div><div class="memdoc">
 <p>Makes a box starting at <code>pt</code> in <code>scenario</code>, with the picked process in it, and returns that process. It starts when the score plays, as a state made by double-clicking does. </p>
+
+</div>
+</div>
+<a id="a1971f8ea3256cb8c34977a74170b25a2" name="a1971f8ea3256cb8c34977a74170b25a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1971f8ea3256cb8c34977a74170b25a2">&#9670;&#160;</a></span>AddProcess()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::AddProcess </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="class_scenario_1_1_interval_model.html">IntervalModel</a> &amp;&#160;</td>
+          <td class="paramname"><em>interval</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> *&#160;</td>
+          <td class="paramname">, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="classid__base__t.html">Id</a>&lt; <a class="el" href="class_process_1_1_process_model.html">Process::ProcessModel</a> &gt; &gt; &amp;&#160;</td>
+          <td class="paramname"><em>following</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Brings a process back before the first of <code>following</code> that is there: see <a class="el" href="namespace_scenario.html#aee835a402a6f140b761adec3c7bb74e9" title="The processes of the interval that come after proc, in order.">processesAfter()</a>. Their order is the one they are run and drawn in. </p>
 
 </div>
 </div>

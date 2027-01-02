@@ -123,7 +123,6 @@ Inheritance diagram for score::gfx::ModelSceneDrawer:</div>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7fd95d27506f926bb21f84dea1809a11" id="r_a7fd95d27506f926bb21f84dea1809a11"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_model_scene_drawer.html#a7fd95d27506f926bb21f84dea1809a11">setScene</a> (const ossia::scene_spec &amp;scene)=0</td></tr>
-<tr class="memdesc:a7fd95d27506f926bb21f84dea1809a11"><td class="mdescLeft">&#160;</td><td class="mdescRight">The scene the renderer received; returns whether it is another one.  <br /></td></tr>
 <tr class="separator:a7fd95d27506f926bb21f84dea1809a11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a97a13d2727075565b507524b0ba38783" id="r_a97a13d2727075565b507524b0ba38783"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_model_scene_drawer.html#a97a13d2727075565b507524b0ba38783">active</a> () const noexcept=0</td></tr>
 <tr class="memdesc:a97a13d2727075565b507524b0ba38783"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether it draws the scene rather than the renderer its first geometry.  <br /></td></tr>
@@ -341,8 +340,7 @@ virtual void&#160;</td><td class="memItemRight" valign="bottom"><b>draw</b> (<a 
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p>The scene the renderer received; returns whether it is another one. </p>
+<p>The scene the renderer received, at every update; returns whether what it draws of it changed </p>
 
 <p>Implemented in <a class="el" href="class_gfx_1_1_geometry_viewer_1_1_scene_drawer.html#a5757565c80760d8a01fe8eb1509ea5fb">Gfx::GeometryViewer::SceneDrawer</a>.</p>
 

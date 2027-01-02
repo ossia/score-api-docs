@@ -138,12 +138,12 @@ $(document).ready(function(){initNavTree('_bars_drag_8hpp_source.html',''); init
 <div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keyword">explicit</span> <span class="keyword">operator</span> bool() const noexcept { <span class="keywordflow">return</span> kind != Kind::None; }</div>
 <div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span> </div>
 <div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  <span class="keywordtype">void</span> start(</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      Kind k, QPointF pos, std::vector&lt;float&gt; <a class="code hl_function" href="structscore_1_1_bars_drag.html#aa4e17dcc357b4629a788954027571d79">values</a>, std::vector&lt;float&gt; targets,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      Kind k, QPointF pos, std::vector&lt;float&gt; values, std::vector&lt;float&gt; targets,</div>
 <div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      std::vector&lt;int&gt; affected)</div>
 <div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  {</div>
 <div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    kind = k;</div>
 <div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    origin = pos;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    base = std::move(<a class="code hl_function" href="structscore_1_1_bars_drag.html#aa4e17dcc357b4629a788954027571d79">values</a>);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    base = std::move(values);</div>
 <div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>    <a class="code hl_variable" href="structscore_1_1_bars_drag.html#ae2a4a164a4c63f7567ae61bfa8737564">target</a> = std::move(targets);</div>
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <a class="code hl_variable" href="structscore_1_1_bars_drag.html#ae2a4a164a4c63f7567ae61bfa8737564">target</a>.resize(base.size());</div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>    steps = std::move(affected);</div>

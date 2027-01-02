@@ -103,6 +103,7 @@ $(document).ready(function(){initNavTree('struct_gfx_1_1_geometry_viewer_1_1_geo
 
 <div class="header">
   <div class="summary">
+<a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="struct_gfx_1_1_geometry_viewer_1_1_geometry_viewer_node-members.html">List of all members</a>  </div>
@@ -125,6 +126,11 @@ Inheritance diagram for Gfx::GeometryViewer::GeometryViewerNode:</div>
 <div class="textblock"><p><a class="el" href="class_gfx_1_1_geometry_viewer_1_1_model.html">Model</a> Display driven by an orbiting camera and viewing modes. Its ports are those of the Geometry viewer process: texture, geometry, mode, yaw, pitch, zoom, centre, field of view, auto-rotate, auto-fit, background, plane, axes, gizmos.</p>
 <p>A scene arriving on its geometry inlet is drawn in full, see <a class="el" href="class_gfx_1_1_geometry_viewer_1_1_scene_drawer.html">SceneDrawer</a>. </p>
 </div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Classes</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_geometry_viewer_1_1_geometry_viewer_node_1_1_host_view.html">HostView</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:aad676348c5df1347a3f02cf749103a3e" id="r_aad676348c5df1347a3f02cf749103a3e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_gfx_1_1_geometry_viewer_1_1_geometry_viewer_node.html#aad676348c5df1347a3f02cf749103a3e">process</a> (<a class="el" href="structscore_1_1gfx_1_1_message.html">score::gfx::Message</a> &amp;&amp;msg) override</td></tr>
@@ -146,6 +152,13 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>sceneMode</b> () const
 <tr class="memitem:a17a4338a0307edfbe4fff95464da8c51" id="r_a17a4338a0307edfbe4fff95464da8c51"><td class="memItemLeft" align="right" valign="top"><a id="a17a4338a0307edfbe4fff95464da8c51" name="a17a4338a0307edfbe4fff95464da8c51"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>sceneGizmos</b> () const noexcept</td></tr>
 <tr class="separator:a17a4338a0307edfbe4fff95464da8c51"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7ec0e30b88a47cb2a678118ad58ea7f" id="r_ad7ec0e30b88a47cb2a678118ad58ea7f"><td class="memItemLeft" align="right" valign="top"><a id="ad7ec0e30b88a47cb2a678118ad58ea7f" name="ad7ec0e30b88a47cb2a678118ad58ea7f"></a>
+float&#160;</td><td class="memItemRight" valign="bottom"><b>scenePointSize</b> () const noexcept</td></tr>
+<tr class="memdesc:ad7ec0e30b88a47cb2a678118ad58ea7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Side, in pixels, of a point that has no width of its own. <br /></td></tr>
+<tr class="separator:ad7ec0e30b88a47cb2a678118ad58ea7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47f0fe0bca41491c1d1fdf8dfb08c1b9" id="r_a47f0fe0bca41491c1d1fdf8dfb08c1b9"><td class="memItemLeft" align="right" valign="top"><a id="a47f0fe0bca41491c1d1fdf8dfb08c1b9" name="a47f0fe0bca41491c1d1fdf8dfb08c1b9"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setHostView</b> (const <a class="el" href="struct_gfx_1_1_geometry_viewer_1_1_geometry_viewer_node_1_1_host_view.html">HostView</a> &amp;v)</td></tr>
+<tr class="separator:a47f0fe0bca41491c1d1fdf8dfb08c1b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_structscore_1_1gfx_1_1_model_display_node"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_structscore_1_1gfx_1_1_model_display_node')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="structscore_1_1gfx_1_1_model_display_node.html">score::gfx::ModelDisplayNode</a></td></tr>
 <tr class="memitem:a337a8a5b32e6bd221cc0833e451d0eda inherit pub_methods_structscore_1_1gfx_1_1_model_display_node" id="r_a337a8a5b32e6bd221cc0833e451d0eda"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_model_display_node.html#a337a8a5b32e6bd221cc0833e451d0eda">createRenderer</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a> &amp;r) const noexcept override</td></tr>
 <tr class="memdesc:a337a8a5b32e6bd221cc0833e451d0eda inherit pub_methods_structscore_1_1gfx_1_1_model_display_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Create a renderer in a given context for this node.  <br /></td></tr>
@@ -226,6 +239,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>renderTargetChange</b
 <tr class="memitem:acb786dd39ba199b5f3e9c9bc66d9893a inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_acb786dd39ba199b5f3e9c9bc66d9893a"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasRenderTargetChanged</b> (int64_t &amp;renderer) const noexcept</td></tr>
 <tr class="separator:acb786dd39ba199b5f3e9c9bc66d9893a inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a777d220866d96f0550cdf6ee6ce58bd8"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a777d220866d96f0550cdf6ee6ce58bd8">sceneTlasRequest</a> () const noexcept</td></tr>
+<tr class="memdesc:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">What this node needs of a Scene Preprocessor upstream of its geometry input in order to trace rays; none for most nodes.  <br /></td></tr>
+<tr class="separator:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3eadc6eade8f48af0c6b6b6f1cf0e0f inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_ae3eadc6eade8f48af0c6b6b6f1cf0e0f"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setSceneTlasRequest</b> (std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; request)</td></tr>
+<tr class="separator:ae3eadc6eade8f48af0c6b6b6f1cf0e0f inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a086b847bb5817aa81399a77d84815ac6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a086b847bb5817aa81399a77d84815ac6">hasExplicitRenderTargetSize</a> (int32_t port) const noexcept</td></tr>
 <tr class="memdesc:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a given port has a user-specified render target size.  <br /></td></tr>
 <tr class="separator:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -276,6 +295,8 @@ float&#160;</td><td class="memItemRight" valign="bottom"><b>near</b> {0.001f}</t
 <tr class="memitem:a6718c7620ff3d6e98e37920e30cfcc2b inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node" id="r_a6718c7620ff3d6e98e37920e30cfcc2b"><td class="memItemLeft" align="right" valign="top">
 float&#160;</td><td class="memItemRight" valign="bottom"><b>far</b> {1000.f}</td></tr>
 <tr class="separator:a6718c7620ff3d6e98e37920e30cfcc2b inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09eff126b2da09947c64bfd2c89b9cfe inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node" id="r_a09eff126b2da09947c64bfd2c89b9cfe"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_model_display_node.html#a09eff126b2da09947c64bfd2c89b9cfe">ortho_height</a> {}</td></tr>
+<tr class="separator:a09eff126b2da09947c64bfd2c89b9cfe inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab063e39f0bb7173273191038ce042356 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node" id="r_ab063e39f0bb7173273191038ce042356"><td class="memItemLeft" align="right" valign="top">
 int&#160;</td><td class="memItemRight" valign="bottom"><b>texture_projection</b> {}</td></tr>
 <tr class="separator:ab063e39f0bb7173273191038ce042356 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -308,6 +329,10 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>blend_enabled</b> {}<
 <tr class="separator:a7af123f0063d7fcdbac0132fe9151dd6 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2315bcb59638196e66cb6c958b1fae30 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node" id="r_a2315bcb59638196e66cb6c958b1fae30"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_model_display_node.html#a2315bcb59638196e66cb6c958b1fae30">fallback_pattern</a> {}</td></tr>
 <tr class="separator:a2315bcb59638196e66cb6c958b1fae30 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8f4a70b75584d34ac0c32719baa19a09 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node" id="r_a8f4a70b75584d34ac0c32719baa19a09"><td class="memItemLeft" align="right" valign="top">
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>force_fallback</b> {}</td></tr>
+<tr class="memdesc:a8f4a70b75584d34ac0c32719baa19a09 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Show it whether the texture inlet is connected or not: the shape alone. <br /></td></tr>
+<tr class="separator:a8f4a70b75584d34ac0c32719baa19a09 inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1d5505563c6fb37b0cf921c419bd24ba inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node" id="r_a1d5505563c6fb37b0cf921c419bd24ba"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>prefer_vertex_colors</b> {}</td></tr>
 <tr class="memdesc:a1d5505563c6fb37b0cf921c419bd24ba inherit pub_attribs_structscore_1_1gfx_1_1_model_display_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Use the colours of the vertices whenever the geometry has them. <br /></td></tr>
@@ -355,6 +380,8 @@ std::atomic_int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>render
 <tr class="memitem:a44e5a040508487045b9f4933cf0c8c88 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a44e5a040508487045b9f4933cf0c8c88"><td class="memItemLeft" align="right" valign="top">
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>nodeId</b> = score::gfx::invalid_node_index</td></tr>
 <tr class="separator:a44e5a040508487045b9f4933cf0c8c88 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a345f08c9b2066d9a9625b7f0ffb675e2 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a345f08c9b2066d9a9625b7f0ffb675e2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a345f08c9b2066d9a9625b7f0ffb675e2">order</a> {}</td></tr>
+<tr class="separator:a345f08c9b2066d9a9625b7f0ffb675e2 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83182f75a9d0d9745e241df697965549 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a83182f75a9d0d9745e241df697965549"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}</td></tr>
 <tr class="separator:a83182f75a9d0d9745e241df697965549 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>

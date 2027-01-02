@@ -28,6 +28,7 @@ var namespace_execution =
     [ "JitEffectComponent", "class_execution_1_1_jit_effect_component.html", null ],
     [ "MergerComponent", "class_execution_1_1_merger_component.html", null ],
     [ "MetroComponent", "class_execution_1_1_metro_component.html", "class_execution_1_1_metro_component" ],
+    [ "OrderedNode", "class_execution_1_1_ordered_node.html", "class_execution_1_1_ordered_node" ],
     [ "PlayContextMenu", "class_execution_1_1_play_context_menu.html", "class_execution_1_1_play_context_menu" ],
     [ "PlayFromIntervalScenarioPruner", "struct_execution_1_1_play_from_interval_scenario_pruner.html", null ],
     [ "PlayListeningHandler", "class_execution_1_1_play_listening_handler.html", null ],

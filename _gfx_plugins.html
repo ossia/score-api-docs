@@ -109,7 +109,7 @@ $(document).ready(function(){initNavTree('_gfx_plugins.html',''); initResizable(
 <p>See <a class="el" href="namespacescore_1_1gfx.html" title="Graphics rendering pipeline for ossia score.">score::gfx</a> and <a class="el" href="namespace_gfx.html" title="Binds the rendering pipeline to ossia processes.">Gfx</a> namespace documentation beforehand.</p>
 <h1><a class="anchor" id="CustomNode"></a>
 Creating a custom node</h1>
-<p>To create a custom node, one must inherit from <a class="el" href="classscore_1_1gfx_1_1_node.html" title="Root data model for visual nodes.">score::gfx::Node</a> and <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html" title="Renderer for a given node.">score::gfx::NodeRenderer</a>. A good example is <a class="el" href="structscore_1_1gfx_1_1_texgen_node.html">score::gfx::TexgenNode</a> which generates a texture on the CPU from a C++ function.</p>
+<p>To create a custom node, one must inherit from <a class="el" href="classscore_1_1gfx_1_1_node.html" title="Root data model for visual nodes.">score::gfx::Node</a> and <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a>. A good example is <a class="el" href="structscore_1_1gfx_1_1_texgen_node.html">score::gfx::TexgenNode</a> which generates a texture on the CPU from a C++ function.</p>
 <p>The process is as follows :</p>
 <ul>
 <li>Define the material of the node in a struct:</li>
@@ -141,13 +141,13 @@ Creating a custom node</h1>
 </div><!-- fragment --><p>A sampler would also be created:</p>
 <div class="fragment"><div class="line">layout(binding = 3) uniform sampler2D my_input_texture;</div>
 </div><!-- fragment --><ul>
-<li>Create a renderer class which inherits from <a class="el" href="classscore_1_1gfx_1_1_generic_node_renderer.html" title="Generic renderer.">score::gfx::GenericNodeRenderer</a> (to use the score conventions which simplify the most common things) or <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html" title="Renderer for a given node.">score::gfx::NodeRenderer</a> (to have a complete control on resources, pipelines, etc).</li>
+<li>Create a renderer class which inherits from <a class="el" href="classscore_1_1gfx_1_1_generic_node_renderer.html" title="Generic renderer.">score::gfx::GenericNodeRenderer</a> (to use the score conventions which simplify the most common things) or <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a> (to have a complete control on resources, pipelines, etc).</li>
 </ul>
 <p>See <a class="el" href="structscore_1_1gfx_1_1_images_node.html" title="A node that renders an image to screen.">score::gfx::ImagesNode</a> and <a class="el" href="structscore_1_1gfx_1_1_texgen_node.html">score::gfx::TexgenNode</a> for simple examples using the "pre-made" classes, and <a class="el" href="classscore_1_1gfx_1_1_i_s_f_node.html">score::gfx::ISFNode</a> or <a class="el" href="classscore_1_1gfx_1_1_video_node.html" title="Model for rendering a video.">score::gfx::VideoNode</a> for more complex example which do implement everything.</p>
 <p>Once that is done, the only remaining thing is to create a score process which will allow the node to be used in the score.</p>
 <h1><a class="anchor" id="ShaderConventions"></a>
 Shader conventions</h1>
-<p>If one inherits from the base classes <a class="el" href="classscore_1_1gfx_1_1_node.html" title="Root data model for visual nodes.">score::gfx::Node</a> and <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html" title="Renderer for a given node.">score::gfx::NodeRenderer</a>, there is no restriction: shaders can have whatever UBOs, samplers, attributes, ... that the node author wishes. Of course the mesh used must be compatible with the shader attributes.</p>
+<p>If one inherits from the base classes <a class="el" href="classscore_1_1gfx_1_1_node.html" title="Root data model for visual nodes.">score::gfx::Node</a> and <a class="el" href="classscore_1_1gfx_1_1_node_renderer.html">score::gfx::NodeRenderer</a>, there is no restriction: shaders can have whatever UBOs, samplers, attributes, ... that the node author wishes. Of course the mesh used must be compatible with the shader attributes.</p>
 <p>On the other hand, one may opt-in to the conventions of score, which allows to use the simplified <a class="el" href="namespacescore_1_1gfx.html#a5b9fe885aafe546214b24385dda52e77" title="Lower-level buildPipeline variant: bring your own SRB.">score::gfx::buildPipeline</a> and <a class="el" href="structscore_1_1gfx_1_1_default_shader_material.html" title="Utility to represent a shader material following score conventions.">score::gfx::DefaultShaderMaterial</a> utilities.</p>
 <p>In that case, vertex shaders shall follow this template:</p>
 <div class="fragment"><div class="line">#version 450</div>

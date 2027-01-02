@@ -234,6 +234,8 @@ double&#160;</td><td class="memItemRight" valign="bottom"><b>nodalScale</b> () c
 <tr class="memitem:a3f9fd56de5da978946f614aae3bff62f" id="r_a3f9fd56de5da978946f614aae3bff62f"><td class="memItemLeft" align="right" valign="top"><a id="a3f9fd56de5da978946f614aae3bff62f" name="a3f9fd56de5da978946f614aae3bff62f"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setNodalScale</b> (double z)</td></tr>
 <tr class="separator:a3f9fd56de5da978946f614aae3bff62f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ed64bcbfc9f5737f9142634529b1e04" id="r_a1ed64bcbfc9f5737f9142634529b1e04"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_scenario_1_1_interval_model.html#a1ed64bcbfc9f5737f9142634529b1e04">restoreNodalCanvas</a> (std::optional&lt; QPointF &gt; center, double scale)</td></tr>
+<tr class="separator:a1ed64bcbfc9f5737f9142634529b1e04"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa213e11121fd6bb42363d46503ed97cb" id="r_aa213e11121fd6bb42363d46503ed97cb"><td class="memItemLeft" align="right" valign="top"><a id="aa213e11121fd6bb42363d46503ed97cb" name="aa213e11121fd6bb42363d46503ed97cb"></a>
 ZoomRatio&#160;</td><td class="memItemRight" valign="bottom"><b>zoom</b> () const noexcept</td></tr>
 <tr class="separator:aa213e11121fd6bb42363d46503ed97cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -271,6 +273,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>replaceSmallView</b> 
 <tr class="separator:ac62621ccd09b7591595afbeea882b52d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7c0b91492582d4e2618d150dac777bbf" id="r_a7c0b91492582d4e2618d150dac777bbf"><td class="memItemLeft" align="right" valign="top"><a id="a7c0b91492582d4e2618d150dac777bbf" name="a7c0b91492582d4e2618d150dac777bbf"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>replaceFullView</b> (const FullRack &amp;other)</td></tr>
+<tr class="memdesc:a7c0b91492582d4e2618d150dac777bbf"><td class="mdescLeft">&#160;</td><td class="mdescRight">The slots that are in both keep their presenters. <br /></td></tr>
 <tr class="separator:a7c0b91492582d4e2618d150dac777bbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a93d5b2d5dfb0528bedb854b8a0af21df" id="r_a93d5b2d5dfb0528bedb854b8a0af21df"><td class="memItemLeft" align="right" valign="top"><a id="a93d5b2d5dfb0528bedb854b8a0af21df" name="a93d5b2d5dfb0528bedb854b8a0af21df"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>addSlot</b> (<a class="el" href="struct_scenario_1_1_slot.html">Slot</a> s)</td></tr>
@@ -774,6 +777,35 @@ static const constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><
 </table>
 </div><div class="memdoc">
 <p>The point of the node canvas shown at the center of the view, in canvas coordinates. Unset until the canvas has been shown once: the view then picks one (the center of the nodes, or what an older document's pan offset amounts to) and stores it here. </p>
+
+</div>
+</div>
+<a id="a1ed64bcbfc9f5737f9142634529b1e04" name="a1ed64bcbfc9f5737f9142634529b1e04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ed64bcbfc9f5737f9142634529b1e04">&#9670;&#160;</a></span>restoreNodalCanvas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Scenario::IntervalModel::restoreNodalCanvas </td>
+          <td>(</td>
+          <td class="paramtype">std::optional&lt; QPointF &gt;&#160;</td>
+          <td class="paramname"><em>center</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double&#160;</td>
+          <td class="paramname"><em>scale</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Where the canvas of the nodes was, and its zoom, before the node about to be added back: the first node of an interval otherwise forgets both. </p>
 
 </div>
 </div>

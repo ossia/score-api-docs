@@ -131,6 +131,8 @@ std::shared_ptr&lt; QRhiReadbackResult &gt;&#160;</td><td class="memItemRight" v
 <tr class="separator:a543a5ea566da0755d279738e9a832a3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af29c9d779f3752ea7b55084a0c794315" id="r_af29c9d779f3752ea7b55084a0c794315"><td class="memItemLeft" align="right" valign="top">std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_preview_tap.html#af29c9d779f3752ea7b55084a0c794315">wanted</a> {true}</td></tr>
 <tr class="separator:af29c9d779f3752ea7b55084a0c794315"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a499d9ecf051aa6bd218672ab1c0937b6" id="r_a499d9ecf051aa6bd218672ab1c0937b6"><td class="memItemLeft" align="right" valign="top">std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_preview_tap.html#a499d9ecf051aa6bd218672ab1c0937b6">onDemand</a> {false}</td></tr>
+<tr class="separator:a499d9ecf051aa6bd218672ab1c0937b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a010b4ffa0dfc58c793acd8ef8b69950e" id="r_a010b4ffa0dfc58c793acd8ef8b69950e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_preview_tap.html#a010b4ffa0dfc58c793acd8ef8b69950e">readable</a> {true}</td></tr>
 <tr class="separator:a010b4ffa0dfc58c793acd8ef8b69950e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a114029fb00345ccbcb467b211029e43e" id="r_a114029fb00345ccbcb467b211029e43e"><td class="memItemLeft" align="right" valign="top"><a id="a114029fb00345ccbcb467b211029e43e" name="a114029fb00345ccbcb467b211029e43e"></a>
@@ -143,6 +145,21 @@ int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>frames</b> {}</td>
 <tr class="separator:af4115466a2843b318eb529b4589d2a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a499d9ecf051aa6bd218672ab1c0937b6" name="a499d9ecf051aa6bd218672ab1c0937b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a499d9ecf051aa6bd218672ab1c0937b6">&#9670;&#160;</a></span>onDemand</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::atomic_bool score::gfx::PreviewTap::onDemand {false}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The producer is only worth rendering when its image is wanted: a view made for this preview alone (the Scene Editor's view in the running graph), not a part of the patch that has a state of its own to advance. When every preview of the shared output is like this and none wants a frame, the output skips its frame: the view renders as often as its consumer takes images, and costs nothing in between. </p>
+
+</div>
+</div>
 <a id="a010b4ffa0dfc58c793acd8ef8b69950e" name="a010b4ffa0dfc58c793acd8ef8b69950e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a010b4ffa0dfc58c793acd8ef8b69950e">&#9670;&#160;</a></span>readable</h2>
 

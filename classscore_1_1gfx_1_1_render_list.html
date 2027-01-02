@@ -166,6 +166,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>release</b> ()</td></
 <tr class="memitem:ac4f4bd359c175d0e060f1b09ddda0dd3" id="r_ac4f4bd359c175d0e060f1b09ddda0dd3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#ac4f4bd359c175d0e060f1b09ddda0dd3">releaseBuffer</a> (QRhiBuffer *buf)</td></tr>
 <tr class="memdesc:ac4f4bd359c175d0e060f1b09ddda0dd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retire a buffer this render list's node owns.  <br /></td></tr>
 <tr class="separator:ac4f4bd359c175d0e060f1b09ddda0dd3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:accba0d7cb5ca22427ba8b7ae9e3e1c4f" id="r_accba0d7cb5ca22427ba8b7ae9e3e1c4f"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#accba0d7cb5ca22427ba8b7ae9e3e1c4f">bufferContentStamp</a> (const QRhiBuffer *buf) const noexcept</td></tr>
+<tr class="separator:accba0d7cb5ca22427ba8b7ae9e3e1c4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae00caf4de4347ba94f93f4eb93536210" id="r_ae00caf4de4347ba94f93f4eb93536210"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#ae00caf4de4347ba94f93f4eb93536210">checkBindingsLive</a> (const QRhiShaderResourceBindings &amp;srb, const char *where) const noexcept</td></tr>
 <tr class="separator:ae00caf4de4347ba94f93f4eb93536210"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe481e0bfc451d77de8d2fa8ed5d270f" id="r_afe481e0bfc451d77de8d2fa8ed5d270f"><td class="memItemLeft" align="right" valign="top"><a id="afe481e0bfc451d77de8d2fa8ed5d270f" name="afe481e0bfc451d77de8d2fa8ed5d270f"></a>
@@ -186,6 +188,9 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>maybeRebuild</b> (boo
 <tr class="memitem:ade6c9eec96117aa9ad415aeed9dad218" id="r_ade6c9eec96117aa9ad415aeed9dad218"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscore_1_1gfx_1_1_texture_render_target.html">TextureRenderTarget</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#ade6c9eec96117aa9ad415aeed9dad218">renderTargetForInputPort</a> (const <a class="el" href="structscore_1_1gfx_1_1_port.html">Port</a> &amp;p) const noexcept</td></tr>
 <tr class="memdesc:ade6c9eec96117aa9ad415aeed9dad218"><td class="mdescLeft">&#160;</td><td class="mdescRight">Look up the render target for a given input port.  <br /></td></tr>
 <tr class="separator:ade6c9eec96117aa9ad415aeed9dad218"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab4c14d11beab15d535e553f7db84d00e" id="r_ab4c14d11beab15d535e553f7db84d00e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#ab4c14d11beab15d535e553f7db84d00e">isEarlyRequest</a> (const <a class="el" href="structscore_1_1gfx_1_1_edge.html">Edge</a> &amp;edge) const noexcept</td></tr>
+<tr class="memdesc:ab4c14d11beab15d535e553f7db84d00e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the source of a cable is asked for its picture early.  <br /></td></tr>
+<tr class="separator:ab4c14d11beab15d535e553f7db84d00e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa2c35d07c28ff10de0c59288187d2f62" id="r_aa2c35d07c28ff10de0c59288187d2f62"><td class="memItemLeft" align="right" valign="top"><a id="aa2c35d07c28ff10de0c59288187d2f62" name="aa2c35d07c28ff10de0c59288187d2f62"></a>
 <a class="el" href="structscore_1_1gfx_1_1_buffer_view.html">BufferView</a>&#160;</td><td class="memItemRight" valign="bottom"><b>bufferForInput</b> (const <a class="el" href="structscore_1_1gfx_1_1_edge.html">Edge</a> &amp;edge) const noexcept</td></tr>
 <tr class="separator:aa2c35d07c28ff10de0c59288187d2f62"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -290,6 +295,14 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>canRender</b> () cons
 <tr class="memitem:ab68845f6d4ca5b83aa92fce4846ffb05" id="r_ab68845f6d4ca5b83aa92fce4846ffb05"><td class="memItemLeft" align="right" valign="top"><a id="ab68845f6d4ca5b83aa92fce4846ffb05" name="ab68845f6d4ca5b83aa92fce4846ffb05"></a>
 QSize&#160;</td><td class="memItemRight" valign="bottom"><b>renderSize</b> (const <a class="el" href="structscore_1_1gfx_1_1_edge.html">Edge</a> *e) const noexcept</td></tr>
 <tr class="separator:ab68845f6d4ca5b83aa92fce4846ffb05"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b" id="r_ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b"><td class="memItemLeft" align="right" valign="top">RenderListRayTracing *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b">rayTracing</a> ()</td></tr>
+<tr class="memdesc:ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The native ray tracing device behind this list's QRhi and its retire queue (<a class="el" href="_rt_render_list_8hpp_source.html">Gfx/Graph/rt/RtRenderList.hpp</a>).  <br /></td></tr>
+<tr class="separator:ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22fc6949e0a532c843fb435f21892871" id="r_a22fc6949e0a532c843fb435f21892871"><td class="memItemLeft" align="right" valign="top">RenderListRayTracing *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a22fc6949e0a532c843fb435f21892871">rayTracingIfCreated</a> () const noexcept</td></tr>
+<tr class="separator:a22fc6949e0a532c843fb435f21892871"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a45fe64be572c3b90e929533385d801eb" id="r_a45fe64be572c3b90e929533385d801eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a45fe64be572c3b90e929533385d801eb">releaseUnrequestedSceneStructures</a> (bool listIsNew)</td></tr>
+<tr class="memdesc:a45fe64be572c3b90e929533385d801eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lets go of the scene's bottom-level structures (kept in the registry, which outlives render lists) when nothing of this list traces the scene any more.  <br /></td></tr>
+<tr class="separator:a45fe64be572c3b90e929533385d801eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab34ef31a499d3a47789819f5e61c5350" id="r_ab34ef31a499d3a47789819f5e61c5350"><td class="memItemLeft" align="right" valign="top"><a id="ab34ef31a499d3a47789819f5e61c5350" name="ab34ef31a499d3a47789819f5e61c5350"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>createAllInputRenderTargets</b> ()</td></tr>
 <tr class="separator:ab34ef31a499d3a47789819f5e61c5350"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -353,6 +366,29 @@ static int&#160;</td><td class="memItemRight" valign="bottom"><b>retiredBufferCo
 <tr class="separator:af7610077957a464a12ea36213cb64068"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a30439c8846dbebc483f3cc54849a5d08" id="r_a30439c8846dbebc483f3cc54849a5d08"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a30439c8846dbebc483f3cc54849a5d08">noteBufferLive</a> (const QRhiBuffer *buf) noexcept</td></tr>
 <tr class="separator:a30439c8846dbebc483f3cc54849a5d08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3437591205e0f905d8dd7de4b43c595d" id="r_a3437591205e0f905d8dd7de4b43c595d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a3437591205e0f905d8dd7de4b43c595d">noteBufferContent</a> (const QRhiBuffer *buf) noexcept</td></tr>
+<tr class="memdesc:a3437591205e0f905d8dd7de4b43c595d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Content version of a GPU buffer, for consumers that copy it.  <br /></td></tr>
+<tr class="separator:a3437591205e0f905d8dd7de4b43c595d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81f12e975070beaa63e78037f21aa604" id="r_a81f12e975070beaa63e78037f21aa604"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a81f12e975070beaa63e78037f21aa604">noteBufferWritten</a> (const QRhiBuffer *buf) noexcept</td></tr>
+<tr class="separator:a81f12e975070beaa63e78037f21aa604"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3a73a9383d11c2cde3b6542e08cc858f" id="r_a3a73a9383d11c2cde3b6542e08cc858f"><td class="memItemLeft" align="right" valign="top">static uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a3a73a9383d11c2cde3b6542e08cc858f">bufferContentVersion</a> (const QRhiBuffer *buf) noexcept</td></tr>
+<tr class="separator:a3a73a9383d11c2cde3b6542e08cc858f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8570252866375c52677d751d948f855e" id="r_a8570252866375c52677d751d948f855e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a8570252866375c52677d751d948f855e">noteNativeBufferWrite</a> (QRhiBuffer *buf) noexcept</td></tr>
+<tr class="separator:a8570252866375c52677d751d948f855e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a679a519a4b7ffc0e7be9503f0d36c65a" id="r_a679a519a4b7ffc0e7be9503f0d36c65a"><td class="memItemLeft" align="right" valign="top"><a id="a679a519a4b7ffc0e7be9503f0d36c65a" name="a679a519a4b7ffc0e7be9503f0d36c65a"></a>
+static bool&#160;</td><td class="memItemRight" valign="bottom"><b>bufferWritesTracked</b> (const QRhiBuffer *buf) noexcept</td></tr>
+<tr class="memdesc:a679a519a4b7ffc0e7be9503f0d36c65a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether bufferContentVersion(buf) comes from QRhi's own tracking. <br /></td></tr>
+<tr class="separator:a679a519a4b7ffc0e7be9503f0d36c65a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8126629e6e7f5888fa2a21d2fbae7d93" id="r_a8126629e6e7f5888fa2a21d2fbae7d93"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a8126629e6e7f5888fa2a21d2fbae7d93">bufferContentChanged</a> (const QRhiBuffer *buf, uint64_t &amp;seen) noexcept</td></tr>
+<tr class="separator:a8126629e6e7f5888fa2a21d2fbae7d93"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a13d9970e7c991e4e86f7e6e520f96506" id="r_a13d9970e7c991e4e86f7e6e520f96506"><td class="memItemLeft" align="right" valign="top"><a id="a13d9970e7c991e4e86f7e6e520f96506" name="a13d9970e7c991e4e86f7e6e520f96506"></a>
+static void&#160;</td><td class="memItemRight" valign="bottom"><b>forgetBufferContent</b> (const QRhiBuffer *buf) noexcept</td></tr>
+<tr class="memdesc:a13d9970e7c991e4e86f7e6e520f96506"><td class="mdescLeft">&#160;</td><td class="mdescRight">The buffer is freed by other means than <a class="el" href="classscore_1_1gfx_1_1_render_list.html#ac4f4bd359c175d0e060f1b09ddda0dd3" title="Retire a buffer this render list&#39;s node owns.">releaseBuffer()</a>. <br /></td></tr>
+<tr class="separator:a13d9970e7c991e4e86f7e6e520f96506"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2aeb83dcbdcd29c57ce61162560c6146" id="r_a2aeb83dcbdcd29c57ce61162560c6146"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a2aeb83dcbdcd29c57ce61162560c6146">setExplicitBufferReports</a> (bool enabled) noexcept</td></tr>
+<tr class="separator:a2aeb83dcbdcd29c57ce61162560c6146"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a87699e4c6ff755dc30f8a9e1b32da176" id="r_a87699e4c6ff755dc30f8a9e1b32da176"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a87699e4c6ff755dc30f8a9e1b32da176">setBufferWriteTracking</a> (bool enabled) noexcept</td></tr>
+<tr class="separator:a87699e4c6ff755dc30f8a9e1b32da176"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af4a7f1c98a7b69bdc0d3eaad456a0f20" id="r_af4a7f1c98a7b69bdc0d3eaad456a0f20"><td class="memItemLeft" align="right" valign="top"><a id="af4a7f1c98a7b69bdc0d3eaad456a0f20" name="af4a7f1c98a7b69bdc0d3eaad456a0f20"></a>
 static void&#160;</td><td class="memItemRight" valign="bottom"><b>noteFrameCompleted</b> () noexcept</td></tr>
 <tr class="memdesc:af4a7f1c98a7b69bdc0d3eaad456a0f20"><td class="mdescLeft">&#160;</td><td class="mdescRight">Advance the shared frame sequence and prune old retirements. <br /></td></tr>
@@ -481,6 +517,98 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 
 <p>Session-wide asset decode cache. </p>
 <p>Set by Graph::createRenderList from GfxContext's AssetTable. May be null on test RenderLists or after teardown. Consumers must guard. </p>
+
+</div>
+</div>
+<a id="a8126629e6e7f5888fa2a21d2fbae7d93" name="a8126629e6e7f5888fa2a21d2fbae7d93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8126629e6e7f5888fa2a21d2fbae7d93">&#9670;&#160;</a></span>bufferContentChanged()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool score::gfx::RenderList::bufferContentChanged </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t &amp;&#160;</td>
+          <td class="paramname"><em>seen</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>True when <code>buf</code> may hold something else than when <code>seen</code> was taken from it, or when nothing is known about it; <code>seen</code> is brought up to date. </p>
+
+</div>
+</div>
+<a id="accba0d7cb5ca22427ba8b7ae9e3e1c4f" name="accba0d7cb5ca22427ba8b7ae9e3e1c4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#accba0d7cb5ca22427ba8b7ae9e3e1c4f">&#9670;&#160;</a></span>bufferContentStamp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t score::gfx::RenderList::bufferContentStamp </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p><a class="el" href="classscore_1_1gfx_1_1_render_list.html#a3a73a9383d11c2cde3b6542e08cc858f">bufferContentVersion()</a> for a hash of what was seen: where that is unknown, another value in each frame. </p>
+
+</div>
+</div>
+<a id="a3a73a9383d11c2cde3b6542e08cc858f" name="a3a73a9383d11c2cde3b6542e08cc858f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a73a9383d11c2cde3b6542e08cc858f">&#9670;&#160;</a></span>bufferContentVersion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t score::gfx::RenderList::bufferContentVersion </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>0: unknown, assume it changes every frame.</p>
+<p>With a Qt whose QRhi tracks buffer writes (<a class="el" href="_buffer_write_serial_8hpp_source.html">BufferWriteSerial.hpp</a>) this is the buffer's own write serial, moved by QRhi for everything written through it: the two reports above then do nothing for that buffer, and a producer that forgets them costs nothing. Otherwise it is what they reported. </p>
 
 </div>
 </div>
@@ -727,6 +855,35 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 
 </div>
 </div>
+<a id="ab4c14d11beab15d535e553f7db84d00e" name="ab4c14d11beab15d535e553f7db84d00e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab4c14d11beab15d535e553f7db84d00e">&#9670;&#160;</a></span>isEarlyRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::RenderList::isEarlyRequest </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structscore_1_1gfx_1_1_edge.html">Edge</a> &amp;&#160;</td>
+          <td class="paramname"><em>edge</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the source of a cable is asked for its picture early. </p>
+<p>True when the sink of the cable is rendered before its source, or is the source, as with the delayed cable that closes a loop, and another sink after it: the inputs of the source are only up to date for the latter. </p>
+
+</div>
+</div>
 <a id="ac293aae34267030eab4a7696e9ad2b6a" name="ac293aae34267030eab4a7696e9ad2b6a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac293aae34267030eab4a7696e9ad2b6a">&#9670;&#160;</a></span>isolateFollowingPasses()</h2>
 
@@ -893,6 +1050,37 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 
 </div>
 </div>
+<a id="a3437591205e0f905d8dd7de4b43c595d" name="a3437591205e0f905d8dd7de4b43c595d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3437591205e0f905d8dd7de4b43c595d">&#9670;&#160;</a></span>noteBufferContent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::RenderList::noteBufferContent </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Content version of a GPU buffer, for consumers that copy it. </p>
+<p>A consumer that mirrors a producer's buffer (the Scene Preprocessor copies GPU-resident meshes into its arena) cannot see writes to it: the handle is the same before and after. A producer that knows when it writes says so here, and the consumer copies only when the version moved.</p>
+<p>The version is 0 for a buffer nobody ever noted: its content is unknown, and a consumer has to assume it changes every frame. Once a buffer has a version, everything that writes it has to note the write: the producer that owns it, and a node that writes it in place.</p>
+<p>Versions come from one counter: a buffer created at the address of a freed one never shows the version its predecessor had. The entry of a buffer goes when the buffer is retired (releaseBuffer). </p>
+
+</div>
+</div>
 <a id="a30439c8846dbebc483f3cc54849a5d08" name="a30439c8846dbebc483f3cc54849a5d08"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a30439c8846dbebc483f3cc54849a5d08">&#9670;&#160;</a></span>noteBufferLive()</h2>
 
@@ -917,6 +1105,60 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Forget a retirement recorded at this address: the caller holds a buffer it created and has not released, so the allocator handed the freed address back and the retirement no longer describes the object there. Without this a recycled address reads as a use-after-free. </p>
+
+</div>
+</div>
+<a id="a81f12e975070beaa63e78037f21aa604" name="a81f12e975070beaa63e78037f21aa604"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81f12e975070beaa63e78037f21aa604">&#9670;&#160;</a></span>noteBufferWritten()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::RenderList::noteBufferWritten </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For a writer that does not own the buffer (a node that writes a producer's buffer in place): moves the version of a buffer that has one, and leaves a buffer nobody vouches for unknown. </p>
+
+</div>
+</div>
+<a id="a8570252866375c52677d751d948f855e" name="a8570252866375c52677d751d948f855e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8570252866375c52677d751d948f855e">&#9670;&#160;</a></span>noteNativeBufferWrite()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::RenderList::noteNativeBufferWrite </td>
+          <td>(</td>
+          <td class="paramtype">QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For a write QRhi cannot see: a native command recorded between beginExternal() and endExternal() (copyBuffer, clearBuffer, a ray tracing pipeline that writes a storage buffer). Where QRhi tracks the buffer its serial moves; elsewhere this is <a class="el" href="classscore_1_1gfx_1_1_render_list.html#a81f12e975070beaa63e78037f21aa604">noteBufferWritten()</a>. </p>
 
 </div>
 </div>
@@ -1121,6 +1363,52 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 
 </div>
 </div>
+<a id="ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b" name="ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4ed7d5345bc4d7ec6ee95c6dbfb6a8b">&#9670;&#160;</a></span>rayTracing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">RenderListRayTracing * score::gfx::RenderList::rayTracing </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The native ray tracing device behind this list's QRhi and its retire queue (<a class="el" href="_rt_render_list_8hpp_source.html">Gfx/Graph/rt/RtRenderList.hpp</a>). </p>
+<p>Null when the QRhi is not Vulkan, when its device was not created with the ray tracing extensions (RenderState::caps.rayTracing.available), or in a build without SCORE_HAS_VULKAN_RAYTRACING. The queue's clock is <code>frame</code>; everything left in it is destroyed by <a class="el" href="classscore_1_1gfx_1_1_render_list.html#a37cde7b19c5eee5009f717644af96ffd" title="Release GPU resources owned by this render list.">release()</a>. </p>
+
+</div>
+</div>
+<a id="a22fc6949e0a532c843fb435f21892871" name="a22fc6949e0a532c843fb435f21892871"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22fc6949e0a532c843fb435f21892871">&#9670;&#160;</a></span>rayTracingIfCreated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">RenderListRayTracing * score::gfx::RenderList::rayTracingIfCreated </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The same, without making it: null when no node of this list has asked for it yet. </p>
+
+</div>
+</div>
 <a id="a0f136076fe4e851e70384962462100fd" name="a0f136076fe4e851e70384962462100fd"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0f136076fe4e851e70384962462100fd">&#9670;&#160;</a></span>registry()</h2>
 
@@ -1246,6 +1534,32 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 
 <p>Free a resource that a pending resource update batch may still name. </p>
 <p>QRhiResource::deleteLater() deletes at once when no frame is being recorded, while the initial batch built by <a class="el" href="classscore_1_1gfx_1_1_render_list.html#a1be674c6e8c42ce80724f3a1ff3a9bd6" title="Initialize data for this renderer.">init()</a> is only submitted on the first frame. Outside a frame the resource is kept until a render list on the same QRhi records or submits its next batch, or is released, or the QRhi is destroyed. <code>rhi</code> is the QRhi that created <code>res:</code> before Qt 6.5 a resource cannot name it. </p>
+
+</div>
+</div>
+<a id="a45fe64be572c3b90e929533385d801eb" name="a45fe64be572c3b90e929533385d801eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45fe64be572c3b90e929533385d801eb">&#9670;&#160;</a></span>releaseUnrequestedSceneStructures()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::RenderList::releaseUnrequestedSceneStructures </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>listIsNew</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lets go of the scene's bottom-level structures (kept in the registry, which outlives render lists) when nothing of this list traces the scene any more. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">listIsNew</td><td>the list was just built, its renderers not yet initialised: the structures of the previous list are kept when a node of this one asks for the scene's acceleration structure (a resize must not rebuild them). Otherwise, after an edit of a live list: they are kept while a Scene Preprocessor builds from them. </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -1566,6 +1880,60 @@ struct&#160;</td><td class="memItemRight" valign="bottom"><b>Graph</b></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Name the buffer carried at retirement, while it was still alive: reading name() off a retired buffer is the dereference this check exists to avoid. </p>
+
+</div>
+</div>
+<a id="a87699e4c6ff755dc30f8a9e1b32da176" name="a87699e4c6ff755dc30f8a9e1b32da176"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87699e4c6ff755dc30f8a9e1b32da176">&#9670;&#160;</a></span>setBufferWriteTracking()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::RenderList::setBufferWriteTracking </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>enabled</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For tests: with <code>false</code>, the write serials of QRhi are not looked at, as with a Qt that has none. SCORE_GFX_NO_BUFFER_TRACKING in the environment starts the process that way. </p>
+
+</div>
+</div>
+<a id="a2aeb83dcbdcd29c57ce61162560c6146" name="a2aeb83dcbdcd29c57ce61162560c6146"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2aeb83dcbdcd29c57ce61162560c6146">&#9670;&#160;</a></span>setExplicitBufferReports()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::RenderList::setExplicitBufferReports </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>enabled</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>For tests: with <code>false</code>, <a class="el" href="classscore_1_1gfx_1_1_render_list.html#a3437591205e0f905d8dd7de4b43c595d" title="Content version of a GPU buffer, for consumers that copy it.">noteBufferContent()</a> and <a class="el" href="classscore_1_1gfx_1_1_render_list.html#a81f12e975070beaa63e78037f21aa604">noteBufferWritten()</a> do nothing, as if no producer reported its writes. What is left is what QRhi tracks by itself. SCORE_GFX_NO_BUFFER_REPORTS in the environment starts the process that way. </p>
 
 </div>
 </div>

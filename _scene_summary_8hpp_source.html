@@ -113,88 +113,106 @@ $(document).ready(function(){initNavTree('_scene_summary_8hpp_source.html',''); 
 <div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &lt;ossia/dataflow/geometry_port.hpp&gt;</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;Threedim/GeometryViewer/SceneMonitor.hpp&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;QMatrix4x4&gt;</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span>Gfx::GeometryViewer</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
-<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html">   13</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html">SceneGizmo</a></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  <span class="keyword">enum</span> Kind : uint8_t</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  {</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    Light,</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    Camera</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  } kind{};</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  ossia::light_type light{};</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a34966933e9e4b441b5f27c35bbb0e657">   22</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a34966933e9e4b441b5f27c35bbb0e657">color</a>[3]{1.f, 1.f, 1.f};</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a0212b5be3d68d17db681068fc825ff0a">   24</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a0212b5be3d68d17db681068fc825ff0a">yfov</a>{}, aspect{1.f};</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  QMatrix4x4 world;</div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#aa1192fb32f0ec77b4af135ed94f85134">   27</a></span>  int32_t <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#aa1192fb32f0ec77b4af135ed94f85134">row</a>{-1};</div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>};</div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;Threedim/GeometryViewer/CloudPoints.hpp&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;Threedim/GeometryViewer/SceneMonitor.hpp&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;QMatrix4x4&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword">namespace </span>Gfx::GeometryViewer</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>{</div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html">   14</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html">SceneGizmo</a></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <span class="keyword">enum</span> Kind : uint8_t</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  {</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    Light,</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    Camera</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>  } kind{};</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  ossia::light_type light{};</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a34966933e9e4b441b5f27c35bbb0e657">   23</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a34966933e9e4b441b5f27c35bbb0e657">color</a>[3]{1.f, 1.f, 1.f};</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a0212b5be3d68d17db681068fc825ff0a">   25</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a0212b5be3d68d17db681068fc825ff0a">yfov</a>{}, aspect{1.f};</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  QMatrix4x4 world;</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#aa1192fb32f0ec77b4af135ed94f85134">   28</a></span>  int32_t <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#aa1192fb32f0ec77b4af135ed94f85134">row</a>{-1};</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>};</div>
 </div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
-<div class="foldopen" id="foldopen00032" data-start="{" data-end="};">
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html">   32</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html">SceneDrawItem</a></div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>{</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html#ab04b5cc852ab2ab601cc94eaf31dd2df">   35</a></span>  <span class="keyword">const</span> ossia::mesh_primitive* <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html#ab04b5cc852ab2ab601cc94eaf31dd2df">primitive</a>{};</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  <span class="keyword">const</span> ossia::geometry_spec* legacy{};</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  std::size_t legacy_index{};</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  QMatrix4x4 world;</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  ossia::material_component_ptr material;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>};</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html">   33</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html">SceneDrawItem</a></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>{</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html#ab04b5cc852ab2ab601cc94eaf31dd2df">   36</a></span>  <span class="keyword">const</span> ossia::mesh_primitive* <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html#ab04b5cc852ab2ab601cc94eaf31dd2df">primitive</a>{};</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <span class="keyword">const</span> ossia::geometry_spec* legacy{};</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  std::size_t legacy_index{};</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  QMatrix4x4 world;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  ossia::material_component_ptr material;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>};</div>
 </div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
-<div class="foldopen" id="foldopen00043" data-start="{" data-end="};">
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html">   43</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html">SceneDescription</a></div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>{</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#affbb8cec236732d37a71e31824afabdb">   46</a></span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#affbb8cec236732d37a71e31824afabdb">max_draws</a> = 4096;</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html">SceneSummary</a> summary;</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  std::vector&lt;SceneDrawItem&gt; draws;</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">   51</a></span>  uint64_t <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">skipped_instances</a>{};</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">   53</a></span>  ossia::aabb <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">bounds</a>{{1.f, 1.f, 1.f}, {-1.f, -1.f, -1.f}};</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  std::vector&lt;SceneGizmo&gt; gizmos;</div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  <span class="keywordtype">void</span> clear()</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  {</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    summary.counts = {};</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    summary.rows.clear();</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    draws.clear();</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">skipped_instances</a> = 0;</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">bounds</a> = {{1.f, 1.f, 1.f}, {-1.f, -1.f, -1.f}};</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    gizmos.clear();</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>  }</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>};</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="foldopen" id="foldopen00044" data-start="{" data-end="};">
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html">   44</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html">SceneCloud</a></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>{</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html#ae32210b007813769d30de8103efd5bce">   48</a></span>  std::shared_ptr&lt;const CloudPoints&gt; <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html#ae32210b007813769d30de8103efd5bce">points</a>;</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html#a442ca917060c7a881250339b35b1dc3b">   51</a></span>  std::shared_ptr&lt;const CloudRequest&gt; <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html#a442ca917060c7a881250339b35b1dc3b">request</a>;</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  <span class="keywordtype">bool</span> waiting{};</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>};</div>
 </div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span><span class="keywordtype">void</span> describeScene(<span class="keyword">const</span> ossia::scene_spec&amp; scene, SceneDescription&amp; out);</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>ossia::aabb transformBounds(<span class="keyword">const</span> ossia::aabb&amp; box, <span class="keyword">const</span> QMatrix4x4&amp; m) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="keywordtype">void</span> unite(ossia::aabb&amp; into, <span class="keyword">const</span> ossia::aabb&amp; box) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span> </div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="keywordtype">bool</span> instanceMatrix(</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <span class="keyword">const</span> ossia::instance_component&amp; inst, uint32_t i, QMatrix4x4&amp; out) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span> </div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>uint32_t instancesInMemory(<span class="keyword">const</span> ossia::instance_component&amp; inst) <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>std::string materialName(</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>    <span class="keyword">const</span> ossia::material_component&amp; m, <span class="keyword">const</span> ossia::scene_state* state);</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>}</div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html">Gfx::GeometryViewer::SceneDescription</a></div><div class="ttdoc">What the viewer shows of a scene.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:44</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_a12108cec1a56fb28911897d2c6cc709d"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">Gfx::GeometryViewer::SceneDescription::skipped_instances</a></div><div class="ttdeci">uint64_t skipped_instances</div><div class="ttdoc">Instances left out past max_draws, or whose transforms are not in memory.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:51</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_aa233ae4b5f2cb18837262745b61b68fb"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">Gfx::GeometryViewer::SceneDescription::bounds</a></div><div class="ttdeci">ossia::aabb bounds</div><div class="ttdoc">The union of the bounds of what is drawn, in the space of the scene.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:53</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_affbb8cec236732d37a71e31824afabdb"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#affbb8cec236732d37a71e31824afabdb">Gfx::GeometryViewer::SceneDescription::max_draws</a></div><div class="ttdeci">static constexpr std::size_t max_draws</div><div class="ttdoc">The most draws a scene gets, instances included.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:46</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_draw_item_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html">Gfx::GeometryViewer::SceneDrawItem</a></div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:33</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_draw_item_html_ab04b5cc852ab2ab601cc94eaf31dd2df"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html#ab04b5cc852ab2ab601cc94eaf31dd2df">Gfx::GeometryViewer::SceneDrawItem::primitive</a></div><div class="ttdeci">const ossia::mesh_primitive * primitive</div><div class="ttdoc">Either a primitive, or a geometry of a mesh's legacy geometry.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:35</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html">Gfx::GeometryViewer::SceneGizmo</a></div><div class="ttdoc">A light or a camera of the scene, where the viewer draws its gizmo.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:14</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html_a0212b5be3d68d17db681068fc825ff0a"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a0212b5be3d68d17db681068fc825ff0a">Gfx::GeometryViewer::SceneGizmo::yfov</a></div><div class="ttdeci">float yfov</div><div class="ttdoc">Vertical field of view in radians, width over height; 0 for orthographic.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:24</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html_a34966933e9e4b441b5f27c35bbb0e657"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a34966933e9e4b441b5f27c35bbb0e657">Gfx::GeometryViewer::SceneGizmo::color</a></div><div class="ttdeci">float color[3]</div><div class="ttdoc">Straight RGB.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:22</div></div>
-<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html_aa1192fb32f0ec77b4af135ed94f85134"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#aa1192fb32f0ec77b4af135ed94f85134">Gfx::GeometryViewer::SceneGizmo::row</a></div><div class="ttdeci">int32_t row</div><div class="ttdoc">Its row in the summary.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:27</div></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="foldopen" id="foldopen00056" data-start="{" data-end="};">
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html">   56</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html">SceneDescription</a></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>{</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#affbb8cec236732d37a71e31824afabdb">   59</a></span>  <span class="keyword">static</span> <span class="keyword">constexpr</span> std::size_t <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#affbb8cec236732d37a71e31824afabdb">max_draws</a> = 4096;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  <a class="code hl_struct" href="struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html">SceneSummary</a> summary;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  std::vector&lt;SceneDrawItem&gt; draws;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">   64</a></span>  uint64_t <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">skipped_instances</a>{};</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">   66</a></span>  ossia::aabb <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">bounds</a>{{1.f, 1.f, 1.f}, {-1.f, -1.f, -1.f}};</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  std::vector&lt;SceneGizmo&gt; gizmos;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno"><a class="line" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#af8b6a22ee25da90470dcf8ef3e202571">   70</a></span>  std::vector&lt;SceneCloud&gt; <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#af8b6a22ee25da90470dcf8ef3e202571">clouds</a>;</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <span class="keywordtype">void</span> clear()</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  {</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    summary.counts = {};</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    summary.rows.clear();</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>    draws.clear();</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">skipped_instances</a> = 0;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">bounds</a> = {{1.f, 1.f, 1.f}, {-1.f, -1.f, -1.f}};</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>    gizmos.clear();</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    <a class="code hl_variable" href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#af8b6a22ee25da90470dcf8ef3e202571">clouds</a>.clear();</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  }</div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span>};</div>
+</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="keywordtype">void</span> describeScene(<span class="keyword">const</span> ossia::scene_spec&amp; scene, SceneDescription&amp; out);</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="keywordtype">bool</span> cloudsArrived(<span class="keyword">const</span> SceneDescription&amp; d) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>ossia::aabb transformBounds(<span class="keyword">const</span> ossia::aabb&amp; box, <span class="keyword">const</span> QMatrix4x4&amp; m) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span> </div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="keywordtype">void</span> unite(ossia::aabb&amp; into, <span class="keyword">const</span> ossia::aabb&amp; box) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="keywordtype">bool</span> instanceMatrix(</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>    <span class="keyword">const</span> ossia::instance_component&amp; inst, uint32_t i, QMatrix4x4&amp; out) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span> </div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>uint32_t instancesInMemory(<span class="keyword">const</span> ossia::instance_component&amp; inst) <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span> </div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>std::string materialName(</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>    <span class="keyword">const</span> ossia::material_component&amp; m, <span class="keyword">const</span> ossia::scene_state* state);</div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>}</div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_cloud_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html">Gfx::GeometryViewer::SceneCloud</a></div><div class="ttdoc">A primitive cloud of the scene, as points.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:45</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_cloud_html_a442ca917060c7a881250339b35b1dc3b"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html#a442ca917060c7a881250339b35b1dc3b">Gfx::GeometryViewer::SceneCloud::request</a></div><div class="ttdeci">std::shared_ptr&lt; const CloudRequest &gt; request</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:51</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_cloud_html_ae32210b007813769d30de8103efd5bce"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_cloud.html#ae32210b007813769d30de8103efd5bce">Gfx::GeometryViewer::SceneCloud::points</a></div><div class="ttdeci">std::shared_ptr&lt; const CloudPoints &gt; points</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:48</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html">Gfx::GeometryViewer::SceneDescription</a></div><div class="ttdoc">What the viewer shows of a scene.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:57</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_a12108cec1a56fb28911897d2c6cc709d"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#a12108cec1a56fb28911897d2c6cc709d">Gfx::GeometryViewer::SceneDescription::skipped_instances</a></div><div class="ttdeci">uint64_t skipped_instances</div><div class="ttdoc">Instances left out past max_draws, or whose transforms are not in memory.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:64</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_aa233ae4b5f2cb18837262745b61b68fb"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#aa233ae4b5f2cb18837262745b61b68fb">Gfx::GeometryViewer::SceneDescription::bounds</a></div><div class="ttdeci">ossia::aabb bounds</div><div class="ttdoc">The union of the bounds of what is drawn, in the space of the scene.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:66</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_af8b6a22ee25da90470dcf8ef3e202571"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#af8b6a22ee25da90470dcf8ef3e202571">Gfx::GeometryViewer::SceneDescription::clouds</a></div><div class="ttdeci">std::vector&lt; SceneCloud &gt; clouds</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:70</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_description_html_affbb8cec236732d37a71e31824afabdb"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_description.html#affbb8cec236732d37a71e31824afabdb">Gfx::GeometryViewer::SceneDescription::max_draws</a></div><div class="ttdeci">static constexpr std::size_t max_draws</div><div class="ttdoc">The most draws a scene gets, instances included.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:59</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_draw_item_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html">Gfx::GeometryViewer::SceneDrawItem</a></div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:34</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_draw_item_html_ab04b5cc852ab2ab601cc94eaf31dd2df"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_draw_item.html#ab04b5cc852ab2ab601cc94eaf31dd2df">Gfx::GeometryViewer::SceneDrawItem::primitive</a></div><div class="ttdeci">const ossia::mesh_primitive * primitive</div><div class="ttdoc">Either a primitive, or a geometry of a mesh's legacy geometry.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:36</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html">Gfx::GeometryViewer::SceneGizmo</a></div><div class="ttdoc">A light or a camera of the scene, where the viewer draws its gizmo.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:15</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html_a0212b5be3d68d17db681068fc825ff0a"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a0212b5be3d68d17db681068fc825ff0a">Gfx::GeometryViewer::SceneGizmo::yfov</a></div><div class="ttdeci">float yfov</div><div class="ttdoc">Vertical field of view in radians, width over height; 0 for orthographic.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:25</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html_a34966933e9e4b441b5f27c35bbb0e657"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#a34966933e9e4b441b5f27c35bbb0e657">Gfx::GeometryViewer::SceneGizmo::color</a></div><div class="ttdeci">float color[3]</div><div class="ttdoc">Straight RGB.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:23</div></div>
+<div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_gizmo_html_aa1192fb32f0ec77b4af135ed94f85134"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_gizmo.html#aa1192fb32f0ec77b4af135ed94f85134">Gfx::GeometryViewer::SceneGizmo::row</a></div><div class="ttdeci">int32_t row</div><div class="ttdoc">Its row in the summary.</div><div class="ttdef"><b>Definition</b> SceneSummary.hpp:28</div></div>
 <div class="ttc" id="astruct_gfx_1_1_geometry_viewer_1_1_scene_summary_html"><div class="ttname"><a href="struct_gfx_1_1_geometry_viewer_1_1_scene_summary.html">Gfx::GeometryViewer::SceneSummary</a></div><div class="ttdef"><b>Definition</b> SceneMonitor.hpp:61</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->

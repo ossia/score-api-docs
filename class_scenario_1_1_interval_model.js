@@ -8,6 +8,8 @@ var class_scenario_1_1_interval_model =
     [ "liveMuted", "class_scenario_1_1_interval_model.html#a006219e88ccd4a7b43ce99d398ec7767", null ],
     [ "muted", "class_scenario_1_1_interval_model.html#aa1cdb83ad2a4b7e840badfd015afcfe5", null ],
     [ "nodalCenter", "class_scenario_1_1_interval_model.html#ac26237d3ef3e4709374263232918d63a", null ],
+    [ "replaceFullView", "class_scenario_1_1_interval_model.html#a7c0b91492582d4e2618d150dac777bbf", null ],
+    [ "restoreNodalCanvas", "class_scenario_1_1_interval_model.html#a1ed64bcbfc9f5737f9142634529b1e04", null ],
     [ "restoreSmallView", "class_scenario_1_1_interval_model.html#ac62621ccd09b7591595afbeea882b52d", null ],
     [ "setSlotHeight", "class_scenario_1_1_interval_model.html#ac5c5b66406c6dfa2cd28edeec836bfda", null ],
     [ "soloMuted", "class_scenario_1_1_interval_model.html#af98b0c7dac1d1f3f206b3daf96a540c6", null ],

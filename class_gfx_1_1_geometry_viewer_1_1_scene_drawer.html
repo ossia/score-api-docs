@@ -120,7 +120,7 @@ Inheritance diagram for Gfx::GeometryViewer::SceneDrawer:</div>
 </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Draws every primitive of a scene with its world transform, in the shading modes of the Geometry viewer, and the lights and cameras of the scene as line gizmos. Part of the viewer's renderer, on the render thread.</p>
-<p>The scene is walked when it changes, not every frame. A mesh is uploaded once, and kept for as long as the buffers of its primitive stay the same: a scene whose transforms only move does not upload anything again. </p>
+<p>The scene is walked when it changes, or when the points of one of its clouds are made, not every frame. A mesh is uploaded once, and kept for as long as the buffers of its primitive stay the same: a scene whose transforms only move does not upload anything again. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -134,7 +134,6 @@ Public Member Functions</h2></td></tr>
 <a class="el" href="class_gfx_1_1_geometry_viewer_1_1_scene_drawer.html">SceneDrawer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>operator=</b> (const <a class="el" href="class_gfx_1_1_geometry_viewer_1_1_scene_drawer.html">SceneDrawer</a> &amp;)=delete</td></tr>
 <tr class="separator:ad1d9bff0a8856391513e8a266154e018"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5757565c80760d8a01fe8eb1509ea5fb" id="r_a5757565c80760d8a01fe8eb1509ea5fb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_geometry_viewer_1_1_scene_drawer.html#a5757565c80760d8a01fe8eb1509ea5fb">setScene</a> (const ossia::scene_spec &amp;scene) override</td></tr>
-<tr class="memdesc:a5757565c80760d8a01fe8eb1509ea5fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">The scene the renderer received; returns whether it is another one.  <br /></td></tr>
 <tr class="separator:a5757565c80760d8a01fe8eb1509ea5fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af65a046c872a561e134abe8f08953548" id="r_af65a046c872a561e134abe8f08953548"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_geometry_viewer_1_1_scene_drawer.html#af65a046c872a561e134abe8f08953548">active</a> () const noexcept override</td></tr>
 <tr class="separator:af65a046c872a561e134abe8f08953548"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -393,8 +392,7 @@ Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p>The scene the renderer received; returns whether it is another one. </p>
+<p>The scene the renderer received, at every update; returns whether what it draws of it changed </p>
 
 <p>Implements <a class="el" href="classscore_1_1gfx_1_1_model_scene_drawer.html#a7fd95d27506f926bb21f84dea1809a11">score::gfx::ModelSceneDrawer</a>.</p>
 

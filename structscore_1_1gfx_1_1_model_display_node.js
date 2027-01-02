@@ -8,6 +8,8 @@ var structscore_1_1gfx_1_1_model_display_node =
     [ "processControl", "structscore_1_1gfx_1_1_model_display_node.html#a8c8d71c1c286f935edac3618cc518d12", null ],
     [ "fallback_pattern", "structscore_1_1gfx_1_1_model_display_node.html#a2315bcb59638196e66cb6c958b1fae30", null ],
     [ "fit_request", "structscore_1_1gfx_1_1_model_display_node.html#a59349e65c4ac9e3114a5fa1690f2a8ee", null ],
+    [ "force_fallback", "structscore_1_1gfx_1_1_model_display_node.html#a8f4a70b75584d34ac0c32719baa19a09", null ],
+    [ "ortho_height", "structscore_1_1gfx_1_1_model_display_node.html#a09eff126b2da09947c64bfd2c89b9cfe", null ],
     [ "prefer_vertex_colors", "structscore_1_1gfx_1_1_model_display_node.html#a1d5505563c6fb37b0cf921c419bd24ba", null ],
     [ "up", "structscore_1_1gfx_1_1_model_display_node.html#ab3c2bfaa1eaf0042ecd7e821fa3e23cd", null ]
 ];

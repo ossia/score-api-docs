@@ -121,50 +121,65 @@ $(document).ready(function(){initNavTree('_worker_binding_8hpp_source.html','');
 <div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
 <div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceoscr.html">oscr</a></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>{</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Object, <span class="keyword">typename</span> Delivery&gt;</div>
-<div class="foldopen" id="foldopen00031" data-start="{" data-end="}">
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">   31</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">bind_worker</a>(Object&amp; obj, std::weak_ptr&lt;Object&gt; obj_wp, Delivery deliver)</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>{</div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>  <span class="keyword">using </span>worker_type = <span class="keyword">decltype</span>(obj.worker);</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>  <span class="keyword">auto</span>&amp; tq = score::TaskPool::instance();</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  obj.worker.request = [&amp;tq, obj_wp = std::move(obj_wp),</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>                        deliver = std::move(deliver)]&lt;<span class="keyword">typename</span>... Args&gt;(Args&amp;&amp;... f) <span class="keyword">mutable</span> {</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    tq.post([obj_wp, job = deliver.begin(), ... ff = std::forward&lt;Args&gt;(f)]() <span class="keyword">mutable</span> {</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      <span class="keyword">auto</span> deliver = std::move(job);</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      <span class="comment">// The object was removed meanwhile: not much reason to perform the work,</span></div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <span class="comment">// unless the worker says this job must be done whatever, e.g. a file</span></div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>      <span class="comment">// the object leaves as it stops: static bool must_run(args...).</span></div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      <span class="keywordtype">bool</span> needed = bool(obj_wp.lock());</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { worker_type::must_run(ff...); })</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        needed = needed || worker_type::must_run(ff...);</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>      <span class="keywordflow">if</span>(!needed)</div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>      <span class="keyword">using </span>type_of_result = <span class="keyword">decltype</span>(worker_type::work(std::forward&lt;<span class="keyword">decltype</span>(ff)&gt;(ff)...));</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(std::is_void_v&lt;type_of_result&gt;)</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>      {</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        worker_type::work(std::forward&lt;<span class="keyword">decltype</span>(ff)&gt;(ff)...);</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>      }</div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>      <span class="keywordflow">else</span></div>
-<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>      {</div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        <span class="keyword">auto</span> res = worker_type::work(std::forward&lt;<span class="keyword">decltype</span>(ff)&gt;(ff)...);</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>        <span class="keywordflow">if</span>(!res)</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>          <span class="keywordflow">return</span>;</div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>        <span class="comment">// res is mutable so that it can e.g. keep data to free elsewhere.</span></div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>        deliver([obj_wp = std::move(obj_wp), res = std::move(res)]() <span class="keyword">mutable</span> {</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>          <span class="keywordflow">if</span>(<span class="keyword">auto</span> o = obj_wp.lock())</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>            res(*o);</div>
-<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>        });</div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>      }</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    });</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  };</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Worker&gt;</div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="namespaceoscr.html#aa90754c7d88db08f7539ec69cd4eb01c">   15</a></span><a class="code hl_class" href="classscore_1_1_task_pool.html">score::TaskPool</a>&amp; <a class="code hl_function" href="namespaceoscr.html#aa90754c7d88db08f7539ec69cd4eb01c">worker_pool</a>()</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>{</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { Worker::long_running; })</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classscore_1_1_task_pool.html#a68e1b854efd6d19f3f10aae6d6a39813">score::TaskPool::longTasks</a>();</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>  <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    <span class="keywordflow">return</span> <a class="code hl_function" href="classscore_1_1_task_pool.html#a4a3919da3b94c67f71f59d36d34cb73c">score::TaskPool::instance</a>();</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>}</div>
 </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>}</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span><span class="keyword">template</span> &lt;<span class="keyword">typename</span> Object, <span class="keyword">typename</span> Delivery&gt;</div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="}">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">   42</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">bind_worker</a>(Object&amp; obj, std::weak_ptr&lt;Object&gt; obj_wp, Delivery deliver)</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>{</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  <span class="keyword">using </span>worker_type = <span class="keyword">decltype</span>(obj.worker);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  <span class="keyword">auto</span>&amp; tq = worker_pool&lt;worker_type&gt;();</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  obj.worker.request = [&amp;tq, obj_wp = std::move(obj_wp),</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>                        deliver = std::move(deliver)]&lt;<span class="keyword">typename</span>... Args&gt;(Args&amp;&amp;... f) <span class="keyword">mutable</span> {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    tq.post([obj_wp, job = deliver.begin(), ... ff = std::forward&lt;Args&gt;(f)]() <span class="keyword">mutable</span> {</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>      <span class="keyword">auto</span> deliver = std::move(job);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>      <span class="comment">// The object was removed meanwhile: not much reason to perform the work,</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>      <span class="comment">// unless the worker says this job must be done whatever, e.g. a file</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>      <span class="comment">// the object leaves as it stops: static bool must_run(args...).</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>      <span class="keywordtype">bool</span> needed = bool(obj_wp.lock());</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(<span class="keyword">requires</span> { worker_type::must_run(ff...); })</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>        needed = needed || worker_type::must_run(ff...);</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>      <span class="keywordflow">if</span>(!needed)</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>        <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span> </div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>      <span class="keyword">using </span>type_of_result = <span class="keyword">decltype</span>(worker_type::work(std::forward&lt;<span class="keyword">decltype</span>(ff)&gt;(ff)...));</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>      <span class="keywordflow">if</span> <span class="keyword">constexpr</span>(std::is_void_v&lt;type_of_result&gt;)</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>      {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        worker_type::work(std::forward&lt;<span class="keyword">decltype</span>(ff)&gt;(ff)...);</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>      }</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>      <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>      {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keyword">auto</span> res = worker_type::work(std::forward&lt;<span class="keyword">decltype</span>(ff)&gt;(ff)...);</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keywordflow">if</span>(!res)</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>          <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>        <span class="comment">// res is mutable so that it can e.g. keep data to free elsewhere.</span></div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>        deliver([obj_wp = std::move(obj_wp), res = std::move(res)]() <span class="keyword">mutable</span> {</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>          <span class="keywordflow">if</span>(<span class="keyword">auto</span> o = obj_wp.lock())</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>            res(*o);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>        });</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>      }</div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    });</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  };</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>}</div>
+</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>}</div>
+<div class="ttc" id="aclassscore_1_1_task_pool_html"><div class="ttname"><a href="classscore_1_1_task_pool.html">score::TaskPool</a></div><div class="ttdef"><b>Definition</b> ThreadPool.hpp:36</div></div>
+<div class="ttc" id="aclassscore_1_1_task_pool_html_a4a3919da3b94c67f71f59d36d34cb73c"><div class="ttname"><a href="classscore_1_1_task_pool.html#a4a3919da3b94c67f71f59d36d34cb73c">score::TaskPool::instance</a></div><div class="ttdeci">static TaskPool &amp; instance()</div><div class="ttdef"><b>Definition</b> ThreadPool.cpp:156</div></div>
+<div class="ttc" id="aclassscore_1_1_task_pool_html_a68e1b854efd6d19f3f10aae6d6a39813"><div class="ttname"><a href="classscore_1_1_task_pool.html#a68e1b854efd6d19f3f10aae6d6a39813">score::TaskPool::longTasks</a></div><div class="ttdeci">static TaskPool &amp; longTasks()</div><div class="ttdef"><b>Definition</b> ThreadPool.cpp:170</div></div>
 <div class="ttc" id="anamespaceoscr_html"><div class="ttname"><a href="namespaceoscr.html">oscr</a></div><div class="ttdef"><b>Definition</b> Controls.hpp:31</div></div>
-<div class="ttc" id="anamespaceoscr_html_ac073f0c37e5c1d225008bbb608178f76"><div class="ttname"><a href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">oscr::bind_worker</a></div><div class="ttdeci">void bind_worker(Object &amp;obj, std::weak_ptr&lt; Object &gt; obj_wp, Delivery deliver)</div><div class="ttdef"><b>Definition</b> WorkerBinding.hpp:31</div></div>
+<div class="ttc" id="anamespaceoscr_html_aa90754c7d88db08f7539ec69cd4eb01c"><div class="ttname"><a href="namespaceoscr.html#aa90754c7d88db08f7539ec69cd4eb01c">oscr::worker_pool</a></div><div class="ttdeci">score::TaskPool &amp; worker_pool()</div><div class="ttdef"><b>Definition</b> WorkerBinding.hpp:15</div></div>
+<div class="ttc" id="anamespaceoscr_html_ac073f0c37e5c1d225008bbb608178f76"><div class="ttname"><a href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">oscr::bind_worker</a></div><div class="ttdeci">void bind_worker(Object &amp;obj, std::weak_ptr&lt; Object &gt; obj_wp, Delivery deliver)</div><div class="ttdef"><b>Definition</b> WorkerBinding.hpp:42</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

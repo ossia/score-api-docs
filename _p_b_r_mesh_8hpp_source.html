@@ -268,9 +268,9 @@ $(document).ready(function(){initNavTree('_p_b_r_mesh_8hpp_source.html',''); ini
 <div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>  uint64_t m_xform_stable_id{};</div>
 <div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>  uint64_t m_upstream_xform_stable_id{};</div>
 <div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  <span class="comment">// Slots: one in the Material arena, one in RawTransform for the</span></div>
-<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  <span class="comment">// emitted scene_transform. Allocated in init(), written in update(),</span></div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  <span class="comment">// freed in release().</span></div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  <span class="comment">// Slots: one in the Material arena, one in RawTransform for the last</span></div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>  <span class="comment">// emitted scene_transform (written with the TRS controls). Allocated in</span></div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>  <span class="comment">// init(), written in update(), freed in release().</span></div>
 <div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>  <a class="code hl_struct" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">score::gfx::GpuResourceRegistry::Slot</a> material_slot;</div>
 <div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>  <a class="code hl_struct" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">score::gfx::GpuResourceRegistry::Slot</a> raw_transform_slot;</div>
 <div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
@@ -284,17 +284,17 @@ $(document).ready(function(){initNavTree('_p_b_r_mesh_8hpp_source.html',''); ini
 <div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span> </div>
 <div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>}</div>
 <div class="ttc" id="aclass_threedim_1_1_p_b_r_mesh_html"><div class="ttname"><a href="class_threedim_1_1_p_b_r_mesh.html">Threedim::PBRMesh</a></div><div class="ttdef"><b>Definition</b> PBRMesh.hpp:57</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:36</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:38</div></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html"><div class="ttname"><a href="namespacescore_1_1gfx.html">score::gfx</a></div><div class="ttdoc">Graphics rendering pipeline for ossia score.</div><div class="ttdef"><b>Definition</b> Filter/PreviewWidget.hpp:11</div></div>
 <div class="ttc" id="astruct_threedim_1_1_cached_t_r_s_html"><div class="ttname"><a href="struct_threedim_1_1_cached_t_r_s.html">Threedim::CachedTRS</a></div><div class="ttdef"><b>Definition</b> TransformHelper.hpp:27</div></div>
 <div class="ttc" id="astruct_threedim_1_1_p_b_r_mesh_1_1ins_html"><div class="ttname"><a href="struct_threedim_1_1_p_b_r_mesh_1_1ins.html">Threedim::PBRMesh::ins</a></div><div class="ttdef"><b>Definition</b> PBRMesh.hpp:69</div></div>
 <div class="ttc" id="astruct_threedim_1_1_p_b_r_mesh_1_1outs_html"><div class="ttname"><a href="struct_threedim_1_1_p_b_r_mesh_1_1outs.html">Threedim::PBRMesh::outs</a></div><div class="ttdef"><b>Definition</b> PBRMesh.hpp:106</div></div>
-<div class="ttc" id="astruct_threedim_1_1_position_control_html"><div class="ttname"><a href="struct_threedim_1_1_position_control.html">Threedim::PositionControl</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:98</div></div>
-<div class="ttc" id="astruct_threedim_1_1_rotation_control_html"><div class="ttname"><a href="struct_threedim_1_1_rotation_control.html">Threedim::RotationControl</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:103</div></div>
-<div class="ttc" id="astruct_threedim_1_1_scale_control_html"><div class="ttname"><a href="struct_threedim_1_1_scale_control.html">Threedim::ScaleControl</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:107</div></div>
-<div class="ttc" id="astruct_threedim_1_1mesh_html"><div class="ttname"><a href="struct_threedim_1_1mesh.html">Threedim::mesh</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:27</div></div>
-<div class="ttc" id="astructscore_1_1gfx_1_1_edge_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a></div><div class="ttdoc">Connection between two score::gfx::Port.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:236</div></div>
-<div class="ttc" id="astructscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">score::gfx::GpuResourceRegistry::Slot</a></div><div class="ttdef"><b>Definition</b> GpuResourceRegistry.hpp:84</div></div>
+<div class="ttc" id="astruct_threedim_1_1_position_control_html"><div class="ttname"><a href="struct_threedim_1_1_position_control.html">Threedim::PositionControl</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:119</div></div>
+<div class="ttc" id="astruct_threedim_1_1_rotation_control_html"><div class="ttname"><a href="struct_threedim_1_1_rotation_control.html">Threedim::RotationControl</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:124</div></div>
+<div class="ttc" id="astruct_threedim_1_1_scale_control_html"><div class="ttname"><a href="struct_threedim_1_1_scale_control.html">Threedim::ScaleControl</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:128</div></div>
+<div class="ttc" id="astruct_threedim_1_1mesh_html"><div class="ttname"><a href="struct_threedim_1_1mesh.html">Threedim::mesh</a></div><div class="ttdef"><b>Definition</b> TinyObj.hpp:36</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_edge_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_edge.html">score::gfx::Edge</a></div><div class="ttdoc">Connection between two score::gfx::Port.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:237</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">score::gfx::GpuResourceRegistry::Slot</a></div><div class="ttdef"><b>Definition</b> GpuResourceRegistry.hpp:89</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

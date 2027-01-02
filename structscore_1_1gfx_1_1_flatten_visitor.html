@@ -112,6 +112,18 @@ $(document).ready(function(){initNavTree('structscore_1_1gfx_1_1_flatten_visitor
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:af44c435ac4228e0d6f416c173ab3ef36" id="r_af44c435ac4228e0d6f416c173ab3ef36"><td class="memItemLeft" align="right" valign="top"><a id="af44c435ac4228e0d6f416c173ab3ef36" name="af44c435ac4228e0d6f416c173ab3ef36"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>expectLiveSlot</b> (const ossia::gpu_slot_ref &amp;ref) noexcept</td></tr>
+<tr class="separator:af44c435ac4228e0d6f416c173ab3ef36"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0323063905758288a056c8749393050c" id="r_a0323063905758288a056c8749393050c"><td class="memItemLeft" align="right" valign="top"><a id="a0323063905758288a056c8749393050c" name="a0323063905758288a056c8749393050c"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>expectDraw</b> (const ossia::mesh_component &amp;mc, uint64_t stable_id, uint64_t stamp)</td></tr>
+<tr class="separator:a0323063905758288a056c8749393050c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a338ba1622723b64209f27c5172ff5c35" id="r_a338ba1622723b64209f27c5172ff5c35"><td class="memItemLeft" align="right" valign="top"><a id="a338ba1622723b64209f27c5172ff5c35" name="a338ba1622723b64209f27c5172ff5c35"></a>
+std::size_t&#160;</td><td class="memItemRight" valign="bottom"><b>worldTransformsEmitted</b> () const noexcept</td></tr>
+<tr class="separator:a338ba1622723b64209f27c5172ff5c35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab03142eab00b514054fdcf7751f8d603" id="r_ab03142eab00b514054fdcf7751f8d603"><td class="memItemLeft" align="right" valign="top"><a id="ab03142eab00b514054fdcf7751f8d603" name="ab03142eab00b514054fdcf7751f8d603"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>reachedEveryEntry</b> () const noexcept</td></tr>
+<tr class="separator:ab03142eab00b514054fdcf7751f8d603"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a391d97507849552ab28b90c6bb395171" id="r_a391d97507849552ab28b90c6bb395171"><td class="memItemLeft" align="right" valign="top"><a id="a391d97507849552ab28b90c6bb395171" name="a391d97507849552ab28b90c6bb395171"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>stamped</b> (const ossia::gpu_slot_ref &amp;ref, GpuResourceRegistry::Arena arena) const noexcept</td></tr>
 <tr class="separator:a391d97507849552ab28b90c6bb395171"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -121,9 +133,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>visitPayload</b> (con
 <tr class="memitem:a3b621d2b3bea604326edd834c3949168" id="r_a3b621d2b3bea604326edd834c3949168"><td class="memItemLeft" align="right" valign="top"><a id="a3b621d2b3bea604326edd834c3949168" name="a3b621d2b3bea604326edd834c3949168"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>visitNode</b> (const ossia::scene_node &amp;node)</td></tr>
 <tr class="separator:a3b621d2b3bea604326edd834c3949168"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2af2f33373a991a8cd023a4040b5528d" id="r_a2af2f33373a991a8cd023a4040b5528d"><td class="memItemLeft" align="right" valign="top"><a id="a2af2f33373a991a8cd023a4040b5528d" name="a2af2f33373a991a8cd023a4040b5528d"></a>
-void&#160;</td><td class="memItemRight" valign="bottom"><b>visitMesh</b> (const ossia::mesh_component &amp;mc)</td></tr>
-<tr class="separator:a2af2f33373a991a8cd023a4040b5528d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3590c4f499bc701b76b101fc6338e641" id="r_a3590c4f499bc701b76b101fc6338e641"><td class="memItemLeft" align="right" valign="top"><a id="a3590c4f499bc701b76b101fc6338e641" name="a3590c4f499bc701b76b101fc6338e641"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>visitMesh</b> (const ossia::mesh_component_ptr &amp;mesh, uint64_t content)</td></tr>
+<tr class="separator:a3590c4f499bc701b76b101fc6338e641"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -133,6 +145,9 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:af5d65dfc07b7559a4732f929c4d340c3" id="r_af5d65dfc07b7559a4732f929c4d340c3"><td class="memItemLeft" align="right" valign="top"><a id="af5d65dfc07b7559a4732f929c4d340c3" name="af5d65dfc07b7559a4732f929c4d340c3"></a>
 QMatrix4x4&#160;</td><td class="memItemRight" valign="bottom"><b>parentWorld</b></td></tr>
 <tr class="separator:af5d65dfc07b7559a4732f929c4d340c3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a913cb5b1b9f521a43762caf7ceee1030" id="r_a913cb5b1b9f521a43762caf7ceee1030"><td class="memItemLeft" align="right" valign="top"><a id="a913cb5b1b9f521a43762caf7ceee1030" name="a913cb5b1b9f521a43762caf7ceee1030"></a>
+<a class="el" href="structscore_1_1gfx_1_1_flat_scene_fragment_1_1_walk_scratch.html">FlatSceneFragment::WalkScratch</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>seen</b></td></tr>
+<tr class="separator:a913cb5b1b9f521a43762caf7ceee1030"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a889cb5cf931c9e73272d8c0ba9bebeaf" id="r_a889cb5cf931c9e73272d8c0ba9bebeaf"><td class="memItemLeft" align="right" valign="top"><a id="a889cb5cf931c9e73272d8c0ba9bebeaf" name="a889cb5cf931c9e73272d8c0ba9bebeaf"></a>
 ossia::scene_node_id&#160;</td><td class="memItemRight" valign="bottom"><b>currentNodeId</b> {}</td></tr>
 <tr class="separator:a889cb5cf931c9e73272d8c0ba9bebeaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -145,30 +160,53 @@ std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>currentTrans
 <tr class="memitem:a5a74fdde1a4e038be30b33c6341731cf" id="r_a5a74fdde1a4e038be30b33c6341731cf"><td class="memItemLeft" align="right" valign="top"><a id="a5a74fdde1a4e038be30b33c6341731cf" name="a5a74fdde1a4e038be30b33c6341731cf"></a>
 const <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html">GpuResourceRegistry</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>registry</b> {}</td></tr>
 <tr class="separator:a5a74fdde1a4e038be30b33c6341731cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2503d27e4b5e3dd118d72749407d1442" id="r_a2503d27e4b5e3dd118d72749407d1442"><td class="memItemLeft" align="right" valign="top"><a id="a2503d27e4b5e3dd118d72749407d1442" name="a2503d27e4b5e3dd118d72749407d1442"></a>
-ossia::hash_set&lt; <a class="el" href="structscore_1_1gfx_1_1_instance_key.html">InstanceKey</a>, <a class="el" href="structscore_1_1gfx_1_1_instance_key_hash.html">InstanceKeyHash</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenNodes</b></td></tr>
-<tr class="separator:a2503d27e4b5e3dd118d72749407d1442"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a04762bae79d6fa1889e33391a32dbce6" id="r_a04762bae79d6fa1889e33391a32dbce6"><td class="memItemLeft" align="right" valign="top"><a id="a04762bae79d6fa1889e33391a32dbce6" name="a04762bae79d6fa1889e33391a32dbce6"></a>
-ossia::hash_set&lt; <a class="el" href="structscore_1_1gfx_1_1_instance_key.html">InstanceKey</a>, <a class="el" href="structscore_1_1gfx_1_1_instance_key_hash.html">InstanceKeyHash</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenClouds</b></td></tr>
-<tr class="separator:a04762bae79d6fa1889e33391a32dbce6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac81e151025f82908331ae2a1f1c0ac1f" id="r_ac81e151025f82908331ae2a1f1c0ac1f"><td class="memItemLeft" align="right" valign="top"><a id="ac81e151025f82908331ae2a1f1c0ac1f" name="ac81e151025f82908331ae2a1f1c0ac1f"></a>
-ossia::hash_set&lt; <a class="el" href="structscore_1_1gfx_1_1_instance_key.html">InstanceKey</a>, <a class="el" href="structscore_1_1gfx_1_1_instance_key_hash.html">InstanceKeyHash</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenCloudRawData</b></td></tr>
-<tr class="separator:ac81e151025f82908331ae2a1f1c0ac1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5b72bc33560d8375d54c003f039041b0" id="r_a5b72bc33560d8375d54c003f039041b0"><td class="memItemLeft" align="right" valign="top"><a id="a5b72bc33560d8375d54c003f039041b0" name="a5b72bc33560d8375d54c003f039041b0"></a>
-ossia::hash_set&lt; <a class="el" href="structscore_1_1gfx_1_1_instance_key.html">InstanceKey</a>, <a class="el" href="structscore_1_1gfx_1_1_instance_key_hash.html">InstanceKeyHash</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenMeshes</b></td></tr>
-<tr class="separator:a5b72bc33560d8375d54c003f039041b0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4dcd170dc8b91da36738889e13601437" id="r_a4dcd170dc8b91da36738889e13601437"><td class="memItemLeft" align="right" valign="top"><a id="a4dcd170dc8b91da36738889e13601437" name="a4dcd170dc8b91da36738889e13601437"></a>
-ossia::ptr_set&lt; const ossia::light_component * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenLights</b></td></tr>
-<tr class="separator:a4dcd170dc8b91da36738889e13601437"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae67dba1e0452427b38a7f551534557db" id="r_ae67dba1e0452427b38a7f551534557db"><td class="memItemLeft" align="right" valign="top"><a id="ae67dba1e0452427b38a7f551534557db" name="ae67dba1e0452427b38a7f551534557db"></a>
-ossia::ptr_set&lt; const ossia::camera_component * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenCameras</b></td></tr>
-<tr class="separator:ae67dba1e0452427b38a7f551534557db"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aae6742462ce08c8cb657af4c02126ae0" id="r_aae6742462ce08c8cb657af4c02126ae0"><td class="memItemLeft" align="right" valign="top"><a id="aae6742462ce08c8cb657af4c02126ae0" name="aae6742462ce08c8cb657af4c02126ae0"></a>
-ossia::ptr_set&lt; const ossia::scene_data * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenSceneData</b></td></tr>
-<tr class="separator:aae6742462ce08c8cb657af4c02126ae0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac881d816ba9858f49ef4a2c9727e1299" id="r_ac881d816ba9858f49ef4a2c9727e1299"><td class="memItemLeft" align="right" valign="top"><a id="ac881d816ba9858f49ef4a2c9727e1299" name="ac881d816ba9858f49ef4a2c9727e1299"></a>
-ossia::ptr_set&lt; const ossia::instance_component * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>seenInstances</b></td></tr>
-<tr class="separator:ac881d816ba9858f49ef4a2c9727e1299"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60e3918204e129c2fff6b185395084ab" id="r_a60e3918204e129c2fff6b185395084ab"><td class="memItemLeft" align="right" valign="top"><a id="a60e3918204e129c2fff6b185395084ab" name="a60e3918204e129c2fff6b185395084ab"></a>
+<a class="el" href="structscore_1_1gfx_1_1_flat_scene_fragment.html">FlatSceneFragment</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>fragment</b> {}</td></tr>
+<tr class="separator:a60e3918204e129c2fff6b185395084ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf910d0bc6012d07029fa432689d9fcb" id="r_acf910d0bc6012d07029fa432689d9fcb"><td class="memItemLeft" align="right" valign="top"><a id="acf910d0bc6012d07029fa432689d9fcb" name="acf910d0bc6012d07029fa432689d9fcb"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>retransform</b> {}</td></tr>
+<tr class="separator:acf910d0bc6012d07029fa432689d9fcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3e748c9af66bddfbf7e9560d99808fbb" id="r_a3e748c9af66bddfbf7e9560d99808fbb"><td class="memItemLeft" align="right" valign="top"><a id="a3e748c9af66bddfbf7e9560d99808fbb" name="a3e748c9af66bddfbf7e9560d99808fbb"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>diverged</b> {}</td></tr>
+<tr class="separator:a3e748c9af66bddfbf7e9560d99808fbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4051945482329ca2362ec590248ecc26" id="r_a4051945482329ca2362ec590248ecc26"><td class="memItemLeft" ><a id="a4051945482329ca2362ec590248ecc26" name="a4051945482329ca2362ec590248ecc26"></a>
+struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52b97262736a577e49031616633b1b01" id="r_a52b97262736a577e49031616633b1b01"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>draws</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a52b97262736a577e49031616633b1b01"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab7b123aea676cd9af091834415413af6" id="r_ab7b123aea676cd9af091834415413af6"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>lights</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:ab7b123aea676cd9af091834415413af6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9b0114939cd3097a6fca21185145b14a" id="r_a9b0114939cd3097a6fca21185145b14a"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>loaderLights</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a9b0114939cd3097a6fca21185145b14a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0409a876ec2ea677d9f60f0d3b36e60a" id="r_a0409a876ec2ea677d9f60f0d3b36e60a"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>cameras</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a0409a876ec2ea677d9f60f0d3b36e60a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a573a58eb2066ab9d720f1976561382aa" id="r_a573a58eb2066ab9d720f1976561382aa"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>worldTransforms</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a573a58eb2066ab9d720f1976561382aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a876e0b3c96640abe3e053d9bc69aa219" id="r_a876e0b3c96640abe3e053d9bc69aa219"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>sceneData</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a876e0b3c96640abe3e053d9bc69aa219"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84835c996998d3869011aac5aac0291f" id="r_a84835c996998d3869011aac5aac0291f"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>instances</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a84835c996998d3869011aac5aac0291f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab0170b18638e51572c7b2166ca1f2f03" id="r_ab0170b18638e51572c7b2166ca1f2f03"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>clouds</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:ab0170b18638e51572c7b2166ca1f2f03"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa61ea008d52b3b6e3943f62e0c8a6ad1" id="r_aa61ea008d52b3b6e3943f62e0c8a6ad1"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>volumes</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:aa61ea008d52b3b6e3943f62e0c8a6ad1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aada9720b53fae7512cbff4fb46afe3c1" id="r_aada9720b53fae7512cbff4fb46afe3c1"><td class="memItemLeft" >
+&#160;&#160;&#160;std::size_t&#160;&#160;&#160;<b>liveSlots</b> {}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:aada9720b53fae7512cbff4fb46afe3c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4051945482329ca2362ec590248ecc26" id="r_a4051945482329ca2362ec590248ecc26"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>at</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a4051945482329ca2362ec590248ecc26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a613d00ca953d6769699acdaffccbd713" id="r_a613d00ca953d6769699acdaffccbd713"><td class="memItemLeft" align="right" valign="top"><a id="a613d00ca953d6769699acdaffccbd713" name="a613d00ca953d6769699acdaffccbd713"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>walkedNodes</b> {}</td></tr>
+<tr class="separator:a613d00ca953d6769699acdaffccbd713"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><b>SceneGPUState.cpp</b></li>

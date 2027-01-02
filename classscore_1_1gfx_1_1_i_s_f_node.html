@@ -154,6 +154,9 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>cameraInput</b> () con
 <tr class="separator:aca935be310740331ee7fbcd972136624"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af4b9f6f67a6008e723ada13704b98004" id="r_af4b9f6f67a6008e723ada13704b98004"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_i_s_f_node.html#af4b9f6f67a6008e723ada13704b98004">process</a> (int32_t port, const ossia::value &amp;v) override</td></tr>
 <tr class="separator:af4b9f6f67a6008e723ada13704b98004"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae06885063fa6997df616126554188b7d" id="r_ae06885063fa6997df616126554188b7d"><td class="memItemLeft" align="right" valign="top"><a id="ae06885063fa6997df616126554188b7d" name="ae06885063fa6997df616126554188b7d"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>reportRefusal</b> (const std::string &amp;why)</td></tr>
+<tr class="separator:ae06885063fa6997df616126554188b7d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7c97ba4a1eb26e9ca18df2e4cb45453b" id="r_a7c97ba4a1eb26e9ca18df2e4cb45453b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_i_s_f_node.html#a7c97ba4a1eb26e9ca18df2e4cb45453b">process</a> (<a class="el" href="structscore_1_1gfx_1_1_message.html">Message</a> &amp;&amp;msg) override</td></tr>
 <tr class="memdesc:a7c97ba4a1eb26e9ca18df2e4cb45453b"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespace_process.html" title="Base classes and tools to implement processes and layers.">Process</a> a message from the execution engine.  <br /></td></tr>
 <tr class="separator:a7c97ba4a1eb26e9ca18df2e4cb45453b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -229,6 +232,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>renderTargetChange</b
 <tr class="memitem:acb786dd39ba199b5f3e9c9bc66d9893a inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_acb786dd39ba199b5f3e9c9bc66d9893a"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasRenderTargetChanged</b> (int64_t &amp;renderer) const noexcept</td></tr>
 <tr class="separator:acb786dd39ba199b5f3e9c9bc66d9893a inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a777d220866d96f0550cdf6ee6ce58bd8"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a777d220866d96f0550cdf6ee6ce58bd8">sceneTlasRequest</a> () const noexcept</td></tr>
+<tr class="memdesc:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">What this node needs of a Scene Preprocessor upstream of its geometry input in order to trace rays; none for most nodes.  <br /></td></tr>
+<tr class="separator:a777d220866d96f0550cdf6ee6ce58bd8 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3eadc6eade8f48af0c6b6b6f1cf0e0f inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_ae3eadc6eade8f48af0c6b6b6f1cf0e0f"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setSceneTlasRequest</b> (std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; request)</td></tr>
+<tr class="separator:ae3eadc6eade8f48af0c6b6b6f1cf0e0f inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node" id="r_a086b847bb5817aa81399a77d84815ac6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a086b847bb5817aa81399a77d84815ac6">hasExplicitRenderTargetSize</a> (int32_t port) const noexcept</td></tr>
 <tr class="memdesc:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a given port has a user-specified render target size.  <br /></td></tr>
 <tr class="separator:a086b847bb5817aa81399a77d84815ac6 inherit pub_methods_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -283,6 +292,14 @@ QString&#160;</td><td class="memItemRight" valign="bottom"><b>m_fragmentS</b></t
 <tr class="memitem:a56fa32e6a823890d3bb514a84630a6cd" id="r_a56fa32e6a823890d3bb514a84630a6cd"><td class="memItemLeft" align="right" valign="top"><a id="a56fa32e6a823890d3bb514a84630a6cd" name="a56fa32e6a823890d3bb514a84630a6cd"></a>
 QString&#160;</td><td class="memItemRight" valign="bottom"><b>m_computeS</b></td></tr>
 <tr class="separator:a56fa32e6a823890d3bb514a84630a6cd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adeb6386f3aabfab053b5e1845b6a3c31" id="r_adeb6386f3aabfab053b5e1845b6a3c31"><td class="memItemLeft" align="right" valign="top"><a id="adeb6386f3aabfab053b5e1845b6a3c31" name="adeb6386f3aabfab053b5e1845b6a3c31"></a>
+QString&#160;</td><td class="memItemRight" valign="bottom"><b>m_shaderFile</b></td></tr>
+<tr class="separator:adeb6386f3aabfab053b5e1845b6a3c31"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a98a16cf755ff2cf0f8729bccb9e17d3a" id="r_a98a16cf755ff2cf0f8729bccb9e17d3a"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(const std::string &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_i_s_f_node.html#a98a16cf755ff2cf0f8729bccb9e17d3a">onRefusal</a></td></tr>
+<tr class="separator:a98a16cf755ff2cf0f8729bccb9e17d3a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71085c3c2a553eacce49b1e833bc6cd4" id="r_a71085c3c2a553eacce49b1e833bc6cd4"><td class="memItemLeft" align="right" valign="top"><a id="a71085c3c2a553eacce49b1e833bc6cd4" name="a71085c3c2a553eacce49b1e833bc6cd4"></a>
+std::string&#160;</td><td class="memItemRight" valign="bottom"><b>m_reportedRefusal</b></td></tr>
+<tr class="separator:a71085c3c2a553eacce49b1e833bc6cd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aac22b2481cf8641b06a774403b222de3" id="r_aac22b2481cf8641b06a774403b222de3"><td class="memItemLeft" align="right" valign="top"><a id="aac22b2481cf8641b06a774403b222de3" name="aac22b2481cf8641b06a774403b222de3"></a>
 int&#160;</td><td class="memItemRight" valign="bottom"><b>m_cameraInput</b> {-1}</td></tr>
 <tr class="separator:aac22b2481cf8641b06a774403b222de3"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -334,6 +351,8 @@ std::atomic_int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>render
 <tr class="memitem:a44e5a040508487045b9f4933cf0c8c88 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a44e5a040508487045b9f4933cf0c8c88"><td class="memItemLeft" align="right" valign="top">
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>nodeId</b> = score::gfx::invalid_node_index</td></tr>
 <tr class="separator:a44e5a040508487045b9f4933cf0c8c88 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a345f08c9b2066d9a9625b7f0ffb675e2 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a345f08c9b2066d9a9625b7f0ffb675e2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a345f08c9b2066d9a9625b7f0ffb675e2">order</a> {}</td></tr>
+<tr class="separator:a345f08c9b2066d9a9625b7f0ffb675e2 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83182f75a9d0d9745e241df697965549 inherit pub_attribs_classscore_1_1gfx_1_1_node" id="r_a83182f75a9d0d9745e241df697965549"><td class="memItemLeft" align="right" valign="top">
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}</td></tr>
 <tr class="separator:a83182f75a9d0d9745e241df697965549 inherit pub_attribs_classscore_1_1gfx_1_1_node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -731,6 +750,22 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classscore_1_1gfx_1_1_process_node.html">score::gfx::ProcessNode</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a98a16cf755ff2cf0f8729bccb9e17d3a" name="a98a16cf755ff2cf0f8729bccb9e17d3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98a16cf755ff2cf0f8729bccb9e17d3a">&#9670;&#160;</a></span>onRefusal</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;void(const std::string&amp;)&gt; score::gfx::ISFNode::onRefusal</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Told why this node renders nothing, and "" when it renders again. Called where the node is rendered, only when the text changes; set before the node joins a graph. </p>
 
 </div>
 </div>

@@ -139,7 +139,59 @@ uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>last_seen_frame</
 <tr class="memitem:a9e8d97312354d0323c62c4aa573cc851" id="r_a9e8d97312354d0323c62c4aa573cc851"><td class="memItemLeft" align="right" valign="top"><a id="a9e8d97312354d0323c62c4aa573cc851" name="a9e8d97312354d0323c62c4aa573cc851"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>freshly_allocated</b> {}</td></tr>
 <tr class="separator:a9e8d97312354d0323c62c4aa573cc851"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54a84c37ff8b8d68d79f50736abfae70" id="r_a54a84c37ff8b8d68d79f50736abfae70"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html#a54a84c37ff8b8d68d79f50736abfae70">serial</a> {}</td></tr>
+<tr class="separator:a54a84c37ff8b8d68d79f50736abfae70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a09d989ba68a9cdcfeb9e20c491810d9d" id="r_a09d989ba68a9cdcfeb9e20c491810d9d"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; const void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html#a09d989ba68a9cdcfeb9e20c491810d9d">owner</a></td></tr>
+<tr class="separator:a09d989ba68a9cdcfeb9e20c491810d9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6913341f7ef02ee253941b6553e9524e" id="r_a6913341f7ef02ee253941b6553e9524e"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html#a6913341f7ef02ee253941b6553e9524e">claims</a> {}</td></tr>
+<tr class="separator:a6913341f7ef02ee253941b6553e9524e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Data Documentation</h2>
+<a id="a6913341f7ef02ee253941b6553e9524e" name="a6913341f7ef02ee253941b6553e9524e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6913341f7ef02ee253941b6553e9524e">&#9670;&#160;</a></span>claims</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t score::gfx::GpuResourceRegistry::MeshSlab::claims {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>How many draws of the renderers sharing the registry are made from it (claimMeshSlabs). </p>
+
+</div>
+</div>
+<a id="a09d989ba68a9cdcfeb9e20c491810d9d" name="a09d989ba68a9cdcfeb9e20c491810d9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09d989ba68a9cdcfeb9e20c491810d9d">&#9670;&#160;</a></span>owner</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::shared_ptr&lt;const void&gt; score::gfx::GpuResourceRegistry::MeshSlab::owner</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>What keeps the mesh alive when stable_id is its address and the renderer that held it is released before the slab goes (holdMeshSlabOwner). </p>
+
+</div>
+</div>
+<a id="a54a84c37ff8b8d68d79f50736abfae70" name="a54a84c37ff8b8d68d79f50736abfae70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54a84c37ff8b8d68d79f50736abfae70">&#9670;&#160;</a></span>serial</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t score::gfx::GpuResourceRegistry::MeshSlab::serial {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Of this allocation, never given twice, kept when the slab moves (reclaimMeshMemory): tells a renderer that keeps a stream of its own next to the registry's whether it wrote this slab. </p>
+
+</div>
+</div>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_gpu_resource_registry_8hpp_source.html">GpuResourceRegistry.hpp</a></li>
 </ul>

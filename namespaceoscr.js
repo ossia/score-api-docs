@@ -115,6 +115,7 @@ var namespaceoscr =
     [ "has_ossia_layer", "conceptoscr_1_1has__ossia__layer.html", null ],
     [ "scene_port", "conceptoscr_1_1scene__port.html", null ],
     [ "single_cable_port", "conceptoscr_1_1single__cable__port.html", null ],
+    [ "source_texture_port", "conceptoscr_1_1source__texture__port.html", null ],
     [ "exec_node_t", "namespaceoscr.html#ada5359c08879cd85b4579a468533dd82", null ],
     [ "reflect_controller_controls", "namespaceoscr.html#aff603550764466eab1394f6a8fb7795d", null ],
     [ "bind_worker", "namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76", null ],
@@ -127,6 +128,7 @@ var namespaceoscr =
     [ "sendToTimeline", "namespaceoscr.html#ad507978b39f28ff547a1bc901d4ed0fb", null ],
     [ "soundSetExtensions", "namespaceoscr.html#acb1cb24b4a57b426daff658e7b4b2060", null ],
     [ "ui_to_processor_bus", "namespaceoscr.html#a426b83fb5433c4ecafcc1bc59f26daaa", null ],
+    [ "worker_pool", "namespaceoscr.html#aa90754c7d88db08f7539ec69cd4eb01c", null ],
     [ "control_value_owns_memory", "namespaceoscr.html#a01e609507cd684b712b45bfcf76c132e", null ],
     [ "field_has_ui_controls", "namespaceoscr.html#af07783ba70da8727ed32a7406a8acb69", null ]
 ];

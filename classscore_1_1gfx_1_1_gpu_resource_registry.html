@@ -126,6 +126,9 @@ $(document).ready(function(){initNavTree('classscore_1_1gfx_1_1_gpu_resource_reg
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_column_table_uploads.html">ColumnTableUploads</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_room.html">MeshRoom</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Meshes that have no slab yet.  <a href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_room.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html">MeshSlab</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Slab handle returned by MeshArenaManager::acquire.  <a href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -133,6 +136,10 @@ Classes</h2></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_primitive_cloud_uploads.html">PrimitiveCloudUploads</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Shared state for one of the PBR texture channels. Preprocessors / producers read-modify this in place; contents are view-independent (asset identity drives layer assignment) so sharing across preprocessors is correct.  <a href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_primitive_cloud_uploads.html#details">More...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_rt_scene_stats.html">RtSceneStats</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_scene_work_stats.html">SceneWorkStats</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">Slot</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -177,6 +184,10 @@ Public Types</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:a8b68672dbf3413260eae8f9ffc4c6a84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f970f6605aef9ded91c699033005d0d" id="r_a9f970f6605aef9ded91c699033005d0d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9f970f6605aef9ded91c699033005d0d">MeshDemand</a> = std::function&lt; <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_room.html">MeshRoom</a>()&gt;</td></tr>
+<tr class="separator:a9f970f6605aef9ded91c699033005d0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4dc37e48627cdc5366a091e401d9d95e" id="r_a4dc37e48627cdc5366a091e401d9d95e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a4dc37e48627cdc5366a091e401d9d95e">MeshSlabClaims</a> = std::vector&lt; std::pair&lt; uint64_t, uint64_t &gt; &gt;</td></tr>
+<tr class="separator:a4dc37e48627cdc5366a091e401d9d95e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -238,6 +249,51 @@ uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>arenaSlotCount</b
 <tr class="memitem:a8b50153e8bfc48e860a6657a3b289c9e" id="r_a8b50153e8bfc48e860a6657a3b289c9e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a8b50153e8bfc48e860a6657a3b289c9e">updateSlot</a> (QRhiResourceUpdateBatch &amp;res, const <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">Slot</a> &amp;slot, const void *data, uint32_t size) noexcept</td></tr>
 <tr class="memdesc:a8b50153e8bfc48e860a6657a3b289c9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Upload <code>size</code> bytes starting at <code>data</code> into a slot.  <br /></td></tr>
 <tr class="separator:a8b50153e8bfc48e860a6657a3b289c9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab5d74d08751b234aef2543309d09bdb5" id="r_ab5d74d08751b234aef2543309d09bdb5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ab5d74d08751b234aef2543309d09bdb5">forgetSlotUploads</a> () noexcept</td></tr>
+<tr class="memdesc:ab5d74d08751b234aef2543309d09bdb5"><td class="mdescLeft">&#160;</td><td class="mdescRight">The slots may not hold what was last uploaded: upload them again.  <br /></td></tr>
+<tr class="separator:ab5d74d08751b234aef2543309d09bdb5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa5e0f1163072b7d436b1134d337460e" id="r_afa5e0f1163072b7d436b1134d337460e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#afa5e0f1163072b7d436b1134d337460e">forgetSlotUploads</a> (const QRhiBuffer *buf) noexcept</td></tr>
+<tr class="separator:afa5e0f1163072b7d436b1134d337460e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae5955113d861700d912c3971ff5ffef" id="r_aae5955113d861700d912c3971ff5ffef"><td class="memItemLeft" align="right" valign="top"><a id="aae5955113d861700d912c3971ff5ffef" name="aae5955113d861700d912c3971ff5ffef"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>forgetSlotUpload</b> (const ossia::gpu_slot_ref &amp;ref) noexcept</td></tr>
+<tr class="memdesc:aae5955113d861700d912c3971ff5ffef"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same for one slot. <br /></td></tr>
+<tr class="separator:aae5955113d861700d912c3971ff5ffef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac1c3f5a6fa3bf5ec98fff040d513a2db" id="r_ac1c3f5a6fa3bf5ec98fff040d513a2db"><td class="memItemLeft" align="right" valign="top"><a id="ac1c3f5a6fa3bf5ec98fff040d513a2db" name="ac1c3f5a6fa3bf5ec98fff040d513a2db"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>slotUploads</b> () const noexcept</td></tr>
+<tr class="memdesc:ac1c3f5a6fa3bf5ec98fff040d513a2db"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">Slot</a> uploads recorded so far. For tests and diagnostics. <br /></td></tr>
+<tr class="separator:ac1c3f5a6fa3bf5ec98fff040d513a2db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0bc2acd4dff6e41d984bcdd63d1558b7" id="r_a0bc2acd4dff6e41d984bcdd63d1558b7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a0bc2acd4dff6e41d984bcdd63d1558b7">setContentTracking</a> (bool on) noexcept</td></tr>
+<tr class="memdesc:a0bc2acd4dff6e41d984bcdd63d1558b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether the bytes written into the slots are watched for change.  <br /></td></tr>
+<tr class="separator:a0bc2acd4dff6e41d984bcdd63d1558b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f51d8ff25267c40d1f0f04cbf686ca4" id="r_a6f51d8ff25267c40d1f0f04cbf686ca4"><td class="memItemLeft" align="right" valign="top"><a id="a6f51d8ff25267c40d1f0f04cbf686ca4" name="a6f51d8ff25267c40d1f0f04cbf686ca4"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>contentTracking</b> () const noexcept</td></tr>
+<tr class="separator:a6f51d8ff25267c40d1f0f04cbf686ca4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a486cadc73441e718d54a5718eb1d4e23" id="r_a486cadc73441e718d54a5718eb1d4e23"><td class="memItemLeft" align="right" valign="top"><a id="a486cadc73441e718d54a5718eb1d4e23" name="a486cadc73441e718d54a5718eb1d4e23"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>contentSerial</b> () const noexcept</td></tr>
+<tr class="memdesc:a486cadc73441e718d54a5718eb1d4e23"><td class="mdescLeft">&#160;</td><td class="mdescRight">Moves each time a tracked slot write carried other bytes than the last. <br /></td></tr>
+<tr class="separator:a486cadc73441e718d54a5718eb1d4e23"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abd9f8970eca06311b8948f895b00e7cf" id="r_abd9f8970eca06311b8948f895b00e7cf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#abd9f8970eca06311b8948f895b00e7cf">noteMeshGpuCopies</a> (uint64_t n) noexcept</td></tr>
+<tr class="separator:abd9f8970eca06311b8948f895b00e7cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29a27a7c02c1397eba9f1231b7c7ec86" id="r_a29a27a7c02c1397eba9f1231b7c7ec86"><td class="memItemLeft" align="right" valign="top"><a id="a29a27a7c02c1397eba9f1231b7c7ec86" name="a29a27a7c02c1397eba9f1231b7c7ec86"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>meshGpuCopies</b> () const noexcept</td></tr>
+<tr class="separator:a29a27a7c02c1397eba9f1231b7c7ec86"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa2c05d64b232b4ff7b7a79e066fec3c" id="r_aaa2c05d64b232b4ff7b7a79e066fec3c"><td class="memItemLeft" align="right" valign="top"><a id="aaa2c05d64b232b4ff7b7a79e066fec3c" name="aaa2c05d64b232b4ff7b7a79e066fec3c"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>noteInstanceGpuCopies</b> (uint64_t n) noexcept</td></tr>
+<tr class="memdesc:aaa2c05d64b232b4ff7b7a79e066fec3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">The same for the copies into the per-instance array and the cloud rows. <br /></td></tr>
+<tr class="separator:aaa2c05d64b232b4ff7b7a79e066fec3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8dfee94b79108ee626b96a8204221251" id="r_a8dfee94b79108ee626b96a8204221251"><td class="memItemLeft" align="right" valign="top"><a id="a8dfee94b79108ee626b96a8204221251" name="a8dfee94b79108ee626b96a8204221251"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>instanceGpuCopies</b> () const noexcept</td></tr>
+<tr class="separator:a8dfee94b79108ee626b96a8204221251"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acce804c413073e681a553bebe174289b" id="r_acce804c413073e681a553bebe174289b"><td class="memItemLeft" align="right" valign="top"><a id="acce804c413073e681a553bebe174289b" name="acce804c413073e681a553bebe174289b"></a>
+uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>meshUploads</b> () const noexcept</td></tr>
+<tr class="memdesc:acce804c413073e681a553bebe174289b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Uploads from memory into mesh slabs so far, one per stream of a mesh. <br /></td></tr>
+<tr class="separator:acce804c413073e681a553bebe174289b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae10df9d244fdb2bddaaac05b687d349a" id="r_ae10df9d244fdb2bddaaac05b687d349a"><td class="memItemLeft" align="right" valign="top"><a id="ae10df9d244fdb2bddaaac05b687d349a" name="ae10df9d244fdb2bddaaac05b687d349a"></a>
+<a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_scene_work_stats.html">SceneWorkStats</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>sceneWork</b> () noexcept</td></tr>
+<tr class="separator:ae10df9d244fdb2bddaaac05b687d349a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad41d4a930d4498cccb34588b418b0ec0" id="r_ad41d4a930d4498cccb34588b418b0ec0"><td class="memItemLeft" align="right" valign="top"><a id="ad41d4a930d4498cccb34588b418b0ec0" name="ad41d4a930d4498cccb34588b418b0ec0"></a>
+const <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_scene_work_stats.html">SceneWorkStats</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>sceneWork</b> () const noexcept</td></tr>
+<tr class="separator:ad41d4a930d4498cccb34588b418b0ec0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a88481d58ec82edb96e60f3b48d6d8ca2" id="r_a88481d58ec82edb96e60f3b48d6d8ca2"><td class="memItemLeft" align="right" valign="top">ossia::gpu_slot_ref&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a88481d58ec82edb96e60f3b48d6d8ca2">toOssiaRef</a> (const <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">Slot</a> &amp;slot) const noexcept</td></tr>
 <tr class="memdesc:a88481d58ec82edb96e60f3b48d6d8ca2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Produce an ossia::gpu_slot_ref that can be stamped on a scene-graph component for the downstream preprocessor to consume.  <br /></td></tr>
 <tr class="separator:a88481d58ec82edb96e60f3b48d6d8ca2"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -262,26 +318,53 @@ const <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_textu
 <tr class="memitem:ad8419ea9130c7a7f6022ba83d175b0ef" id="r_ad8419ea9130c7a7f6022ba83d175b0ef"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ad8419ea9130c7a7f6022ba83d175b0ef">resolveDynamicSlot</a> (TextureChannel channel, void *native_handle) noexcept</td></tr>
 <tr class="memdesc:ad8419ea9130c7a7f6022ba83d175b0ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">Register a runtime GPU texture handle for this channel's dynamic-slot set. Returns the slot index (0 .. kMaxDynamicSlots-1) or -1 if the slot cap is exhausted.  <br /></td></tr>
 <tr class="separator:ad8419ea9130c7a7f6022ba83d175b0ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab0b3a7aecb24e21159a916018b313602" id="r_ab0b3a7aecb24e21159a916018b313602"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html">MeshSlab</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ab0b3a7aecb24e21159a916018b313602">acquireMeshSlab</a> (uint64_t stable_id, uint32_t vertex_count, uint32_t index_count, uint32_t current_frame) noexcept</td></tr>
-<tr class="separator:ab0b3a7aecb24e21159a916018b313602"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51ff645d6de8642c1f93ce473d8aa2ae" id="r_a51ff645d6de8642c1f93ce473d8aa2ae"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a51ff645d6de8642c1f93ce473d8aa2ae">claimDynamicTextures</a> (const void *claimant, uint64_t slots)</td></tr>
+<tr class="separator:a51ff645d6de8642c1f93ce473d8aa2ae"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a66be451d79e6c104fd9c8ef050c2ea11" id="r_a66be451d79e6c104fd9c8ef050c2ea11"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html">MeshSlab</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a66be451d79e6c104fd9c8ef050c2ea11">acquireMeshSlab</a> (uint64_t stable_id, uint32_t vertex_count, uint32_t index_count, uint32_t current_frame, const <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9f970f6605aef9ded91c699033005d0d">MeshDemand</a> &amp;demand={}) noexcept</td></tr>
+<tr class="separator:a66be451d79e6c104fd9c8ef050c2ea11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0d391e3cde490ab11c028623fd9a8b1d" id="r_a0d391e3cde490ab11c028623fd9a8b1d"><td class="memItemLeft" align="right" valign="top"><a id="a0d391e3cde490ab11c028623fd9a8b1d" name="a0d391e3cde490ab11c028623fd9a8b1d"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>markMeshSlabSeen</b> (uint64_t stable_id, uint32_t current_frame) noexcept</td></tr>
 <tr class="memdesc:a0d391e3cde490ab11c028623fd9a8b1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mark a slab as seen this frame so sweep() doesn't reclaim it. <br /></td></tr>
 <tr class="separator:a0d391e3cde490ab11c028623fd9a8b1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7074cd922a8d441f0d57cda45c6ad0c8" id="r_a7074cd922a8d441f0d57cda45c6ad0c8"><td class="memItemLeft" align="right" valign="top"><a id="a7074cd922a8d441f0d57cda45c6ad0c8" name="a7074cd922a8d441f0d57cda45c6ad0c8"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>claimMeshSlabs</b> (const void *claimant, <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a4dc37e48627cdc5366a091e401d9d95e">MeshSlabClaims</a> claims)</td></tr>
+<tr class="separator:a7074cd922a8d441f0d57cda45c6ad0c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa81ee9b398b56d583085e86f706096c" id="r_aaa81ee9b398b56d583085e86f706096c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#aaa81ee9b398b56d583085e86f706096c">holdMeshSlabOwner</a> (uint64_t stable_id, std::shared_ptr&lt; const void &gt; owner) noexcept</td></tr>
+<tr class="separator:aaa81ee9b398b56d583085e86f706096c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aafbef4dba693de9e67576ca6b6b91a88" id="r_aafbef4dba693de9e67576ca6b6b91a88"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#aafbef4dba693de9e67576ca6b6b91a88">hasMeshSlab</a> (uint64_t stable_id) const noexcept</td></tr>
+<tr class="separator:aafbef4dba693de9e67576ca6b6b91a88"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a287650dd2e53082ccec24a7e47ae3ec4" id="r_a287650dd2e53082ccec24a7e47ae3ec4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a287650dd2e53082ccec24a7e47ae3ec4">sweepMeshSlabs</a> (uint32_t current_frame, uint32_t grace=2) noexcept</td></tr>
 <tr class="separator:a287650dd2e53082ccec24a7e47ae3ec4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7fbb996a4789bccac691798160eb13c1" id="r_a7fbb996a4789bccac691798160eb13c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a7fbb996a4789bccac691798160eb13c1">reclaimMeshMemory</a> (uint32_t current_frame)</td></tr>
+<tr class="separator:a7fbb996a4789bccac691798160eb13c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae5a03cfb5758a31917159e89bd98d237" id="r_ae5a03cfb5758a31917159e89bd98d237"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ae5a03cfb5758a31917159e89bd98d237">sweepStaleDynamicTextureSlots</a> () noexcept</td></tr>
 <tr class="separator:ae5a03cfb5758a31917159e89bd98d237"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9f2c27a74e99d89f5e0f45a436545334" id="r_a9f2c27a74e99d89f5e0f45a436545334"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9f2c27a74e99d89f5e0f45a436545334">forgetDynamicTexture</a> (const QRhiTexture *tex) noexcept</td></tr>
 <tr class="separator:a9f2c27a74e99d89f5e0f45a436545334"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a77fe4fde6056d9604a2c1d40772811f5" id="r_a77fe4fde6056d9604a2c1d40772811f5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a77fe4fde6056d9604a2c1d40772811f5">drainExpiredPendingReleases</a> (uint32_t current_frame, uint32_t grace=2) noexcept</td></tr>
 <tr class="separator:a77fe4fde6056d9604a2c1d40772811f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa63aca5b763f0da6df66fe35984b95ce" id="r_aa63aca5b763f0da6df66fe35984b95ce"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#aa63aca5b763f0da6df66fe35984b95ce">expectsMeshRoom</a> (uint32_t current_frame) const noexcept</td></tr>
+<tr class="separator:aa63aca5b763f0da6df66fe35984b95ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae17914a95575f787d08f26d03b826093" id="r_ae17914a95575f787d08f26d03b826093"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ae17914a95575f787d08f26d03b826093">releaseMeshSlab</a> (uint64_t stable_id, uint32_t current_frame) noexcept</td></tr>
 <tr class="separator:ae17914a95575f787d08f26d03b826093"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab566eb0904a4d4562a3a434b9992a43d" id="r_ab566eb0904a4d4562a3a434b9992a43d"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ab566eb0904a4d4562a3a434b9992a43d">meshSlabOffsetBytes</a> (const <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html">MeshSlab</a> &amp;slab, MeshStream stream) const noexcept</td></tr>
 <tr class="separator:ab566eb0904a4d4562a3a434b9992a43d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac805aa3b7fcf79229581d81d9be19544" id="r_ac805aa3b7fcf79229581d81d9be19544"><td class="memItemLeft" align="right" valign="top">QRhiBuffer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ac805aa3b7fcf79229581d81d9be19544">meshStreamBuffer</a> (MeshStream s) const noexcept</td></tr>
 <tr class="separator:ac805aa3b7fcf79229581d81d9be19544"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c89f52fafc8751cc1d223cbef5595a2" id="r_a3c89f52fafc8751cc1d223cbef5595a2"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a3c89f52fafc8751cc1d223cbef5595a2">meshStreamGeneration</a> () const noexcept</td></tr>
+<tr class="separator:a3c89f52fafc8751cc1d223cbef5595a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac30184727929e9ce726ad10fe69d1085" id="r_ac30184727929e9ce726ad10fe69d1085"><td class="memItemLeft" align="right" valign="top"><a id="ac30184727929e9ce726ad10fe69d1085" name="ac30184727929e9ce726ad10fe69d1085"></a>
+uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>meshStreamCapacityBytes</b> (MeshStream s) const noexcept</td></tr>
+<tr class="memdesc:ac30184727929e9ce726ad10fe69d1085"><td class="mdescLeft">&#160;</td><td class="mdescRight">Size of that buffer: the extent to bind. <br /></td></tr>
+<tr class="separator:ac30184727929e9ce726ad10fe69d1085"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9add6706f23835d3dfc10e0bb3dcf0b5" id="r_a9add6706f23835d3dfc10e0bb3dcf0b5"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9add6706f23835d3dfc10e0bb3dcf0b5">meshStreamStorageBytes</a> (MeshStream s) const noexcept</td></tr>
+<tr class="separator:a9add6706f23835d3dfc10e0bb3dcf0b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8133c0481bc20338565c5459f0e3d14d" id="r_a8133c0481bc20338565c5459f0e3d14d"><td class="memItemLeft" align="right" valign="top"><a id="a8133c0481bc20338565c5459f0e3d14d" name="a8133c0481bc20338565c5459f0e3d14d"></a>
+uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>meshStorageLimit</b> () const noexcept</td></tr>
+<tr class="memdesc:a8133c0481bc20338565c5459f0e3d14d"><td class="mdescLeft">&#160;</td><td class="mdescRight">What shaders can read of a buffer, for those that follow the streams. <br /></td></tr>
+<tr class="separator:a8133c0481bc20338565c5459f0e3d14d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3b9bb24f9c48a164f7b44266d1b1d28" id="r_ae3b9bb24f9c48a164f7b44266d1b1d28"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ae3b9bb24f9c48a164f7b44266d1b1d28">recordMeshStreamGrowth</a> (<a class="el" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a> &amp;renderer, QRhiCommandBuffer &amp;cb)</td></tr>
+<tr class="separator:ae3b9bb24f9c48a164f7b44266d1b1d28"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a12f0863147b94156bccc6363473f11eb" id="r_a12f0863147b94156bccc6363473f11eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a12f0863147b94156bccc6363473f11eb">uploadMeshStream</a> (QRhiResourceUpdateBatch &amp;res, const <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_slab.html">MeshSlab</a> &amp;slab, MeshStream s, const void *data, uint32_t size) noexcept</td></tr>
 <tr class="separator:a12f0863147b94156bccc6363473f11eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac39587aea61d2ec25ccb4e4c9313c7fd" id="r_ac39587aea61d2ec25ccb4e4c9313c7fd"><td class="memItemLeft" align="right" valign="top"><a id="ac39587aea61d2ec25ccb4e4c9313c7fd" name="ac39587aea61d2ec25ccb4e4c9313c7fd"></a>
@@ -291,6 +374,24 @@ uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>meshStreamUsedByt
 <tr class="memitem:a61c1f337935a1b9f206f10f2e33d4253" id="r_a61c1f337935a1b9f206f10f2e33d4253"><td class="memItemLeft" align="right" valign="top"><a id="a61c1f337935a1b9f206f10f2e33d4253" name="a61c1f337935a1b9f206f10f2e33d4253"></a>
 uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>meshStreamFreeBytes</b> (MeshStream s) const noexcept</td></tr>
 <tr class="separator:a61c1f337935a1b9f206f10f2e33d4253"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acff3e5a4568455691d49447d1c15a82e" id="r_acff3e5a4568455691d49447d1c15a82e"><td class="memItemLeft" align="right" valign="top"><a id="acff3e5a4568455691d49447d1c15a82e" name="acff3e5a4568455691d49447d1c15a82e"></a>
+<a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_rt_scene_stats.html">RtSceneStats</a>&#160;</td><td class="memItemRight" valign="bottom"><b>rtSceneStats</b> () const noexcept</td></tr>
+<tr class="separator:acff3e5a4568455691d49447d1c15a82e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5d0135626b3b7cceffd6f4be2965a992" id="r_a5d0135626b3b7cceffd6f4be2965a992"><td class="memItemLeft" align="right" valign="top"><a id="a5d0135626b3b7cceffd6f4be2965a992" name="a5d0135626b3b7cceffd6f4be2965a992"></a>
+RtBlasCache *&#160;</td><td class="memItemRight" valign="bottom"><b>rtBlasCache</b> () const noexcept</td></tr>
+<tr class="memdesc:a5d0135626b3b7cceffd6f4be2965a992"><td class="mdescLeft">&#160;</td><td class="mdescRight">The cache, null when no preprocessor ever needed it. <br /></td></tr>
+<tr class="separator:a5d0135626b3b7cceffd6f4be2965a992"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d143ba44f5f6d23f4ec5f5d43e2c14b" id="r_a8d143ba44f5f6d23f4ec5f5d43e2c14b"><td class="memItemLeft" align="right" valign="top">RtBlasCache &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a8d143ba44f5f6d23f4ec5f5d43e2c14b">rtBlasCacheFor</a> (const RtDevice &amp;device)</td></tr>
+<tr class="separator:a8d143ba44f5f6d23f4ec5f5d43e2c14b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaebc41ae4677573b444c891269d2b3e8" id="r_aaebc41ae4677573b444c891269d2b3e8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#aaebc41ae4677573b444c891269d2b3e8">rtBlasCacheAddUser</a> (const RtDevice &amp;device)</td></tr>
+<tr class="separator:aaebc41ae4677573b444c891269d2b3e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6e9fb4e93b9a736d9debcd23db97272e" id="r_a6e9fb4e93b9a736d9debcd23db97272e"><td class="memItemLeft" align="right" valign="top"><a id="a6e9fb4e93b9a736d9debcd23db97272e" name="a6e9fb4e93b9a736d9debcd23db97272e"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>rtBlasCacheRemoveUser</b> (RtRetireQueue *retire)</td></tr>
+<tr class="separator:a6e9fb4e93b9a736d9debcd23db97272e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1b729eb346540f9d6ea9b1b6cc97e010" id="r_a1b729eb346540f9d6ea9b1b6cc97e010"><td class="memItemLeft" align="right" valign="top"><a id="a1b729eb346540f9d6ea9b1b6cc97e010" name="a1b729eb346540f9d6ea9b1b6cc97e010"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>rtDropBlasCache</b> (RtRetireQueue &amp;retire)</td></tr>
+<tr class="memdesc:a1b729eb346540f9d6ea9b1b6cc97e010"><td class="mdescLeft">&#160;</td><td class="mdescRight">Empties and deletes the cache, whoever uses it. <br /></td></tr>
+<tr class="separator:a1b729eb346540f9d6ea9b1b6cc97e010"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -305,6 +406,8 @@ static const char *&#160;</td><td class="memItemRight" valign="bottom"><b>textur
 static QRhiTexture::Flags&#160;</td><td class="memItemRight" valign="bottom"><b>textureChannelFlags</b> (TextureChannel ch) noexcept</td></tr>
 <tr class="memdesc:aa316b053a6790b2d0b4d095efd60ea69"><td class="mdescLeft">&#160;</td><td class="mdescRight">QRhiTexture creation flags for a channel. sRGB channels (base color, emissive) get hardware sRGB→linear on sample; MR and normal stay linear. <br /></td></tr>
 <tr class="separator:aa316b053a6790b2d0b4d095efd60ea69"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d9d7b6d36addb3a4b6663b4b21c1b3d" id="r_a7d9d7b6d36addb3a4b6663b4b21c1b3d"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a7d9d7b6d36addb3a4b6663b4b21c1b3d">createMeshBuffer</a> (QRhi &amp;rhi, QRhiBuffer &amp;<a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ab802399b4181b7fb5b219c2716a950c6">buffer</a>)</td></tr>
+<tr class="separator:a7d9d7b6d36addb3a4b6663b4b21c1b3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -337,9 +440,40 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 <tr class="memitem:ae6b8863bb5c9f1197bda0d3d9b42fbac" id="r_ae6b8863bb5c9f1197bda0d3d9b42fbac"><td class="memItemLeft" align="right" valign="top">static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ae6b8863bb5c9f1197bda0d3d9b42fbac">kMeshCapBytes</a> [(std::size_t) MeshStream::Count_]</td></tr>
 <tr class="separator:ae6b8863bb5c9f1197bda0d3d9b42fbac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
+<h2 class="groupheader">Member Typedef Documentation</h2>
+<a id="a9f970f6605aef9ded91c699033005d0d" name="a9f970f6605aef9ded91c699033005d0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f970f6605aef9ded91c699033005d0d">&#9670;&#160;</a></span>MeshDemand</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9f970f6605aef9ded91c699033005d0d">score::gfx::GpuResourceRegistry::MeshDemand</a> =  std::function&lt;<a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_mesh_room.html">MeshRoom</a>()&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Those a caller is about to acquire, the present one included. Asked only when the streams have to grow, for them to do it once: the buffers they were in stay until they are copied. </p>
+
+</div>
+</div>
+<a id="a4dc37e48627cdc5366a091e401d9d95e" name="a4dc37e48627cdc5366a091e401d9d95e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4dc37e48627cdc5366a091e401d9d95e">&#9670;&#160;</a></span>MeshSlabClaims</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a4dc37e48627cdc5366a091e401d9d95e">score::gfx::GpuResourceRegistry::MeshSlabClaims</a> =  std::vector&lt;std::pair&lt;uint64_t, uint64_t&gt; &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The slabs the draws of <code>claimant</code> are made from, by stable_id and serial, in place of those it claimed before. A claimed slab is never swept: a renderer whose scene does not change goes on drawing from its slabs without marking them, while another one of the same registry rebuilds and sweeps. </p>
+
+</div>
+</div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="ab0b3a7aecb24e21159a916018b313602" name="ab0b3a7aecb24e21159a916018b313602"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab0b3a7aecb24e21159a916018b313602">&#9670;&#160;</a></span>acquireMeshSlab()</h2>
+<a id="a66be451d79e6c104fd9c8ef050c2ea11" name="a66be451d79e6c104fd9c8ef050c2ea11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a66be451d79e6c104fd9c8ef050c2ea11">&#9670;&#160;</a></span>acquireMeshSlab()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -369,7 +503,13 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">uint32_t&#160;</td>
-          <td class="paramname"><em>current_frame</em>&#160;</td>
+          <td class="paramname"><em>current_frame</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9f970f6605aef9ded91c699033005d0d">MeshDemand</a> &amp;&#160;</td>
+          <td class="paramname"><em>demand</em> = <code>{}</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -383,7 +523,7 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Acquire a slab for a mesh: an existing slab on stable_id hit, a fresh allocation on miss, nullptr on allocator exhaustion. <code>freshly_allocated</code> on the returned slab means the caller must upload the bytes through <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a12f0863147b94156bccc6363473f11eb">uploadMeshStream()</a>.</p>
+<p>Acquire a slab for a mesh: an existing slab on stable_id hit, a fresh allocation on miss, nullptr when the device has no room for it. <code>freshly_allocated</code> on the returned slab means the caller must upload the bytes through <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a12f0863147b94156bccc6363473f11eb">uploadMeshStream()</a>.</p>
 <p><code>current_frame</code> stamps a real release frame on the count-mismatch grace-queue enqueue; without it every deferred release would be freed on the next sweep, defeating the guard against in-flight draws. </p>
 
 </div>
@@ -445,6 +585,72 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 
 <p>Buffer underlying an arena. Null until <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9a4e3cd62bb7d225094288a05fba156d" title="Create the arena buffers. Must be called before any allocate().">init()</a>. </p>
 <p>Downstream consumers (preprocessor, rasterizer SRBs) bind this buffer with the slot offset + size from <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_slot.html">Slot</a>. </p>
+
+</div>
+</div>
+<a id="a51ff645d6de8642c1f93ce473d8aa2ae" name="a51ff645d6de8642c1f93ce473d8aa2ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51ff645d6de8642c1f93ce473d8aa2ae">&#9670;&#160;</a></span>claimDynamicTextures()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::claimDynamicTextures </td>
+          <td>(</td>
+          <td class="paramtype">const void *&#160;</td>
+          <td class="paramname"><em>claimant</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>slots</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The live textures the materials of <code>claimant</code> name, in the slots of <code>slots</code> (one bit per slot), in place of those it claimed before. Their slots are not swept: a renderer whose scene does not change goes on naming them without resolving them, while others of the same registry rebuild and sweep. </p>
+
+</div>
+</div>
+<a id="a7d9d7b6d36addb3a4b6663b4b21c1b3d" name="a7d9d7b6d36addb3a4b6663b4b21c1b3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d9d7b6d36addb3a4b6663b4b21c1b3d">&#9670;&#160;</a></span>createMeshBuffer()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::GpuResourceRegistry::createMeshBuffer </td>
+          <td>(</td>
+          <td class="paramtype">QRhi &amp;&#160;</td>
+          <td class="paramname"><em>rhi</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QRhiBuffer &amp;&#160;</td>
+          <td class="paramname"><em>buffer</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>QRhiBuffer::create(), false too when OpenGL had no memory for it: QRhi does not tell. </p>
 
 </div>
 </div>
@@ -526,6 +732,33 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 
 </div>
 </div>
+<a id="aa63aca5b763f0da6df66fe35984b95ce" name="aa63aca5b763f0da6df66fe35984b95ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa63aca5b763f0da6df66fe35984b95ce">&#9670;&#160;</a></span>expectsMeshRoom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::GpuResourceRegistry::expectsMeshRoom </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>current_frame</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether the mesh arena gets room back without a scene changing: a release is waiting out its grace, or a slab was not marked seen in <code>current_frame</code> and goes in a later sweep. For a caller <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a66be451d79e6c104fd9c8ef050c2ea11">acquireMeshSlab()</a> refused in this frame. Walks every slab. </p>
+
+</div>
+</div>
 <a id="a9f2c27a74e99d89f5e0f45a436545334" name="a9f2c27a74e99d89f5e0f45a436545334"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9f2c27a74e99d89f5e0f45a436545334">&#9670;&#160;</a></span>forgetDynamicTexture()</h2>
 
@@ -550,6 +783,125 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 </table>
 </div><div class="memdoc">
 <p>Nulls every dynamic slot holding <code>tex</code> (pointer comparison only), which its owner is about to free. The table change makes consumers rebind before their next draw. </p>
+
+</div>
+</div>
+<a id="ab5d74d08751b234aef2543309d09bdb5" name="ab5d74d08751b234aef2543309d09bdb5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5d74d08751b234aef2543309d09bdb5">&#9670;&#160;</a></span>forgetSlotUploads() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::forgetSlotUploads </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>The slots may not hold what was last uploaded: upload them again. </p>
+<p>For whoever drops an update batch <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a8b50153e8bfc48e860a6657a3b289c9e" title="Upload size bytes starting at data into a slot.">updateSlot()</a> may have recorded into. </p>
+
+</div>
+</div>
+<a id="afa5e0f1163072b7d436b1134d337460e" name="afa5e0f1163072b7d436b1134d337460e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa5e0f1163072b7d436b1134d337460e">&#9670;&#160;</a></span>forgetSlotUploads() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::forgetSlotUploads </td>
+          <td>(</td>
+          <td class="paramtype">const QRhiBuffer *&#160;</td>
+          <td class="paramname"><em>buf</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The same for the arena <code>buf</code> is the buffer of, if it is one: a shader wrote it in place. </p>
+
+</div>
+</div>
+<a id="aafbef4dba693de9e67576ca6b6b91a88" name="aafbef4dba693de9e67576ca6b6b91a88"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aafbef4dba693de9e67576ca6b6b91a88">&#9670;&#160;</a></span>hasMeshSlab()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool score::gfx::GpuResourceRegistry::hasMeshSlab </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>stable_id</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Whether a slab is still held for <code>stable_id:</code> the id is then not free to name another mesh. </p>
+
+</div>
+</div>
+<a id="aaa81ee9b398b56d583085e86f706096c" name="aaa81ee9b398b56d583085e86f706096c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa81ee9b398b56d583085e86f706096c">&#9670;&#160;</a></span>holdMeshSlabOwner()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::holdMeshSlabOwner </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>stable_id</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::shared_ptr&lt; const void &gt;&#160;</td>
+          <td class="paramname"><em>owner</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Keeps <code>owner</code> for as long as the slab of <code>stable_id</code> exists. For a stable_id that is an address: while the slab answers to it, no other mesh may come to be at that address, whoever acquires the slab next. </p>
 
 </div>
 </div>
@@ -714,7 +1066,135 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Backing QRhiBuffer for a stream. Stable pointer across the registry's lifetime (pre-sized, never grown). </p>
+<p>Backing QRhiBuffer for a stream. It is another buffer after <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a66be451d79e6c104fd9c8ef050c2ea11">acquireMeshSlab()</a> had to make room, the slabs keeping their offsets, or after <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a7fbb996a4789bccac691798160eb13c1">reclaimMeshMemory()</a> moved them. </p>
+
+</div>
+</div>
+<a id="a3c89f52fafc8751cc1d223cbef5595a2" name="a3c89f52fafc8751cc1d223cbef5595a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c89f52fafc8751cc1d223cbef5595a2">&#9670;&#160;</a></span>meshStreamGeneration()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint64_t score::gfx::GpuResourceRegistry::meshStreamGeneration </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Changes whenever <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#ac805aa3b7fcf79229581d81d9be19544">meshStreamBuffer()</a> does, for any stream. Never 0 once there are buffers. </p>
+
+</div>
+</div>
+<a id="a9add6706f23835d3dfc10e0bb3dcf0b5" name="a9add6706f23835d3dfc10e0bb3dcf0b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9add6706f23835d3dfc10e0bb3dcf0b5">&#9670;&#160;</a></span>meshStreamStorageBytes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t score::gfx::GpuResourceRegistry::meshStreamStorageBytes </td>
+          <td>(</td>
+          <td class="paramtype">MeshStream&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The extent to bind it with as a storage buffer: the meshes, which are drawn from vertex and index buffers, can take more than shaders are able to read. </p>
+
+</div>
+</div>
+<a id="abd9f8970eca06311b8948f895b00e7cf" name="abd9f8970eca06311b8948f895b00e7cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd9f8970eca06311b8948f895b00e7cf">&#9670;&#160;</a></span>noteMeshGpuCopies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::noteMeshGpuCopies </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>GPU copies of producers' buffers into mesh slabs issued so far by the preprocessors of this registry. For tests and diagnostics. </p>
+
+</div>
+</div>
+<a id="a7fbb996a4789bccac691798160eb13c1" name="a7fbb996a4789bccac691798160eb13c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fbb996a4789bccac691798160eb13c1">&#9670;&#160;</a></span>reclaimMeshMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::reclaimMeshMemory </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>current_frame</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Gives back the memory the streams do not need any more: when much more has been allocated than used for some seconds, the slabs move to smaller buffers. Their offsets change, and <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a3c89f52fafc8751cc1d223cbef5595a2">meshStreamGeneration()</a> with them. For the start of an update, before any offset is taken in this frame. </p>
+
+</div>
+</div>
+<a id="ae3b9bb24f9c48a164f7b44266d1b1d28" name="ae3b9bb24f9c48a164f7b44266d1b1d28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3b9bb24f9c48a164f7b44266d1b1d28">&#9670;&#160;</a></span>recordMeshStreamGrowth()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::recordMeshStreamGrowth </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a> &amp;&#160;</td>
+          <td class="paramname"><em>renderer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QRhiCommandBuffer &amp;&#160;</td>
+          <td class="paramname"><em>cb</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Copies the streams into the buffers that replaced theirs, if there are any since the last call. To record outside of a pass, once the update batches given to <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a12f0863147b94156bccc6363473f11eb">uploadMeshStream()</a> are submitted and before anything reads or writes the streams: every Scene Preprocessor does, first thing in its initial passes. </p>
 
 </div>
 </div>
@@ -751,7 +1231,7 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Explicit release of a slab by stable_id (used on scene teardown). The release is enqueued into the pending-releases grace queue and freed from the OffsetAllocator only after <code>grace</code> frames have elapsed, matching the same contract as sweepMeshSlabs. <a class="el" href="structscore_1_1gfx_1_1_pass.html">Pass</a> the current render-frame counter so the sweep can determine when it is safe to reclaim the sub-allocation. </p>
+<p>Explicit release of a slab by stable_id (used on scene teardown), unless it is claimed. The release is enqueued into the pending-releases grace queue and freed from the OffsetAllocator only after <code>grace</code> frames have elapsed, matching the same contract as sweepMeshSlabs. <a class="el" href="structscore_1_1gfx_1_1_pass.html">Pass</a> the current render-frame counter so the sweep can determine when it is safe to reclaim the sub-allocation. </p>
 
 </div>
 </div>
@@ -794,6 +1274,44 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 
 </div>
 </div>
+<a id="aaebc41ae4677573b444c891269d2b3e8" name="aaebc41ae4677573b444c891269d2b3e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaebc41ae4677573b444c891269d2b3e8">&#9670;&#160;</a></span>rtBlasCacheAddUser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::rtBlasCacheAddUser </td>
+          <td>(</td>
+          <td class="paramtype">const RtDevice &amp;&#160;</td>
+          <td class="paramname"><em>device</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A preprocessor starts / stops building from the cache. When the last one stops because its consumer went away, the cache is emptied into <code>retire</code> and deleted. A null <code>retire</code> keeps it: the preprocessor is only being released with its render list, and the next one finds the structures built. </p>
+
+</div>
+</div>
+<a id="a8d143ba44f5f6d23f4ec5f5d43e2c14b" name="a8d143ba44f5f6d23f4ec5f5d43e2c14b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d143ba44f5f6d23f4ec5f5d43e2c14b">&#9670;&#160;</a></span>rtBlasCacheFor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">RtBlasCache &amp; score::gfx::GpuResourceRegistry::rtBlasCacheFor </td>
+          <td>(</td>
+          <td class="paramtype">const RtDevice &amp;&#160;</td>
+          <td class="paramname"><em>device</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>The cache, made on first use for the device behind this registry's QRhi. Only in a build with ray tracing support. </p>
+
+</div>
+</div>
 <a id="acb5f80d29b4fb6b093aec7753bac3977" name="acb5f80d29b4fb6b093aec7753bac3977"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#acb5f80d29b4fb6b093aec7753bac3977">&#9670;&#160;</a></span>seedDefaults()</h2>
 
@@ -813,6 +1331,35 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 <p>Seed reserved arena slots with sensible defaults. </p>
 <p>Called by the owning <a class="el" href="classscore_1_1gfx_1_1_render_list.html" title="List of nodes to be rendered to an output.">RenderList</a> after <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a9a4e3cd62bb7d225094288a05fba156d" title="Create the arena buffers. Must be called before any allocate().">init()</a>, once the initial resource-update batch is ready. Writes a default white-dielectric <a class="el" href="structscore_1_1gfx_1_1_material_g_p_u.html">MaterialGPU</a> into Material arena slot 0 — the slot <code>arenaSlotForMaterial(nullptr)</code> returns for a draw with no material assigned. Without the seed that slot holds whatever bytes the last registered material left behind.</p>
 <p>Idempotent — second call is a no-op once <code>m_defaults_seeded</code> is set. </p>
+
+</div>
+</div>
+<a id="a0bc2acd4dff6e41d984bcdd63d1558b7" name="a0bc2acd4dff6e41d984bcdd63d1558b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bc2acd4dff6e41d984bcdd63d1558b7">&#9670;&#160;</a></span>setContentTracking()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void score::gfx::GpuResourceRegistry::setContentTracking </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>on</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Whether the bytes written into the slots are watched for change. </p>
+<p>Producers write their slot every frame, changed or not (a Light, a PBR <a class="el" href="structscore_1_1gfx_1_1_mesh.html" title="Data model for meshes.">Mesh</a>'s material), so a write says nothing. Once this is on, <a class="el" href="classscore_1_1gfx_1_1_gpu_resource_registry.html#a486cadc73441e718d54a5718eb1d4e23" title="Moves each time a tracked slot write carried other bytes than the last.">contentSerial()</a> moves when a slot is given other bytes than before. A renderer that accumulates over frames (a path tracer behind the Scene Preprocessor) restarts on it. Off by default, until a preprocessor with a ray tracing consumer turns it on. </p>
 
 </div>
 </div>
@@ -1011,7 +1558,7 @@ static constexpr uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>
 </div><div class="memdoc">
 
 <p>Upload <code>size</code> bytes starting at <code>data</code> into a slot. </p>
-<p>Thin wrapper around <code>QRhiResourceUpdateBatch::updateDynamicBuffer</code> (for Dynamic-usage arenas) or <code>uploadStaticBuffer</code> (Static). Called by source nodes in their <code>update()</code> when their content changes — never per frame for unchanged data. </p>
+<p>Thin wrapper around <code>QRhiResourceUpdateBatch::updateDynamicBuffer</code> (for Dynamic-usage arenas) or <code>uploadStaticBuffer</code> (Static). Source nodes call it in every <code>update()</code>: bytes equal to those of the slot's previous upload are not uploaded again (compared by hash). </p>
 
 </div>
 </div>

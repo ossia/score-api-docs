@@ -389,6 +389,9 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>inplaceMirror</b> (un
 template&lt;avnd::cpu_texture Tex&gt; </td></tr>
 <tr class="memitem:a26af6ca851e6fa313b51ea65066863ba"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><b>loadInputTexture</b> (QRhi &amp;rhi, auto &amp;m_readbacks, Tex &amp;cpu_tex, int k)</td></tr>
 <tr class="separator:a26af6ca851e6fa313b51ea65066863ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa90754c7d88db08f7539ec69cd4eb01c" id="r_aa90754c7d88db08f7539ec69cd4eb01c"><td class="memTemplParams" colspan="2">template&lt;typename Worker &gt; </td></tr>
+<tr class="memitem:aa90754c7d88db08f7539ec69cd4eb01c"><td class="memTemplItemLeft" align="right" valign="top"><a class="el" href="classscore_1_1_task_pool.html">score::TaskPool</a> &amp;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceoscr.html#aa90754c7d88db08f7539ec69cd4eb01c">worker_pool</a> ()</td></tr>
+<tr class="separator:aa90754c7d88db08f7539ec69cd4eb01c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac073f0c37e5c1d225008bbb608178f76" id="r_ac073f0c37e5c1d225008bbb608178f76"><td class="memTemplParams" colspan="2">template&lt;typename Object , typename Delivery &gt; </td></tr>
 <tr class="memitem:ac073f0c37e5c1d225008bbb608178f76"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespaceoscr.html#ac073f0c37e5c1d225008bbb608178f76">bind_worker</a> (Object &amp;obj, std::weak_ptr&lt; Object &gt; obj_wp, Delivery deliver)</td></tr>
 <tr class="separator:ac073f0c37e5c1d225008bbb608178f76"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -484,7 +487,7 @@ template&lt;typename Object , typename Delivery &gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Binds an avendish object's worker: request() posts a job to <a class="el" href="classscore_1_1_task_pool.html">score::TaskPool</a>, which runs Object::worker::work(args...) unless the object is gone by then. A non-empty result is handed, on the pool thread, to <code>deliver</code> as a closure that applies it to the object if the object is still alive. The bindings differ only in how the closure reaches the object's processing thread, which is the Delivery's business:</p>
+<p>Binds an avendish object's worker: request() posts a job to its pool (worker_pool), which runs Object::worker::work(args...) unless the object is gone by then. A non-empty result is handed, on the pool thread, to <code>deliver</code> as a closure that applies it to the object if the object is still alive. The bindings differ only in how the closure reaches the object's processing thread, which is the Delivery's business:</p>
 <p>struct Delivery { // On the requesting thread, when the job is posted. The Job lives // until the job has run, on the pool thread, and is destroyed there. Job begin(); }; struct Job { // On the pool thread, with the closure. template &lt;typename F&gt; void operator()(F&amp;&amp; apply); }; </p>
 
 </div>
@@ -675,6 +678,26 @@ template&lt;typename Node &gt; </div>
 </div><div class="memdoc">
 <p>The UI to processor bus of an object: what the view sends is decoded here, on the UI thread, and reaches process_message() through the execution queue, in the order it was sent. Nothing is allocated or freed on the audio thread: a message that owns memory travels in a block made here, and the block comes back through the GC queue once the processor has seen it.</p>
 <p>A process_message() that takes its message by value frees what it does not keep on the audio thread; taking it by reference avoids that. </p>
+
+</div>
+</div>
+<a id="aa90754c7d88db08f7539ec69cd4eb01c" name="aa90754c7d88db08f7539ec69cd4eb01c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa90754c7d88db08f7539ec69cd4eb01c">&#9670;&#160;</a></span>worker_pool()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename Worker &gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classscore_1_1_task_pool.html">score::TaskPool</a> &amp; oscr::worker_pool </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Where the jobs of a worker run: the pool shared by the whole program, or the one for long jobs when the worker declares enum { long_running }. </p>
 
 </div>
 </div>

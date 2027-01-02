@@ -177,13 +177,13 @@ $(document).ready(function(){initNavTree('_saved_buses_8hpp_source.html',''); in
 <div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> readFrom(<a class="code hl_class" href="class_data_stream_reader.html">DataStream::Serializer</a>&amp; s, <span class="keyword">const</span> <a class="code hl_struct" href="struct_scenario_1_1_saved_bus.html">Scenario::SavedBus</a>&amp; b)</div>
 <div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>  {</div>
 <div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    s.readFrom(b.path.unsafePath());</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    s.stream() &lt;&lt; b.<a class="code hl_variable" href="struct_scenario_1_1_saved_bus.html#a0889f6541a367ade129d315642c5e3b8">removed</a> &lt;&lt; b.<a class="code hl_variable" href="struct_scenario_1_1_saved_bus.html#ae1f2416878e07409148fbc71169c5e33">silenced</a>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    s.stream() &lt;&lt; b.removed &lt;&lt; b.silenced;</div>
 <div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>  }</div>
 <div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
 <div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keyword">static</span> <span class="keywordtype">void</span> writeTo(<a class="code hl_class" href="class_data_stream_writer.html">DataStream::Deserializer</a>&amp; s, <a class="code hl_struct" href="struct_scenario_1_1_saved_bus.html">Scenario::SavedBus</a>&amp; b)</div>
 <div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>  {</div>
 <div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>    s.writeTo(b.path.unsafePath());</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    s.stream() &gt;&gt; b.<a class="code hl_variable" href="struct_scenario_1_1_saved_bus.html#a0889f6541a367ade129d315642c5e3b8">removed</a> &gt;&gt; b.<a class="code hl_variable" href="struct_scenario_1_1_saved_bus.html#ae1f2416878e07409148fbc71169c5e33">silenced</a>;</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>    s.stream() &gt;&gt; b.removed &gt;&gt; b.silenced;</div>
 <div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  }</div>
 <div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>};</div>
 </div>

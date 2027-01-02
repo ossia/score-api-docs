@@ -219,7 +219,7 @@ $(document).ready(function(){initNavTree('_move_event_8hpp_source.html',''); ini
 <div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>    DisplacementPolicy::revertPositions(</div>
 <div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>        ctx, scenario,</div>
 <div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>        [&amp;](<a class="code hl_class" href="class_process_1_1_process_model.html">Process::ProcessModel</a>&amp; p, <span class="keyword">const</span> <a class="code hl_struct" href="struct_time_val.html">TimeVal</a>&amp; t) {</div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>      p.<a class="code hl_function" href="class_process_1_1_process_model.html#aca261d66704364d06318dce734933b71">setParentDuration</a>(m_mode, t);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>      p.setParentDuration(m_mode, t);</div>
 <div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>        },</div>
 <div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>        m_savedElementsProperties);</div>
 <div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span> </div>
@@ -234,7 +234,7 @@ $(document).ready(function(){initNavTree('_move_event_8hpp_source.html',''); ini
 <div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    DisplacementPolicy::updatePositions(</div>
 <div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>        scenario,</div>
 <div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>        [&amp;](<a class="code hl_class" href="class_process_1_1_process_model.html">Process::ProcessModel</a>&amp; p, <span class="keyword">const</span> <a class="code hl_struct" href="struct_time_val.html">TimeVal</a>&amp; t) {</div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>      p.<a class="code hl_function" href="class_process_1_1_process_model.html#aca261d66704364d06318dce734933b71">setParentDuration</a>(m_mode, t);</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>      p.setParentDuration(m_mode, t);</div>
 <div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>        },</div>
 <div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>        m_savedElementsProperties);</div>
 <div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  }</div>
@@ -271,7 +271,6 @@ $(document).ready(function(){initNavTree('_move_event_8hpp_source.html',''); ini
 <div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>}</div>
 <div class="ttc" id="aclass_path_html"><div class="ttname"><a href="class_path.html">Path</a></div><div class="ttdoc">The Path class is a typesafe wrapper around ObjectPath.</div><div class="ttdef"><b>Definition</b> Path.hpp:52</div></div>
 <div class="ttc" id="aclass_process_1_1_process_model_html"><div class="ttname"><a href="class_process_1_1_process_model.html">Process::ProcessModel</a></div><div class="ttdoc">The Process class.</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Process.hpp:86</div></div>
-<div class="ttc" id="aclass_process_1_1_process_model_html_aca261d66704364d06318dce734933b71"><div class="ttname"><a href="class_process_1_1_process_model.html#aca261d66704364d06318dce734933b71">Process::ProcessModel::setParentDuration</a></div><div class="ttdeci">void setParentDuration(ExpandMode mode, const TimeVal &amp;t) noexcept</div><div class="ttdef"><b>Definition</b> score-lib-process/Process/Process.cpp:157</div></div>
 <div class="ttc" id="aclass_scenario_1_1_command_1_1_move_event_html"><div class="ttname"><a href="class_scenario_1_1_command_1_1_move_event.html">Scenario::Command::MoveEvent</a></div><div class="ttdef"><b>Definition</b> MoveEvent.hpp:34</div></div>
 <div class="ttc" id="aclass_scenario_1_1_command_1_1_move_event_html_ab518ae676ab20f39df78f71767adc61f"><div class="ttname"><a href="class_scenario_1_1_command_1_1_move_event.html#ab518ae676ab20f39df78f71767adc61f">Scenario::Command::MoveEvent::MoveEvent</a></div><div class="ttdeci">MoveEvent(const Scenario::ProcessModel &amp;scenario, const Id&lt; EventModel &gt; &amp;eventId, const TimeVal &amp;newDate, ExpandMode mode, LockMode lock)</div><div class="ttdoc">MoveEvent.</div><div class="ttdef"><b>Definition</b> MoveEvent.hpp:67</div></div>
 <div class="ttc" id="aclass_scenario_1_1_command_1_1_serializable_move_event_html"><div class="ttname"><a href="class_scenario_1_1_command_1_1_serializable_move_event.html">Scenario::Command::SerializableMoveEvent</a></div><div class="ttdef"><b>Definition</b> SerializableMoveEvent.hpp:20</div></div>

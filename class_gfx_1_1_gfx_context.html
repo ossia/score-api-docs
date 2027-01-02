@@ -133,6 +133,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7aaae7f1ddb09782cdb943f420db76be" id="r_a7aaae7f1ddb09782cdb943f420db76be"><td class="memItemLeft" align="right" valign="top"><a id="a7aaae7f1ddb09782cdb943f420db76be" name="a7aaae7f1ddb09782cdb943f420db76be"></a>
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>register_node</b> (NodePtr node)</td></tr>
 <tr class="separator:a7aaae7f1ddb09782cdb943f420db76be"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f05c875d133db81d30ad86b0b1210ee" id="r_a3f05c875d133db81d30ad86b0b1210ee"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_gfx_context.html#a3f05c875d133db81d30ad86b0b1210ee">place_node</a> (int32_t node, int32_t before)</td></tr>
+<tr class="separator:a3f05c875d133db81d30ad86b0b1210ee"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abee51e8a8d32ce6b13b199d4f1b06b49" id="r_abee51e8a8d32ce6b13b199d4f1b06b49"><td class="memItemLeft" align="right" valign="top"><a id="abee51e8a8d32ce6b13b199d4f1b06b49" name="abee51e8a8d32ce6b13b199d4f1b06b49"></a>
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>register_preview_node</b> (std::unique_ptr&lt; <a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a> &gt; node)</td></tr>
 <tr class="separator:abee51e8a8d32ce6b13b199d4f1b06b49"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -170,6 +172,8 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>preview_is_on_hub</b>
 <tr class="separator:a6191daa724f80f88eb2ccced4751c665"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a589af1ba3e11f0a72b59a56da91dbbcc" id="r_a589af1ba3e11f0a72b59a56da91dbbcc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_gfx_context.html#a589af1ba3e11f0a72b59a56da91dbbcc">want_preview_frame</a> (int32_t id) const noexcept</td></tr>
 <tr class="separator:a589af1ba3e11f0a72b59a56da91dbbcc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa5403c10ab2453a8ea298b4ddcec4ef7" id="r_aa5403c10ab2453a8ea298b4ddcec4ef7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_gfx_context.html#aa5403c10ab2453a8ea298b4ddcec4ef7">set_preview_on_demand</a> (int32_t id, bool onDemand) noexcept</td></tr>
+<tr class="separator:aa5403c10ab2453a8ea298b4ddcec4ef7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8f58eca6ef850dc21de42e9171efa15a" id="r_a8f58eca6ef850dc21de42e9171efa15a"><td class="memItemLeft" align="right" valign="top"><a id="a8f58eca6ef850dc21de42e9171efa15a" name="a8f58eca6ef850dc21de42e9171efa15a"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>destroyOutput</b> (<a class="el" href="classscore_1_1gfx_1_1_output_node.html">score::gfx::OutputNode</a> *node)</td></tr>
 <tr class="separator:a8f58eca6ef850dc21de42e9171efa15a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -333,6 +337,35 @@ class&#160;</td><td class="memItemRight" valign="bottom"><b>GfxExecutionAction</
 
 </div>
 </div>
+<a id="a3f05c875d133db81d30ad86b0b1210ee" name="a3f05c875d133db81d30ad86b0b1210ee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f05c875d133db81d30ad86b0b1210ee">&#9670;&#160;</a></span>place_node()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::GfxContext::place_node </td>
+          <td>(</td>
+          <td class="paramtype">int32_t&#160;</td>
+          <td class="paramname"><em>node</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int32_t&#160;</td>
+          <td class="paramname"><em>before</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A node just registered comes right before <code>before</code> in the inputs they both feed, instead of last. To be called before it has cables. </p>
+
+</div>
+</div>
 <a id="a0612cd2012de29ef69b2fce1e16d4f68" name="a0612cd2012de29ef69b2fce1e16d4f68"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0612cd2012de29ef69b2fce1e16d4f68">&#9670;&#160;</a></span>renderFrames()</h2>
 
@@ -383,6 +416,43 @@ drawn" depends on how long the caller happened to wait and how fast the machine 
 
 <p>Whether a render driven from here, or a frame on one of the outputs' devices, is under way on the calling stack. </p>
 <p>Every entry point that updates the graph or renders (the render clocks, the free-wheel and vsync callbacks, renderFrames) returns without doing anything while this holds. </p>
+
+</div>
+</div>
+<a id="aa5403c10ab2453a8ea298b4ddcec4ef7" name="aa5403c10ab2453a8ea298b4ddcec4ef7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa5403c10ab2453a8ea298b4ddcec4ef7">&#9670;&#160;</a></span>set_preview_on_demand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::GfxContext::set_preview_on_demand </td>
+          <td>(</td>
+          <td class="paramtype">int32_t&#160;</td>
+          <td class="paramname"><em>id</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>onDemand</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The producer is rendered only when a frame is wanted, when nothing else renders it. See <a class="el" href="structscore_1_1gfx_1_1_preview_tap.html#a499d9ecf051aa6bd218672ab1c0937b6">score::gfx::PreviewTap::onDemand</a>. </p>
 
 </div>
 </div>

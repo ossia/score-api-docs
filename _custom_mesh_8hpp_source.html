@@ -143,137 +143,175 @@ $(document).ready(function(){initNavTree('_custom_mesh_8hpp_source.html',''); in
 <div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>};</div>
 </div>
 <div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
-<div class="foldopen" id="foldopen00034" data-start="{" data-end="};">
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1_custom_mesh.html">   34</a></span><span class="keyword">class </span><a class="code hl_class" href="classscore_1_1gfx_1_1_custom_mesh.html">CustomMesh</a> : <span class="keyword">public</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh.html">score::gfx::Mesh</a></div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>{</div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>  ossia::mesh_list geom;</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  <span class="keyword">using </span>pip = QRhiGraphicsPipeline;</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>  pip::Topology topology = pip::Topology::TriangleStrip;</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  pip::CullMode cullMode = pip::CullMode::None;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  pip::FrontFace frontFace = pip::FrontFace::CW;</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>  ossia::small_vector&lt;QRhiVertexInputBinding, 2&gt; vertexBindings;</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  ossia::small_vector&lt;QRhiVertexInputAttribute, 2&gt; vertexAttributes;</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  ossia::small_vector&lt;ossia::attribute_semantic, 2&gt; attributeSemantics;</div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  ossia::small_vector&lt;QRhiBuffer*, 2&gt; buffers;</div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  QRhiBuffer* index{};</div>
+<div class="foldopen" id="foldopen00035" data-start="{" data-end="};">
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_draw_topology_run.html">   35</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_topology_run.html">DrawTopologyRun</a></div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>{</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>  <a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">DrawCommandRange</a> commands;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  QRhiGraphicsPipeline::Topology topology{QRhiGraphicsPipeline::Triangles};</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>};</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="foldopen" id="foldopen00042" data-start="{" data-end="};">
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_draw_index_override.html">   42</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_index_override.html">DrawIndexOverride</a></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>{</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  QRhiBuffer* indices{};</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>  std::span&lt;const ossia::geometry::draw_command&gt; commands;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="structscore_1_1gfx_1_1_draw_index_override.html#aaf688ca9db149e404568a84836b6f737">   47</a></span>  QRhiBuffer* <a class="code hl_variable" href="structscore_1_1gfx_1_1_draw_index_override.html#aaf688ca9db149e404568a84836b6f737">indirect</a>{};</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
+</div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>  <span class="keyword">explicit</span> <a class="code hl_class" href="classscore_1_1gfx_1_1_custom_mesh.html">CustomMesh</a>(</div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>      <span class="keyword">const</span> ossia::mesh_list&amp; g, <span class="keyword">const</span> ossia::geometry_filter_list_ptr&amp; f);</div>
-<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
-<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <span class="keyword">const</span> ossia::mesh_list&amp; meshList() <span class="keyword">const</span> <span class="keyword">noexcept</span> { <span class="keywordflow">return</span> geom; }</div>
+<div class="foldopen" id="foldopen00050" data-start="{" data-end="};">
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1_custom_mesh.html">   50</a></span><span class="keyword">class </span><a class="code hl_class" href="classscore_1_1gfx_1_1_custom_mesh.html">CustomMesh</a> : <span class="keyword">public</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh.html">score::gfx::Mesh</a></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>{</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>  ossia::mesh_list geom;</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>  <span class="comment">// Per sub-mesh; empty when no sub-mesh has per-command topologies.</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  std::vector&lt;std::vector&lt;DrawTopologyRun&gt;&gt; m_topologyRuns;</div>
 <div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
-<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  [[nodiscard]]</div>
-<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  QRhiBuffer* init_vbo(<span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
-<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  [[nodiscard]]</div>
-<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>  QRhiBuffer* init_vbo(<span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  [[nodiscard]]</div>
-<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  QRhiBuffer*</div>
-<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  init_index(<span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  <span class="keyword">using </span>pip = QRhiGraphicsPipeline;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  pip::Topology topology = pip::Topology::TriangleStrip;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>  pip::CullMode cullMode = pip::CullMode::None;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>  pip::FrontFace frontFace = pip::FrontFace::CW;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span> </div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>  ossia::small_vector&lt;QRhiVertexInputBinding, 2&gt; vertexBindings;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>  ossia::small_vector&lt;QRhiVertexInputAttribute, 2&gt; vertexAttributes;</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>  ossia::small_vector&lt;ossia::attribute_semantic, 2&gt; attributeSemantics;</div>
 <div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
-<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  [[nodiscard]]</div>
-<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  QRhiBuffer*</div>
-<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  init_index(<span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span> </div>
-<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  [[nodiscard]] <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a> init(QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
-<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>  <span class="keywordtype">void</span> update_vbo(</div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; vtx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span> </div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  <span class="keywordtype">void</span> update_vbo(</div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; vtx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span> </div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  <span class="keywordtype">void</span> update_index(</div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; idx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>  ossia::small_vector&lt;QRhiBuffer*, 2&gt; buffers;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>  QRhiBuffer* index{};</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span> </div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  <span class="keyword">explicit</span> <a class="code hl_class" href="classscore_1_1gfx_1_1_custom_mesh.html">CustomMesh</a>(</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>      <span class="keyword">const</span> ossia::mesh_list&amp; g, <span class="keyword">const</span> ossia::geometry_filter_list_ptr&amp; f);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>  <span class="keyword">const</span> ossia::mesh_list&amp; meshList() <span class="keyword">const</span> <span class="keyword">noexcept</span> { <span class="keywordflow">return</span> geom; }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>  [[nodiscard]]</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>  QRhiBuffer* init_vbo(<span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>  [[nodiscard]]</div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span>  QRhiBuffer* init_vbo(<span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span>  [[nodiscard]]</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>  QRhiBuffer*</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span>  init_index(<span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span> </div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  <span class="keywordtype">void</span> update_index(</div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; idx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span>  <span class="keywordtype">void</span> update(QRhi&amp; rhi, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; output_meshbuf, QRhiResourceUpdateBatch&amp; rb)</div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>      <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span>  Flags flags() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span> </div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>  <span class="keywordtype">void</span> clear();</div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span> </div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span>  <span class="keywordtype">void</span> preparePipeline(QRhiGraphicsPipeline&amp; pip) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  [[nodiscard]] <span class="keywordtype">bool</span> hasGeometry() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>  <span class="keywordtype">void</span> reload(<span class="keyword">const</span> ossia::mesh_list&amp; ml, <span class="keyword">const</span> ossia::geometry_filter_list_ptr&amp; f);</div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span>  [[nodiscard]]</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span>  QRhiBuffer*</div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>  init_index(<span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; buf, QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span> </div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span>  [[nodiscard]] <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a> init(QRhi&amp; rhi) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>  <span class="keywordtype">void</span> update_vbo(</div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; vtx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span> </div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>  <span class="keywordtype">void</span> update_vbo(</div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; vtx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
 <div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keywordtype">void</span> draw(<span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; bufs, QRhiCommandBuffer&amp; cb) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span> </div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>  <span class="comment">// Fallback-aware variant: appends each `FallbackBindingPlan::Slot`</span></div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span>  <span class="comment">// buffer to the vertex-input array before issuing the draw. Used by</span></div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="comment">// raw-raster pipelines whose shaders declared &quot;REQUIRED: false&quot;</span></div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>  <span class="comment">// VERTEX_INPUTS the upstream geometry doesn&#39;t provide. Non-virtual on</span></div>
-<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>  <span class="comment">// purpose — only CustomMesh participates in the fallback path.</span></div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordtype">void</span> drawWithFallbackBindings(</div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; bufs, QRhiCommandBuffer&amp; cb,</div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_fallback_binding_plan.html">FallbackBindingPlan</a>&amp; plan) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span>  <span class="keywordtype">void</span> update_index(</div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::cpu_buffer&amp; idx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span>  <span class="keywordtype">void</span> update_index(</div>
+<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span>      <span class="keywordtype">int</span> buffer_index, <span class="keyword">const</span> ossia::geometry::gpu_buffer&amp; idx_buf, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; meshbuf,</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span>      QRhi&amp; rhi, QRhiResourceUpdateBatch&amp; rb) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>  <span class="keywordtype">void</span> update(QRhi&amp; rhi, <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; output_meshbuf, QRhiResourceUpdateBatch&amp; rb)</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>      <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>  Flags flags() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
 <div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span> </div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>  <span class="comment">// Draw a single sub-mesh (geom.meshes[mesh_index]) using the portion of</span></div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span>  <span class="comment">// `bufs.buffers` starting at `buffer_offset`. `buffer_offset` must match</span></div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>  <span class="comment">// init()&#39;s flat-concat layout: sum of geom.meshes[0..mesh_index-1].buffers.size().</span></div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  <span class="comment">// Returns true if a draw call was issued.</span></div>
-<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  <span class="comment">// Exposed so consumers that need per-sub-mesh state (e.g. RawRaster</span></div>
-<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>  <span class="comment">// swapping the per_draws SSBO between meshes) can iterate sub-meshes</span></div>
-<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="comment">// themselves instead of invoking the fire-and-forget `draw()` above.</span></div>
-<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="comment">// `plan` (default empty) says which of the mesh&#39;s own bindings the</span></div>
-<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  <span class="comment">// pipeline kept and in what order, and carries the fallback buffers to</span></div>
-<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="comment">// merge in at their binding_index — those land past the surviving mesh</span></div>
-<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="comment">// bindings, so their indices are always contiguous after them. An</span></div>
-<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  <span class="comment">// un-compacted plan means &quot;bind every geometry input in order&quot;, which</span></div>
-<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  <span class="comment">// is what the pipeline builders that do not emit a plan expect.</span></div>
-<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>  <span class="comment">//</span></div>
-<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>  <span class="comment">// `range` restricts an indirect draw to some of its commands.</span></div>
-<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span>  <span class="keyword">using </span><a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">CommandRange</a> = <a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">DrawCommandRange</a>;</div>
-<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  <span class="keywordtype">bool</span> drawSingleMesh(</div>
-<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>      std::size_t mesh_index, std::size_t buffer_offset,</div>
-<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; bufs, QRhiCommandBuffer&amp; cb,</div>
-<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_fallback_binding_plan.html">FallbackBindingPlan</a>&amp; plan = {},</div>
-<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>      <a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">CommandRange</a> <a class="code hl_struct" href="structrange.html">range</a> = {}) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span> </div>
-<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>  std::optional&lt;CommandRange&gt; <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a4909c3b9974dec3a2f88c1df1d3e4e64">blendCommandRange</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span> </div>
-<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a923db1e70efa910867b469ce603d212b">subMeshLayoutMatchesFirst</a>(std::size_t i) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span> </div>
-<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a97ba6d155809b1b2cacd5f8238edcf1c">drawsAsPlainVertexList</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
-<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span> </div>
-<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>  <span class="keyword">const</span> <span class="keywordtype">char</span>* <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#afac178980cad286cc271a7f52e4d9cd6">defaultVertexShader</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
-<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span> </div>
-<div class="foldopen" id="foldopen00148" data-start="{" data-end="}">
-<div class="line"><a id="l00148" name="l00148"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1_custom_mesh.html#a65cb7ecb425bdfb3a3a8cde7973c8f32">  148</a></span>  <span class="keyword">const</span> ossia::geometry* <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a65cb7ecb425bdfb3a3a8cde7973c8f32">semanticGeometry</a>() const noexcept<span class="keyword"> override</span></div>
-<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span><span class="keyword">  </span>{</div>
-<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>    <span class="keywordflow">if</span>(!geom.meshes.empty())</div>
-<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>      <span class="keywordflow">return</span> &amp;geom.meshes[0];</div>
-<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
-<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>  }</div>
-</div>
-<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>};</div>
-</div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span>  <span class="keywordtype">void</span> clear();</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span> </div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>  <span class="keywordtype">void</span> preparePipeline(QRhiGraphicsPipeline&amp; pip) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span>  [[nodiscard]] <span class="keywordtype">bool</span> hasGeometry() <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span> </div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>  <span class="keywordtype">void</span> reload(<span class="keyword">const</span> ossia::mesh_list&amp; ml, <span class="keyword">const</span> ossia::geometry_filter_list_ptr&amp; f);</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span> </div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>  <span class="keywordtype">void</span> draw(<span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; bufs, QRhiCommandBuffer&amp; cb) <span class="keyword">const</span> <span class="keyword">noexcept</span> <span class="keyword">override</span>;</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span> </div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>  <span class="comment">// Fallback-aware variant: appends each `FallbackBindingPlan::Slot`</span></div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>  <span class="comment">// buffer to the vertex-input array before issuing the draw. Used by</span></div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span>  <span class="comment">// raw-raster pipelines whose shaders declared &quot;REQUIRED: false&quot;</span></div>
+<div class="line"><a id="l00120" name="l00120"></a><span class="lineno">  120</span>  <span class="comment">// VERTEX_INPUTS the upstream geometry doesn&#39;t provide. Non-virtual on</span></div>
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno">  121</span>  <span class="comment">// purpose — only CustomMesh participates in the fallback path.</span></div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>  <span class="keywordtype">void</span> drawWithFallbackBindings(</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; bufs, QRhiCommandBuffer&amp; cb,</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_fallback_binding_plan.html">FallbackBindingPlan</a>&amp; plan) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span> </div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>  <span class="comment">// Draw a single sub-mesh (geom.meshes[mesh_index]) using the portion of</span></div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span>  <span class="comment">// `bufs.buffers` starting at `buffer_offset`. `buffer_offset` must match</span></div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span>  <span class="comment">// init()&#39;s flat-concat layout: sum of geom.meshes[0..mesh_index-1].buffers.size().</span></div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>  <span class="comment">// Returns true if a draw call was issued.</span></div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>  <span class="comment">// Exposed so consumers that need per-sub-mesh state (e.g. RawRaster</span></div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>  <span class="comment">// swapping the per_draws SSBO between meshes) can iterate sub-meshes</span></div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>  <span class="comment">// themselves instead of invoking the fire-and-forget `draw()` above.</span></div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>  <span class="comment">// `plan` (default empty) says which of the mesh&#39;s own bindings the</span></div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>  <span class="comment">// pipeline kept and in what order, and carries the fallback buffers to</span></div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>  <span class="comment">// merge in at their binding_index — those land past the surviving mesh</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>  <span class="comment">// bindings, so their indices are always contiguous after them. An</span></div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>  <span class="comment">// un-compacted plan means &quot;bind every geometry input in order&quot;, which</span></div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>  <span class="comment">// is what the pipeline builders that do not emit a plan expect.</span></div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>  <span class="comment">// `range` restricts an indirect draw to some of its commands.</span></div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>  <span class="comment">//</span></div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>  <span class="comment">// `other`: commands and indices that replace those of the mesh.</span></div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>  <span class="keyword">using </span><a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">CommandRange</a> = <a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">DrawCommandRange</a>;</div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>  <span class="keywordtype">bool</span> drawSingleMesh(</div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>      std::size_t mesh_index, std::size_t buffer_offset,</div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_mesh_buffers.html">MeshBuffers</a>&amp; bufs, QRhiCommandBuffer&amp; cb,</div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>      <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_fallback_binding_plan.html">FallbackBindingPlan</a>&amp; plan = {},</div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span>      <a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_command_range.html">CommandRange</a> <a class="code hl_struct" href="structrange.html">range</a> = {}, <span class="keyword">const</span> <a class="code hl_struct" href="structscore_1_1gfx_1_1_draw_index_override.html">DrawIndexOverride</a>* other = <span class="keyword">nullptr</span>) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span> </div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>  std::optional&lt;CommandRange&gt; <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a4909c3b9974dec3a2f88c1df1d3e4e64">blendCommandRange</a>() <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
 <div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span> </div>
-<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>}</div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html">score::gfx::CustomMesh</a></div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:35</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a4909c3b9974dec3a2f88c1df1d3e4e64"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a4909c3b9974dec3a2f88c1df1d3e4e64">score::gfx::CustomMesh::blendCommandRange</a></div><div class="ttdeci">std::optional&lt; CommandRange &gt; blendCommandRange() const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:622</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a65cb7ecb425bdfb3a3a8cde7973c8f32"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a65cb7ecb425bdfb3a3a8cde7973c8f32">score::gfx::CustomMesh::semanticGeometry</a></div><div class="ttdeci">const ossia::geometry * semanticGeometry() const noexcept override</div><div class="ttdoc">Return the underlying semantic geometry if available.</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:148</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a923db1e70efa910867b469ce603d212b"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a923db1e70efa910867b469ce603d212b">score::gfx::CustomMesh::subMeshLayoutMatchesFirst</a></div><div class="ttdeci">bool subMeshLayoutMatchesFirst(std::size_t i) const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:921</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a97ba6d155809b1b2cacd5f8238edcf1c"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a97ba6d155809b1b2cacd5f8238edcf1c">score::gfx::CustomMesh::drawsAsPlainVertexList</a></div><div class="ttdeci">bool drawsAsPlainVertexList() const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:952</div></div>
-<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_afac178980cad286cc271a7f52e4d9cd6"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#afac178980cad286cc271a7f52e4d9cd6">score::gfx::CustomMesh::defaultVertexShader</a></div><div class="ttdeci">const char * defaultVertexShader() const noexcept override</div><div class="ttdoc">A basic vertex shader that is going to work with this mesh.</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:998</div></div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1_custom_mesh.html#a23ea02f0cda668982360bd1c53a4027e">  158</a></span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a23ea02f0cda668982360bd1c53a4027e">hasTopologyRuns</a>() const noexcept { <span class="keywordflow">return</span> !m_topologyRuns.empty(); }</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span> </div>
+<div class="foldopen" id="foldopen00162" data-start="{" data-end="}">
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1_custom_mesh.html#a681e5306ec67b3eaf20d5d31a484b10c">  162</a></span>  std::span&lt;const DrawTopologyRun&gt; <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a681e5306ec67b3eaf20d5d31a484b10c">topologyRuns</a>(std::size_t i) <span class="keyword">const</span> <span class="keyword">noexcept</span></div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>  {</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    <span class="keywordflow">if</span>(i &lt; m_topologyRuns.size())</div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>      <span class="keywordflow">return</span> m_topologyRuns[i];</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <span class="keywordflow">return</span> {};</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>  }</div>
+</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a923db1e70efa910867b469ce603d212b">subMeshLayoutMatchesFirst</a>(std::size_t i) <span class="keyword">const</span> <span class="keyword">noexcept</span>;</div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span> </div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>  <span class="keywordtype">bool</span> <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a97ba6d155809b1b2cacd5f8238edcf1c">drawsAsPlainVertexList</a>() const noexcept;</div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span> </div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>  const <span class="keywordtype">char</span>* <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#afac178980cad286cc271a7f52e4d9cd6">defaultVertexShader</a>() const noexcept override;</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span> </div>
+<div class="foldopen" id="foldopen00181" data-start="{" data-end="}">
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno"><a class="line" href="classscore_1_1gfx_1_1_custom_mesh.html#a65cb7ecb425bdfb3a3a8cde7973c8f32">  181</a></span>  const ossia::<a class="code hl_struct" href="structscore_1_1gfx_1_1geometry.html">geometry</a>* <a class="code hl_function" href="classscore_1_1gfx_1_1_custom_mesh.html#a65cb7ecb425bdfb3a3a8cde7973c8f32">semanticGeometry</a>() const noexcept<span class="keyword"> override</span></div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span><span class="keyword">  </span>{</div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>    <span class="keywordflow">if</span>(!geom.meshes.empty())</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>      <span class="keywordflow">return</span> &amp;geom.meshes[0];</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>    <span class="keywordflow">return</span> <span class="keyword">nullptr</span>;</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>  }</div>
+</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>};</div>
+</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span> </div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>}</div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html">score::gfx::CustomMesh</a></div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:51</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a23ea02f0cda668982360bd1c53a4027e"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a23ea02f0cda668982360bd1c53a4027e">score::gfx::CustomMesh::hasTopologyRuns</a></div><div class="ttdeci">bool hasTopologyRuns() const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:158</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a4909c3b9974dec3a2f88c1df1d3e4e64"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a4909c3b9974dec3a2f88c1df1d3e4e64">score::gfx::CustomMesh::blendCommandRange</a></div><div class="ttdeci">std::optional&lt; CommandRange &gt; blendCommandRange() const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:667</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a65cb7ecb425bdfb3a3a8cde7973c8f32"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a65cb7ecb425bdfb3a3a8cde7973c8f32">score::gfx::CustomMesh::semanticGeometry</a></div><div class="ttdeci">const ossia::geometry * semanticGeometry() const noexcept override</div><div class="ttdoc">Return the underlying semantic geometry if available.</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:181</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a681e5306ec67b3eaf20d5d31a484b10c"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a681e5306ec67b3eaf20d5d31a484b10c">score::gfx::CustomMesh::topologyRuns</a></div><div class="ttdeci">std::span&lt; const DrawTopologyRun &gt; topologyRuns(std::size_t i) const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:162</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a923db1e70efa910867b469ce603d212b"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a923db1e70efa910867b469ce603d212b">score::gfx::CustomMesh::subMeshLayoutMatchesFirst</a></div><div class="ttdeci">bool subMeshLayoutMatchesFirst(std::size_t i) const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:984</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_a97ba6d155809b1b2cacd5f8238edcf1c"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#a97ba6d155809b1b2cacd5f8238edcf1c">score::gfx::CustomMesh::drawsAsPlainVertexList</a></div><div class="ttdeci">bool drawsAsPlainVertexList() const noexcept</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:1015</div></div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_custom_mesh_html_afac178980cad286cc271a7f52e4d9cd6"><div class="ttname"><a href="classscore_1_1gfx_1_1_custom_mesh.html#afac178980cad286cc271a7f52e4d9cd6">score::gfx::CustomMesh::defaultVertexShader</a></div><div class="ttdeci">const char * defaultVertexShader() const noexcept override</div><div class="ttdoc">A basic vertex shader that is going to work with this mesh.</div><div class="ttdef"><b>Definition</b> CustomMesh.cpp:1061</div></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html"><div class="ttname"><a href="namespacescore_1_1gfx.html">score::gfx</a></div><div class="ttdoc">Graphics rendering pipeline for ossia score.</div><div class="ttdef"><b>Definition</b> Filter/PreviewWidget.hpp:11</div></div>
 <div class="ttc" id="astructrange_html"><div class="ttname"><a href="structrange.html">range</a></div><div class="ttdef"><b>Definition</b> MIDISync.hpp:149</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_draw_command_range_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_draw_command_range.html">score::gfx::DrawCommandRange</a></div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:29</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_draw_index_override_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_draw_index_override.html">score::gfx::DrawIndexOverride</a></div><div class="ttdoc">Draw commands and uint32 indices to draw a mesh with in place of its own.</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:43</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_draw_index_override_html_aaf688ca9db149e404568a84836b6f737"><div class="ttname"><a href="structscore_1_1gfx_1_1_draw_index_override.html#aaf688ca9db149e404568a84836b6f737">score::gfx::DrawIndexOverride::indirect</a></div><div class="ttdeci">QRhiBuffer * indirect</div><div class="ttdoc">commands in a buffer, for the meshes whose commands are in one.</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:47</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_draw_topology_run_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_draw_topology_run.html">score::gfx::DrawTopologyRun</a></div><div class="ttdoc">A run of draw commands of one topology.</div><div class="ttdef"><b>Definition</b> CustomMesh.hpp:36</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_fallback_binding_plan_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_fallback_binding_plan.html">score::gfx::FallbackBindingPlan</a></div><div class="ttdef"><b>Definition</b> VertexFallbackPlan.hpp:27</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_mesh_buffers_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_mesh_buffers.html">score::gfx::MeshBuffers</a></div><div class="ttdef"><b>Definition</b> Mesh.hpp:95</div></div>
 <div class="ttc" id="astructscore_1_1gfx_1_1_mesh_html"><div class="ttname"><a href="structscore_1_1gfx_1_1_mesh.html">score::gfx::Mesh</a></div><div class="ttdoc">Data model for meshes.</div><div class="ttdef"><b>Definition</b> Mesh.hpp:196</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1geometry_html"><div class="ttname"><a href="structscore_1_1gfx_1_1geometry.html">score::gfx::geometry</a></div><div class="ttdef"><b>Definition</b> Uniforms.hpp:8</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

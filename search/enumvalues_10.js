@@ -17,5 +17,6 @@ var searchData=
   ['retrigger_14',['Retrigger',['../namespace_nodes_1_1_looper.html#aaa11436bfa22ed14d29150ab0ee16996a77b485c84effe0679796236568dd5dde',1,'Nodes::Looper']]],
   ['rgb_15',['RGB',['../namespace_ui_1_1_buffer_view.html#a23f4d042a8255e8393a2fe00067b9e85a889574aebacda6bfd3e534e2b49b8028',1,'Ui::BufferView']]],
   ['rggb_16',['RGGB',['../structscore_1_1gfx_1_1_bayer_decoder.html#a083415fa7af65d02f2588857b552dee6a849ff6e237167d8ad9f605c1ad01469f',1,'score::gfx::BayerDecoder']]],
-  ['rowindex_17',['RowIndex',['../struct_dataset_1_1_node_output.html#a056390032f19651cca468b2cc33bc859a6d0acb28c1444fc557155885de62a79f',1,'Dataset::NodeOutput']]]
+  ['rotscreen_17',['RotScreen',['../namespace_gfx_1_1_scene_editor_1_1_handle.html#aced0f9e79f840b96ff8d836dcbb8494baf53d537479fd2d2d7842745ddc486144',1,'Gfx::SceneEditor::Handle']]],
+  ['rowindex_18',['RowIndex',['../struct_dataset_1_1_node_output.html#a056390032f19651cca468b2cc33bc859a6d0acb28c1444fc557155885de62a79f',1,'Dataset::NodeOutput']]]
 ];

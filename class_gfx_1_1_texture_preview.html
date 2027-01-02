@@ -114,7 +114,7 @@ $(document).ready(function(){initNavTree('class_gfx_1_1_texture_preview.html',''
  <a href="class_gfx_1_1_texture_preview.html#details">More...</a></p>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>What a texture outlet produces, as an image any view can paint: an inspector widget, an item of the scene. </p>
-<p>When an output of the patch renders the producer, its render list reads the outlet back as it renders it (<a class="el" href="structscore_1_1gfx_1_1_preview_tap.html" title="A preview of what a node outputs, read back by a render list that already renders the node.">score::gfx::PreviewTap</a>): the preview costs one small pass and readback, and shows what the output shows. Otherwise the preview has an offscreen output of its own, which pulls the producer: it then renders even when nothing else consumes it. The <a class="el" href="class_gfx_1_1_gfx_context.html">GfxContext</a> switches between the two as outputs come and go; <a class="el" href="class_gfx_1_1_texture_preview.html#a45bb93f75a3f246f3b57434db12d4443">image()</a> is the latest frame. </p>
+<p>When an output of the patch renders the producer, its render list reads the outlet back as it renders it (<a class="el" href="structscore_1_1gfx_1_1_preview_tap.html" title="A preview of what a node outputs, read back by a render list that already renders the node.">score::gfx::PreviewTap</a>): the preview costs one small pass and readback, and shows what the output shows. Otherwise the preview has an offscreen output of its own, which pulls the producer: it then renders even when nothing else consumes it. The <a class="el" href="class_gfx_1_1_gfx_context.html">GfxContext</a> switches between the two as outputs come and go; image() is the latest frame. </p>
 </div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -133,6 +133,8 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>setProducer</b> (port
 <tr class="memitem:a5604d109b62b26473a529933586c195e" id="r_a5604d109b62b26473a529933586c195e"><td class="memItemLeft" align="right" valign="top"><a id="a5604d109b62b26473a529933586c195e" name="a5604d109b62b26473a529933586c195e"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>setSize</b> (QSize size)</td></tr>
 <tr class="separator:a5604d109b62b26473a529933586c195e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f3e711f3ea36102bdf0c5240b47da2f" id="r_a1f3e711f3ea36102bdf0c5240b47da2f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1_texture_preview.html#a1f3e711f3ea36102bdf0c5240b47da2f">setOnDemand</a> (bool onDemand)</td></tr>
+<tr class="separator:a1f3e711f3ea36102bdf0c5240b47da2f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23ab6ae234752cc736d177ff045f2def" id="r_a23ab6ae234752cc736d177ff045f2def"><td class="memItemLeft" align="right" valign="top"><a id="a23ab6ae234752cc736d177ff045f2def" name="a23ab6ae234752cc736d177ff045f2def"></a>
 void&#160;</td><td class="memItemRight" valign="bottom"><b>detach</b> ()</td></tr>
 <tr class="separator:a23ab6ae234752cc736d177ff045f2def"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -209,6 +211,25 @@ static QRectF&#160;</td><td class="memItemRight" valign="bottom"><b>fit</b> (con
       </table>
 </div><div class="memdoc">
 <p>The latest frame, empty until one was read back. It keeps the aspect of the texture. It may refer to the readback's memory: copy it to keep it past the next frame. Taking it asks for the next frame to be read back. See previewImage. </p>
+
+</div>
+</div>
+<a id="a1f3e711f3ea36102bdf0c5240b47da2f" name="a1f3e711f3ea36102bdf0c5240b47da2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f3e711f3ea36102bdf0c5240b47da2f">&#9670;&#160;</a></span>setOnDemand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Gfx::TexturePreview::setOnDemand </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>onDemand</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Render the producer only when an image is taken (see <a class="el" href="structscore_1_1gfx_1_1_preview_tap.html#a499d9ecf051aa6bd218672ab1c0937b6">score::gfx::PreviewTap::onDemand</a>). For a view that exists for this preview; kept across <a class="el" href="class_gfx_1_1_texture_preview.html#aaa2f14e08d40a306f0238f678c411804">attach()</a>. </p>
 
 </div>
 </div>

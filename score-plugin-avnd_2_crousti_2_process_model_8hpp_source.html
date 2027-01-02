@@ -385,7 +385,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_process_
 <div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>      {</div>
 <div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>        r.stream.StartArray();</div>
 <div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>        r.stream.Int(ctrl-&gt;id().val());</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>        r.<a class="code hl_function" href="class_j_s_o_n_reader.html#a97ad23366c9ed5dc863982deb9de199c">readFrom</a>(ctrl-&gt;value());</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>        r.readFrom(ctrl-&gt;value());</div>
 <div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>        <span class="keyword">const</span> QByteArray name = ctrl-&gt;name().toUtf8();</div>
 <div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>        r.stream.String(name.data(), rapidjson::SizeType(name.size()));</div>
 <div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>        r.stream.EndArray();</div>
@@ -704,7 +704,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_process_
 <div class="line"><a id="l00606" name="l00606"></a><span class="lineno">  606</span>    {</div>
 <div class="line"><a id="l00607" name="l00607"></a><span class="lineno">  607</span>      saved_port p{port.id().val(), port.concreteKey(), std::nullopt, port.stableIdentity};</div>
 <div class="line"><a id="l00608" name="l00608"></a><span class="lineno">  608</span>      <span class="keywordflow">if</span>(<span class="keyword">auto</span> ctrl = qobject_cast&lt;const Process::ControlInlet*&gt;(&amp;port))</div>
-<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>        p.<a class="code hl_variable" href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">value</a> = ctrl-&gt;value();</div>
+<div class="line"><a id="l00609" name="l00609"></a><span class="lineno">  609</span>        p.value = ctrl-&gt;value();</div>
 <div class="line"><a id="l00610" name="l00610"></a><span class="lineno">  610</span>      <span class="keywordflow">return</span> p;</div>
 <div class="line"><a id="l00611" name="l00611"></a><span class="lineno">  611</span>    }</div>
 <div class="line"><a id="l00612" name="l00612"></a><span class="lineno">  612</span>  };</div>
@@ -1921,7 +1921,6 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_process_
 <div class="ttc" id="aclass_data_stream_writer_html"><div class="ttname"><a href="class_data_stream_writer.html">DataStreamWriter</a></div><div class="ttdef"><b>Definition</b> DataStreamVisitor.hpp:202</div></div>
 <div class="ttc" id="aclass_j_s_o_n_object_html"><div class="ttname"><a href="class_j_s_o_n_object.html">JSONObject</a></div><div class="ttdef"><b>Definition</b> VisitorInterface.hpp:61</div></div>
 <div class="ttc" id="aclass_j_s_o_n_reader_html"><div class="ttname"><a href="class_j_s_o_n_reader.html">JSONReader</a></div><div class="ttdef"><b>Definition</b> JSONVisitor.hpp:52</div></div>
-<div class="ttc" id="aclass_j_s_o_n_reader_html_a97ad23366c9ed5dc863982deb9de199c"><div class="ttname"><a href="class_j_s_o_n_reader.html#a97ad23366c9ed5dc863982deb9de199c">JSONReader::readFrom</a></div><div class="ttdeci">void readFrom(const score::Entity&lt; T &gt; &amp;obj)</div><div class="ttdef"><b>Definition</b> EntitySerialization.hpp:7</div></div>
 <div class="ttc" id="aclass_j_s_o_n_writer_html"><div class="ttname"><a href="class_j_s_o_n_writer.html">JSONWriter</a></div><div class="ttdef"><b>Definition</b> JSONVisitor.hpp:423</div></div>
 <div class="ttc" id="aclass_process_1_1_control_inlet_html"><div class="ttname"><a href="class_process_1_1_control_inlet.html">Process::ControlInlet</a></div><div class="ttdef"><b>Definition</b> Port.hpp:262</div></div>
 <div class="ttc" id="aclass_process_1_1_external_file_map_html"><div class="ttname"><a href="class_process_1_1_external_file_map.html">Process::ExternalFileMap</a></div><div class="ttdoc">Collects — and in the same pass rewrites — the files a document references.</div><div class="ttdef"><b>Definition</b> ExternalFiles.hpp:93</div></div>
@@ -1962,8 +1961,7 @@ $(document).ready(function(){initNavTree('score-plugin-avnd_2_crousti_2_process_
 <div class="ttc" id="astructoscr_1_1_message_bus_wrapper_to_ui_3_01_info_01_4_html_a803552aa9869dbd0c59063173ae17674"><div class="ttname"><a href="structoscr_1_1_message_bus_wrapper_to_ui_3_01_info_01_4.html#a803552aa9869dbd0c59063173ae17674">oscr::MessageBusWrapperToUi&lt; Info &gt;::to_ui_listeners</a></div><div class="ttdeci">std::vector&lt; std::pair&lt; QPointer&lt; QObject &gt;, std::function&lt; void(QByteArray)&gt; &gt; &gt; to_ui_listeners</div><div class="ttdef"><b>Definition</b> score-plugin-avnd/Crousti/ProcessModel.hpp:73</div></div>
 <div class="ttc" id="astructoscr_1_1_message_bus_wrapper_to_ui_html"><div class="ttname"><a href="structoscr_1_1_message_bus_wrapper_to_ui.html">oscr::MessageBusWrapperToUi</a></div><div class="ttdef"><b>Definition</b> score-plugin-avnd/Crousti/ProcessModel.hpp:50</div></div>
 <div class="ttc" id="astructrange_html"><div class="ttname"><a href="structrange.html">range</a></div><div class="ttdef"><b>Definition</b> MIDISync.hpp:149</div></div>
-<div class="ttc" id="astructscore_1_1gfx_1_1_port_html_a25892065d473e121291fbbad7eee6643"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html#a25892065d473e121291fbbad7eee6643">score::gfx::Port::value</a></div><div class="ttdeci">void * value</div><div class="ttdoc">Pointer to the corresponding data.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:220</div></div>
-<div class="ttc" id="astructscore_1_1gfx_1_1_port_html_acbb433c506834c3e711d745b4abeb288"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html#acbb433c506834c3e711d745b4abeb288">score::gfx::Port::type</a></div><div class="ttdeci">Types type</div><div class="ttdoc">Type of the value.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:223</div></div>
+<div class="ttc" id="astructscore_1_1gfx_1_1_port_html_acbb433c506834c3e711d745b4abeb288"><div class="ttname"><a href="structscore_1_1gfx_1_1_port.html#acbb433c506834c3e711d745b4abeb288">score::gfx::Port::type</a></div><div class="ttdeci">Types type</div><div class="ttdoc">Type of the value.</div><div class="ttdef"><b>Definition</b> score-plugin-gfx/Gfx/Graph/Utils.hpp:224</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

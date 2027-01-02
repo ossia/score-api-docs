@@ -135,17 +135,18 @@ Inheritance diagram for score::gfx::Node:</div>
 <area href="structscore_1_1gfx_1_1_screen_node.html" title="This node is used for rendering to a score::gfx::Window." alt="score::gfx::ScreenNode" shape="rect" coords="261,840,512,864"/>
 <area href="classscore_1_1gfx_1_1_sink_node.html" title="An output that draws nowhere." alt="score::gfx::SinkNode" shape="rect" coords="261,896,512,920"/>
 <area href="class_dataset_1_1_gpu_node.html" title="A Dataset in the render graph: an output per GPU output of the process, a buffer or a geometry,..." alt="Dataset::GpuNode" shape="rect" coords="783,168,1034,192"/>
-<area href="struct_gfx_1_1_spout_1_1_spout_input_node.html" alt="Gfx::Spout::SpoutInputNode" shape="rect" coords="783,224,1034,248"/>
-<area href="struct_gfx_1_1_window_capture_1_1_window_capture_node.html" alt="Gfx::WindowCapture::WindowCaptureNode" shape="rect" coords="783,280,1034,304"/>
-<area href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html" title="ProcessNode base for DMA capture-card inputs. One Image output port; its renderer is the generic DMAC..." alt="score::gfx::DMACaptureInputNode" shape="rect" coords="783,336,1034,360"/>
-<area href="classscore_1_1gfx_1_1_flattened_scene_filter_node.html" alt="score::gfx::FlattenedSceneFilterNode" shape="rect" coords="783,392,1034,416"/>
-<area href="classscore_1_1gfx_1_1_geometry_filter_node.html" title="Data model for geometry filters." alt="score::gfx::GeometryFilterNode" shape="rect" coords="783,448,1034,472"/>
-<area href="classscore_1_1gfx_1_1_i_s_f_node.html" alt="score::gfx::ISFNode" shape="rect" coords="783,504,1034,528"/>
-<area href="classscore_1_1gfx_1_1_merge_geometries_node.html" alt="score::gfx::MergeGeometriesNode" shape="rect" coords="783,560,1034,584"/>
-<area href="classscore_1_1gfx_1_1_node_model.html" title="Common base class for most single-pass, simple nodes." alt="score::gfx::NodeModel" shape="rect" coords="783,616,1034,640"/>
-<area href="classscore_1_1gfx_1_1_scene_filter_node.html" title="Tree-level filter on a scene_spec." alt="score::gfx::SceneFilterNode" shape="rect" coords="783,672,1034,696"/>
-<area href="classscore_1_1gfx_1_1_scene_preprocessor_node.html" title="Bridge from scene_spec (hierarchical, CPU) to geometry_spec (flat, GPU-resident)." alt="score::gfx::ScenePreprocessorNode" shape="rect" coords="783,728,1034,752"/>
-<area href="classscore_1_1gfx_1_1_video_node_base.html" alt="score::gfx::VideoNodeBase" shape="rect" coords="783,784,1034,808"/>
+<area href="class_gfx_1_1_scene_editor_1_1_node.html" alt="Gfx::SceneEditor::Node" shape="rect" coords="783,224,1034,248"/>
+<area href="struct_gfx_1_1_spout_1_1_spout_input_node.html" alt="Gfx::Spout::SpoutInputNode" shape="rect" coords="783,280,1034,304"/>
+<area href="struct_gfx_1_1_window_capture_1_1_window_capture_node.html" alt="Gfx::WindowCapture::WindowCaptureNode" shape="rect" coords="783,336,1034,360"/>
+<area href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html" title="ProcessNode base for DMA capture-card inputs. One Image output port; its renderer is the generic DMAC..." alt="score::gfx::DMACaptureInputNode" shape="rect" coords="783,392,1034,416"/>
+<area href="classscore_1_1gfx_1_1_flattened_scene_filter_node.html" alt="score::gfx::FlattenedSceneFilterNode" shape="rect" coords="783,448,1034,472"/>
+<area href="classscore_1_1gfx_1_1_geometry_filter_node.html" title="Data model for geometry filters." alt="score::gfx::GeometryFilterNode" shape="rect" coords="783,504,1034,528"/>
+<area href="classscore_1_1gfx_1_1_i_s_f_node.html" alt="score::gfx::ISFNode" shape="rect" coords="783,560,1034,584"/>
+<area href="classscore_1_1gfx_1_1_merge_geometries_node.html" alt="score::gfx::MergeGeometriesNode" shape="rect" coords="783,616,1034,640"/>
+<area href="classscore_1_1gfx_1_1_node_model.html" title="Common base class for most single-pass, simple nodes." alt="score::gfx::NodeModel" shape="rect" coords="783,672,1034,696"/>
+<area href="classscore_1_1gfx_1_1_scene_filter_node.html" title="Tree-level filter on a scene_spec." alt="score::gfx::SceneFilterNode" shape="rect" coords="783,728,1034,752"/>
+<area href="classscore_1_1gfx_1_1_scene_preprocessor_node.html" title="Bridge from scene_spec (hierarchical, CPU) to geometry_spec (flat, GPU-resident)." alt="score::gfx::ScenePreprocessorNode" shape="rect" coords="783,784,1034,808"/>
+<area href="classscore_1_1gfx_1_1_video_node_base.html" alt="score::gfx::VideoNodeBase" shape="rect" coords="783,840,1034,864"/>
   </map>
 </div></div>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -191,6 +192,12 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>renderTargetChange</b
 <tr class="memitem:acb786dd39ba199b5f3e9c9bc66d9893a" id="r_acb786dd39ba199b5f3e9c9bc66d9893a"><td class="memItemLeft" align="right" valign="top"><a id="acb786dd39ba199b5f3e9c9bc66d9893a" name="acb786dd39ba199b5f3e9c9bc66d9893a"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>hasRenderTargetChanged</b> (int64_t &amp;renderer) const noexcept</td></tr>
 <tr class="separator:acb786dd39ba199b5f3e9c9bc66d9893a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a777d220866d96f0550cdf6ee6ce58bd8" id="r_a777d220866d96f0550cdf6ee6ce58bd8"><td class="memItemLeft" align="right" valign="top">const std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a777d220866d96f0550cdf6ee6ce58bd8">sceneTlasRequest</a> () const noexcept</td></tr>
+<tr class="memdesc:a777d220866d96f0550cdf6ee6ce58bd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">What this node needs of a Scene Preprocessor upstream of its geometry input in order to trace rays; none for most nodes.  <br /></td></tr>
+<tr class="separator:a777d220866d96f0550cdf6ee6ce58bd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3eadc6eade8f48af0c6b6b6f1cf0e0f" id="r_ae3eadc6eade8f48af0c6b6b6f1cf0e0f"><td class="memItemLeft" align="right" valign="top"><a id="ae3eadc6eade8f48af0c6b6b6f1cf0e0f" name="ae3eadc6eade8f48af0c6b6b6f1cf0e0f"></a>
+void&#160;</td><td class="memItemRight" valign="bottom"><b>setSceneTlasRequest</b> (std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; request)</td></tr>
+<tr class="separator:ae3eadc6eade8f48af0c6b6b6f1cf0e0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a086b847bb5817aa81399a77d84815ac6" id="r_a086b847bb5817aa81399a77d84815ac6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a086b847bb5817aa81399a77d84815ac6">hasExplicitRenderTargetSize</a> (int32_t port) const noexcept</td></tr>
 <tr class="memdesc:a086b847bb5817aa81399a77d84815ac6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Whether a given port has a user-specified render target size.  <br /></td></tr>
 <tr class="separator:a086b847bb5817aa81399a77d84815ac6"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -241,6 +248,8 @@ std::atomic_int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>render
 <tr class="memitem:a44e5a040508487045b9f4933cf0c8c88" id="r_a44e5a040508487045b9f4933cf0c8c88"><td class="memItemLeft" align="right" valign="top"><a id="a44e5a040508487045b9f4933cf0c8c88" name="a44e5a040508487045b9f4933cf0c8c88"></a>
 int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>nodeId</b> = score::gfx::invalid_node_index</td></tr>
 <tr class="separator:a44e5a040508487045b9f4933cf0c8c88"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a345f08c9b2066d9a9625b7f0ffb675e2" id="r_a345f08c9b2066d9a9625b7f0ffb675e2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classscore_1_1gfx_1_1_node.html#a345f08c9b2066d9a9625b7f0ffb675e2">order</a> {}</td></tr>
+<tr class="separator:a345f08c9b2066d9a9625b7f0ffb675e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83182f75a9d0d9745e241df697965549" id="r_a83182f75a9d0d9745e241df697965549"><td class="memItemLeft" align="right" valign="top"><a id="a83182f75a9d0d9745e241df697965549" name="a83182f75a9d0d9745e241df697965549"></a>
 bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}</td></tr>
 <tr class="separator:a83182f75a9d0d9745e241df697965549"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -311,7 +320,7 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}<
 
 <p>Create a renderer in a given context for this node. </p>
 
-<p>Implemented in <a class="el" href="structscore_1_1gfx_1_1_gaussian_splat_node.html#a50acc96768de41b70f55cf7120177894">score::gfx::GaussianSplatNode</a>, <a class="el" href="structscore_1_1gfx_1_1_background_node.html#ab18576f9ffe1b75ff30fdd191b8d4255">score::gfx::BackgroundNode</a>, <a class="el" href="classscore_1_1gfx_1_1_direct_video_output_node.html#a09a59fd72836976e38cdf826a72ba76b">score::gfx::DirectVideoOutputNode</a>, <a class="el" href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html#aa0f8117677a018e1ce936c74976b5d07">score::gfx::DMACaptureInputNode</a>, <a class="el" href="classscore_1_1gfx_1_1_flattened_scene_filter_node.html#a91de76a740d160a47ba61a2d5404a39d">score::gfx::FlattenedSceneFilterNode</a>, <a class="el" href="classscore_1_1gfx_1_1_geometry_filter_node.html#ab2d3f59d1d4b990041a45b365eb47c1a">score::gfx::GeometryFilterNode</a>, <a class="el" href="structscore_1_1gfx_1_1_images_node.html#a86843d7e93758a0a52464ca108d5386c">score::gfx::ImagesNode</a>, <a class="el" href="structscore_1_1gfx_1_1_full_screen_image_node.html#a27e4621131c903fc28a566e1aa3d6faf">score::gfx::FullScreenImageNode</a>, <a class="el" href="classscore_1_1gfx_1_1_i_s_f_node.html#aa5d60b1d44019095612f67cdc2f11bbe">score::gfx::ISFNode</a>, <a class="el" href="classscore_1_1gfx_1_1_kms_output_node.html#a1f118c8f6eee368dd79594d456507fbd">score::gfx::KmsOutputNode</a>, <a class="el" href="classscore_1_1gfx_1_1_merge_geometries_node.html#a500a5ce45bb423a26076deb251b60a78">score::gfx::MergeGeometriesNode</a>, <a class="el" href="structscore_1_1gfx_1_1_multi_window_node.html#afecf0a602fde804165939da189360cb6">score::gfx::MultiWindowNode</a>, <a class="el" href="classscore_1_1gfx_1_1_node_model.html#a98b38638dea226e8cd74de0cf8841449">score::gfx::NodeModel</a>, <a class="el" href="structscore_1_1gfx_1_1_preview_hub_node.html#af55780fa91643cf1ac12e7692d6892f3">score::gfx::PreviewHubNode</a>, <a class="el" href="classscore_1_1gfx_1_1_scene_filter_node.html#a5b1895f3728479636d29fcdc5bbebd11">score::gfx::SceneFilterNode</a>, <a class="el" href="classscore_1_1gfx_1_1_scene_preprocessor_node.html#a7c2941a25063482ec154713e8a27a1c0">score::gfx::ScenePreprocessorNode</a>, <a class="el" href="structscore_1_1gfx_1_1_screen_node.html#a7057c698de89ebde92bfdc38bfa01352">score::gfx::ScreenNode</a>, <a class="el" href="classscore_1_1gfx_1_1_sink_node.html#a6a70be29ec303b3dc577a7d80dbe0114">score::gfx::SinkNode</a>, <a class="el" href="structscore_1_1gfx_1_1_texgen_node.html#ab19963bf2540884b5f6aaad0ae8f48d1">score::gfx::TexgenNode</a>, <a class="el" href="structscore_1_1gfx_1_1_text_node.html#a288d0fa8e9b5fb464c38730b7fba8a65">score::gfx::TextNode</a>, <a class="el" href="structscore_1_1gfx_1_1_touch_history_node.html#aea2aca847a6f94235e3470f31955ef8b">score::gfx::TouchHistoryNode</a>, <a class="el" href="classscore_1_1gfx_1_1_video_node.html#aeda0afb80c2418e657e74c3317d16d9b">score::gfx::VideoNode</a>, <a class="el" href="structscore_1_1gfx_1_1_model_display_node.html#a337a8a5b32e6bd221cc0833e451d0eda">score::gfx::ModelDisplayNode</a>, <a class="el" href="classscore_1_1gfx_1_1_output_node.html#a0f4a8ebac30efd36d51e81e2a03e5eda">score::gfx::OutputNode</a>, <a class="el" href="class_dataset_1_1_gpu_node.html#a95c056d2a51e2b5f34f73b14038fba06">Dataset::GpuNode</a>, <a class="el" href="classscore_1_1gfx_1_1_preview_node.html#a40dbcc5b0bccc35c26be0d4f76b9885f">score::gfx::PreviewNode</a>, <a class="el" href="struct_gfx_1_1_g_streamer_1_1_g_streamer_output_node.html#a53b39a208bce216a4968ff15fc2cdc69">Gfx::GStreamer::GStreamerOutputNode</a>, <a class="el" href="struct_gfx_1_1_libav_encoder_node.html#a708938af0daef8abd6d7346d8e7979ec">Gfx::LibavEncoderNode</a>, <a class="el" href="struct_gfx_1_1_pipe_wire_1_1_pipewire_output_node.html#a3c6d7b711d6643863b817c85d8a8a807">Gfx::PipeWire::PipewireOutputNode</a>, <a class="el" href="struct_gfx_1_1_sh4lt_output_node.html#a4d413086a4714d9cd7948db980fc2ef6">Gfx::Sh4ltOutputNode</a>, <a class="el" href="struct_gfx_1_1_shmdata_output_node.html#af6b92929fd31630ac657dca9c682bb96">Gfx::ShmdataOutputNode</a>, <a class="el" href="struct_gfx_1_1_spout_1_1_spout_input_node.html#a877a31134a52df8de56c2a1d3e77cb4a">Gfx::Spout::SpoutInputNode</a>, <a class="el" href="struct_gfx_1_1_spout_node.html#a28c7d5311530845d77f105f53ae58cd8">Gfx::SpoutNode</a>, and <a class="el" href="struct_gfx_1_1_window_capture_1_1_window_capture_node.html#ad5802f4c21209a1ebfeba1122da9665b">Gfx::WindowCapture::WindowCaptureNode</a>.</p>
+<p>Implemented in <a class="el" href="structscore_1_1gfx_1_1_gaussian_splat_node.html#a50acc96768de41b70f55cf7120177894">score::gfx::GaussianSplatNode</a>, <a class="el" href="structscore_1_1gfx_1_1_background_node.html#ab18576f9ffe1b75ff30fdd191b8d4255">score::gfx::BackgroundNode</a>, <a class="el" href="classscore_1_1gfx_1_1_direct_video_output_node.html#a09a59fd72836976e38cdf826a72ba76b">score::gfx::DirectVideoOutputNode</a>, <a class="el" href="structscore_1_1gfx_1_1_d_m_a_capture_input_node.html#aa0f8117677a018e1ce936c74976b5d07">score::gfx::DMACaptureInputNode</a>, <a class="el" href="classscore_1_1gfx_1_1_flattened_scene_filter_node.html#a91de76a740d160a47ba61a2d5404a39d">score::gfx::FlattenedSceneFilterNode</a>, <a class="el" href="classscore_1_1gfx_1_1_geometry_filter_node.html#ab2d3f59d1d4b990041a45b365eb47c1a">score::gfx::GeometryFilterNode</a>, <a class="el" href="structscore_1_1gfx_1_1_images_node.html#a86843d7e93758a0a52464ca108d5386c">score::gfx::ImagesNode</a>, <a class="el" href="structscore_1_1gfx_1_1_full_screen_image_node.html#a27e4621131c903fc28a566e1aa3d6faf">score::gfx::FullScreenImageNode</a>, <a class="el" href="classscore_1_1gfx_1_1_i_s_f_node.html#aa5d60b1d44019095612f67cdc2f11bbe">score::gfx::ISFNode</a>, <a class="el" href="classscore_1_1gfx_1_1_kms_output_node.html#a1f118c8f6eee368dd79594d456507fbd">score::gfx::KmsOutputNode</a>, <a class="el" href="classscore_1_1gfx_1_1_merge_geometries_node.html#a500a5ce45bb423a26076deb251b60a78">score::gfx::MergeGeometriesNode</a>, <a class="el" href="structscore_1_1gfx_1_1_multi_window_node.html#afecf0a602fde804165939da189360cb6">score::gfx::MultiWindowNode</a>, <a class="el" href="classscore_1_1gfx_1_1_node_model.html#a98b38638dea226e8cd74de0cf8841449">score::gfx::NodeModel</a>, <a class="el" href="structscore_1_1gfx_1_1_preview_hub_node.html#af55780fa91643cf1ac12e7692d6892f3">score::gfx::PreviewHubNode</a>, <a class="el" href="classscore_1_1gfx_1_1_scene_filter_node.html#a5b1895f3728479636d29fcdc5bbebd11">score::gfx::SceneFilterNode</a>, <a class="el" href="classscore_1_1gfx_1_1_scene_preprocessor_node.html#a7c2941a25063482ec154713e8a27a1c0">score::gfx::ScenePreprocessorNode</a>, <a class="el" href="structscore_1_1gfx_1_1_screen_node.html#a7057c698de89ebde92bfdc38bfa01352">score::gfx::ScreenNode</a>, <a class="el" href="classscore_1_1gfx_1_1_sink_node.html#a6a70be29ec303b3dc577a7d80dbe0114">score::gfx::SinkNode</a>, <a class="el" href="structscore_1_1gfx_1_1_texgen_node.html#ab19963bf2540884b5f6aaad0ae8f48d1">score::gfx::TexgenNode</a>, <a class="el" href="structscore_1_1gfx_1_1_text_node.html#a288d0fa8e9b5fb464c38730b7fba8a65">score::gfx::TextNode</a>, <a class="el" href="structscore_1_1gfx_1_1_touch_history_node.html#aea2aca847a6f94235e3470f31955ef8b">score::gfx::TouchHistoryNode</a>, <a class="el" href="classscore_1_1gfx_1_1_video_node.html#aeda0afb80c2418e657e74c3317d16d9b">score::gfx::VideoNode</a>, <a class="el" href="structscore_1_1gfx_1_1_model_display_node.html#a337a8a5b32e6bd221cc0833e451d0eda">score::gfx::ModelDisplayNode</a>, <a class="el" href="classscore_1_1gfx_1_1_output_node.html#a0f4a8ebac30efd36d51e81e2a03e5eda">score::gfx::OutputNode</a>, <a class="el" href="class_gfx_1_1_scene_editor_1_1_node.html#a143138c61ae2f9617874ff1859586130">Gfx::SceneEditor::Node</a>, <a class="el" href="class_dataset_1_1_gpu_node.html#a95c056d2a51e2b5f34f73b14038fba06">Dataset::GpuNode</a>, <a class="el" href="classscore_1_1gfx_1_1_preview_node.html#a40dbcc5b0bccc35c26be0d4f76b9885f">score::gfx::PreviewNode</a>, <a class="el" href="struct_gfx_1_1_g_streamer_1_1_g_streamer_output_node.html#a53b39a208bce216a4968ff15fc2cdc69">Gfx::GStreamer::GStreamerOutputNode</a>, <a class="el" href="struct_gfx_1_1_libav_encoder_node.html#a708938af0daef8abd6d7346d8e7979ec">Gfx::LibavEncoderNode</a>, <a class="el" href="struct_gfx_1_1_pipe_wire_1_1_pipewire_output_node.html#a3c6d7b711d6643863b817c85d8a8a807">Gfx::PipeWire::PipewireOutputNode</a>, <a class="el" href="struct_gfx_1_1_sh4lt_output_node.html#a4d413086a4714d9cd7948db980fc2ef6">Gfx::Sh4ltOutputNode</a>, <a class="el" href="struct_gfx_1_1_shmdata_output_node.html#af6b92929fd31630ac657dca9c682bb96">Gfx::ShmdataOutputNode</a>, <a class="el" href="struct_gfx_1_1_spout_1_1_spout_input_node.html#a877a31134a52df8de56c2a1d3e77cb4a">Gfx::Spout::SpoutInputNode</a>, <a class="el" href="struct_gfx_1_1_spout_node.html#a28c7d5311530845d77f105f53ae58cd8">Gfx::SpoutNode</a>, and <a class="el" href="struct_gfx_1_1_window_capture_1_1_window_capture_node.html#ad5802f4c21209a1ebfeba1122da9665b">Gfx::WindowCapture::WindowCaptureNode</a>.</p>
 
 </div>
 </div>
@@ -432,6 +441,34 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}<
 
 </div>
 </div>
+<a id="a777d220866d96f0550cdf6ee6ce58bd8" name="a777d220866d96f0550cdf6ee6ce58bd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a777d220866d96f0550cdf6ee6ce58bd8">&#9670;&#160;</a></span>sceneTlasRequest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::optional&lt; <a class="el" href="structscore_1_1gfx_1_1_scene_tlas_request.html">SceneTlasRequest</a> &gt; &amp; score::gfx::Node::sceneTlasRequest </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>What this node needs of a Scene Preprocessor upstream of its geometry input in order to trace rays; none for most nodes. </p>
+<p>A preprocessor builds acceleration structures only when a node downstream of it has one (<a class="el" href="_scene_tlas_request_8hpp_source.html">SceneTlasRequest.hpp</a>). Set when the node is created, or when its shader changes, on the thread that edits the graph. </p>
+
+</div>
+</div>
 <a id="a3545eced8ad0116ffaa0f3a1032ad955" name="a3545eced8ad0116ffaa0f3a1032ad955"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3545eced8ad0116ffaa0f3a1032ad955">&#9670;&#160;</a></span>update()</h2>
 
@@ -460,6 +497,21 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>requiresDepth</b> {}<
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
+<a id="a345f08c9b2066d9a9625b7f0ffb675e2" name="a345f08c9b2066d9a9625b7f0ffb675e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a345f08c9b2066d9a9625b7f0ffb675e2">&#9670;&#160;</a></span>order</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double score::gfx::Node::order {}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Where this node comes among those that feed the same input: the order layers are drawn in, and scenes merged in. The nodes are in the order they were made, but for those GfxContext::place_node() moves. </p>
+
+</div>
+</div>
 <a id="afb7194d7e2605a0a39c17eb3ac3e2fa5" name="afb7194d7e2605a0a39c17eb3ac3e2fa5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afb7194d7e2605a0a39c17eb3ac3e2fa5">&#9670;&#160;</a></span>output</h2>
 

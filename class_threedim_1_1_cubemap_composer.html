@@ -110,10 +110,12 @@ $(document).ready(function(){initNavTree('class_threedim_1_1_cubemap_composer.ht
   <div class="headertitle"><div class="title">Threedim::CubemapComposer Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<table class="memberdecls">
+<a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
+<div class="textblock"><p>Six 2D textures into one cube map, entirely on the GPU: each face is drawn into its layer of the cube by a full-screen pass, then the mips are built. Image and video producers hand over their own texture, at its own size (single cable + source texture); other producers draw into the input's render target. </p>
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_cubemap_composer_1_1_face_fingerprint.html">FaceFingerprint</a></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_cubemap_composer_1_1face__input.html">face_input</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_threedim_1_1_cubemap_composer_1_1ins.html">ins</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -147,52 +149,32 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>runInitialPasses</b> 
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
-<tr class="memitem:a97e01321ba5b2cec1f253a7b425096b4" id="r_a97e01321ba5b2cec1f253a7b425096b4"><td class="memItemLeft" align="right" valign="top"><a id="a97e01321ba5b2cec1f253a7b425096b4" name="a97e01321ba5b2cec1f253a7b425096b4"></a>
-Visuals Combine six face textures into a cubemap and scene skybox contribution a7c3e8f1 struct <a class="el" href="struct_threedim_1_1_cubemap_composer_1_1ins.html">Threedim::CubemapComposer::ins</a>&#160;</td><td class="memItemRight" valign="bottom"><b>inputs</b></td></tr>
-<tr class="separator:a97e01321ba5b2cec1f253a7b425096b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad87a9ff3e09b6922002d7300dbd77255" id="r_ad87a9ff3e09b6922002d7300dbd77255"><td class="memItemLeft" ><a id="ad87a9ff3e09b6922002d7300dbd77255" name="ad87a9ff3e09b6922002d7300dbd77255"></a>
+<tr class="memitem:a9bb24d711510ccc8c3a78d9fa1df20ba" id="r_a9bb24d711510ccc8c3a78d9fa1df20ba"><td class="memItemLeft" align="right" valign="top"><a id="a9bb24d711510ccc8c3a78d9fa1df20ba" name="a9bb24d711510ccc8c3a78d9fa1df20ba"></a>
+struct <a class="el" href="struct_threedim_1_1_cubemap_composer_1_1ins.html">Threedim::CubemapComposer::ins</a>&#160;</td><td class="memItemRight" valign="bottom"><b>inputs</b></td></tr>
+<tr class="separator:a9bb24d711510ccc8c3a78d9fa1df20ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca9714cf8fed1a25faf4d03721257535" id="r_aca9714cf8fed1a25faf4d03721257535"><td class="memItemLeft" ><a id="aca9714cf8fed1a25faf4d03721257535" name="aca9714cf8fed1a25faf4d03721257535"></a>
 struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a03690a4cf33d733aba4b6c2f79f3d761" id="r_a03690a4cf33d733aba4b6c2f79f3d761"><td class="memItemLeft" >
+<tr class="memitem:a5a2f566f718ed3b3e3aa1846cf76e031" id="r_a5a2f566f718ed3b3e3aa1846cf76e031"><td class="memItemLeft" >
 &#160;&#160;&#160;halp::gpu_cubemap_output&lt;&quot;Cubemap&quot;&gt;&#160;&#160;&#160;<b>cubemap</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a03690a4cf33d733aba4b6c2f79f3d761"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2c85d23bb7d3ec149a352031878a4e45" id="r_a2c85d23bb7d3ec149a352031878a4e45"><td class="memItemLeft" >
+<tr class="separator:a5a2f566f718ed3b3e3aa1846cf76e031"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a925dddc944b6c1e88ea7e28ed5d00981" id="r_a925dddc944b6c1e88ea7e28ed5d00981"><td class="memItemLeft" >
 &#160;&#160;&#160;struct {&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a0eeae3d744716770c4cebe8d8abf2dca"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a799337761c489f9aeda8e0874154667a" id="r_a799337761c489f9aeda8e0874154667a"><td class="memItemLeft" >
+<tr class="separator:a034cf61f3c97fdc6b0815bf13d85ad5a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8679a788bf9cb160f2e45a74dba53d5" id="r_ae8679a788bf9cb160f2e45a74dba53d5"><td class="memItemLeft" >
 &#160;&#160;&#160;&#160;&#160;&#160;ossia::scene_spec&#160;&#160;&#160;<b>scene</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a799337761c489f9aeda8e0874154667a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a27f001407087b88d143c9ea5da9ae777" id="r_a27f001407087b88d143c9ea5da9ae777"><td class="memItemLeft" >
+<tr class="separator:ae8679a788bf9cb160f2e45a74dba53d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75b350bb47a4011192f0854b6d31bacd" id="r_a75b350bb47a4011192f0854b6d31bacd"><td class="memItemLeft" >
 &#160;&#160;&#160;&#160;&#160;&#160;uint8_t&#160;&#160;&#160;<b>dirty</b> {0}&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a27f001407087b88d143c9ea5da9ae777"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2c85d23bb7d3ec149a352031878a4e45" id="r_a2c85d23bb7d3ec149a352031878a4e45"><td class="memItemLeft" valign="top">&#160;&#160;&#160;}&#160;&#160;&#160;<b>scene_out</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:a2c85d23bb7d3ec149a352031878a4e45"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad87a9ff3e09b6922002d7300dbd77255" id="r_ad87a9ff3e09b6922002d7300dbd77255"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>outputs</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
-<tr class="separator:ad87a9ff3e09b6922002d7300dbd77255"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af737ca021c3ddcf59cbe503cc6912da1" id="r_af737ca021c3ddcf59cbe503cc6912da1"><td class="memItemLeft" align="right" valign="top"><a id="af737ca021c3ddcf59cbe503cc6912da1" name="af737ca021c3ddcf59cbe503cc6912da1"></a>
-QRhiTexture *&#160;</td><td class="memItemRight" valign="bottom"><b>m_cubemapTex</b> {}</td></tr>
-<tr class="separator:af737ca021c3ddcf59cbe503cc6912da1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6f4790c95a7a6f3e9cc081911d64d97a" id="r_a6f4790c95a7a6f3e9cc081911d64d97a"><td class="memItemLeft" align="right" valign="top"><a id="a6f4790c95a7a6f3e9cc081911d64d97a" name="a6f4790c95a7a6f3e9cc081911d64d97a"></a>
-int&#160;</td><td class="memItemRight" valign="bottom"><b>m_faceSize</b> {0}</td></tr>
-<tr class="separator:a6f4790c95a7a6f3e9cc081911d64d97a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1e951ca4bb72850be3827a1eac193cbe" id="r_a1e951ca4bb72850be3827a1eac193cbe"><td class="memItemLeft" align="right" valign="top"><a id="a1e951ca4bb72850be3827a1eac193cbe" name="a1e951ca4bb72850be3827a1eac193cbe"></a>
-bool&#160;</td><td class="memItemRight" valign="bottom"><b>m_dirty</b> {true}</td></tr>
-<tr class="separator:a1e951ca4bb72850be3827a1eac193cbe"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac00ba5511330a85e8ad14b3b4906304f" id="r_ac00ba5511330a85e8ad14b3b4906304f"><td class="memItemLeft" align="right" valign="top"><a id="ac00ba5511330a85e8ad14b3b4906304f" name="ac00ba5511330a85e8ad14b3b4906304f"></a>
-<a class="el" href="struct_threedim_1_1_cubemap_composer_1_1_face_fingerprint.html">FaceFingerprint</a>&#160;</td><td class="memItemRight" valign="bottom"><b>m_lastFaces</b> [6] {}</td></tr>
-<tr class="separator:ac00ba5511330a85e8ad14b3b4906304f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c05e62796a20f284eac4f4b822c8a2e" id="r_a8c05e62796a20f284eac4f4b822c8a2e"><td class="memItemLeft" align="right" valign="top"><a id="a8c05e62796a20f284eac4f4b822c8a2e" name="a8c05e62796a20f284eac4f4b822c8a2e"></a>
-std::shared_ptr&lt; ossia::scene_state &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>m_sceneState</b></td></tr>
-<tr class="separator:a8c05e62796a20f284eac4f4b822c8a2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab828af93516ab7ea5a4695613477bead" id="r_ab828af93516ab7ea5a4695613477bead"><td class="memItemLeft" align="right" valign="top"><a id="ab828af93516ab7ea5a4695613477bead" name="ab828af93516ab7ea5a4695613477bead"></a>
-int64_t&#160;</td><td class="memItemRight" valign="bottom"><b>m_sceneVersion</b> {0}</td></tr>
-<tr class="separator:ab828af93516ab7ea5a4695613477bead"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acf6a8c06903f6b57937ef3c6c7a45c3d" id="r_acf6a8c06903f6b57937ef3c6c7a45c3d"><td class="memItemLeft" align="right" valign="top"><a id="acf6a8c06903f6b57937ef3c6c7a45c3d" name="acf6a8c06903f6b57937ef3c6c7a45c3d"></a>
-void *&#160;</td><td class="memItemRight" valign="bottom"><b>m_lastPublishedHandle</b> {}</td></tr>
-<tr class="separator:acf6a8c06903f6b57937ef3c6c7a45c3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="separator:a75b350bb47a4011192f0854b6d31bacd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a925dddc944b6c1e88ea7e28ed5d00981" id="r_a925dddc944b6c1e88ea7e28ed5d00981"><td class="memItemLeft" valign="top">&#160;&#160;&#160;}&#160;&#160;&#160;<b>scene_out</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:a925dddc944b6c1e88ea7e28ed5d00981"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca9714cf8fed1a25faf4d03721257535" id="r_aca9714cf8fed1a25faf4d03721257535"><td class="memItemLeft" valign="top">}&#160;</td><td class="memItemRight" valign="bottom"><b>outputs</b>&#160;</td><td class="memItemRight" valign="bottom"></td></tr>
+<tr class="separator:aca9714cf8fed1a25faf4d03721257535"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
-<hr/>The documentation for this class was generated from the following file:<ul>
+<hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="_cubemap_composer_8hpp_source.html">CubemapComposer.hpp</a></li>
+<li><b>CubemapComposer.cpp</b></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

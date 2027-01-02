@@ -161,9 +161,29 @@ $(document).ready(function(){initNavTree('_rendered_i_s_f_sampler_utils_8hpp_sou
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordflow">return</span> samplers;</div>
 <div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>}</div>
 <div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span> </div>
-<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>}</div>
+<div class="foldopen" id="foldopen00054" data-start="{" data-end="}">
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="namespacescore_1_1gfx.html#abac7727ff8a575fd35d6f03f1ffe8d6e">   54</a></span><span class="keyword">inline</span> <span class="keywordtype">void</span> <a class="code hl_function" href="namespacescore_1_1gfx.html#abac7727ff8a575fd35d6f03f1ffe8d6e">releaseAudioTextures</a>(<a class="code hl_class" href="classscore_1_1gfx_1_1_render_list.html">RenderList</a>&amp; renderer, std::list&lt;AudioTexture&gt;&amp; textures)</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>{</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>  <span class="keywordflow">for</span>(<span class="keyword">auto</span>&amp; texture : textures)</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>  {</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keyword">auto</span> it = texture.samplers.find(&amp;renderer);</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">if</span>(it != texture.samplers.end())</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    {</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>      <span class="keywordflow">if</span>(<span class="keyword">auto</span> tex = it-&gt;second.texture)</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>      {</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>        <span class="keywordflow">if</span>(tex != &amp;renderer.emptyTexture())</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>          tex-&gt;deleteLater();</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>      }</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    }</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>  }</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>}</div>
+</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span> </div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>}</div>
+<div class="ttc" id="aclassscore_1_1gfx_1_1_render_list_html"><div class="ttname"><a href="classscore_1_1gfx_1_1_render_list.html">score::gfx::RenderList</a></div><div class="ttdoc">List of nodes to be rendered to an output.</div><div class="ttdef"><b>Definition</b> RenderList.hpp:38</div></div>
 <div class="ttc" id="anamespace_dataset_1_1_playback_html_aa80474a29d4363d0a8aee7292a2fa7e5"><div class="ttname"><a href="namespace_dataset_1_1_playback.html#aa80474a29d4363d0a8aee7292a2fa7e5">Dataset::Playback::wrap</a></div><div class="ttdeci">double wrap(double ns, int64_t loopNs) noexcept</div><div class="ttdoc">Into [0, loopNs).</div><div class="ttdef"><b>Definition</b> Playback.hpp:327</div></div>
 <div class="ttc" id="anamespacescore_1_1gfx_html"><div class="ttname"><a href="namespacescore_1_1gfx.html">score::gfx</a></div><div class="ttdoc">Graphics rendering pipeline for ossia score.</div><div class="ttdef"><b>Definition</b> Filter/PreviewWidget.hpp:11</div></div>
+<div class="ttc" id="anamespacescore_1_1gfx_html_abac7727ff8a575fd35d6f03f1ffe8d6e"><div class="ttname"><a href="namespacescore_1_1gfx.html#abac7727ff8a575fd35d6f03f1ffe8d6e">score::gfx::releaseAudioTextures</a></div><div class="ttdeci">void releaseAudioTextures(RenderList &amp;renderer, std::list&lt; AudioTexture &gt; &amp;textures)</div><div class="ttdef"><b>Definition</b> RenderedISFSamplerUtils.hpp:54</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.8.8-->

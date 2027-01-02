@@ -125,6 +125,9 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a84b09558e00e4881b22b102cd5e96664" id="r_a84b09558e00e4881b22b102cd5e96664"><td class="memItemLeft" align="right" valign="top"><a id="a84b09558e00e4881b22b102cd5e96664" name="a84b09558e00e4881b22b102cd5e96664"></a>
+bool&#160;</td><td class="memItemRight" valign="bottom"><b>dynamicClaimed</b> (quint64 id) const noexcept</td></tr>
+<tr class="separator:a84b09558e00e4881b22b102cd5e96664"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8375d2d838cee9066fc38d8beb57b563" id="r_a8375d2d838cee9066fc38d8beb57b563"><td class="memItemLeft" align="right" valign="top"><a id="a8375d2d838cee9066fc38d8beb57b563" name="a8375d2d838cee9066fc38d8beb57b563"></a>
 QRhiTexture *&#160;</td><td class="memItemRight" valign="bottom"><b>primaryArray</b> () const noexcept</td></tr>
 <tr class="separator:a8375d2d838cee9066fc38d8beb57b563"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -137,6 +140,13 @@ int&#160;</td><td class="memItemRight" valign="bottom"><b>primaryLayers</b> () c
 <tr class="memitem:a6a2545fe0d02d66206c7d87421df7219" id="r_a6a2545fe0d02d66206c7d87421df7219"><td class="memItemLeft" align="right" valign="top"><a id="a6a2545fe0d02d66206c7d87421df7219" name="a6a2545fe0d02d66206c7d87421df7219"></a>
 std::pair&lt; int, <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_texture_channel_state_1_1_bucket.html">Bucket</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>findOrCreateBucket</b> (QRhiTexture::Format fmt, QSize sz, QRhiTexture::Flags flags)</td></tr>
 <tr class="separator:a6a2545fe0d02d66206c7d87421df7219"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa964abe78082c6af524f9fe511c48d4c" id="r_aa964abe78082c6af524f9fe511c48d4c"><td class="memItemLeft" align="right" valign="top"><a id="aa964abe78082c6af524f9fe511c48d4c" name="aa964abe78082c6af524f9fe511c48d4c"></a>
+std::pair&lt; int, <a class="el" href="structscore_1_1gfx_1_1_gpu_resource_registry_1_1_texture_channel_state_1_1_bucket.html">Bucket</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>createBucket</b> (QRhiTexture::Format fmt, QSize sz, QRhiTexture::Flags flags)</td></tr>
+<tr class="separator:aa964abe78082c6af524f9fe511c48d4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72065b00e933dcae989b65a2ef2d80d0" id="r_a72065b00e933dcae989b65a2ef2d80d0"><td class="memTemplParams" colspan="2"><a id="a72065b00e933dcae989b65a2ef2d80d0" name="a72065b00e933dcae989b65a2ef2d80d0"></a>
+template&lt;typename Accepts &gt; </td></tr>
+<tr class="memitem:a72065b00e933dcae989b65a2ef2d80d0"><td class="memTemplItemLeft" align="right" valign="top">int&#160;</td><td class="memTemplItemRight" valign="bottom"><b>closestBucket</b> (QRhiTexture::Format fmt, QSize sz, QRhiTexture::Flags flags, Accepts &amp;&amp;accepts) const</td></tr>
+<tr class="separator:a72065b00e933dcae989b65a2ef2d80d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
@@ -173,6 +183,9 @@ uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>dynamicSlotCounte
 <tr class="memitem:a5e6cee697074a14312541648d70ccaad" id="r_a5e6cee697074a14312541648d70ccaad"><td class="memItemLeft" align="right" valign="top"><a id="a5e6cee697074a14312541648d70ccaad" name="a5e6cee697074a14312541648d70ccaad"></a>
 uint64_t&#160;</td><td class="memItemRight" valign="bottom"><b>dynamicSweepCheckpoint</b> {0}</td></tr>
 <tr class="separator:a5e6cee697074a14312541648d70ccaad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d153a84ab005783f6e0ff27d6e0092f" id="r_a4d153a84ab005783f6e0ff27d6e0092f"><td class="memItemLeft" align="right" valign="top"><a id="a4d153a84ab005783f6e0ff27d6e0092f" name="a4d153a84ab005783f6e0ff27d6e0092f"></a>
+ossia::hash_map&lt; const void *, std::vector&lt; quint64 &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><b>dynamicClaims</b></td></tr>
+<tr class="separator:a4d153a84ab005783f6e0ff27d6e0092f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <hr/>The documentation for this struct was generated from the following file:<ul>
 <li><a class="el" href="_gpu_resource_registry_8hpp_source.html">GpuResourceRegistry.hpp</a></li>

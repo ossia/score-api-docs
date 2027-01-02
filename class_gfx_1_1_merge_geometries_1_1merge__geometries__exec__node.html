@@ -114,7 +114,8 @@ Inheritance diagram for Gfx::MergeGeometries::merge_geometries_exec_node:</div>
  <div class="center">
   <img src="class_gfx_1_1_merge_geometries_1_1merge__geometries__exec__node.png" usemap="#Gfx::MergeGeometries::merge_5Fgeometries_5Fexec_5Fnode_map" alt=""/>
   <map id="Gfx::MergeGeometries::merge_5Fgeometries_5Fexec_5Fnode_map" name="Gfx::MergeGeometries::merge_5Fgeometries_5Fexec_5Fnode_map">
-<area href="class_gfx_1_1gfx__exec__node.html" alt="Gfx::gfx_exec_node" shape="rect" coords="0,56,315,80"/>
+<area href="class_gfx_1_1gfx__exec__node.html" alt="Gfx::gfx_exec_node" shape="rect" coords="162,56,477,80"/>
+<area href="class_execution_1_1_ordered_node.html" alt="Execution::OrderedNode" shape="rect" coords="325,0,640,24"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -133,6 +134,10 @@ std::string&#160;</td><td class="memItemRight" valign="bottom"><b>label</b> () c
 <tr class="memitem:aac29d2f5e3b3fedc9436cc255908ea9c inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_aac29d2f5e3b3fedc9436cc255908ea9c"><td class="memItemLeft" align="right" valign="top">
 &#160;</td><td class="memItemRight" valign="bottom"><b>gfx_exec_node</b> (<a class="el" href="class_gfx_1_1_gfx_execution_action.html">GfxExecutionAction</a> &amp;e_ctx)</td></tr>
 <tr class="separator:aac29d2f5e3b3fedc9436cc255908ea9c inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6aa3a1df566bc0dc89bf149d699f2d2 inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_ae6aa3a1df566bc0dc89bf149d699f2d2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1gfx__exec__node.html#ae6aa3a1df566bc0dc89bf149d699f2d2">placeBefore</a> (ossia::graph_node &amp;next) override</td></tr>
+<tr class="separator:ae6aa3a1df566bc0dc89bf149d699f2d2 inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a716a8d6cc0ede3a5f52266112b0594d6 inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_a716a8d6cc0ede3a5f52266112b0594d6"><td class="memItemLeft" align="right" valign="top">virtual int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1gfx__exec__node.html#a716a8d6cc0ede3a5f52266112b0594d6">placeId</a> () const noexcept</td></tr>
+<tr class="separator:a716a8d6cc0ede3a5f52266112b0594d6 inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a593ecb180a21b606bddfa5dee1d18f05 inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_a593ecb180a21b606bddfa5dee1d18f05"><td class="memItemLeft" align="right" valign="top">
 const std::shared_ptr&lt; <a class="el" href="struct_gfx_1_1exec__control.html">control</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><b>add_control</b> ()</td></tr>
 <tr class="separator:a593ecb180a21b606bddfa5dee1d18f05 inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -160,6 +165,10 @@ auto&#160;</td><td class="memItemRight" valign="bottom"><b>add_audio</b> ()</td>
 <tr class="memitem:a17ba07064d435121bfaf5720822f6f6a inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_a17ba07064d435121bfaf5720822f6f6a"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>run</b> (const ossia::token_request &amp;tk, ossia::exec_state_facade) noexcept override</td></tr>
 <tr class="separator:a17ba07064d435121bfaf5720822f6f6a inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c12ad8676f4ab44feae919ec3606e82 inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_a3c12ad8676f4ab44feae919ec3606e82"><td class="memItemLeft" align="right" valign="top">
+void&#160;</td><td class="memItemRight" valign="bottom"><b>write_controls</b> () noexcept</td></tr>
+<tr class="memdesc:a3c12ad8676f4ab44feae919ec3606e82 inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="mdescLeft">&#160;</td><td class="mdescRight">Puts the controls that changed in their ports, at the start of a tick. <br /></td></tr>
+<tr class="separator:a3c12ad8676f4ab44feae919ec3606e82 inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab8f258f10cce48063d25596e6ab7b903 inherit pub_methods_class_gfx_1_1gfx__exec__node" id="r_ab8f258f10cce48063d25596e6ab7b903"><td class="memItemLeft" align="right" valign="top">
 void&#160;</td><td class="memItemRight" valign="bottom"><b>link_cable_to_inlet</b> (ossia::inlet *inlet, int inlet_i)</td></tr>
 <tr class="separator:ab8f258f10cce48063d25596e6ab7b903 inherit pub_methods_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -185,8 +194,7 @@ std::atomic_bool&#160;</td><td class="memItemRight" valign="bottom"><b>notify_ui
 <tr class="memitem:a52f40e6553a5d5e06aaa3d2ed947bf98 inherit pub_attribs_class_gfx_1_1gfx__exec__node" id="r_a52f40e6553a5d5e06aaa3d2ed947bf98"><td class="memItemLeft" align="right" valign="top">
 <a class="el" href="class_gfx_1_1_gfx_execution_action.html">GfxExecutionAction</a> *&#160;</td><td class="memItemRight" valign="bottom"><b>exec_context</b> {}</td></tr>
 <tr class="separator:a52f40e6553a5d5e06aaa3d2ed947bf98 inherit pub_attribs_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a579506f83b880f7b2efc1c926e0d3eed inherit pub_attribs_class_gfx_1_1gfx__exec__node" id="r_a579506f83b880f7b2efc1c926e0d3eed"><td class="memItemLeft" align="right" valign="top">
-int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>id</b> {score::gfx::invalid_node_index}</td></tr>
+<tr class="memitem:a579506f83b880f7b2efc1c926e0d3eed inherit pub_attribs_class_gfx_1_1gfx__exec__node" id="r_a579506f83b880f7b2efc1c926e0d3eed"><td class="memItemLeft" align="right" valign="top">int32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="class_gfx_1_1gfx__exec__node.html#a579506f83b880f7b2efc1c926e0d3eed">id</a> {score::gfx::invalid_node_index}</td></tr>
 <tr class="separator:a579506f83b880f7b2efc1c926e0d3eed inherit pub_attribs_class_gfx_1_1gfx__exec__node"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a100a30e2d629adb2b94e5426f0fb3034 inherit pub_attribs_class_gfx_1_1gfx__exec__node" id="r_a100a30e2d629adb2b94e5426f0fb3034"><td class="memItemLeft" align="right" valign="top">
 std::atomic_int32_t&#160;</td><td class="memItemRight" valign="bottom"><b>script_index</b> {0}</td></tr>
